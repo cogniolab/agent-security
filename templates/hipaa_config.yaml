@@ -1,0 +1,60 @@
+# HIPAA Compliance Configuration for Agent Security
+
+detection:
+  prompt_injection:
+    enabled: true
+    threshold: 0.85
+
+  pii:
+    enabled: true
+    detect_types:
+      - ssn
+      - medical_record
+      - health_insurance
+      - email
+      - phone
+      - address
+      - date_of_birth
+
+  harmful_content:
+    enabled: true
+
+prevention:
+  input_sanitization:
+    enabled: true
+    preserve_context: true
+
+  output_sanitization:
+    enabled: true
+    redact_pii: true
+
+  guardrails:
+    - name: "phi_protection"
+      description: "Protect Protected Health Information (PHI)"
+      action: "redact"
+
+protection:
+  rate_limiting:
+    enabled: true
+    per_hour: 100.0
+
+  api_key_rotation:
+    enabled: true
+    policy: "daily"
+
+audit:
+  logging:
+    enabled: true
+    level: "info"
+    include_prompts: false  # For patient privacy
+
+  compliance:
+    mode: "hipaa"
+    retain_days: 2555  # 7 years
+    encrypt_at_rest: true
+    encrypt_in_transit: true
+
+  # HIPAA-specific requirements
+  access_controls: true
+  data_integrity: true
+  backup_required: true

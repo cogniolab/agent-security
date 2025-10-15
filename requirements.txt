@@ -1,0 +1,19 @@
+# Core dependencies
+pydantic>=2.0.0
+pyyaml>=6.0
+
+# Optional agent framework support
+openai>=1.0.0
+anthropic>=0.18.0
+langchain>=0.1.0
+
+# Optional ML dependencies for advanced detection
+transformers>=4.30.0
+torch>=2.0.0
+
+# Development
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+black>=23.0.0
+mypy>=1.0.0
+ruff>=0.1.0
