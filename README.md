@@ -764,10 +764,15 @@ Areas we'd love help with:
 
 ---
 
-## 📧 Support
+## 💬 Community
 
+Join our community to ask questions, share ideas, and connect with other developers securing AI agents!
+
+- **[GitHub Discussions](https://github.com/cogniolab/agent-security/discussions)** - Ask questions, share your work, and discuss best practices
+- **[GitHub Issues](https://github.com/cogniolab/agent-security/issues)** - Bug reports and feature requests
 - **Email**: dev@cogniolab.com
-- **GitHub Issues**: [Report bugs](https://github.com/cogniolab/agent-security/issues)
+
+We're building a supportive community where developers help each other create secure, reliable AI agents. Whether you're just getting started with agent security or building enterprise systems, your questions and contributions are welcome!
 
 ---
 
