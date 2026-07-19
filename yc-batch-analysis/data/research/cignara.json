@@ -1,0 +1,46 @@
+{
+ "name": "Cignara",
+ "slug": "cignara",
+ "batch_confirmed": true,
+ "batch_note": "Explicit YC P26 branding on LinkedIn ('Cignara (YC P26)') and YC company/launch pages.",
+ "one_liner": "Policy-bound AI agents that automate sales and customer support for large B2C enterprises across voice and chat",
+ "website": "",
+ "location": "",
+ "team_size": "7",
+ "founded": "2025-2026 (est.)",
+ "funding": "$500K (YC standard deal, Jan 2026); no larger round publicly disclosed",
+ "sector": "B2B Software",
+ "subsector": "enterprise AI customer support & revenue automation (voice + chat)",
+ "what_they_do": "Cignara builds AI agents that handle B2C sales and customer-support conversations end-to-end over phone and chat for Fortune 500-scale enterprises, with governed, policy-bound actions grounded in the company's knowledge base and workflows. The same engine can run as a real-time copilot for human agents. Founded by 2x YC founder Nalin Gupta (Auro Robotics, S15, acquired); LG is cited as an enterprise customer.",
+ "business_strategy": "Cignara is attacking the most crowded application category in AI (customer support automation) but has chosen a differentiated wedge: policy-bound, verifiable agent actions for very large B2C enterprises, rather than SMB deflection bots. The bet is that Fortune 500 buyers care less about raw conversational quality (now commoditized) and more about governance, auditability, and compliance with complex internal policies — a real gap left by Decagon, Sierra, and Intercom Fin. Framing support calls as retention/upsell moments ('automate the revenue cycle') smartly reframes the product from cost center to revenue line, which supports larger contracts. The risk in the sequencing is obvious: enterprise sales cycles are long, the incumbents (Sierra at multi-billion valuation, Decagon, Salesforce Agentforce, Zendesk) are far better capitalized, and a 7-person P26 company must win lighthouse logos fast to matter. A repeat founder with an exit and an early LG relationship makes that plausible but not assured.",
+ "business_plan_gtm": "Enterprise sales-led motion targeting Fortune 500-scale B2C companies (telecom, consumer electronics, retail-type volume support), evidenced by an early 'Founding Head of Enterprise GTM and Partnerships' hire. Likely lands with a contained use case (one support line or one workflow) and expands across channels (voice + chat) and into sales/retention. Pricing not public; enterprise contracts almost certainly negotiated, likely tied to conversation/resolution volume.",
+ "revenue_model": {"type": "Usage-based", "detail": "Not publicly stated; inferred to be enterprise contracts priced per conversation/resolution or per automated interaction (the dominant model in AI customer support, cf. Fin's per-resolution pricing), likely with platform minimums. This is an inference."},
+ "ai_strategy": {
+  "classification": "AI agent product",
+  "depth": "application layer",
+  "how_they_leverage": "LLM-driven agents (almost certainly frontier models from labs, orchestrated) execute enterprise workflows under a policy/guardrail layer; the differentiation is the governance and verification scaffolding plus integration into customer profiles and enterprise systems, not proprietary models. Data loops from resolved conversations and policy encodings per customer create switching costs. As base models improve, raw conversation quality commoditizes further, which helps Cignara's cost structure but erodes differentiation — their durable value must come from the policy-enforcement layer and enterprise integrations."},
+ "critical_analysis": {
+  "strengths": [
+   "2x YC founder with a prior acquisition (Auro Robotics) and enterprise credibility",
+   "Fortune 500 logo (LG) unusually early for a P26 company",
+   "Policy-bound/governed-action positioning matches the top enterprise objection to AI agents (compliance and brand risk)",
+   "Revenue-cycle framing (support-as-upsell) supports larger ACVs than deflection-only tools"
+  ],
+  "risks": [
+   "Brutally crowded category: Sierra, Decagon, Intercom Fin, Salesforce Agentforce, Zendesk, plus dozens of YC peers — late entrant with no capital advantage",
+   "Enterprise sales cycles vs. a 7-person team; incumbents can bundle agents into existing CX contracts",
+   "Policy/guardrail layers are being built into platforms and model-provider offerings, threatening the core differentiator",
+   "Voice AI reliability at Fortune 500 scale is unforgiving; one public failure can stall the pipeline"
+  ],
+  "moat": "Thin today; potential moat is per-customer policy encoding, workflow integrations, and audit infrastructure that make rip-and-replace painful, but nothing structurally defensible yet.",
+  "competition": "Sierra, Decagon, Intercom Fin, Forethought, Salesforce Agentforce, Zendesk AI; YC peers include PolyAI-style voice agents and numerous support-agent startups across recent batches."},
+ "outlook_2029": "Most likely outcome is acquisition by a CX platform or CCaaS vendor wanting a governed-agent layer, or being squeezed by better-capitalized leaders; category-winner odds are low given timing. To beat that, they must convert 3-5 Fortune 500 logos into referenceable, expanding deployments within 18 months and make the policy layer the industry's trust standard.",
+ "scores": {"market_size": 8, "defensibility": 3, "ai_depth": 5, "team_fit": 7, "overall_promise": 5},
+ "sources": [
+  "https://www.ycombinator.com/companies/cignara",
+  "https://www.ycombinator.com/launches/QYm-cignara-ai-agents-to-automate-b2c-sales-customer-support",
+  "https://www.linkedin.com/posts/cignara_ycombinator-p26-ai-activity-7450632811402899456-BIen",
+  "https://www.producthunt.com/products/cignara",
+  "https://rocketreach.co/cignara-yc-p26-management_b6473b1ac811d9f7"
+ ]
+}

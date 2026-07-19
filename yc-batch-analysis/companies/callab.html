@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Callab — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Callab</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">AI voice agents for on-prem/legacy telephony stacks — no cloud migration required</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>B2B Software · AI voice agents for on-prem PBX / call centers</span>
+    <span><a href="https://callab.ai" rel="noopener">callab.ai</a></span>
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Team:</b> 7</span><span><b>Founded:</b> 2024</span><span><b>Funding:</b> YC standard deal; no other funding disclosed publicly</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Callab AI is a cloud voice-AI platform that connects directly to on-premise PBX systems (Cisco UCM, Mitel, FreeSWITCH, etc.) via SIP trunk: calls route out to Callab&#x27;s AI agents and back without the customer migrating off their phone system. It automates up to ~70% of inbound volume — routing, appointment scheduling, order status, customer inquiries — with ~1-week implementation. Customers span three continents including brands like Dunkin&#x27; Donuts, with US expansion focused on hospitality, logistics, retail chains, and property management.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>Clever wedge: every major voice-AI startup builds on cloud telephony (Twilio et al.), which locks out the ~58% of the $400B call-center market still on on-prem PBX — customers who would otherwise need a 12-18 month migration before buying any AI. Callab inverts the sequence: deliver AI value first via SIP trunking, migration never required. This positions them orthogonally to Retell/Vapi/Bland (cloud-native dev platforms) and to enterprise CCaaS incumbents (Genesys, NICE, Five9) whose answer is &#x27;migrate to our cloud.&#x27; The strategy is sound as an entry wedge but has an expiration dynamic: the on-prem installed base shrinks every year, and once a customer eventually migrates to cloud, Callab&#x27;s differentiation vs. commodity voice agents narrows. The counterargument — and their real prize — is that being the incumbent AI layer when migration happens gives them the relationship; sequencing from legacy-compatible wedge to full voice platform is the logical path. Founded 2024, so pre-YC operating history and multi-continent clients de-risk execution somewhat.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Sales-led motion into mid-market and enterprise operators of on-prem call centers (hospitality, logistics, retail chains, property management), leading with 1-week deployment and no rip-and-replace. Land with inbound call deflection, expand across sites and use cases. Pricing not public; voice-AI norm is per-minute usage or per-resolution pricing.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Usage-based</span>
+     <p style='margin:6px 0'>Inferred: per-minute or per-call/resolution pricing with platform fees, standard for AI voice agents; not publicly stated.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>AI agent product</span>
+     <span class='tag'>AI depth: deep integration</span>
+     <p style='margin:6px 0'>Orchestrates STT/LLM/TTS voice agents (almost certainly on frontier/commodity models) — the differentiation is not the AI but the telephony integration layer bridging SIP/on-prem PBX to modern voice AI. As base models and voice stacks improve and commoditize, their agent quality rises for free while their integration moat (SIP trunking into 20-year-old Cisco/Mitel estates, dial-plan and routing logic) remains the defensible part.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="94" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">4</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Differentiated, underserved wedge: 58% of a $400B market is structurally locked out of every cloud-native voice-AI competitor</li><li>Fast time-to-value (1-week deploys, no migration) against 12-18 month cloud migrations</li><li>Real multi-continent commercial traction incl. recognizable brands (Dunkin&#x27; Donuts) and pre-YC operating history since 2024</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Melting-ice-cube TAM: the on-prem PBX base declines annually; long-term they must win the post-migration cloud fight against much larger players</li><li>CCaaS incumbents (Cisco, Genesys, NICE, Five9) can bundle native AI agents into the systems they already own, plus SIP-connector copycats from Retell/Vapi ecosystems are cheap to build</li><li>Voice AI is commoditizing rapidly; per-minute pricing faces compression as model costs fall</li><li>Enterprise telephony sales cycles and reliability expectations (five-nines) are unforgiving for a 7-person team</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Moderate: on-prem SIP/PBX integration expertise and deployed telephony relationships are genuinely annoying to replicate, but the moat erodes as the installed base migrates to cloud.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Cloud voice-agent platforms: Retell AI, Vapi, Bland (all YC), Sierra, PolyAI, Parloa; incumbents adding AI: Genesys, NICE, Five9, Cisco Webex CC; contact-center AI from Google (CCAI) and Amazon (Connect).</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Likely a solid niche business or acquisition target for a CCaaS incumbent wanting an on-prem AI bridge (Cisco/Mitel ecosystem play). Category-winner path requires converting the legacy wedge into retained accounts post-cloud-migration and defending per-minute economics; what must go right is landing multi-site enterprise logos before incumbents ship credible native agents.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/callab-ai" rel="noopener">ycombinator.com/companies/callab-ai</a> · <a href="https://yctierlist.com/s26/callab-ai/" rel="noopener">yctierlist.com/s26/callab-ai/</a> · <a href="https://callab.ai/" rel="noopener">callab.ai/</a> · <a href="https://www.linkedin.com/company/callabai" rel="noopener">linkedin.com/company/callabai</a> · <a href="https://www.neweconomies.co/p/y-combinator-spring-2026-batch" rel="noopener">neweconomies.co/p/y-combinator-spring-2026-batch</a></div>
+</div></body></html>

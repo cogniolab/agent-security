@@ -1,0 +1,30 @@
+{
+ "name": "OpenProse",
+ "slug": "openprose",
+ "batch_confirmed": true,
+ "batch_note": "Confirmed Spring 2026 / P26 via LinkedIn ('OpenProse (YC P26)'), neweconomies.co Spring 2026 batch listing, and 'YC recruited them into the current batch'. Founder Raymond Weitekamp.",
+ "one_liner": "A natural language agent framework: write the future into existence",
+ "website": "https://prose.md/",
+ "location": "San Francisco Bay Area, CA",
+ "team_size": "",
+ "founded": "2025",
+ "funding": "$1.25M from Jonathan Abrams' 8-Bit Capital, Otis Chandler, and angels",
+ "sector": "Developer Tools",
+ "subsector": "Declarative language / runtime for long-running agents",
+ "what_they_do": "OpenProse is open-source infrastructure for reliable, long-running AI work: a declarative Markdown-based language (*.prose.md contracts) plus a 'Reactor' harness/runtime. Instead of scripting agent steps, developers declare a desired end-state ('the world as it should be') and invariants that must stay true; a coding agent 'compiles' the contract and does as much model work as needed to satisfy it. It runs on any agent with filesystem access and sub-agent spawning, positioning as a layer above (not a replacement for) Claude Code/Codex.",
+ "business_strategy": "OpenProse bets that as agents move from single prompts to long-running, multi-step work, the missing primitive is a reliable specification-and-verification contract — declaring intended outcomes and success criteria rather than brittle imperative scripts. The wedge is open-source developer adoption (7k+ installs) that seeds bottom-up usage, then converts into paid runtime/enterprise contracts (already a $10k pilot rolling to $10k/month at a medical research lab). Positioning as a complement to coding agents rather than a competitor is shrewd — it avoids head-on collision with Anthropic/OpenAI harnesses while inserting a control layer. The central strategic risk is durability: a declarative spec format is conceptually close to what the model labs themselves are building into their agent frameworks, so OpenProse must establish a standard and community fast, or be absorbed as base agents get better at self-verifying long-horizon work.",
+ "business_plan_gtm": "Open-source, developer-led PLG: free language + Reactor runtime drives installs, converting into paid runtime/enterprise pilots (design-partner-style, e.g. medical research lab). Expansion from individual developers to teams/enterprises needing reliable long-running agent workflows; monetization via hosted runtime/enterprise features (inferred).",
+ "revenue_model": {"type": "API & platform fees", "detail": "Inferred: open-core — free language/OSS with paid hosted Reactor runtime and enterprise contracts (early $10k pilot to $10k/month). Monetization model still forming."},
+ "ai_strategy": {
+   "classification": "Agent infrastructure (picks & shovels)",
+   "depth": "application layer",
+   "how_they_leverage": "OpenProse is model-agnostic orchestration: it does not train models but provides a declarative contract layer that any capable coding agent 'compiles' and verifies against, adding reliability and success-checking to long-horizon runs. Value comes from the language, verification harness, and community/standard rather than proprietary models; it rides frontier-model improvement (better agents make the runtime more capable) but is exposed to those same labs building equivalent spec/verification into their own harnesses."},
+ "critical_analysis": {
+   "strengths": ["Real OSS traction (7k+ installs) already converting to paid pilot revenue", "Addresses a genuine pain — reliability and verification of long-running agent work", "Complement-not-compete positioning with major coding agents; funded ($1.25M) with two-time-founder team"],
+   "risks": ["Model labs (Anthropic, OpenAI) could bundle declarative spec/verification into their agent frameworks, commoditizing the layer", "Declarative-language adoption faces a learning-curve and standards-war risk; unclear it becomes THE standard", "Monetizing open-source infrastructure is hard; runtime lock-in is thin", "Category is crowded with agent-orchestration/reliability tooling (LangGraph, DSPy, agent frameworks)"],
+   "moat": "Weak-to-moderate today — rests on becoming a de facto standard with community and network effects around the .prose.md format; the technical layer is replicable by well-resourced labs.",
+   "competition": "LangChain/LangGraph, DSPy, agent-orchestration frameworks; the model labs' own agent harnesses (Claude Code, Codex). Competes on reliability abstraction and developer mindshare."},
+ "outlook_2029": "Either an established open standard/runtime for reliable long-running agents with an enterprise business, or squeezed as frontier agent frameworks absorb declarative verification natively. Must go right: rapid community standardization around .prose.md and durable enterprise runtime monetization before labs bundle the capability.",
+ "scores": {"market_size": 6, "defensibility": 4, "ai_depth": 5, "team_fit": 7, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/openprose", "https://prose.md/learn", "https://github.com/openprose/prose", "https://www.turingpost.com/p/openprose-a-language-for-reliable-agents", "https://www.neweconomies.co/p/y-combinator-spring-2026-batch", "https://www.linkedin.com/company/openprose"]
+}

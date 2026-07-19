@@ -1,0 +1,23 @@
+{
+ "name": "Maven",
+ "slug": "maven",
+ "batch_confirmed": false,
+ "batch_note": "Winter 2026 (W26), not Spring 2026/P26. Confirmed by LinkedIn branding 'Maven (YC W26)' on both the company page and founder profile, a YC LinkedIn post 'Maven (YC W26) lets voice AI agents collect payments...', and yctierlist.com's /w26/maven/ page. YC's launch tweet dates to ~Feb 2026, consistent with the W26 cycle.",
+ "one_liner": "Payments infrastructure for AI voice agents",
+ "website": "https://trymaven.com",
+ "location": "San Francisco, CA",
+ "team_size": "2",
+ "founded": "2025",
+ "funding": "~$500K seed (YC standard deal, per Tracxn)",
+ "sector": "Fintech",
+ "subsector": "agent payments / PCI-compliant voice-call checkout",
+ "what_they_do": "Maven lets AI voice agents collect card payments during live phone calls, handling PCI-compliant card capture, processing, and compliance through a single API integrated with Stripe, Braintree, Adyen and other processors. Founded by Wasi Ahmed and Brandon Boehme; pricing is pay-per-session with no monthly fees. Part of the wave of 'infrastructure for agents as customers' startups.",
+ "business_strategy": "",
+ "business_plan_gtm": "",
+ "revenue_model": {"type": "Usage-based", "detail": "Published pricing is per-session usage fees with a free tier, layered on top of the customer's existing payment processor. Not analyzed further; out of assigned batch scope (W26)."},
+ "ai_strategy": {"classification": "Agent infrastructure (picks & shovels)", "depth": "application layer", "how_they_leverage": "Provides the compliance/payments rail that voice agents call mid-conversation; the AI lives in its customers' agents, not in Maven itself. Not analyzed further; out of assigned batch scope."},
+ "critical_analysis": {"strengths": [], "risks": [], "moat": "", "competition": ""},
+ "outlook_2029": "",
+ "scores": {"market_size": 6, "defensibility": 4, "ai_depth": 3, "team_fit": 5, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/maven", "https://trymaven.com/", "https://www.linkedin.com/company/trymaven", "https://yctierlist.com/w26/maven/", "https://www.linkedin.com/posts/y-combinator_maven-yc-w26-lets-voice-ai-agents-collect-activity-7427441316378292224-_7vi"]
+}

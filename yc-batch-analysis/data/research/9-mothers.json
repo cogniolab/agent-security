@@ -1,0 +1,30 @@
+{
+ "name": "9 Mothers",
+ "slug": "9-mothers",
+ "batch_confirmed": true,
+ "batch_note": "YC page lists 9 Mothers Corporation as P26; Inc. named it one of 5 companies to watch from the Spring batch.",
+ "one_liner": "AI counter-drone defense systems for the US Department of War",
+ "website": "https://9mothers.com/",
+ "location": "Austin, TX",
+ "team_size": "19",
+ "founded": "2024",
+ "funding": "$1.6M in sales to the Department of War (revenue traction; seed round terms not public)",
+ "sector": "Industrials & Defense",
+ "subsector": "counter-UAS / autonomous weapon systems",
+ "what_they_do": "9 Mothers builds AI mission systems for the US military, starting with EDDA, a ~23kg autonomous turret that uses passive acoustic detection to hear small drones, cues a visual tracking model, and engages high-speed FPV suicide drones with a shotgun at 10-100 meters. The product is shipping and has generated $1.6M in sales to the US Government and its prime contractors. EDDA is the first of a planned four-product kill chain (Vor acoustic sensor, Atla belt-fed system, Gleipnir for Group 2 drones and Shahed-class munitions).",
+ "business_strategy": "9 Mothers has chosen the fastest-growing pain point in modern warfare — cheap FPV attack drones — and attacked it with a low-cost, low-power, fully-autonomous-capable point-defense turret rather than expensive missile or jamming systems, giving it a favorable cost-per-shot exchange ratio against sub-$1k drones. The sequencing is disciplined: land a shipping hardware product with real DoW revenue first, then layer a full detect-track-engage kill chain (sensor, sustained-fire, and larger-threat interceptors) that increases wallet share and switching costs per installed base. Selling directly to the US Government and primes early is strategically sound for defense — it builds the program-of-record relationships and testing credibility that are the true moat in this sector — but it also ties growth to slow procurement cycles. The bet is that swarm and one-way-attack-munition threats scale faster than legacy air defense can adapt, opening a durable category for affordable, mass-deployable counter-drone hardware.",
+ "business_plan_gtm": "Target segment is the US Department of War and its prime contractors, with a sales-led, contract-driven motion anchored by an already-shipping product and $1.6M of realized sales. Expansion path runs from single-turret point defense to a full multi-product kill chain (sensors, sustained-fire, larger interceptors), deepening per-base spend. Pricing posture emphasizes low unit cost and sub-$10k cost-per-shot for higher-tier threats to win the economic exchange argument against adversary drones.",
+ "revenue_model": {"type": "Hardware + contracts", "detail": "Sells physical counter-drone hardware systems to US Government and prime contractors; likely blends unit hardware sales with follow-on service, ammunition/consumable, and sustainment contracts typical of defense procurement (partly inferred)."},
+ "ai_strategy": {
+   "classification": "Robotics / embodied AI",
+   "depth": "proprietary models/hardware",
+   "how_they_leverage": "AI is central to the fire-control loop: an acoustic detection model identifies drone sound signatures and a computer-vision tracking model locks and leads fast-moving FPV targets for autonomous engagement. The value comes from proprietary sensing plus real-time tracking on custom low-power hardware rather than from frontier LLMs, so the company is largely insulated from base-model commoditization. Its defensibility rests on edge autonomy, weapons integration, and government test data loops that improve targeting over time."},
+ "critical_analysis": {
+   "strengths": ["Shipping product with real DoW revenue ($1.6M), rare for a hardware defense startup at this stage", "Attacks the fastest-growing and clearly underserved threat (cheap FPV/swarm drones) with a favorable cost-exchange model", "Credible multi-product kill-chain roadmap that compounds installed-base value", "Strong timing tailwind from Ukraine-driven drone warfare and rising US counter-UAS budgets"],
+   "risks": ["Defense procurement is slow and lumpy; scaling from early sales to programs of record can stall for years", "Well-capitalized incumbents (Anduril, Epirus, RTX) and other YC defense startups are crowding counter-UAS", "Hardware manufacturing, safety/regulatory, and weapons-export constraints raise execution and margin risk", "Effectiveness against evolving autonomous/swarm tactics must keep pace or the cost-exchange advantage erodes"],
+   "moat": "Moat is emerging from proprietary sensing/fire-control hardware plus early DoW relationships and test data, but at this stage it is thin and depends on converting sales into sticky programs of record.",
+   "competition": "Competes with Anduril, Epirus, RTX/Coyote, and D-Fend on counter-UAS, plus YC P26 defense peers building drone-defense fire control (e.g. Surtr Defense Systems / ParallaxOS)."},
+ "outlook_2029": "Most likely a credible mid-tier counter-drone specialist supplying US forces and primes, with upside to category contender if EDDA converts into a program of record and the full kill chain ships on schedule. What must go right: sustained DoW contracts beyond initial sales, manufacturing scale-up, and staying ahead of adversary drone evolution; acquisition by a larger defense prime is a plausible outcome.",
+ "scores": {"market_size": 8, "defensibility": 6, "ai_depth": 7, "team_fit": 7, "overall_promise": 8},
+ "sources": ["https://www.ycombinator.com/companies/9-mothers-corporation", "https://www.founderland.ai/articles/yc-backed-9-mothers-ships-edda-ai-counter-drone-defense-syst-mpz85xvu", "https://svpost.com/articles/9-mothers-launches-ai-counter-drone-system/", "https://www.inc.com/lisa-bonos/5-companies-to-watch-from-y-combinators-spring-batch/91365219", "https://9mothers.com/"]
+}

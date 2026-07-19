@@ -1,0 +1,30 @@
+{
+ "name": "Tolmo",
+ "slug": "tolmo",
+ "batch_confirmed": true,
+ "batch_note": "Search evidence states Tolmo is in YC's Spring 2026 batch (founded 2026, YC company page, Yutori S26 tracker where S26 pages denote Spring 2026); YC participated alongside Accel in the seed. Explicit 'P26' string not sighted, but Spring 2026 evidence is consistent.",
+ "one_liner": "Fleets of AI security agents on a live production knowledge graph that triage, verify, and remediate autonomously",
+ "website": "https://tolmo.com",
+ "location": "San Francisco, CA",
+ "team_size": "12",
+ "founded": "2026",
+ "funding": "$22M seed led by Accel with Y Combinator participation (out of stealth 2026)",
+ "sector": "Security",
+ "subsector": "agentic cloud/application security operations (AI-native CNAPP/ASPM)",
+ "what_they_do": "Tolmo builds a Production Knowledge Graph linking code, infrastructure, deployments, containers, databases, third-party services, and telemetry into one model of a customer's production environment. Fleets of AI security agents run on that graph to triage alerts, verify real impact and reachability, and remediate issues autonomously, escalating to humans only when necessary. Pitch: security that keeps up with software 'shipped at Claude Code pace.' Founded by Pierre Betouin, previously CEO of Sqreen (YC W18, acquired by Datadog) and then head of security products at Datadog.",
+ "business_strategy": "The wedge is the context problem: security tools drown teams in alerts because they lack production reality (is this vulnerability actually reachable, exploited, or business-critical?). Building the knowledge graph first and putting agents on top inverts the Wiz/CNAPP playbook, positioning remediation, not detection, as the product, which directly matches the 2026 pain of AI-generated code outpacing human security review. A second-time security founder who built and sold Sqreen and ran Datadog security products has rare credibility and buyer access, which explains the outsized $22M Accel seed. The strategic risk is frontal collision with massively resourced incumbents (Wiz-under-Google, Datadog itself, Snyk, plus agentic-SOC startups); Tolmo must prove autonomous remediation is trustworthy enough for production before incumbents bolt agents onto their existing graphs, since they own the data Tolmo must integrate to.",
+ "business_plan_gtm": "Sales-led motion into cloud-native mid-market and enterprise engineering/security teams, seeded via design partners from the founder's Datadog/Sqreen network; CLI and docs suggest a developer-friendly deployment. Expansion from triage/verification into full autonomous remediation across layers. Pricing not public; likely platform subscription scaled by cloud footprint.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: annual platform subscription priced on environment size (workloads/cloud accounts) with possible usage tiers for agent actions, standard for cloud security platforms; not publicly disclosed."},
+ "ai_strategy": {
+   "classification": "AI agent product",
+   "depth": "deep integration",
+   "how_they_leverage": "The differentiation is not the LLM but the substrate: a live production knowledge graph gives agents the context to reason about whole systems instead of isolated events, enabling verified-impact triage and safe automated fixes. Frontier-model improvement raises agent reliability and thus expands how much remediation can be delegated, benefiting Tolmo, while the graph and integration fabric remain proprietary. Dependence on frontier labs for reasoning is real, but the moat is designed to live in data and context, not model weights."},
+ "critical_analysis": {
+   "strengths": ["Elite founder-market fit: Sqreen (YC W18) founder and Datadog security products lead, second-time in exactly this domain", "$22M Accel-led seed provides capital to build a heavy platform most seed startups cannot", "Knowledge-graph-plus-agents architecture targets the real bottleneck (alert fatigue, unverified findings, slow remediation)", "Strong tailwind: AI-generated code volume is exploding the security backlog"],
+   "risks": ["Direct competition with Wiz (Google), Datadog, Snyk, Orca and agentic-SOC players (Dropzone, Prophet, Crogl) who can add agents to existing deployments and data", "Autonomous remediation in production is trust-gated; one bad automated change can end an enterprise relationship", "Building and maintaining a live graph across heterogeneous stacks is heavy integration work with long enterprise sales cycles", "Datadog conflict: the founder's ex-employer owns much of the telemetry Tolmo needs and can build the same product"],
+   "moat": "Moderate and improvable: the production knowledge graph creates data gravity and switching costs once deployed, and remediation trust compounds; but incumbents possess comparable graphs, so the moat depends on agent quality and being first to trusted autonomy.",
+   "competition": "Wiz/Google Cloud Security, Datadog Security, Snyk, Orca, Upwind; agentic security startups Dropzone AI, Prophet Security, Crogl, Pixee (auto-remediation), and several YC W26/P26 agentic-security companies."},
+ "outlook_2029": "Credible shot at being a category leader in agentic security operations or a premium acquisition by a platform (Datadog, Google/Wiz, CrowdStrike) given founder pedigree and capital; least likely outcome is quiet failure. Must go right: earn production-remediation trust with lighthouse enterprises, outpace incumbent agent features, and keep graph coverage ahead of stack fragmentation.",
+ "scores": {"market_size": 9, "defensibility": 6, "ai_depth": 7, "team_fit": 9, "overall_promise": 8},
+ "sources": ["https://www.ycombinator.com/companies/tolmo", "https://tolmo.com/", "https://www.accel.com/news/our-investment-in-tolmo", "https://www.ycombinator.com/launches/R1o-tolmo-secure-your-software-shipped-at-claude-code-pace", "https://app.dealroom.co/news/feed/tolmo-raises-22m-from-accel-and-y-combinator-for-ai-security-agents", "https://docs.tolmo.com/"]
+}

@@ -1,0 +1,47 @@
+{
+ "name": "Clawvisor",
+ "slug": "clawvisor",
+ "batch_confirmed": true,
+ "batch_note": "YC company page describes it as Spring 2026 batch; Garry Tan publicly promoted it; startground Spring 2026 list includes it.",
+ "one_liner": "Authorization layer for AI agents — approve a task once, enforce it on every request",
+ "website": "https://clawvisor.com",
+ "location": "San Francisco, CA",
+ "team_size": "",
+ "founded": "2026",
+ "funding": "YC standard ($500K); no separate round disclosed",
+ "sector": "Security",
+ "subsector": "AI agent authorization / credential vaulting / policy enforcement gateway",
+ "what_they_do": "Clawvisor is an open-source API gateway that sits between AI agents and SaaS apps (Gmail, Slack, GitHub, Notion — 14 adapters) providing purpose-based authorization: the agent declares a task, the human approves once, and Clawvisor enforces that scope on every request while keeping credentials in a vault the agent never sees, with a full audit trail. It works with any HTTP-capable agent (Claude Code, OpenClaw/Hermes, etc.), offered as free open-source self-hosted plus a cloud version. Founded by Eric Levine (Berbix co-founder, acquired by Socure; ex-Airbnb Trust & Safety engineering lead; former YC Visiting Group Partner).",
+ "business_strategy": "Clawvisor is a pure picks-and-shovels bet on the consumer/prosumer agent explosion (OpenClaw et al.): as agents gain access to email, files, and money, 'agents going rogue' becomes the binding constraint, and whoever owns the authorization chokepoint owns a strategic control plane. The open-source-gateway-plus-cloud playbook (cf. Kong, HashiCorp) is the right wedge for developer trust in security infrastructure, and Garry Tan's vocal endorsement gives it unusual distribution among agent builders. The strategic vulnerability is that authorization is a feature every platform wants to own: Anthropic, OpenAI, and MCP ecosystem tooling, plus identity incumbents (Okta, Auth0, WorkOS) and agent-identity startups, are all converging on scoped agent permissions — a standalone gateway can be designed around or absorbed into protocols. Timing is excellent (the OpenClaw security panic is live), but Clawvisor must convert early mindshare into either an enterprise control-plane business or de facto standard status before platforms internalize the capability. A solo(-ish) founder with deep trust-and-safety and identity-verification pedigree is well-matched to the problem.",
+ "business_plan_gtm": "Bottom-up developer/PLG motion: free open-source self-hosted gateway and free-tier cloud, seeded through the agent-builder community and YC network; monetization presumably follows with paid cloud tiers and enterprise features (SSO, compliance, fleet policy management) for companies deploying agents at scale. Enterprise agent governance is the natural expansion path.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Currently free (OSS + free cloud); inferred future model is open-core SaaS — paid cloud/enterprise tiers with usage-based components for request volume. Effectively pre-revenue today; this is inferred."},
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "deep integration",
+  "how_they_leverage": "Clawvisor doesn't ship models; its value is AI-native enforcement — mapping a natural-language task declaration to per-request policy decisions across service adapters, i.e., security infrastructure designed for non-deterministic actors. Its fortunes are levered to agent adoption rather than model quality: better base models mean more capable agents doing more sensitive things, which increases demand for authorization. The threat from model improvement is indirect — labs building trusted execution, scoped OAuth, and permissioning natively into agent runtimes could subsume the gateway."},
+ "critical_analysis": {
+  "strengths": [
+   "Founder-market fit is exceptional: Berbix (identity verification, acquired), Airbnb Trust & Safety, YC Visiting Partner network",
+   "Rides the strongest security narrative of 2026 (agents with real account access) with public Garry Tan endorsement",
+   "Open-source gateway is the proven wedge for security/dev infrastructure adoption",
+   "Purpose-based (task-scoped) authorization is a genuinely better abstraction than static API keys or broad OAuth scopes"
+  ],
+  "risks": [
+   "Platform absorption: Anthropic/OpenAI/MCP spec evolution or OS-level agent permissioning could make a third-party gateway redundant",
+   "Identity incumbents (Okta, Microsoft Entra, WorkOS) and multiple funded agent-identity startups (e.g., Composio, Arcade, agent-auth plays) are attacking the same layer",
+   "OSS free product with undefined monetization; enterprise buyers may wait for standards",
+   "Adapter maintenance burden (14+ integrations) is a treadmill against constantly changing SaaS APIs"
+  ],
+  "moat": "Weak-to-moderate: no data or network moat yet; the moat play is becoming the default trust standard/audit system of record for agent actions before platforms standardize it — a race, not a fortress.",
+  "competition": "Composio/Arcade (agent tool-auth), WorkOS/Auth0-Okta agent identity efforts, Pomerium, MCP gateway projects, and native permissioning from Anthropic/OpenAI; adjacent YC agent-security peers in W26/P26."},
+ "outlook_2029": "Most likely acquired by an identity or platform company (Okta, Socure-like, or a frontier lab) as agent authorization consolidates into standards; standalone win requires becoming the Kong/Vault of agent access with a strong enterprise audit/compliance business. Must go right: standard-setting speed, enterprise monetization within ~18 months, and MCP-era protocol relevance.",
+ "scores": {"market_size": 7, "defensibility": 4, "ai_depth": 6, "team_fit": 9, "overall_promise": 7},
+ "sources": [
+  "https://www.ycombinator.com/companies/clawvisor",
+  "https://clawvisor.com/",
+  "https://github.com/clawvisor/clawvisor",
+  "https://x.com/garrytan/status/2052428134226817106",
+  "https://hokai.io/hub/tools/clawvisor",
+  "https://startground.com/y-combinator-spring-2026-startups/"
+ ]
+}

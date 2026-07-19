@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Florin — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Florin</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Banking, payments, cards, and treasury in one account built for startups on a single real-time ledger</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Fintech · startup banking / financial operating system on an owned real-time ledger</span>
+    
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Team:</b> 3</span><span><b>Founded:</b> 2026</span><span><b>Funding:</b> YC standard deal; no other funding disclosed</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Florin brings banking, payments, corporate cards, and treasury into one account for startups, so founders can hold, move, and grow capital without stitching together multiple tools. Unlike BaaS platforms that resell another bank&#x27;s rails, Florin says it is building the infrastructure end to end so money moves in real time on a single ledger it owns. Launching as an invite-only membership for venture-backed companies. Founders: Shaurya Aggarwal, Amol Pant, Aydin Sorensen.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>This is a direct run at Mercury and Brex/Ramp, differentiated on owning the ledger/rails rather than reselling partner-bank infrastructure — the same &#x27;own the stack&#x27; thesis Column and Lead Bank validated. The startup-banking wedge is well-trodden but still attractive: venture-backed companies are high-balance, low-cost-to-serve customers acquired efficiently through the YC network, and the invite-only membership posture manufactures exclusivity in a commoditized category. The hard strategic question is credibility: building real banking infrastructure (charter or deep sponsor integration, compliance, risk) is a multi-year, capital-intensive effort that a 3-person 2026-founded team cannot have completed, so early product likely still rides partner rails while the owned-ledger vision is aspirational. Sequencing (deposits/cards first, then treasury and payments monetization) is standard; the differentiation claim will only become real if they actually internalize the rails before incumbents&#x27; network effects lock up the segment. High-risk, high-ambition strategy in a category with strong, well-capitalized incumbents.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Target segment is venture-backed startups, starting invite-only and expanding outward — a classic exclusivity-led PLG motion amplified by the YC founder network. Expansion path: from core accounts to cards, treasury yield, payments volume, then larger companies. Pricing posture unstated; likely free core account monetized via interchange, float/treasury spread, and payment fees (standard for the category).</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Transaction &amp; take-rate</span>
+     <p style='margin:6px 0'>Inferred (not publicly stated): interchange on cards, net interest margin / treasury spread on deposits, and payment transaction fees — the standard neobank-for-startups stack. Likely pre-revenue or minimal revenue at this stage.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>Non-AI</span>
+     <span class='tag'>AI depth: thin wrapper</span>
+     <p style='margin:6px 0'>No public evidence that AI is core to the product; the pitch is infrastructure ownership and real-time ledger, not AI. At most, AI would appear in support, underwriting, or back-office automation (inferred). Their fate is largely independent of frontier-model progress, which cuts both ways in an AI-heavy batch: less model-provider risk, but no AI-driven differentiation.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="71" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">3</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="24" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">1</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="94" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">4</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Large, proven wedge: startup banking produced Mercury (&gt;$10B valuation trajectory) and Brex/Ramp</li><li>&#x27;Own the ledger&#x27; positioning is a genuine differentiator if executed — better margins and product control than BaaS resellers</li><li>YC network provides an efficient, concentrated customer acquisition channel</li><li>High-balance customers make unit economics attractive early</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Mercury, Brex, and Ramp are entrenched with vastly more capital, features, and trust — displacement requires a 10x reason that &#x27;nicer, unified account&#x27; may not provide</li><li>Building owned banking infrastructure is regulatory- and capital-intensive; a 3-person team claiming end-to-end rails faces a long credibility gap</li><li>Startup-banking customers are fickle post-SVB and multi-bank by default; deposit stickiness is low</li><li>Compliance/BSA-AML burden scales faster than headcount for young fintechs; a single failure is existential</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Currently none beyond positioning; the prospective moat (owned ledger/rails plus switching costs of being a company&#x27;s financial OS) is years away and unproven. Honest assessment: thin moat against incumbents for the foreseeable future.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Mercury (YC S17-adjacent ecosystem darling), Brex (YC W17), Ramp, Arc, Rho, Meow, and infrastructure players Column and Lead Bank; also every-batch YC startup-banking entrants.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Most likely squeezed by Mercury/Brex/Ramp or acquired for team/tech by a fintech platform; a small probability of carving a real niche if they genuinely internalize rails and win a distinct segment (e.g., real-time treasury for AI-era companies). What must go right: survive the credibility gap, reach deposit scale that funds infrastructure buildout, and avoid compliance missteps.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/florin" rel="noopener">ycombinator.com/companies/florin</a> · <a href="https://www.productmarketfit.tech/p/yc-p26-batch-the-full-breakdown" rel="noopener">productmarketfit.tech/p/yc-p26-batch-the-full-breakdown</a> · <a href="https://www.ycombinator.com/companies/industry/neobank" rel="noopener">ycombinator.com/companies/industry/neobank</a> · <a href="https://www.ycombinator.com/companies/industry/banking-and-exchange" rel="noopener">ycombinator.com/companies/industry/banking-and-exchange</a></div>
+</div></body></html>

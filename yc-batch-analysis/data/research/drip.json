@@ -1,0 +1,31 @@
+{
+ "name": "Drip",
+ "slug": "drip",
+ "batch_confirmed": true,
+ "batch_note": "Confirmed Spring 2026 / P26 per neweconomies.co Spring 2026 batch writeup and yctierlist /s26/ page (Spring). Note: a DIFFERENT company also named 'Drip' (installment payments in Brazil) exists in YC — this entry is the enterprise-deal-execution Drip.",
+ "one_liner": "The operating system for enterprise deal execution",
+ "website": "",
+ "location": "San Francisco, CA",
+ "team_size": "1 (solo founder, per batch writeup)",
+ "founded": "2025",
+ "funding": "YC standard deal (~$500K) inferred; no separate round disclosed",
+ "sector": "B2B Software",
+ "subsector": "enterprise deal/contract operations (CPQ, procurement, entitlements)",
+ "what_they_do": "Drip unifies communication, procurement, pricing, entitlements, and financial workflows into a single context layer so enterprise sellers and buyers can execute complex deals, coordinate internally, and manage contracts without engineering bottlenecks. It targets SaaS companies with complex, multi-stakeholder deals where pricing, entitlements, and billing are messy at scale. Positioned as an 'operating system' spanning what today is fragmented across CRM, CPQ, CLM, and billing tools.",
+ "business_strategy": "Drip is attacking the seam between CPQ, contract lifecycle management, and billing/entitlements — the operationally messy 'last mile' of enterprise deals that no single incumbent owns end-to-end. The wedge is a unified context layer, betting that fragmentation across Salesforce/CPQ/CLM/billing is the real pain and that owning the connective tissue is more defensible than any one module. It is a crowded, incumbent-heavy space (Salesforce CPQ, DealHub, Conga, Zuora), so the strategy only works if Drip either lands a sharp initial wedge (e.g. entitlements or deal-desk coordination) or leverages AI agents to automate the coordination work that legacy tools merely record. As a solo-founder company, focus and a narrow beachhead are essential; 'operating system for everything' is a positioning risk if it disperses effort.",
+ "business_plan_gtm": "Sales-led / design-partner motion into mid-market and enterprise SaaS deal desks and RevOps teams (the ICP with genuinely complex deals). Expansion path: land on one workflow (deal coordination or entitlements) then widen into procurement, pricing, and billing. Pricing posture likely per-seat or platform SaaS; TAM plausibly $1B+ across enterprise software buyers.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: platform/per-seat SaaS for deal-execution workflows, potentially usage tiers tied to contract volume. No public pricing yet."},
+ "ai_strategy": {
+   "classification": "Copilot / productivity AI",
+   "depth": "application layer",
+   "how_they_leverage": "Inferred: AI/agents automate deal coordination — assembling context across procurement, pricing, and entitlements, drafting terms, and orchestrating internal handoffs — turning a system-of-record into a system-of-action. Value depends on integrations and a proprietary context/entitlements graph more than on model quality. As base models improve, generic drafting commoditizes, so durability hinges on the data integrations and workflow depth rather than the LLM itself.",
+   "note": "AI usage is inferred from positioning; not explicitly detailed in public sources."},
+ "critical_analysis": {
+   "strengths": ["Real, expensive B2B pain around fragmented deal execution", "Plausible $1B+ TAM with a clear ICP (complex-deal SaaS companies)", "Unified 'context layer' framing is a defensible integration wedge if executed narrowly", "Timing aligns with AI-agent automation of RevOps busywork"],
+   "risks": ["Solo founder attacking a broad, integration-heavy surface — execution and focus risk", "Deeply entrenched incumbents (Salesforce CPQ, DealHub, Conga, Zuora) with distribution", "Long enterprise sales cycles and heavy integration burden for a one-person team", "'Operating system for everything' scope risks diffusion; needs a sharp wedge", "AI-copilot layer is commoditizable without proprietary data/integrations"],
+   "moat": "Thin today; a durable moat would come from deep multi-system integrations and a proprietary deal/entitlements context graph that raises switching costs — unproven at this stage.",
+   "competition": "Salesforce CPQ/Revenue Cloud, DealHub, Conga, Zuora, and CLM players (Ironclad); among YC, other RevOps/CPQ and AI-deal-desk startups."},
+ "outlook_2029": "By 2029 most likely either a focused mid-market deal-execution product that has carved a niche and raised a Series A, or acqui-hired by a CPQ/CLM/billing incumbent. Success requires a solo founder to nail one wedge, build a team, and prove integration depth before incumbents ship AI deal-desk features.",
+ "scores": {"market_size": 7, "defensibility": 4, "ai_depth": 4, "team_fit": 5, "overall_promise": 5},
+ "sources": ["https://www.neweconomies.co/p/y-combinator-spring-2026-batch", "https://yctierlist.com/s26/drippay/"]
+}

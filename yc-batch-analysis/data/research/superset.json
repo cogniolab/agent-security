@@ -1,0 +1,30 @@
+{
+ "name": "Superset",
+ "slug": "superset",
+ "batch_confirmed": true,
+ "batch_note": "Launch HN titled 'Superset (YC P26) — IDE for the agents era'; multiple P26 devtools roundups include it.",
+ "one_liner": "IDE for the agent era: orchestrates 10+ parallel CLI coding agents (Claude Code, Codex, etc.) across isolated git worktrees",
+ "website": "https://superset.sh",
+ "location": "San Francisco, CA (inferred)",
+ "team_size": "3",
+ "founded": "2025-2026",
+ "funding": "YC standard deal (~$500K); no other funding publicly disclosed",
+ "sector": "Developer Tools",
+ "subsector": "multi-agent orchestration IDE",
+ "what_they_do": "Superset is a desktop code editor for running many CLI coding agents (Claude Code, Codex, and others) in parallel, each isolated in its own git worktree with its own branch, terminal, and environment. It provides a unified dashboard to monitor agents, notifications when they need attention, a built-in diff viewer/editor for review, and one-click handoff to your normal editor. Founders Kiet Ho, Satya Patel, and Avi Peltz are all former CTOs of YC-backed companies; users reportedly include engineers at OpenAI, Google, and Vercel and OSS projects like Homebrew, Mastra, and browser-use.",
+ "business_strategy": "The bet: as coding shifts from writing to supervising, the scarce surface is no longer the text editor but the agent-fleet control plane — and whoever owns that surface owns the developer's day. The worktree-isolation wedge is pragmatic (solves the immediate 'agents stomping on each other' pain) and being harness-agnostic across Claude Code/Codex positions them as the neutral layer above frontier-lab CLIs. The obvious strategic problem is that every adjacent giant is converging here: Cursor, the labs themselves (Claude Code's own UI ambitions, OpenAI Codex web), and OSS free alternatives (Conductor, Vibe Kanban, worktree scripts). A free-to-start local tool with ex-CTO founders and elite early users is the right way to build distribution fast, but they must convert orchestration into team-level infrastructure (shared review, policy, CI hooks) before the labs bundle 'run 10 agents' natively.",
+ "business_plan_gtm": "Classic dev-tool PLG: free/open local app (GitHub, Launch HN), individual power users first, then team plans. Target segment is early-adopter engineers already running multiple CLI agents daily. Expansion path is individual → team seats → org-level agent management and cloud execution; pricing not yet public, likely free core with paid team/pro tier (inferred).",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Not publicly priced; the standard path for this category is free local client with paid team/cloud tiers (seats plus possibly compute for hosted agent runs) — inferred."},
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "application layer",
+  "how_they_leverage": "Superset runs no models of its own — it is the orchestration and review shell around third-party coding agents, so its value scales with agent capability: the better and cheaper Claude Code/Codex get, the more agents a developer runs in parallel and the more a control plane matters. That same dependence is the risk: the frontier labs own the agents and can absorb the orchestration UX. Their defensible layer must be multi-harness neutrality plus accumulated workflow/review ergonomics, not model access."},
+ "critical_analysis": {
+  "strengths": ["Rides the strongest current in software: parallel agentic coding is exploding and the pain (isolation, monitoring, review) is real today", "Harness-agnostic neutrality is the correct position between competing lab CLIs", "Unusually strong founding team (three ex-YC CTOs) with credible early adopters (OpenAI, Google, Vercel engineers; Homebrew, Mastra)"],
+  "risks": ["Frontier labs can bundle multi-agent orchestration into Claude Code/Codex natively, collapsing the category", "Cursor and other IDE incumbents are adding parallel-agent features with vastly larger distribution", "Free OSS competitors (Conductor, Vibe Kanban, plain worktree scripts) cap willingness to pay for individuals", "The 'IDE' is a graveyard category — switching a developer's primary surface is one of the hardest sells in devtools"],
+  "moat": "Weak-to-moderate: no structural moat today; a moat emerges only if Superset becomes the default team-level agent control plane with shared workflows and policy, which incumbents will contest.",
+  "competition": "Cursor (background agents), Anthropic Claude Code / OpenAI Codex native UIs, Conductor, Vibe Kanban, Terragon, Sculptor, and several YC peers building agent-orchestration IDEs and harness runners in the same batch."},
+ "outlook_2029": "Most likely outcome is acquisition by a lab or IDE company for the team/orchestration layer, or being outbundled as parallel-agent UX becomes table stakes. The winning path — becoming the neutral Switzerland control plane across all coding agents for teams — is real but narrow, and requires converting today's elite-individual adoption into org-level lock-in fast.",
+ "scores": {"market_size": 8, "defensibility": 3, "ai_depth": 5, "team_fit": 8, "overall_promise": 6},
+ "sources": ["https://news.ycombinator.com/item?id=48236770", "https://superset.sh/", "https://github.com/superset-sh/superset", "https://svpost.com/articles/top-devtech-startups-yc-p26/", "https://www.founderland.ai/articles/superset-launches-ide-to-orchestrate-100-ai-coding-agents-in-mpz8db7u"]
+}

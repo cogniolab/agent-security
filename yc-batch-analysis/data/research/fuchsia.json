@@ -1,0 +1,51 @@
+{
+ "name": "Fuchsia",
+ "slug": "fuchsia",
+ "batch_confirmed": true,
+ "batch_note": "Founders' LinkedIn profiles read 'fuchsia (YC P26)'; listed in startground.com's YC Spring 2026 batch overview and Extruct's P26 company list.",
+ "one_liner": "Vanta for hardware",
+ "website": "https://getfuchsia.ai/",
+ "location": "San Francisco, CA",
+ "team_size": "3",
+ "founded": "2025",
+ "funding": "YC standard deal; no other funding disclosed",
+ "sector": "Legal & Compliance",
+ "subsector": "hardware regulatory compliance and certification automation",
+ "what_they_do": "Fuchsia is an AI-native service that takes hardware products from design through testing to market, handling regulatory compliance (RF & EMC, environmental, shock & vibe, functional safety, electrical, machinery) via internal experts and partner labs. It drafts technical files and test plans, manages conversations with testing labs directly, and gives customers a dashboard showing certification stage. Customers are hardware startups and manufacturers who otherwise face slow, consultant-heavy certification. Founders Tony Gao and Eric Fan (Yale); team has shipped hardware compliance for Walmart, Apple, and Amazon products.",
+ "business_strategy": "The 'Vanta for hardware' framing is apt: like SOC 2 before Vanta, hardware certification (FCC/CE/UL etc.) is a fragmented, consultant- and lab-mediated process that structurally favors large companies, and the hardware renaissance (defense, robotics, climate) creates a fast-growing underserved buyer base — including many fellow YC hardware companies. The wedge — AI drafting technical files/test plans plus brokering lab relationships — attacks both the knowledge bottleneck and the coordination drag. Strategically sound sequencing: start as a tech-enabled service, accumulate playbooks and lab relationships, then productize into a compliance platform of record. Key tension: it's crowded within YC itself (Saphira AI and Complir pitch nearly identical positioning), the labs own the actual accreditation, and a services-heavy model risks scaling like a consultancy rather than software. Winning likely depends on becoming the workflow layer labs and startups both standardize on before the category consolidates.",
+ "business_plan_gtm": "Target segment: hardware startups and SMB manufacturers, with YC's own hardware/robotics/defense companies as the natural first design partners. Sales-led/concierge motion initially (each certification is high-touch), productizing repeatable steps over time. Expansion: from one-off certifications to ongoing compliance-of-record subscriptions covering new markets, updated standards, and re-certification. Pricing not public; likely per-certification project fees evolving toward subscription.",
+ "revenue_model": {
+  "type": "Services & outcome-based",
+  "detail": "Inferred: project-based fees per certification (bundling AI-drafted documentation plus managed lab testing), with an intended evolution toward Vanta-style recurring compliance subscription. Not publicly stated."
+ },
+ "ai_strategy": {
+  "classification": "Vertical AI application",
+  "depth": "application layer",
+  "how_they_leverage": "LLMs draft technical files, test plans, and lab correspondence from product specs — automating what compliance consultants bill for. The defensible asset would be a structured corpus of standards, test outcomes, and lab requirements that improves drafting accuracy (a data loop base models lack). Dependence on frontier labs is high for raw capability, but domain data, lab integrations, and accountability for regulatory outcomes are the parts base models don't commoditize."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Rides the hardware/defense/robotics boom with a picks-and-shovels compliance product; YC ecosystem alone is a meaningful early market",
+   "Clear analogy playbook (Vanta) with proven willingness to pay for compliance automation",
+   "Team combines credible compliance experience (Walmart/Apple/Amazon-scale shipments) with technical founders",
+   "High-pain, low-glamour niche that incumbent consultancies serve badly"
+  ],
+  "risks": [
+   "Direct YC-internal competition (Saphira AI 'Vanta for hardware', Complir 'Vanta for physical products') signals a land-grab with little differentiation yet",
+   "Certification authority sits with accredited labs and notified bodies — Fuchsia coordinates but cannot own the bottleneck",
+   "Services-heavy delivery may resist software margins; each product category (RF vs machinery vs safety) is its own expertise silo",
+   "Errors in regulatory filings carry liability and reputational blowups that could kill trust early"
+  ],
+  "moat": "Thin today — the moat must be built from accumulated standards/test-plan data, lab network integrations, and becoming the system of record for a company's compliance history. First-scaler advantage matters more than technology here.",
+  "competition": "Saphira AI (YC, identical 'Vanta for hardware' pitch), Complir (YC), traditional compliance consultancies and test labs (TÜV, UL Solutions, Intertek, Element), and internal regulatory teams at larger manufacturers."
+ },
+ "outlook_2029": "Category is real but will likely support one breakout; Fuchsia is in a multi-horse race including at least two YC peers. Most likely outcomes: consolidation/acquisition by a test-lab giant (UL, Intertek) or a compliance platform, with a path to category winner if they lock in the YC-era hardware startup cohort as it scales. Must go right: productize beyond services, win the head-to-head against Saphira, and turn certification projects into recurring compliance revenue.",
+ "scores": {"market_size": 6, "defensibility": 4, "ai_depth": 5, "team_fit": 6, "overall_promise": 5},
+ "sources": [
+  "https://www.ycombinator.com/companies/fuchsia",
+  "https://getfuchsia.ai/",
+  "https://startground.com/y-combinator-spring-2026-startups/",
+  "https://www.linkedin.com/in/e-fan/",
+  "https://www.extruct.ai/data-room/ycombinator-companies-p26/"
+ ]
+}

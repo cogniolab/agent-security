@@ -1,0 +1,41 @@
+{
+ "name": "Unifold",
+ "slug": "unifold",
+ "batch_confirmed": false,
+ "batch_note": "Not a Spring 2026 (P26) company. Multiple sources place Unifold in YC Winter 2026 (W26): YC's own LinkedIn post says 'Unifold (YC W26)', and yctierlist.com lists it under /w26/ (that site uses /s26/ paths for Spring 2026). Included here per chunk assignment but batch evidence points clearly to W26.",
+ "one_liner": "Simplifies accepting and managing payments across blockchains",
+ "website": "https://unifold.io/",
+ "location": "",
+ "team_size": "",
+ "founded": "2025 (inferred from W26 batch timing)",
+ "funding": "~$1M reported (Extruct), including YC W26",
+ "sector": "Fintech",
+ "subsector": "multi-chain deposit and payment infrastructure (API/SDK)",
+ "what_they_do": "Unifold is a developer-first API + SDK that lets any app accept on-chain deposits across any chain and token in under 10 lines of code, handling routing, gas abstraction, compliance checks, and settlement. Target customers are prediction markets, exchanges, DeFi and consumer crypto apps; the founding team previously built wallet-as-a-service infrastructure acquired by a crypto payments company, supporting apps like Phantom and Polymarket. A top-3 prediction market (behind Kalshi and Polymarket) reportedly approached them to use their deposit flow.",
+ "business_strategy": "Wrong-batch company; analysis kept minimal per protocol. In brief: credible picks-and-shovels play on the stablecoin/prediction-market wave with strong team pedigree, competing against Coinbase/Circle onramp tooling, Privy/Turnkey-style wallet infra, and bridge aggregators; take-rate or API-fee economics.",
+ "business_plan_gtm": "Developer-led: API/SDK adoption by on-chain apps, land with deposit flow, expand into settlement and compliance. (Minimal analysis — out of assigned batch.)",
+ "revenue_model": {
+  "type": "API & platform fees",
+  "detail": "Inferred: per-transaction/volume-based fees on deposits processed plus platform fees, standard for payment infrastructure."
+ },
+ "ai_strategy": {
+  "classification": "Non-AI",
+  "depth": "application layer",
+  "how_they_leverage": "Core product is blockchain payment infrastructure, not AI."
+ },
+ "critical_analysis": {
+  "strengths": ["Team previously built and sold wallet-as-a-service infra; served Phantom and Polymarket", "Rides stablecoin and prediction-market deposit growth"],
+  "risks": ["Crowded crypto-infra space (Coinbase/Circle, Privy, bridge aggregators)", "Volume-dependent revenue tied to crypto cycles"],
+  "moat": "Not assessed in depth — out of assigned batch. Integration depth and compliance rails are the likely defense.",
+  "competition": "Coinbase Onramp/Circle, Privy, Turnkey, LI.FI/Socket-style routing, Sphere and other stablecoin payment APIs."
+ },
+ "outlook_2029": "Not assessed in depth — W26 company, outside this research scope.",
+ "scores": {"market_size": 6, "defensibility": 4, "ai_depth": 1, "team_fit": 7, "overall_promise": 5},
+ "sources": [
+  "https://www.ycombinator.com/companies/unifold",
+  "https://www.ycombinator.com/launches/PRe-unifold-universal-deposit-infrastructure-for-on-chain-apps",
+  "https://www.linkedin.com/posts/y-combinator_unifold-yc-w26-is-building-universal-deposit-activity-7429615654531493888-0rcC",
+  "https://yctierlist.com/w26/unifold/",
+  "https://unifold.io/"
+ ]
+}

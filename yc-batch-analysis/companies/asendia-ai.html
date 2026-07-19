@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Asendia AI — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Asendia AI</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">AI recruiters for staffing agencies: clone your best recruiter into agents that source, screen, interview and submit candidates 24/7</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>B2B Software · AI recruiting agents for staffing agencies</span>
+    <span><a href="https://asendia.ai (inferred from name; YC page: ycombinator.com/companies/asendia-ai)" rel="noopener">asendia.ai (inferred from name; YC page: ycombinator.com/companies/asendia-ai)</a></span>
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Team:</b> 3</span><span><b>Founded:</b> 2024</span><span><b>Funding:</b> YC standard deal; no additional round disclosed publicly. Reported &gt;$500K ARR.</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Asendia lets staffing agencies build AI recruiters cloned from how their best human recruiters work — screening criteria, outreach style, prioritization and escalation rules. The agents search the agency&#x27;s existing candidate database, reach out via SMS/email/phone, conduct live voice screening interviews in multiple languages 24/7, score candidates, and write structured notes directly into the ATS. Customers are staffing agencies (top US firms cited) and enterprises; the company reports thousands of AI screens run across the US and Europe, 90% screening-cost reduction, and &gt;$500K ARR.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The wedge is smart: rather than selling AI recruiting software to in-house talent teams (a brutally crowded market), they target staffing agencies, whose entire P&amp;L is recruiter labor — so a 90% screening-cost reduction attacks the core cost line, not a convenience. The &#x27;clone your best recruiter&#x27; framing sidesteps the genericness problem of AI interviewers by encoding each agency&#x27;s proprietary process, which also raises switching costs. Positioning against incumbents: ATS vendors (Bullhorn) move slowly, and most AI-interview startups (Apriora, Mercor, ConverzAI) sell either to employers or as marketplaces, leaving agency-native workflow depth as the open flank. The risk in the strategy is that voice-screening is rapidly commoditizing — dozens of funded players — and staffing agencies are price-sensitive, low-loyalty buyers whose own end-market (temp staffing volume) is being shrunk by the same AI wave. Sound wedge, contested territory, and long-term the disruption question is whether AI-native staffing (Mercor model) simply disintermediates their customers.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Sales-led motion into US and European staffing agencies, landing with high-volume screening (biggest, most measurable pain), expanding toward the full recruiter workflow (&#x27;AI operating system for staffing&#x27;). ATS integration (Bullhorn et al.) is the lock-in vector. Pricing not public; usage-based per screen/interview is the category norm.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Usage-based</span>
+     <p style='margin:6px 0'>Inferred: per-screen/per-interview usage pricing or per-AI-recruiter-seat subscriptions; the 90%-cost-reduction pitch implies pricing against displaced recruiter labor cost.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>AI agent product</span>
+     <span class='tag'>AI depth: application layer</span>
+     <p style='margin:6px 0'>Voice + LLM agents conduct real-time multilingual screening interviews; the differentiating layer is cloning agency-specific recruiter behavior (criteria, outreach style, escalation) rather than the underlying models, which are almost certainly frontier APIs plus commodity voice stacks. Data loop: every screen generates structured outcomes that refine matching and scoring per agency. As base models and voice improve, their raw capability commoditizes — the durable value must shift to workflow depth, ATS integration and accumulated placement data.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="94" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">4</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Real traction for stage: &gt;$500K ARR with top US staffing firms and thousands of screens across US/Europe</li><li>Targets a buyer whose core P&amp;L is recruiter labor — clean, quantifiable ROI story</li><li>Per-agency recruiter-cloning and deep ATS write-back create meaningful switching costs</li><li>Multilingual voice screening opens European staffing markets many US rivals ignore</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Voice-AI screening is heavily commoditized: ConverzAI, Apriora, Classet, HeyMilo, Tezi and dozens more, plus ATS incumbents adding native AI</li><li>Structural risk that AI-native staffing marketplaces (Mercor) disintermediate staffing agencies entirely, shrinking the customer base</li><li>Candidate-experience and regulatory exposure (EU AI Act classifies hiring AI as high-risk; NYC Local Law 144, Illinois AIVIA) raises compliance cost</li><li>Small 3-person team racing much better-funded competitors in a GTM-intensive market</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Thin-to-moderate: workflow encoding and ATS integration create stickiness per account, but the underlying capability is replicable; a durable moat requires becoming the system of record for agency screening data.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>ConverzAI, Apriora (YC), HeyMilo, Classet, Mercor (adjacent disintermediator), Bullhorn&#x27;s native AI (Copilot), Paradox/Olivia at enterprise; several other YC recruiting-agent companies across 2024-26 batches.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Most likely a mid-size vertical player or acquisition by an ATS/staffing-platform (Bullhorn, Employ) as agencies consolidate AI vendors; category-winner odds depend on becoming the default AI layer for the top-50 staffing firms before voice screening fully commoditizes. Must go right: expand from screening to end-to-end placement workflow and survive the AI-native-staffing squeeze on their own customers.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/asendia-ai" rel="noopener">ycombinator.com/companies/asendia-ai</a> · <a href="https://www.ycombinator.com/launches/Q2H-asendia-ai-clone-your-best-recruiter" rel="noopener">ycombinator.com/launches/Q2H-asendia-ai-clone-your-best-recr…</a> · <a href="https://www.workatastartup.com/companies/asendia-ai" rel="noopener">workatastartup.com/companies/asendia-ai</a> · <a href="https://x.com/ycombinator/status/2047344753579073745" rel="noopener">x.com/ycombinator/status/2047344753579073745</a> · <a href="https://www.linkedin.com/posts/y-combinator_asendia-ai-clones-your-best-recruiters-into-activity-7453110514211266561-ihhD" rel="noopener">linkedin.com/posts/y-combinator_asendia-ai-clones-your-best-…</a></div>
+</div></body></html>

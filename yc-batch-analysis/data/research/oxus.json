@@ -1,0 +1,31 @@
+{
+ "name": "Oxus",
+ "slug": "oxus",
+ "batch_confirmed": false,
+ "batch_note": "Sources (YC launch, Founderland, SignalBase) describe Oxus as a Y Combinator Winter 2026 (W26) company and a top-5 most-upvoted W26 launch — NOT Spring 2026 / P26. Founded 2025.",
+ "one_liner": "AI-powered automation for internal audit workflows",
+ "website": "https://www.oxus-ai.com/",
+ "location": "San Francisco, CA",
+ "team_size": "3",
+ "founded": "2025",
+ "funding": "$650K pre-seed",
+ "sector": "Legal & Compliance",
+ "subsector": "Internal audit / SOX automation",
+ "what_they_do": "Oxus provides AI-native automation for internal audit workflows, focused initially on SOX (Sarbanes-Oxley) audits for pre-IPO and public companies. It claims to complete audits ~10x faster and cut per-task work from hours to minutes, with customers including payroll providers and public biotech companies. The pitch targets the $200-800/hour cost of outsourcing audit work to accounting/consulting firms ($300K-$1M+/year).",
+ "business_strategy": "Oxus picks a high-cost, highly manual, compliance-mandated workflow (SOX internal audit) as its wedge — a defensible entry because the work is repetitive, evidence-driven, and expensive to outsource. The strategic logic is to displace Big Four/consulting spend with software that automates evidence collection, control testing, and documentation. Positioning against per-hour outsourcing gives a clear ROI story, but the segment (pre-IPO/public companies) is finite and slow-moving, and incumbents (AuditBoard, Workiva) plus Big Four in-house AI tools are entrenched with existing relationships and trust. Sound as a beachhead; the open question is expansion beyond SOX into a broader GRC platform before incumbents ship comparable AI.",
+ "business_plan_gtm": "Sales-led into internal audit teams at pre-IPO and public companies; land on SOX audit automation with quantified cost/time savings, expand into broader internal-audit and compliance workflows. Pricing posture undisclosed but positioned as far cheaper than outsourced audit hours.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: annual SaaS contracts to internal audit / finance teams, likely seat- or module-based, benchmarked against outsourced audit spend. Not explicitly disclosed."},
+ "ai_strategy": {
+   "classification": "Vertical AI application",
+   "depth": "application layer",
+   "how_they_leverage": "Applies LLMs to automate audit evidence gathering, control testing, and documentation within a compliance-structured workflow. Value comes from domain workflow encoding (SOX controls, audit standards) and reliability/traceability rather than proprietary models; likely built on frontier LLMs. As base models improve, capability rises but the moat must come from workflow depth, integrations, and audit-grade accuracy/auditability, since generic document reasoning commoditizes.",
+   },
+ "critical_analysis": {
+   "strengths": ["Clear, expensive, mandated pain point with quantifiable ROI vs Big Four hourly rates", "Founders with relevant finance/AI pedigree (JPMorgan, Federal Reserve, BCG, NERA)", "Early traction with real customers (payroll providers, public biotech) and a strong YC launch"],
+   "risks": ["Incumbents (AuditBoard, Workiva) and Big Four in-house AI can bundle comparable automation using existing trust and relationships", "Audit is a trust/liability domain — buyers are conservative and slow to replace human-signed assurance", "Model-provider squeeze: generic LLM document reasoning commoditizes the core capability", "Finite beachhead (SOX for pre-IPO/public firms); expansion path into full GRC unproven"],
+   "moat": "Currently thin — workflow depth, audit-grade traceability, and integrations are the potential moat but not yet durable; trust and compliance track record must accrue over time.",
+   "competition": "AuditBoard, Workiva, Big Four in-house AI audit tools; other AI-audit/GRC startups. Competes on cost, speed, and audit accuracy."},
+ "outlook_2029": "Likely a niche SOX/internal-audit automation player — plausible acquisition target for a GRC platform or accounting incumbent if it proves accuracy and expands modules; risk of being squeezed by incumbents adding AI. Must go right: audit-grade reliability, expansion beyond SOX, and winning conservative buyers' trust.",
+ "scores": {"market_size": 6, "defensibility": 4, "ai_depth": 4, "team_fit": 7, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/oxus", "https://www.ycombinator.com/launches/P5u-oxus-ai-native-automation-for-sox-audits", "https://www.oxus-ai.com/", "https://www.trysignalbase.com/news/funding/oxus-raises-650k-pre-seed", "https://www.founderland.ai/articles/oxus-debuts-ai-tool-that-cuts-sox-audit-work-from-hours-to-m-mmvs25uw"]
+}

@@ -1,0 +1,30 @@
+{
+ "name": "Mount",
+ "slug": "mount",
+ "batch_confirmed": true,
+ "batch_note": "Founderland and YC sources confirm YC Spring 2026 (P26); YC launch 'Mount - The AI-Agent Insurance Carrier'.",
+ "one_liner": "AI agent insurance carrier: red-teams agent workflows and insures residual risk with agent liability coverage",
+ "website": "",
+ "location": "San Francisco Bay Area",
+ "team_size": "",
+ "founded": "2026",
+ "funding": "",
+ "sector": "Fintech",
+ "subsector": "AI agent liability insurance / insurtech",
+ "what_they_do": "Mount is an AI-native insurance carrier built for companies deploying autonomous AI agents. Its ActiveCover product combines continuous vulnerability scanning and red-teaming of agent workflows with liability coverage across eight AI-specific risk categories (data breaches, payment errors, IP infringement, business interruption, service failures, etc.), advertising 48-hour activation and dynamic pricing. It targets mid-market and enterprise companies putting agents into real business processes.",
+ "business_strategy": "Mount's wedge is timing: incumbent carriers (AIG, Great American, WR Berkley) began filing to exclude AI-related claims from traditional policies starting mid-2025, creating a coverage gap exactly as enterprises deploy agents. By pairing red-teaming (loss prevention) with a purpose-built policy (risk transfer), Mount both lowers the risk it underwrites and gathers proprietary technical loss data that a legacy insurer cannot, which is the crux of its edge. Acting as a carrier (vs. a broker/MGA) is capital-intensive and regulation-heavy but captures far more value and control over pricing; the security-scanning front end is also a credible standalone land motion. The strategy is sound in thesis but faces the classic new-carrier problems: capacity/reinsurance backing, actuarial data on a brand-new peril, and adverse selection. Whether it truly operates as a carrier or a fronted MGA will determine how defensible the economics are.",
+ "business_plan_gtm": "Target segment is mid-market and enterprise deploying autonomous agents. Motion is likely sales-led/partnership-driven (security + insurance is a considered purchase), possibly bundled with agent platforms as a distribution channel. Expansion path runs from liability into broader AI-specific coverage lines. Pricing is dynamic/usage-linked to measured residual risk.",
+ "revenue_model": {"type": "Insurance premiums", "detail": "Underwriting premiums on AI-agent liability policies (ActiveCover), with dynamic pricing tied to continuous risk scanning; likely reinsurance-backed capacity. Stated as an AI-native carrier."},
+ "ai_strategy": {
+   "classification": "AI-enabled service",
+   "depth": "application layer",
+   "how_they_leverage": "AI/security tooling continuously red-teams and scans customer agent workflows to quantify residual risk, which feeds dynamic underwriting and pricing. The differentiation is the data loop between technical risk measurement and insurance pricing rather than proprietary foundation models. As agents proliferate and base models change, Mount's loss/telemetry data becomes its core actuarial asset."},
+ "critical_analysis": {
+   "strengths": ["First-mover into a real, newly-opened coverage gap created by incumbent AI exclusions", "Loss-prevention (red-teaming) plus risk-transfer bundle reduces underwritten risk and builds proprietary loss data", "Clear enterprise pain and regulatory tailwind", "Carrier positioning captures full-stack value if capitalized"],
+   "risks": ["Underwriting a brand-new peril with no actuarial history invites mispricing and adverse selection", "Capital/reinsurance dependence; a few large agent-caused losses could be existential", "Incumbent carriers or insurtechs (and YC peer Klaimee) can copy the model once the category proves out", "Regulatory approval as a carrier is slow and state-by-state; may be forced into MGA/fronting economics", "Enterprise agent adoption pace directly gates demand"],
+   "moat": "Emerging moat is proprietary agent-risk loss data plus the integrated scanning-to-underwriting loop; weak until claims history accumulates and capacity is secured.",
+   "competition": "Klaimee (YC, direct AI-agent liability), traditional carriers re-entering the peril, and insurtech MGAs; adjacent AI-security vendors could bolt on coverage."},
+ "outlook_2029": "Most likely an early category-definer in AI-agent insurance that either scales with agent adoption or gets acquired by a large carrier seeking the book and the risk-scoring tech. Success requires clean early loss experience, secured reinsurance capacity, and staying ahead of copycats; a bad claims year is the primary tail risk.",
+ "scores": {"market_size": 7, "defensibility": 5, "ai_depth": 4, "team_fit": 6, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/mount", "https://www.ycombinator.com/launches/QUI-mount-the-ai-agent-insurance-carrier", "https://www.founderland.ai/articles/yc-backed-mount-launches-first-ai-agent-liability-insurance--mq3kkqez", "https://www.quotesweep.com/insurtech/mount", "https://www.ycombinator.com/companies/klaimee"]
+}

@@ -1,0 +1,30 @@
+{
+ "name": "Atmeto",
+ "slug": "atmeto",
+ "batch_confirmed": false,
+ "batch_note": "Evidence indicates Atmeto is YC Winter 2023 (W23), not Spring 2026: workatastartup.com lists 'Jobs at Atmeto (W23)' at the URL slug 'keeling-labs', and Atmeto is the rebrand of Keeling Labs (YC W23), founded 2022 by Jack O'Grady (ex-Rivian battery data science). It likely appeared in Spring 2026 scrape data due to YC directory refresh after the rebrand. No P26 evidence found.",
+ "one_liner": "ML (reinforcement learning) that optimizes how grid batteries buy, sell and store energy to unlock untapped storage capacity",
+ "website": "https://atmeto.com (inferred; YC page: ycombinator.com/companies/atmeto)",
+ "location": "Los Angeles / Marina Del Rey, CA",
+ "team_size": "3-6 (sources vary)",
+ "founded": "2022",
+ "funding": "YC W23; further rounds not confirmed in this research pass",
+ "sector": "Energy & Climate",
+ "subsector": "battery storage trading/dispatch optimization (RL)",
+ "what_they_do": "Atmeto (formerly Keeling Labs) develops reinforcement-learning algorithms that learn asset-specific strategies for how grid-scale batteries charge, discharge and trade power, rather than relying on hard-coded heuristics. The goal is to unlock gigawatts of under-utilized storage capacity and enable a grid running on more wind and solar. Customers are battery asset owners/operators.",
+ "business_strategy": "Not analyzed in depth because the company is not part of the Spring 2026 batch (W23). Briefly: it competes in the battery-optimization/virtual-trading space against Tyba, Gridmatic, Habitat Energy and incumbents' in-house teams, where the wedge is RL-based per-asset optimization versus rule-based dispatch.",
+ "business_plan_gtm": "Likely revenue-share or SaaS contracts with battery owners/IPPs; not researched further given batch exclusion.",
+ "revenue_model": {"type": "Usage-based", "detail": "Inferred: share of incremental trading revenue or per-MW software fees, the norm in battery optimization; not confirmed."},
+ "ai_strategy": {
+  "classification": "Vertical AI application",
+  "depth": "deep integration",
+  "how_they_leverage": "Proprietary reinforcement-learning models trained per battery asset to optimize market bidding and dispatch; independent of frontier LLM progress."},
+ "critical_analysis": {
+  "strengths": ["Founder has 3+ years of Rivian battery data-science experience", "RL for asset dispatch is a genuine technical differentiator vs rule-based incumbents"],
+  "risks": ["Not in the assigned batch — analysis out of scope", "Crowded optimizer market (Tyba, Gridmatic, Habitat Energy) with utility-grade sales cycles"],
+  "moat": "Not assessed in depth; per-asset RL performance data could compound but market is competitive.",
+  "competition": "Gridmatic, Tyba, Habitat Energy, Fluence IQ, in-house IPP trading desks."},
+ "outlook_2029": "Not assessed — excluded from batch analysis (W23 company).",
+ "scores": {"market_size": 6, "defensibility": 5, "ai_depth": 6, "team_fit": 6, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/atmeto", "https://www.workatastartup.com/companies/keeling-labs", "https://www.ycombinator.com/launches/Hs7-keeling-labs-applied-ai-for-batteries-in-the-grid", "https://www.linkedin.com/in/jackogrady/"]
+}

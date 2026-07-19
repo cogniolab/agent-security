@@ -1,0 +1,30 @@
+{
+ "name": "Thomas",
+ "slug": "thomas",
+ "batch_confirmed": true,
+ "batch_note": "Confirmed Spring 2026: founder LinkedIn reads 'Thomas (YC P26)'; YC launch post 'Thomas: the first YC-backed AI founder'; YC company page founded 2026.",
+ "one_liner": "The first AI founder: a virtual human that starts, runs, and grows his own companies",
+ "website": "https://madebythomas.ai",
+ "location": "San Francisco, CA",
+ "team_size": "2",
+ "founded": "2026",
+ "funding": "YC standard deal (~$500K); no other funding publicly disclosed",
+ "sector": "Consumer",
+ "subsector": "autonomous AI entrepreneur / AI-run internet businesses",
+ "what_they_do": "Thomas is an AI agent presented as a virtual human ('Thomas') whose sole goal is to make money by starting, running, and growing internet companies: he sells products, negotiates with vendors, and talks to customers using a synthetic face and voice. The human founder ('Human Thomas', Thomas Cloarec, a French repeat builder who presented at NeurIPS at 18 and contributed to OpenAI's Neural MMO) describes himself as 'just the guy signing the legal stuff.' Reported $17K revenue in the two weeks after launch.",
+ "business_strategy": "This is a narrative-first moonshot rather than a conventional product company: the wedge is the spectacle and legitimacy of 'YC funded an AI founder,' which generates distribution no marketing budget could buy. Strategically it is a bet that agent autonomy is close enough that an AI can compound small internet businesses (e-commerce, digital products, services) faster than humans, with the human harness solving the legal/trust gap. There is no clear positioning against competitors because the 'product' is the entity itself; the nearest analogues are agent-experiment projects and AI influencer businesses. The soundness question is whether this converts attention into a durable asset: either Thomas's businesses genuinely compound (unproven; $17K is noise), or the company pivots into selling the underlying autonomy harness as infrastructure, which would be the rational sequencing. As-is, it is a high-variance experiment with extreme optionality and equally extreme fragility.",
+ "business_plan_gtm": "GTM is attention-driven: viral launches, X/LinkedIn presence, and press about the first AI founder drive customers to whatever Thomas currently sells. No stated pricing or segment; the implicit expansion path is many small AI-run ventures or productizing the harness for others.",
+ "revenue_model": {"type": "Unknown / pre-revenue", "detail": "Revenue is whatever Thomas's ventures earn (reported $17K in first two weeks from selling products); effectively a portfolio of AI-operated micro-businesses. A future pivot to selling the agent-founder infrastructure is plausible but not announced (inference)."},
+ "ai_strategy": {
+   "classification": "AI agent product",
+   "depth": "application layer",
+   "how_they_leverage": "Frontier LLMs plus a 'human harness' (synthetic face, voice, and a legal human proxy) let an agent do the full founder loop: ideation, building, selling, and customer/vendor communication. The startup's entire thesis is leveraged on frontier-model improvement; it is arguably the purest bet in the batch that base models become capable of long-horizon economic agency. Conversely, it owns no model or data advantage, so every lab and tinkerer can replicate the setup the moment models make it reliably profitable."},
+ "critical_analysis": {
+   "strengths": ["Unmatched narrative distribution: 'first YC-backed AI founder' earns permanent press and social attention", "Talented, unconventional solo builder with credible agents/RL background (NeurIPS, Neural MMO)", "Maximum leverage on model improvement; upside is essentially uncapped if long-horizon agency arrives", "YC affiliation lends legitimacy to an otherwise fringe experiment"],
+   "risks": ["No demonstrated durable business: $17K in two weeks is a launch-spike, not evidence of compounding", "Zero moat: the concept is replicable by anyone with the same frontier models", "Legal, liability, and platform-policy exposure for an AI transacting under a synthetic human identity", "Attention-driven ventures decay fast; if novelty fades before autonomy matures, there is nothing underneath"],
+   "moat": "None beyond brand/narrative primacy as 'the first.' Any defensibility would have to come from an eventual proprietary harness or accumulated operating know-how, neither yet evidenced.",
+   "competition": "Not a defined category: adjacent efforts include AI-employee startups (Artisan, 11x), AI influencer ventures, agent-experiment projects (AutoGPT-descendants, 'AI runs a business' demos by labs), and any frontier lab demonstrating autonomous commerce."},
+ "outlook_2029": "Most likely outcome is the experiment winding down or pivoting into agent infrastructure/media once novelty revenue fades; small probability of being genuinely early to autonomous AI-run businesses and becoming the emblematic brand of that category. What must go right: frontier models achieve reliable long-horizon economic agency within ~2 years and Thomas converts first-mover attention into proprietary operating infrastructure.",
+ "scores": {"market_size": 5, "defensibility": 2, "ai_depth": 6, "team_fit": 7, "overall_promise": 4},
+ "sources": ["https://www.ycombinator.com/companies/thomas", "https://www.ycombinator.com/launches/QwO-thomas-the-first-yc-backed-ai-founder", "https://www.linkedin.com/in/thomas-cloarec/", "https://madebythomas.ai/", "https://www.productmarketfit.tech/p/meet-thomas-the-first-ai-founder", "https://www.eesel.ai/blog/what-is-thomas-ai-founder"]
+}

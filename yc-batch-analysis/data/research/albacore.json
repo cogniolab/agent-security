@@ -1,0 +1,35 @@
+{
+ "name": "Albacore",
+ "slug": "albacore",
+ "batch_confirmed": false,
+ "batch_note": "Evidence indicates Albacore Inc. is YC Summer 2025 (S25), not Spring 2026: Work at a Startup lists 'Albacore Inc. (S25)', and YC's own LinkedIn Ghostfin launch post says 'Albacore Inc (YC S25)'. Founded 2025, Philadelphia. Appears in this chunk in error.",
+ "one_liner": "Mass-producible long-range drone submarines that can traverse oceans and deploy at scale",
+ "website": "https://www.albacore.inc/",
+ "location": "Philadelphia, PA",
+ "team_size": "18",
+ "founded": "2025",
+ "funding": "$6.5M seed led by Outlander VC, with Brave Capital, D3, Alumni Ventures, Heliad and others",
+ "sector": "Industrials & Defense",
+ "subsector": "autonomous undersea vehicles (UUVs)",
+ "what_they_do": "Albacore builds mass-producible long-range autonomous drone submarines for undersea defense. First product Ghostfin is a ~400 lb autonomous underwater vehicle able to patrol 1,000+ nautical miles undetected and carry a ~250 lb kinetic payload; DoD demonstrations and initial production were planned for 2026.",
+ "business_strategy": "",
+ "business_plan_gtm": "",
+ "revenue_model": {"type": "Government contracts", "detail": "Inferred: defense sales of UUV units and associated contracts to DoD and allied navies; pre-revenue with demos scheduled."},
+ "ai_strategy": {
+  "classification": "Robotics / embodied AI",
+  "depth": "proprietary models/hardware",
+  "how_they_leverage": "Autonomy stack for long-range undetected undersea navigation and engagement on proprietary hardware. Not analyzed further because the company is not in the Spring 2026 batch."},
+ "critical_analysis": {
+  "strengths": ["Raised $6.5M seed and shipped a tested prototype (Ghostfin) within a year of founding"],
+  "risks": ["Not scored in depth; company belongs to YC S25, outside this batch's scope"],
+  "moat": "",
+  "competition": "Anduril (Dive-LD/Ghost Shark), Saronic, Blue Water Autonomy, and other autonomous maritime defense startups."},
+ "outlook_2029": "",
+ "scores": {"market_size": 7, "defensibility": 6, "ai_depth": 6, "team_fit": 6, "overall_promise": 6},
+ "sources": [
+  "https://www.ycombinator.com/companies/albacore-inc",
+  "https://www.workatastartup.com/companies/albacore-inc",
+  "https://www.tectonicdefense.com/exclusive-yc-backed-albacore-swims-into-6-5m-seed-round/",
+  "https://www.albacore.inc/"
+ ]
+}

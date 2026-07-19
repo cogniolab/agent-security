@@ -1,0 +1,57 @@
+{
+ "name": "Kuli",
+ "slug": "kuli",
+ "batch_confirmed": true,
+ "batch_note": "LinkedIn 'Kuli (YC P26)', The Org 'Kuli (YC P26)', YC launch page, yctierlist /s26/ (Spring 2026) page.",
+ "one_liner": "AI coworker for marketing teams at large consumer brands that watches social video at scale and runs creator campaigns",
+ "website": "https://kuli.ai (inferred from @kuli_ai handle; via YC profile)",
+ "location": "",
+ "team_size": "2 founders (Michael Hodara, Jonathan Hassan) plus early team",
+ "founded": "2025-2026 (inferred from batch)",
+ "funding": "YC standard deal; no other rounds publicly disclosed",
+ "sector": "B2B Software",
+ "subsector": "Social/creator marketing intelligence and campaign automation",
+ "what_they_do": "Kuli is an AI agent for marketing teams at large consumer brands that actually watches videos across social platforms at scale — rather than indexing metadata — to surface trends, analyze competitors, scout creators, and diagnose why campaigns perform. It then executes work: planning and running creator campaigns. Customers include marketers at Disney, Nivea, and PostHog; Kuli claims a Fortune 100 entertainment brand ships 3x more campaigns with it and that one marketer with Kuli replaces ~$50K/month of agency work.",
+ "business_strategy": "The wedge is video-native social intelligence — a real capability gap, since incumbent influencer platforms (CreatorIQ, Grin, Captiv8, Tribe Dynamics) are databases/CRMs built on metadata, not content understanding. Multimodal models finally make 'watch everything' economically feasible, and Kuli is racing to own that capability with enterprise brands before incumbents retrofit it. Targeting Fortune 100 consumer brands from day one is bold sequencing: it yields lighthouse logos and large contracts but long sales cycles for a two-person team. Positioning against agency spend ($50K/month comparison) rather than software budgets is smart — the displaced budget is much larger. Key strategic question is durability: the core capability (video understanding) is a frontier-model feature others can buy, so Kuli must convert early access into proprietary brand-context and campaign-outcome data loops quickly.",
+ "business_plan_gtm": "Enterprise sales-led motion into marketing teams at large consumer brands (Disney, Nivea cited), likely land-with-intelligence then expand into campaign execution seats. Displaces agency retainers, implying five-figure monthly contracts. Expansion path: more brands per holding company, then mid-market self-serve later (inferred).",
+ "revenue_model": {
+  "type": "SaaS subscription",
+  "detail": "Likely high-ACV annual enterprise subscriptions priced against agency-retainer displacement, possibly with usage tiers on video-analysis volume. Inferred — pricing not public."
+ },
+ "ai_strategy": {
+  "classification": "Vertical AI application",
+  "depth": "application layer",
+  "how_they_leverage": "Multimodal frontier models applied to mass ingestion and understanding of social video, combined with brand-specific context learning and agentic campaign execution. Heavy dependence on frontier labs for video understanding; costs of watching 'billions of videos' make inference-cost curves an existential input. As base models improve, raw video comprehension commoditizes — defensibility must come from brand context, creator-performance data, and workflow lock-in inside marketing teams."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Genuine capability differentiation today: content-level video understanding vs. metadata-based incumbent platforms",
+   "Exceptional early logos (Disney, Nivea, Fortune 100 entertainment brand) for batch stage",
+   "Attacks large agency budgets, not just SaaS budgets — bigger displaced spend",
+   "Founder has directly relevant marketing-AI experience (Aircall GTM AI, $20M spend allocation)"
+  ],
+  "risks": [
+   "Core differentiator is a frontier-model capability; CreatorIQ-class incumbents and new entrants can replicate as multimodal APIs commoditize",
+   "Platform dependency: TikTok/Meta/YouTube data access and anti-scraping policies could throttle the 'watch everything' approach",
+   "Inference cost of mass video analysis may compress gross margins",
+   "Enterprise marketing sales cycles and agency-relationship politics slow expansion for a tiny team"
+  ],
+  "moat": "Thin structurally; the plausible moat is accumulated brand-context plus campaign outcome data tying analysis to results, which takes years to compound.",
+  "competition": "CreatorIQ, Grin, Captiv8, Later/Mavrck, HypeAuditor on influencer platforms; emerging AI-native social intelligence startups; ultimately the platforms' own analytics and generalist agents (e.g., brand teams using frontier models directly)."
+ },
+ "outlook_2029": "Plausible strong outcome: the AI-native successor to influencer-marketing platforms with an enterprise book in the tens of millions ARR, or acquisition by CreatorIQ/Publicis/Adobe-type buyer. Must convert early enterprise access into outcome-data moats before video understanding commoditizes; otherwise squeezed between incumbents adding AI and brands using general-purpose agents.",
+ "scores": {
+  "market_size": 7,
+  "defensibility": 4,
+  "ai_depth": 6,
+  "team_fit": 7,
+  "overall_promise": 6
+ },
+ "sources": [
+  "https://www.ycombinator.com/companies/kuli",
+  "https://www.ycombinator.com/launches/QCG-kuli-the-ai-coworker-for-marketing-teams-at-consumer-brands",
+  "https://x.com/ycombinator/status/2051338565259547080",
+  "https://www.linkedin.com/company/kuliai",
+  "https://yctierlist.com/s26/kuli/"
+ ]
+}

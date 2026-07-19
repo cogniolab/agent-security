@@ -1,0 +1,30 @@
+{
+ "name": "Adialante",
+ "slug": "adialante",
+ "batch_confirmed": true,
+ "batch_note": "YC launch page and Dealroom explicitly label Adialante as YC P26; YC's X post congratulated the launch.",
+ "one_liner": "Affordable compact mobile MRI to bring cancer screening to any clinic",
+ "website": "https://adialante.com/",
+ "location": "",
+ "team_size": "",
+ "founded": "",
+ "funding": "$19.75M in letters of intent, $30k in deposits (LOIs, not booked revenue); external round terms not public",
+ "sector": "Healthcare",
+ "subsector": "medical imaging hardware / cancer screening (mobile MRI)",
+ "what_they_do": "Adialante has redesigned MRI from the ground up — new physics, algorithms, and hardware — to build a compact, mobile whole-body MRI that brings cancer screening to clinics that can't afford or house traditional scanners. Rather than selling the hardware, it owns and operates the machines (Waymo-style), bringing MRIs to clinics in mobile trailers and improving its AI software after every scan, targeting hundreds of dollars per scan with hours-long wait times instead of millions and months. It starts with prostate cancer (>1M men/year need pre-biopsy MRI that urology clinics can't offer) and expands the same hardware to renal, breast, and brain scanning.",
+ "business_strategy": "Adialante's wedge is a beachhead of clear, underserved demand — prostate pre-biopsy MRI, where over a million men annually need a scan their urology clinic can't provide — using proprietary low-cost MRI hardware to collapse the cost and access barrier that keeps MRI locked in hospitals. The own-and-operate model (versus selling scanners) is the pivotal strategic choice: it captures recurring per-scan economics, keeps the hardware and AI improvement loop in-house, and sidesteps the slow, capital-intensive hospital capital-equipment sales cycle that constrains incumbents like GE, Siemens, and Philips. Sequencing from one high-demand indication to renal/breast/brain on the same hardware is a sound land-and-expand that grows utilization per machine without new capex. The core strategic risks are regulatory (FDA clearance, clinical validation), the capital intensity of building and fielding an owned fleet, and reimbursement — the strategy only compounds if per-scan unit economics and screening reimbursement/out-of-pocket demand hold up at scale.",
+ "business_plan_gtm": "Target segment is outpatient specialty clinics (starting with urology) that lack MRI access; go-to-market is an owned-and-operated service delivered via mobile trailers, monetized per scan, with the company handling operations. Expansion path moves the same hardware into renal, breast, and brain screening to raise machine utilization, and traction is anchored by $19.75M in LOIs. Pricing posture is deliberately low — hundreds of dollars per scan versus the millions/months of the incumbent model — to make annual high-risk screening routine.",
+ "revenue_model": {"type": "Services & outcome-based", "detail": "Per-scan revenue from an owned-and-operated mobile MRI fleet (imaging-as-a-service) rather than hardware sales; recurring, utilization-driven economics with likely clinic partnership/revenue-share and patient/payer reimbursement components (partly inferred)."},
+ "ai_strategy": {
+   "classification": "AI-enabled service",
+   "depth": "proprietary models/hardware",
+   "how_they_leverage": "AI is paired with proprietary MRI physics and hardware: the software continuously improves after every scan (a data flywheel from an owned fleet) to enhance image quality and screening accuracy on low-cost hardware. Value comes primarily from the novel hardware plus a proprietary, growing scan dataset rather than from frontier LLMs, insulating it from base-model commoditization. Owning and operating the machines is what makes the data loop defensible, since competitors that only sell scanners don't see the downstream scans."},
+ "critical_analysis": {
+   "strengths": ["Attacks a large, clearly underserved market (early cancer detection) with a sharp beachhead in prostate MRI", "Proprietary ground-up MRI redesign plus own-and-operate model captures recurring economics and a data moat", "Strong early demand signal: $19.75M in LOIs and a first system already scanning", "Founders are biomedical engineers with six years of MRI R&D, grants, patents, and publications"],
+   "risks": ["Very capital-intensive: building and fielding an owned MRI fleet strains funding and slows scaling", "Regulatory and clinical-validation hurdles (FDA clearance, screening evidence) are substantial and slow", "Reimbursement and payer/out-of-pocket dynamics for screening MRI are uncertain and could cap demand", "Incumbents (GE, Siemens, Philips) and other low-field MRI startups (e.g. Hyperfine) could respond or out-resource them"],
+   "moat": "Moat combines proprietary low-cost MRI hardware, an owned-fleet per-scan data flywheel, and operational/regulatory lead time; promising but unproven at scale and dependent on clearances and capital.",
+   "competition": "Competes with incumbent MRI OEMs (GE HealthCare, Siemens Healthineers, Philips), low-field MRI players like Hyperfine, and full-body screening services such as Prenuvo and Ezra."},
+ "outlook_2029": "Most likely an emerging leader in accessible/mobile MRI screening operating a growing owned fleet across a few indications, with real risk of being capital-constrained or slowed by regulation if fleet economics don't compound. What must go right: FDA clearances, proven per-scan unit economics, favorable reimbursement or cash-pay demand, and disciplined capital deployment to scale the fleet.",
+ "scores": {"market_size": 8, "defensibility": 7, "ai_depth": 6, "team_fit": 8, "overall_promise": 7},
+ "sources": ["https://www.ycombinator.com/launches/QLh-adialante-we-re-going-to-screen-the-world-for-cancer", "https://www.ycombinator.com/companies/adialante", "https://app.dealroom.co/news/note/adialante-launches-on-yc-p26-affordable-mobile-mri-for-cancer-screening", "https://svpost.com/articles/adialante-yc-launch-mobile-mri/", "https://adialante.com/"]
+}

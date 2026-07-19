@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Armature — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Armature</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Observability and testing for &#x27;Agent Experience&#x27; (AX): monitor, benchmark and auto-fix how AI agents use your product via MCP and CLI</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Developer Tools · agent-experience observability / MCP &amp; CLI testing</span>
+    <span><a href="https://armature.tech" rel="noopener">armature.tech</a></span>
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Team:</b> 3</span><span><b>Founded:</b> 2026</span><span><b>Funding:</b> YC standard deal; no additional round disclosed publicly</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Armature helps software companies see and improve how AI agents (Claude Code, Codex, ChatGPT, Cursor, Gemini CLI, etc.) use their products. It runs automated agent sessions against a company&#x27;s MCP servers and CLIs across major harnesses and models to catch broken workflows, traces sessions to show what the model &#x27;thought&#x27; and why it failed, benchmarks a product&#x27;s AX against competitors, and exposes an MCP so the customer&#x27;s own coding agents can auto-remediate issues. Customers are B2B software companies whose products are increasingly operated by agents rather than humans.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The thesis: as agents become the primary users of software, companies need the AX equivalent of 30 years of UX tooling — analytics, session replay, testing — and nobody owns that category yet. It is a classic &#x27;new interface, new observability layer&#x27; wedge (as Datadog was to cloud, FullStory to web). Positioning is early-mover in a category that barely exists, which cuts both ways: no incumbent, but also unproven budget. The sequencing — testing first (concrete, buyable), then analytics/benchmarking, then auto-remediation — is sensible because testing produces immediate, demonstrable failures that create urgency. Key strategic vulnerabilities: MCP itself is young and could be reshaped or absorbed by Anthropic/OpenAI platform tooling; observability incumbents (Datadog, Braintrust, LangSmith) can extend into AX from adjacent budgets; and if agent traffic to a product is small, the pain is speculative. The bet is essentially levered beta on agent-mediated software consumption — right if that trend compounds, stranded if agents converge on browsing UIs instead of MCP surfaces.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Sales to product/platform teams at API-first and SaaS companies shipping MCP servers; land with automated AX testing and competitive benchmarking reports (a natural outbound hook), expand into continuous monitoring subscriptions. Likely PLG-ish onboarding (wrap your MCP with their SDK or let them generate a hosted code-mode MCP) plus founder-led sales. Pricing not public.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>SaaS subscription</span>
+     <p style='margin:6px 0'>Not publicly stated; inferred SaaS subscription per monitored MCP/CLI surface with usage-based test-run pricing, mirroring observability-market norms.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>Agent infrastructure (picks &amp; shovels)</span>
+     <span class='tag'>AI depth: application layer</span>
+     <p style='margin:6px 0'>They orchestrate frontier models as synthetic users — running real agent harnesses through customer workflows — and use trace analysis to explain failures, so their value scales with the diversity of models/harnesses they cover. Cross-customer run data (which tool descriptions, schemas and flows agents succeed on) is the intended compounding loop. They are heavily dependent on frontier labs&#x27; interface choices (MCP, code-mode) — improvement in base models helps them (more agent traffic) but labs shipping first-party AX dashboards or self-optimizing MCP tooling could squeeze them.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="94" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">4</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Early in a plausibly large new category (AX) with a clear analogy playbook from UX/observability history</li><li>Multi-harness, multi-model test coverage is annoying to build in-house, giving a genuine buy-vs-build case</li><li>Competitive AX benchmarking is a sharp GTM hook that creates fear-driven urgency for buyers</li><li>Founders have relevant depth: Palantir FDE + petabyte-scale observability (Tsuga/Datadog spin-off) and consumer-scale agent deployment (Joko)</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Category timing risk: agent traffic to most products is still tiny, so budget may be 2-3 years behind the pitch</li><li>Anthropic/OpenAI could ship native MCP analytics/testing, commoditizing the core; MCP spec churn is a constant tax</li><li>Adjacent incumbents (Datadog, LangSmith/LangChain, Braintrust, Arize) can bundle AX into existing observability contracts</li><li>Thin technical moat at the application layer — running harnesses and tracing sessions is replicable by a competent team</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Weak today; the plausible moat is a cross-customer dataset of agent-failure patterns and AX benchmarks that becomes the industry reference — a data/brand moat that must be raced to before incumbents arrive.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>LangSmith, Braintrust, Arize/Phoenix, Langfuse (agent observability from the builder side), The Context Company (YC, agent monitoring), MCP-testing OSS tools, and ultimately Datadog&#x27;s LLM observability suite.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Most likely acquired by an observability or eval platform as AX tooling consolidates into broader suites; standalone category leadership requires agent-mediated usage to become a top-3 traffic channel for mainstream SaaS by 2028 and Armature&#x27;s benchmark to become the de facto standard. Squeeze risk from first-party lab tooling is the biggest overhang.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/armature" rel="noopener">ycombinator.com/companies/armature</a> · <a href="https://armature.tech/" rel="noopener">armature.tech/</a> · <a href="https://www.linkedin.com/company/armature-tech" rel="noopener">linkedin.com/company/armature-tech</a> · <a href="https://www.zeitgeist.bot/company/armature" rel="noopener">zeitgeist.bot/company/armature</a> · <a href="https://startground.com/y-combinator-spring-2026-startups/" rel="noopener">startground.com/y-combinator-spring-2026-startups/</a></div>
+</div></body></html>

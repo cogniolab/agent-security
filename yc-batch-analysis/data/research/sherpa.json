@@ -1,0 +1,48 @@
+{
+ "name": "Sherpa",
+ "slug": "sherpa",
+ "batch_confirmed": true,
+ "batch_note": "Confirmed P26: YC LinkedIn post 'Sherpa (YC P26)', founder LinkedIn 'Co-founder @ Sherpa (YC P26)', YC launch page, yctierlist.com/s26/sherpa/ (Spring 2026). Earlier posts used 'YC X26', the pre-rename batch code for the same batch.",
+ "one_liner": "Turns more website visitors into customers by running growth experiments autonomously",
+ "website": "",
+ "location": "San Francisco, CA",
+ "team_size": "2",
+ "founded": "2025",
+ "funding": "YC standard deal; no other funding disclosed",
+ "sector": "B2B Software",
+ "subsector": "autonomous CRO / website experimentation agents",
+ "what_they_do": "Sherpa makes websites improve themselves: it studies visitor behavior, benchmarks the funnel against competitors, then autonomously designs on-brand page variants, ships them, and runs A/B tests to find winners — no designer or engineer needed. Customers report 40 experiments shipped in 30 days and ~15-30% conversion lift (e.g., Lindy +30% site conversion); it also optimizes for agent traffic, not just human visitors. Founded by Ethan Kinnan and Norbu Sonam, who previously built agent infrastructure at Lindy.",
+ "business_strategy": "The wedge is velocity: conversion optimization is throttled by design/engineering bottlenecks, so an agent that closes the full loop — hypothesis, variant, deploy, test — attacks the labor constraint rather than the tooling constraint that Optimizely/VWO address. Selling outcome ('conversion lift') instead of software is the right posture, and the early customer set (AI startups like Lindy, reachable through the founders' network) gives fast, quotable wins. The 'optimize for agent visitors too' angle is a genuinely differentiated and forward-looking hook. Strategically, however, autonomous CRO is an obvious feature for incumbents (Optimizely, Webflow, Framer, Vercel) and for the wave of AI site-builders; statistical rigor at low-traffic startups is also a quiet landmine — many early customers lack the volume for trustworthy A/B tests, which risks over-claimed lifts. The durable business likely requires moving upmarket where traffic and stakes justify continuous experimentation, against entrenched enterprise vendors.",
+ "business_plan_gtm": "Target: growth-stage startups (initially AI/YC companies) with meaningful web traffic and no dedicated growth engineering; motion is PLG-ish install plus founder-led sales, with case-study-driven expansion ('15-20% lift in first 30 days' as the pitch). Pricing not public; likely monthly SaaS tiers by traffic/experiment volume, possibly performance-flavored (inferred).",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Not publicly stated; inferred subscription tiered by traffic and experiments, with the outcome framing suggesting possible performance-based components."},
+ "ai_strategy": {
+  "classification": "AI agent product",
+  "depth": "application layer",
+  "how_they_leverage": "Agents handle the entire experimentation loop — behavioral analysis, competitor comparison, variant generation (copy, design, code), deployment, and statistical evaluation — compressing what a growth team does into software. Built on frontier models for generation; the compounding asset is cross-customer experiment outcome data (which patterns lift conversion where), which improves proposal quality in a way base-model progress alone doesn't replicate. As models improve, variant generation commoditizes, so the data loop is the whole defensibility story."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Full-loop automation attacks the real CRO bottleneck (design/eng labor), not just testing infrastructure",
+   "Strong early proof points and named customer results (Lindy +30%) unusually early",
+   "Founders' Lindy agent-infrastructure background fits an agents-shipping-code product",
+   "Agent-traffic optimization is an early, differentiated position as agentic browsing grows"
+  ],
+  "risks": [
+   "Incumbent experimentation platforms (Optimizely, VWO, AB Tasty) and site-builders (Webflow, Framer, Vercel) can bundle autonomous CRO",
+   "Low-traffic customers can't power rigorous A/B tests — lift claims may not hold, risking churn and credibility",
+   "Autonomous changes to production websites carry brand-safety risk; one bad shipped variant is highly visible",
+   "Category historically has weak retention (CRO tools get turned off when wins plateau)"
+  ],
+  "moat": "Thin initially; potential moat is the cross-site experiment-outcome dataset and trust accumulated from safe autonomous deploys, but nothing structural prevents fast follows.",
+  "competition": "Optimizely, VWO, AB Tasty, Intelligems on experimentation; Webflow/Framer/Vercel AI features; startups like Coframe and Fibr AI doing AI website optimization."
+ },
+ "outlook_2029": "Likely acquired by a website platform or experimentation incumbent as their autonomous-optimization engine; independent category win requires surviving upmarket where traffic supports rigor, and owning the emerging 'optimize for agent visitors' niche before it's commoditized. Squeeze risk is high if site-builders bundle equivalent agents.",
+ "scores": {"market_size": 6, "defensibility": 4, "ai_depth": 5, "team_fit": 7, "overall_promise": 6},
+ "sources": [
+  "https://www.ycombinator.com/companies/sherpa",
+  "https://www.ycombinator.com/launches/Q2I-sherpa-turn-more-website-visitors-into-customers",
+  "https://www.linkedin.com/posts/y-combinator_sherpa-yc-p26-turns-more-website-visitors-activity-7454544892158140416-9VVo",
+  "https://yctierlist.com/s26/sherpa/",
+  "https://x.com/ycombinator/status/2048779201650585929"
+ ]
+}

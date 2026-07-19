@@ -1,0 +1,51 @@
+{
+ "name": "General Instinct",
+ "slug": "general-instinct",
+ "batch_confirmed": true,
+ "batch_note": "Launch HN titled 'General Instinct (YC P26)'; YC's official X/LinkedIn posts also tag it YC P26.",
+ "one_liner": "Frontier models on edge devices",
+ "website": "https://general-instinct.com/",
+ "location": "",
+ "team_size": "2 (founders Bill Jiao and Guanming Wang; inferred from launch posts)",
+ "founded": "2026 (inferred; formed around the P26 batch)",
+ "funding": "YC standard deal; no other funding disclosed",
+ "sector": "AI Infrastructure",
+ "subsector": "edge AI deployment: model compression, quantization, and offline runtimes",
+ "what_they_do": "General Instinct distills, quantizes, and deploys frontier AI models onto constrained edge hardware — Jetsons, mobile NPUs, ARM CPUs, Apple Neural Engine, Snapdragons — for robotics and physical-AI teams that need low-latency, fully offline inference. First product, Instinct Edge, takes a model, a target device, and a latency budget and returns an offline runtime that hits the budget, combining compression recipes, custom CUDA/Metal/ARM NEON kernels, and a continuous data-to-serving pipeline. A cited production deployment runs a multimodal classifier on Jetson Orin NX with 111 ms cold start and 100% of decisions within a 150 ms budget with zero cloud calls.",
+ "business_strategy": "The wedge targets a real, widening gap: frontier models are designed around datacenter assumptions while robotics/defense/industrial deployments need offline, deterministic-latency inference on whatever hardware fits the power budget. Founders come from robotics and felt the pain firsthand — good founder-problem fit. Positioning is as a neutral deployment layer across heterogeneous chips, versus vendor-specific stacks (NVIDIA TensorRT, Qualcomm AI Hub, Apple CoreML) that only serve their own silicon; the cross-hardware promise is the differentiation. Sequencing via bespoke deployments (services-like) toward a self-serve compiler/runtime platform is the standard playbook (cf. OctoML, which struggled to escape exactly this). Risks to the strategy: chip vendors continually improve free first-party toolchains, open-source (llama.cpp, MLC, ExecuTorch) commoditizes quantization, and small models keep getting better — shrinking the gap they monetize. The counterargument: physical AI demand is exploding and integration/latency-guarantee work is genuinely hard, so a strong team can build a compounding recipes-and-kernels asset.",
+ "business_plan_gtm": "Target segment: robotics and physical-AI teams (drones, industrial robots, defense-adjacent), plus mobile/embedded product teams. GTM is founder-led design-partner deployments now, aiming for a repeatable 'model + device + latency budget in, runtime out' product. Expansion path: per-deployment engagements to platform subscription plus per-device runtime licensing. Pricing not public.",
+ "revenue_model": {
+  "type": "Usage-based",
+  "detail": "Inferred: likely per-deployment engineering engagements today, evolving toward platform subscription and/or per-device runtime royalties — the standard edge-AI tooling model. Not publicly stated; early revenue likely services-weighted."
+ },
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "deep integration",
+  "how_they_leverage": "Core IP is model compression (distillation, quantization) plus hand-written CUDA/Metal/NEON kernels and a pipeline that keeps distilled edge models updated from data — genuine systems-level ML engineering, not prompt-layer work. They benefit from frontier progress: every better teacher model increases what can be distilled to the edge, and they sit downstream of all labs rather than depending on one. The threat from model improvement is the opposite one — increasingly capable small open models plus vendor toolchains could make 'good enough' edge deployment a solved problem without them."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Rides two compounding waves: physical AI/robotics growth and the datacenter-to-edge capability gap",
+   "Deep technical work (custom kernels, latency-budget guarantees) that thin wrapper competitors cannot fake",
+   "Hardware-neutral position across Jetson, NPUs, ARM, Apple silicon — a real gap between vendor-specific stacks",
+   "Founder-problem fit from robotics deployment experience; demonstrated production metrics"
+  ],
+  "risks": [
+   "OctoML precedent: edge/model-optimization tooling has repeatedly failed to escape services economics",
+   "Chip vendors (NVIDIA TensorRT, Qualcomm, Apple) give away increasingly good first-party toolchains",
+   "Open-source commoditization (llama.cpp, MLC-LLM, ExecuTorch, ONNX Runtime) erodes willingness to pay",
+   "Small team versus a problem surface spanning dozens of hardware targets — breadth could dilute quality"
+  ],
+  "moat": "Moderate potential: accumulated compression recipes, kernel library, and latency-guarantee benchmarks across devices compound, but nothing structurally blocks a well-funded imitator or vendor bundle. Moat must be earned through coverage breadth and reliability reputation.",
+  "competition": "NVIDIA TensorRT/Jetson stack, Qualcomm AI Hub, Apple CoreML, ExecuTorch (Meta), MLC/llama.cpp OSS, Edge Impulse, Latent AI, Nota AI; historically OctoML/Modular in the compiler-optimization lane."
+ },
+ "outlook_2029": "If physical AI scales as expected, a credible outcome is becoming the default third-party edge deployment layer for robotics — or, more likely, acquisition by a robotics platform, defense prime, or chip vendor wanting the team and kernel IP. Must go right: escape bespoke-services gravity into a self-serve product, and stay ahead of free vendor toolchains on the metrics customers actually buy (latency guarantees, offline reliability).",
+ "scores": {"market_size": 7, "defensibility": 5, "ai_depth": 8, "team_fit": 8, "overall_promise": 7},
+ "sources": [
+  "https://news.ycombinator.com/item?id=48414869",
+  "https://www.ycombinator.com/companies/general-instinct",
+  "https://general-instinct.com/",
+  "https://x.com/ycombinator/status/2056736633966465080",
+  "https://www.linkedin.com/company/general-instinct"
+ ]
+}

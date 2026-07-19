@@ -1,0 +1,57 @@
+{
+ "name": "Replicas",
+ "slug": "replicas",
+ "batch_confirmed": true,
+ "batch_note": "Work at a Startup lists 'Replicas (P26)'; YC directory page and YC Launch page; founded 2026, consistent with Spring 2026 batch.",
+ "one_liner": "Background coding agents for engineering teams — run any coding agent harness in the cloud",
+ "website": "https://tryreplicas.com/ (also replicas.dev)",
+ "location": "San Francisco, CA",
+ "team_size": "2",
+ "founded": "2026",
+ "funding": "YC-backed; no other funding publicly disclosed",
+ "sector": "Developer Tools",
+ "subsector": "background coding agents / cloud agent-harness orchestration",
+ "what_they_do": "Replicas runs coding agents (Claude Code, Codex, and other harnesses) in sandboxed cloud VMs that replicate a team's full dev environment — dependencies, tooling, test suites. Engineers delegate tasks from Slack, Linear, or GitHub; the agent iterates locally in its VM, tests its work, responds to feedback, and delivers a production-ready PR. Founded 2026 by Saai Arora and Connor Loi; used by 20+ YC startups.",
+ "business_strategy": "The wedge is harness-agnosticism: rather than building yet another coding agent, Replicas is the neutral execution layer that runs whichever agent (Claude Code, Codex) a team prefers, with the real product being environment fidelity — VMs with the team's actual dependencies and tooling so agents can run tests and iterate. This positions them against first-party offerings (Anthropic's own Claude Code cloud runs, OpenAI Codex cloud, Cursor background agents, Devin, Google Jules) by betting teams will want multi-vendor agent fleets plus workflow-native delegation (Slack/Linear/GitHub) rather than single-vendor lock-in. Sequencing via 20+ YC startups is the standard credible bootstrap. The strategic problem is severe: the model vendors themselves treat background execution as core product surface and price it into subscriptions, so the independent orchestration layer risks being a thin, commoditized middle unless Replicas builds durable assets (env-replication tech, cross-agent routing/eval data) faster than the giants absorb the category.",
+ "business_plan_gtm": "Bottom-up developer GTM starting with YC-network startups (20+ using it), delegating tasks from tools teams already use (Slack, Linear, GitHub). Expansion path: team-wide seats, then larger engineering orgs wanting agent fleets with env parity and controls. Pricing not public; likely per-seat plus compute/usage.",
+ "revenue_model": {
+  "type": "Usage-based",
+  "detail": "Inferred: subscription per team/seat plus metered VM-time and agent-run usage; not publicly stated."
+ },
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "application layer",
+  "how_they_leverage": "Replicas leverages other companies' frontier coding agents and adds the execution scaffold: high-fidelity environment replication, sandboxing, iteration-until-tests-pass loops, and workflow integration. It benefits directly as coding models improve (better agents = better PRs through their pipes) but owns no model IP; its dependence on Anthropic/OpenAI harnesses is total, and those vendors are simultaneously suppliers and the most dangerous competitors. Durability requires turning environment-setup and multi-agent orchestration into hard tech or accumulated per-customer configuration that vendors won't replicate."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Rides the single fastest-adopting AI category (background coding agents) with a neutral, multi-harness position",
+   "Environment fidelity (full deps/tooling in VM, agents run tests before PR) addresses the top real-world failure mode of cloud coding agents",
+   "Workflow-native delegation from Slack/Linear/GitHub meets teams where tasks already live",
+   "Early social proof: 20+ YC startups using it"
+  ],
+  "risks": [
+   "Platform absorption is near-certain to be attempted: Anthropic, OpenAI, Cursor, and GitHub all ship first-party background/cloud agent execution bundled into existing subscriptions",
+   "Two-person team in a category with heavily funded direct competitors (Devin/Cognition, Factory, Blitzy, plus multiple YC peers)",
+   "Thin technical moat: sandboxed VM orchestration is well-trodden (E2B, Daytona, Morph provide primitives)",
+   "Total supply dependence on the very vendors most likely to compete with them; harness pricing/ToS changes could break the business overnight"
+  ],
+  "moat": "Thin: harness-agnostic neutrality and env-replication quality are the differentiators, but both are replicable; per-customer environment configs and workflow embedding provide only mild stickiness.",
+  "competition": "First-party: Claude Code (cloud), OpenAI Codex, Cursor background agents, GitHub Copilot agents, Google Jules. Startups: Cognition/Devin, Factory, Terragon, Cyrus, and several YC W26/P26 background-agent peers; sandbox-infra players (E2B, Daytona, Morph) from below."
+ },
+ "outlook_2029": "Most likely absorbed or squeezed as background execution becomes a bundled feature of the major coding-agent subscriptions; plausible good outcomes are acquisition by a dev-tools platform or pivoting up-stack into enterprise agent-fleet management (routing, evals, policy). To beat those odds they must own the multi-agent orchestration layer for large orgs before the vendors close it off.",
+ "scores": {
+  "market_size": 8,
+  "defensibility": 3,
+  "ai_depth": 5,
+  "team_fit": 6,
+  "overall_promise": 5
+ },
+ "sources": [
+  "https://www.ycombinator.com/companies/replicas",
+  "https://www.ycombinator.com/launches/PpP-replicas-end-to-end-background-coding-agents",
+  "https://tryreplicas.com/",
+  "https://www.workatastartup.com/companies/replicas",
+  "https://www.linkedin.com/posts/y-combinator_replicas-is-a-background-coding-agent-customizable-activity-7445504465345916928-DSEt"
+ ]
+}

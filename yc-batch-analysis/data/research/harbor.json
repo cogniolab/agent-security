@@ -1,0 +1,47 @@
+{
+ "name": "Harbor",
+ "slug": "harbor",
+ "batch_confirmed": true,
+ "batch_note": "Confirmed Spring 2026: yctierlist.com/s26/runharbor/ (s26 path = Spring 2026) and two YC launch pages; YC directory slug is 'runharbor'.",
+ "one_liner": "AI-native CRO and system of record for clinical trial operations",
+ "website": "https://runharbor.com/",
+ "location": "San Francisco, CA",
+ "team_size": "2 (founders Albert and Nate; small team)",
+ "founded": "2025-2026 (approx.)",
+ "funding": "Y Combinator (Spring 2026); no other disclosed rounds",
+ "sector": "Healthcare",
+ "subsector": "clinical trial operations / AI-native CRO + EDC",
+ "what_they_do": "Harbor began as an AI-native system of record (electronic data capture) for clinical trial data, reaching seven trials and ~$187k contracted software revenue, then expanded into full-service trial execution as an AI-native contract research organization. It sells regulated CRO services (project management, monitoring, data management, query resolution, database lock) built on its own software that automates study build, data capture, query generation, monitoring, and signing. First CRO contract signed at $1.93M over three years; customers are drug and medical-device sponsors.",
+ "business_strategy": "The sequencing is the interesting part: enter with software (EDC/system of record) to gain workflow control and trust, then move up-stack to capture the far larger services line — the $82B CRO market where trials spend 45% of development budgets. Selling services rather than software sidesteps the brutal sales cycle of displacing Medidata/Veeva seat-by-seat, and lets AI-driven cost advantage show up directly in trial bids. The risk in the strategy is that CRO work is reputation- and scale-gated (sponsors pick CROs that have run many trials), so a two-person startup must win via small biotech/device sponsors who are price-sensitive and underserved by big CROs. This is the classic 'AI-enabled full-stack services' play (a la Lindus Health) — sound wedge, but it converts a software margin profile into a services one, and execution risk on regulated deliverables is concentrated in a tiny team.",
+ "business_plan_gtm": "Target segment: small-to-mid biotech and medical-device sponsors running early/mid-phase trials who find legacy CROs slow and expensive. Motion is founder-led enterprise sales with long contract cycles ($1.93M/3yr first CRO deal), seeded by the earlier software-only customer base (7 trials). Expansion path: land data-management scope, expand into monitoring and full trial execution; software revenue (~$187k contracted) persists as a base layer.",
+ "revenue_model": {"type": "Services & outcome-based", "detail": "Multi-year CRO service contracts (first: $1.93M over 3 years) layered on top of SaaS-like software revenue for the EDC/system of record (~$187k contracted). Hybrid services + software model, stated publicly in their YC launches."},
+ "ai_strategy": {
+  "classification": "AI-enabled service",
+  "depth": "deep integration",
+  "how_they_leverage": "AI automates the labor core of CRO work — query generation and resolution, source verification, monitoring, record reconciliation — inside a system of record they own, so structural cost per trial falls versus human-heavy incumbents. Owning the EDC gives them a proprietary data loop (trial data + operational exhaust) that pure-software or pure-services rivals lack. They depend on general-purpose frontier models for extraction/reasoning; as base models improve their service margin should widen rather than erode, since the moat is the regulated workflow wrapper and accumulated trial data, not the model."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Smart wedge-to-services sequencing: system of record first, then CRO contracts — real revenue evidence ($187k software, $1.93M services)",
+   "Domain pairing: one founder with 4 years in clinical trials/regulatory at a device startup, one strong engineer (Google, Ramp, employee #1 at prior YC startup)",
+   "AI attacks the actual cost center (services are the biggest line item of the $82B CRO spend), not a thin software adjacency"
+  ],
+  "risks": [
+   "CRO selection is reputation- and audit-gated; a 3-year $1.9M contract on a 2-person team is heavy delivery risk — one failed audit or missed database lock could be existential",
+   "Services revenue scales with people and oversight, diluting the software-margin story investors may be underwriting",
+   "Incumbents (IQVIA, Medidata/Dassault, Veeva) are embedding AI into EDC and trial ops; Lindus Health and other AI-native CROs are ahead on the same thesis",
+   "Regulatory exposure: GCP/21 CFR Part 11 compliance for AI-generated queries and monitoring is unproven ground"
+  ],
+  "moat": "Moderate and earnable rather than existing: the owned system of record plus regulated delivery track record compounds, but nothing today prevents a well-funded copy; switching costs only bite once trials are live on their stack.",
+  "competition": "Legacy CROs (IQVIA, ICON, Medpace, Fortrea), EDC/eClinical incumbents (Medidata, Veeva, Castor), and AI-native CROs like Lindus Health; adjacent YC clinical-ops startups automating trial workflows."
+ },
+ "outlook_2029": "Most likely a solid niche AI-native CRO for small sponsors doing $5-30M revenue, or acquired by a mid-tier CRO/eClinical vendor for its software stack. To be a category winner it must convert early trials into clean regulatory track record and prove AI-driven gross margins meaningfully above the ~30% CRO norm; the biggest thing that must go right is flawless delivery on the first few full-service trials.",
+ "scores": {"market_size": 8, "defensibility": 6, "ai_depth": 6, "team_fit": 7, "overall_promise": 7},
+ "sources": [
+  "https://www.ycombinator.com/companies/runharbor",
+  "https://www.ycombinator.com/launches/Qb6-harbor-ai-native-cro-for-clinical-trial-operations",
+  "https://www.ycombinator.com/launches/PiF-harbor-ai-system-of-record-for-clinical-trial-data",
+  "https://yctierlist.com/s26/runharbor/",
+  "https://runharbor.com/"
+ ]
+}

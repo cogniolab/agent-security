@@ -1,0 +1,30 @@
+{
+ "name": "Indexable",
+ "slug": "indexable",
+ "batch_confirmed": true,
+ "batch_note": "Listed in Extruct's YC P26 (formerly X26) batch data room and startground's Spring 2026 overview; active YC company/jobs page.",
+ "one_liner": "Sandbox infrastructure for AI agents: fork and snapshot environments in 26 milliseconds",
+ "website": "",
+ "location": "San Francisco, CA",
+ "team_size": "",
+ "founded": "2026",
+ "funding": "YC standard deal; no other funding disclosed",
+ "sector": "AI Infrastructure",
+ "subsector": "agent sandboxes / microVM environment forking",
+ "what_they_do": "Indexable provides sandbox infrastructure for AI agents: agents can fork a real environment, run code, use the terminal, and roll back or branch again in roughly 26 milliseconds via copy-on-write snapshotting. Customers are AI-agent and coding-agent developers who need fast, isolated, reproducible execution environments. The stack is deeply custom, including a Rust fork of snix (a nix reimplementation) for reproducible builds and a patched Linux 6.19 kernel.",
+ "business_strategy": "The wedge is speed of state manipulation — millisecond fork/snapshot/rollback — rather than mere isolation, betting that as agents move from linear execution to tree search (try many branches, keep the best), environment forking becomes the core primitive rather than a nice-to-have. This positions them against E2B, Modal, Daytona, Blaxel and Freestyle (several also YC), most of which added fork/snapshot endpoints later rather than architecting around them; Indexable's kernel- and build-system-level ownership is a genuine engineering differentiation. The risk in the strategy is that sandboxing is rapidly commoditizing: Daytona already ships fork-and-snapshot endpoints, and hyperscalers or the model labs could bundle sandboxes into their agent platforms. Sound as a technical bet, but winning likely requires converting performance into developer-experience lock-in (SDKs, state management APIs) before the feature gap closes. Sequencing — infra first, then higher-level agent-state products — is standard picks-and-shovels logic in a crowded aisle.",
+ "business_plan_gtm": "Target segment is developers of coding/computer-use agents and agent-evaluation pipelines. Likely bottom-up PLG motion: self-serve SDK/API with usage-based billing, seeded through HN/YC-network developer marketing (a Show HN on sub-millisecond CoW VM forking circulated in this space). Expansion path runs from individual dev teams to platform deals with agent-framework and eval companies. Pricing not publicly disclosed.",
+ "revenue_model": {"type": "Usage-based", "detail": "Almost certainly usage-based compute pricing (per sandbox-second/fork/storage), consistent with E2B/Modal/Daytona norms. This is inferred; no public pricing found."},
+ "ai_strategy": {
+   "classification": "Agent infrastructure (picks & shovels)",
+   "depth": "deep integration",
+   "how_they_leverage": "Indexable does not build models; it sells the execution substrate agents run on, so it benefits from base-model improvement rather than being threatened by it — better models mean more agent runs, more forks, more compute billed. Its differentiation is systems engineering (custom kernel, CoW memory forking, reproducible nix-based builds), not AI. The main frontier-lab dependence is indirect: if labs vertically integrate sandboxing into their agent offerings (as Anthropic and OpenAI increasingly do), independent sandbox vendors get squeezed to the price-sensitive remainder."},
+ "critical_analysis": {
+   "strengths": ["Real technical depth: custom kernel patches and Rust nix fork are hard for thin competitors to copy quickly", "26ms fork/snapshot targets the emerging agent tree-search/rollback pattern, a primitive whose demand grows with agent adoption", "Infra revenue scales with agent usage regardless of which model wins"],
+   "risks": ["Crowded, commoditizing category: E2B, Modal, Daytona, Blaxel, Freestyle, Ardent and hyperscaler offerings; fork/snapshot is becoming table stakes", "Model labs bundling managed sandboxes into agent platforms could absorb the market", "Speed advantage is measurable and therefore replicable; unclear data or workflow lock-in", "Solo-founder-led deep-infra company (Andrew Gazelka) hiring founding engineers — execution bandwidth risk against better-funded rivals"],
+   "moat": "Currently an engineering-lead moat, not a structural one; defensibility depends on converting latency leadership into SDK/workflow lock-in and enterprise reliability before incumbents match the numbers.",
+   "competition": "E2B, Daytona, Modal, Morph, Blaxel (YC), Freestyle (YC), Ardent (YC, database sandboxes), plus cloud-provider microVM offerings (Firecracker-based) and model-lab managed sandboxes."},
+ "outlook_2029": "Most likely acquired by an agent-platform, cloud, or model-lab player for its team and forking tech, or squeezed into a niche behind a category leader; category-winner odds are modest given how many funded players sell the same primitive. What must go right: land a marquee agent platform as a customer, keep a clear order-of-magnitude performance edge, and build state-management APIs that make switching costly.",
+ "scores": {"market_size": 7, "defensibility": 4, "ai_depth": 6, "team_fit": 6, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/indexable/jobs/XtYmwEK-founding-engineer-ai-first", "https://www.extruct.ai/data-room/ycombinator-companies-p26/", "https://startground.com/y-combinator-spring-2026-startups/", "https://news.ycombinator.com/item?id=47412569", "https://www.daytona.io/changelog/sandbox-fork-and-snapshot-endpoints"]
+}

@@ -1,0 +1,30 @@
+{
+ "name": "PerfectBit",
+ "slug": "perfectbit",
+ "batch_confirmed": true,
+ "batch_note": "Listed in Extruct's 'Y Combinator P26 (formerly X26) Batch Companies' data room; YC launch tweet Feb 2026 timeframe consistent with Spring 2026 batch.",
+ "one_liner": "Correct-by-construction AI training data verified against physics simulators, scientific databases, and formal proof systems",
+ "website": "https://perfectbit.ai",
+ "location": "San Francisco Bay Area (inferred; YC company)",
+ "team_size": "2",
+ "founded": "2026",
+ "funding": "YC standard deal (~$500K); no other rounds public",
+ "sector": "AI Infrastructure",
+ "subsector": "Verifier-grounded synthetic training data",
+ "what_they_do": "PerfectBit generates synthetic training data where every sample is produced against an oracle — a physics simulator, scientific database, executable test, or formal proof system — and verified correct before shipping, across text, code, image, audio, and video. Customers are frontier labs and AI teams training LLMs, robotics, and AI-for-science models that need hallucination-free, common-sense-complete data.",
+ "business_strategy": "Positions against human-labeling incumbents (Scale AI, Surge, Mercor) on a quality axis: machine-verifiable correctness rather than human consensus, betting that post-training progress is now bottlenecked by verifiable data rather than volume. The wedge — verifier-grounded data for RL and reasoning training — aligns with where frontier-lab spend is moving (RL environments, formal verification). Founder credibility (Meta Director of Media Generation ex-Stanford professor; Core Llama / Meta Superintelligence Labs senior staff scientist) is the key asset for selling into labs. Risk to the strategy: the biggest buyers (frontier labs) are also the most capable of building verifier pipelines in-house, so the company must win on breadth of oracles and speed. Sequencing logic — start with domains that have clean oracles (math, physics, code), expand into multimodal — is sound but the customer set is small and concentrated.",
+ "business_plan_gtm": "Direct founder-led sales to a concentrated set of frontier labs and well-funded AI teams, leveraging Meta networks; likely design-partner contracts first. Pricing not public.",
+ "revenue_model": {"type": "Usage-based", "detail": "Inferred: per-sample/per-token data contracts or bespoke dataset engagements billed by volume and domain, similar to Scale AI's model. Not publicly stated."},
+ "ai_strategy": {
+   "classification": "Agent infrastructure (picks & shovels)",
+   "depth": "deep integration",
+   "how_they_leverage": "Uses generator models constrained by external verifiers (simulators, proof assistants, databases) so outputs are provably correct — a data-quality moat rather than a model moat. As base models improve, demand shifts from imitation data to verifiable RL/reasoning data, which favors them; but if labs internalize verifier-in-the-loop generation, the standalone market shrinks."},
+ "critical_analysis": {
+   "strengths": ["Exceptional founder-market fit: senior Meta GenAI/Llama research leadership", "Rides the industry shift from web-scraped pretraining data to verified RL/post-training data", "Verifier-grounded output is objectively differentiable from human-labeled competitors"],
+   "risks": ["Customer concentration: a handful of frontier labs dominate spend and can build this in-house", "Scale AI, Mercor, Surge, and RL-environment startups (e.g. Prime Intellect, Mechanize) are converging on the same space", "Two-person team selling into the most sophisticated buyers in AI; long enterprise cycles", "Oracle coverage is inherently domain-limited — much valuable data has no formal verifier"],
+   "moat": "Moat is a library of verifier/oracle integrations and generation pipelines — real engineering depth but replicable by determined labs; no data network effect yet.",
+   "competition": "Scale AI, Surge AI, Mercor, Snorkel, RL-environment vendors, and internal lab data teams; adjacent YC data-gen startups."},
+ "outlook_2029": "Most likely outcomes: acquired by a frontier lab or larger data vendor for team and pipelines, or a solid niche supplier in verified scientific/robotics data. Category-winner outcome requires landing 2-3 frontier-lab contracts before incumbents replicate verifier-grounding.",
+ "scores": {"market_size": 6, "defensibility": 5, "ai_depth": 8, "team_fit": 9, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/perfectbit-inc", "https://perfectbit.ai/", "https://perfectbit.ai/about/", "https://www.extruct.ai/data-room/ycombinator-companies-p26/", "https://x.com/ycombinator/status/2055030395356504338"]
+}

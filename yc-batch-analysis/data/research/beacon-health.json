@@ -1,0 +1,30 @@
+{
+ "name": "Beacon Health",
+ "slug": "beacon-health",
+ "batch_confirmed": false,
+ "batch_note": "Beacon Health is a Winter 2026 (W26) company, not Spring 2026/P26: YC's own LinkedIn/X posts say 'Beacon Health (YC W26)', yctierlist.com lists it under /w26/, and StartupHub.ai covers it as 'YC W2026'. Filed with minimal fields per protocol.",
+ "one_liner": "AI employees for primary care — agents that automate EHR workflows (preventative screenings, prior auths, referrals, risk adjustment)",
+ "website": "",
+ "location": "",
+ "team_size": "",
+ "founded": "",
+ "funding": "Backed by Accel per press coverage; YC W26",
+ "sector": "Healthcare",
+ "subsector": "value-based primary care automation",
+ "what_they_do": "Beacon Health builds AI agents that work directly inside primary care EHRs, automating background workflows such as preventative screenings, prior authorizations, referrals, and risk adjustment for value-based care. Agents are created by recording a human performing the workflow in the EHR and converting that into an autonomous agent run across the patient panel. Live with an independent physician association covering ~40,000 patients.",
+ "business_strategy": "Not analyzed in depth — company is out of scope for this Spring 2026 batch study (W26 company).",
+ "business_plan_gtm": "",
+ "revenue_model": {"type": "Unknown / pre-revenue", "detail": "Not researched further; likely per-provider or per-panel SaaS/outcome pricing typical of VBC automation (inferred, unverified)."},
+ "ai_strategy": {
+   "classification": "AI agent product",
+   "depth": "application layer",
+   "how_they_leverage": "Learn-from-demonstration EHR agents (record human clicks, replay autonomously at panel scale). Not analyzed further due to batch mismatch."},
+ "critical_analysis": {
+   "strengths": ["Founder embedded six months inside a primary care practice before building", "Early traction: IPA deployment (~40k patients), Accel backing"],
+   "risks": ["Out-of-scope W26 company; not analyzed"],
+   "moat": "Not assessed.",
+   "competition": "Other EHR-agent/VBC automation startups (e.g., Elation partners, Navina, Pearl Health tooling); not assessed in depth."},
+ "outlook_2029": "Not assessed — wrong batch for this study.",
+ "scores": {"market_size": 5, "defensibility": 5, "ai_depth": 5, "team_fit": 5, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/beacon-health", "https://www.ycombinator.com/launches/POy-beacon-health-ai-agents-for-primary-care", "https://yctierlist.com/w26/beacon-health/", "https://www.linkedin.com/posts/y-combinator_beacon-health-yc-w26-is-building-ai-agents-activity-7427396008470384640-1jdU"]
+}

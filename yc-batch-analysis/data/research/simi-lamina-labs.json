@@ -1,0 +1,30 @@
+{
+ "name": "Simi (Lamina Labs)",
+ "slug": "simi-lamina-labs",
+ "batch_confirmed": true,
+ "batch_note": "Company X handle reads 'Lamina Labs (YC P26)'; listed in P26/Spring 2026 batch databases; Demo Day June 2026 coverage.",
+ "one_liner": "Fastest AI whiteboard explainer video generator — prompt or document to finished narrated video in seconds, 80+ languages",
+ "website": "https://www.laminalabs.ai/",
+ "location": "San Francisco, CA",
+ "team_size": "2 (Sudip Rokaya, Kartikesh Mishra)",
+ "founded": "2025",
+ "funding": "$3M raised after Demo Day (plus YC's standard $500K); first all-Nepali founding team funded by YC",
+ "sector": "B2B Software",
+ "subsector": "AI explainer-video generation / video infrastructure for LLMs",
+ "what_they_do": "Simi turns any prompt or document into a whiteboard-style explainer video in seconds: it writes the script, draws and animates illustrations, adds narration, and outputs videos from one minute to an hour in 80+ languages. Customers are SMBs, marketers, educators, faceless-YouTube creators, and agencies (via API); parent company Lamina Labs frames the deeper play as near-real-time video generation infrastructure for LLMs. Twelve days post-launch they had 4,000 users and 187 paying customers.",
+ "business_strategy": "The wedge is a deliberately narrow aesthetic — whiteboard explainers — where speed and cost matter more than cinematic quality, letting them win on latency ('seconds, not hours') against general video models like Sora/Veo/Runway that are slow and expensive, and against legacy tools (VideoScribe, Doodly) that are manual. Constraining the style makes one-shot long-form generation (up to an hour) tractable, which general models cannot do, and 80+ language localization multiplies the value of each script. The stated sequencing is classic infra-via-app: Simi is the first product; the ambition is real-time video rendering infrastructure for LLM outputs, which would be a much bigger position if AI answers increasingly get consumed as video. The strategic weakness is that the whiteboard niche has low switching costs and modest willingness to pay, and frontier video models improving on speed/cost could collapse the latency advantage that defines the wedge. Sound as a fast-revenue beachhead; the durable business depends on the infra thesis materializing.",
+ "business_plan_gtm": "PLG self-serve for SMBs, creators, and educators with viral distribution (localized social video, faceless YouTube), plus an API motion for agencies and EdTech platforms. Expansion path is from tool to API/infrastructure embedded in other AI products. Freemium-to-subscription with usage-based API pricing (pricing tiers inferred from 187 paying customers at day 12).",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Consumer/SMB subscription tiers plus usage-based API revenue for agencies and platforms; converting free users at high volume. Mix is inferred from public descriptions of self-serve paid plans and API usage."},
+ "ai_strategy": {
+  "classification": "Vertical AI application",
+  "depth": "deep integration",
+  "how_they_leverage": "Pipeline orchestration: LLMs for scripting, custom illustration/animation generation, and TTS narration, glued together by proprietary low-latency rendering infrastructure that produces long-form video in one shot — the speed and length are the engineering moat, not any single model. They depend on frontier models for language and voice quality, so those layers commoditize in their favor (costs fall). The threat is inverse: if general video models get fast and cheap, the constrained-style advantage erodes; their counter is owning the deterministic, editable, brand-consistent rendering layer."},
+ "critical_analysis": {
+  "strengths": ["Extreme speed-to-traction: 4,000 users and 187 paying customers within 12 days of launch", "Latency and long-form one-shot generation are real technical differentiators vs general video models", "80+ language localization creates a strong SMB/global education value proposition", "$3M raised quickly post-Demo Day gives runway to pursue the infra thesis"],
+  "risks": ["Whiteboard explainer is a narrow, low-switching-cost niche with capped willingness to pay", "Sora/Veo/Runway/HeyGen improving on speed and cost could commoditize the core capability", "Style is easily cloneable; dozens of AI-video startups can add a whiteboard mode", "Two young first-time founders scaling both a consumer-ish product and infra ambitions simultaneously"],
+  "moat": "Weak-to-moderate: the real-time long-form rendering pipeline is hard engineering, but the output category is imitable; a moat only forms if they become embedded API infrastructure for other AI products.",
+  "competition": "Synthesia, HeyGen, Runway, Pika/Sora/Veo on general AI video; VideoScribe, Doodly, Vyond in legacy whiteboard/explainer tools; various YC AI-video startups."},
+ "outlook_2029": "Most likely a profitable niche tool or an acquisition target for a larger video/creative platform; the upside case — default video-rendering layer for LLM outputs — requires the API/infra motion to outgrow the self-serve tool. What must go right: retention among paying SMBs holds and at least one major platform embeds their API.",
+ "scores": {"market_size": 6, "defensibility": 4, "ai_depth": 6, "team_fit": 7, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/lamina-labs", "https://www.ycombinator.com/launches/REC-simi-the-fastest-ai-whiteboard-explainer-video-generator", "https://x.com/ycombinator/status/2062580140148937038", "https://www.laminalabs.ai/", "https://entrepreneurloop.com/lamina-labs-ycombinator-funding-nepali-founders-3m/", "https://x.com/laminalabs"]
+}

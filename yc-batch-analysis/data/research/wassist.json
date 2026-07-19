@@ -1,0 +1,46 @@
+{
+ "name": "Wassist",
+ "slug": "wassist",
+ "batch_confirmed": "uncertain",
+ "batch_note": "No public evidence of YC or a Spring 2026/P26 batch was found. Press coverage (Startups Magazine, Tech Funding News, Dealroom) describes a $1.1M pre-seed led by Playfair with angels (Charlie Songhurst, Paul Forster, Barney Hussey-Yeo) and selection into Balderton's Launched Programme — a UK trajectory with no YC mention. Treat YC membership as unverified.",
+ "one_liner": "No-code platform to launch AI-powered WhatsApp agents that automate sales, support, and marketing for e-commerce brands",
+ "website": "https://wassist.app",
+ "location": "United Kingdom (London, inferred from UK investors/press)",
+ "team_size": "Very small; founder-led (Josh Warwick built the core product solo over ~10 months of weekend hackathons)",
+ "founded": "2025",
+ "funding": "$1.1M (~£825K) pre-seed led by Playfair; angels incl. Charlie Songhurst, Paul Forster, Barney Hussey-Yeo",
+ "sector": "B2B Software",
+ "subsector": "conversational commerce / WhatsApp AI agents for e-commerce",
+ "what_they_do": "Wassist lets Shopify brands deploy an AI sales agent on WhatsApp in under 60 seconds: a merchant enters its store URL and gets an agent trained in the brand's tone of voice that answers product questions, retrieves order status, recommends products, recovers abandoned carts (claimed 30-50% recovery), and completes purchases inside a single WhatsApp thread. It integrates with Shopify, Klaviyo, Yotpo, and Recharge, and grew from ~2,000 to 80,000+ end-user conversations without paid marketing.",
+ "business_strategy": "The wedge is narrow and sensible: abandoned-cart recovery on WhatsApp for Shopify merchants — a measurable, revenue-attached use case with near-instant time-to-value, which is the right way to enter a crowded messaging-automation market against rules-based incumbents (Manychat, Zoko, Hilos, Take App, Gorgias). The bet is that agentic AI plus one-click onboarding collapses the setup cost that made prior WhatsApp commerce tools an SMB slog, and that WhatsApp — not ChatGPT or brand websites — remains the consumer's preferred purchase surface (the founder explicitly positions against OpenAI pulling shopping into ChatGPT). The core strategic weakness is that the position sits between two platforms it does not control: Meta (WhatsApp Business API pricing and its own business-AI ambitions for 280M+ businesses) and Shopify (which is shipping native AI selling tools). Sequencing e-commerce first, then expanding to broader sales/support/marketing is logical, but the company must convert conversation growth into paying merchants fast enough to build data-loop advantages before platform-native features commoditize it.",
+ "business_plan_gtm": "Target segment is Shopify DTC brands, initially SMB/mid-market, with strong pull in WhatsApp-first geographies (UK/Europe, LATAM, India, Middle East). GTM is product-led: self-serve onboarding from a store URL in minutes, distribution via the Shopify app ecosystem, with growth so far organic/unpaid. Expansion path runs from cart recovery to full-funnel WhatsApp marketing and support, then beyond e-commerce verticals. Pricing not publicly detailed; likely SaaS tiers plus usage/performance components (inferred).",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Most likely a per-merchant subscription tiered by conversation volume, possibly with a performance component on recovered-cart revenue — this is inferred; public sources do not state pricing."},
+ "ai_strategy": {
+  "classification": "AI agent product",
+  "depth": "application layer",
+  "how_they_leverage": "Uses LLMs (frontier-lab models, inferred) to turn a store's catalog, tone of voice, and order data into a conversational sales agent, with WhatsApp-native payment and notification flows as the delivery surface. Value comes from orchestration, brand-voice grounding, and commerce integrations rather than proprietary models. As base models improve, the raw conversational quality commoditizes; durable value must come from merchant data loops (what converts), integration depth, and WhatsApp operational plumbing — otherwise Meta's or Shopify's native AI absorbs the category."},
+ "critical_analysis": {
+  "strengths": [
+   "Revenue-attached wedge (cart recovery) with claimed 30-50% recovery and 3x conversion — easy ROI story",
+   "Extremely low-friction onboarding (store URL to live agent in minutes) suits SMB PLG",
+   "Organic growth 2,000 to 80,000+ conversations with no paid marketing suggests real pull",
+   "Credible early backers (Playfair, Songhurst, Forster, Hussey-Yeo) and Balderton Launched selection"
+  ],
+  "risks": [
+   "Platform dependence on Meta's WhatsApp Business API — pricing changes or Meta's own business AI agents could squeeze or absorb the product",
+   "Crowded space: Manychat, Zoko (YC), Hilos (YC), Take App (YC), Gorgias, Tidio all converging on AI WhatsApp commerce; thin technical differentiation",
+   "Shopify's native AI and ChatGPT commerce could shift purchase conversations off WhatsApp entirely",
+   "Solo-founder execution risk and unverified YC status; very early revenue evidence"
+  ],
+  "moat": "Weak today: the product is an application-layer orchestration over commodity models and a rented channel. A moat could emerge from merchant-specific conversion data and deep commerce-stack integrations, but neither is demonstrated yet.",
+  "competition": "Manychat, Gorgias, Tidio, Zoko (YC W21), Hilos (YC), Take App (YC), Rasayel, plus Meta's native business AI and Shopify's own AI selling tools."},
+ "outlook_2029": "Most likely outcome is acquisition by a commerce-messaging or helpdesk platform (Gorgias, Klaviyo, Bird/MessageBird class) or a squeeze between Meta-native AI and larger suites; a standalone winner outcome requires dominating WhatsApp-first geographies and converting organic usage into durable merchant revenue before incumbents ship parity. What must go right: fast paid-merchant growth, conversion-data advantage, and Meta platform terms staying favorable.",
+ "scores": {"market_size": 6, "defensibility": 3, "ai_depth": 4, "team_fit": 5, "overall_promise": 4},
+ "sources": [
+  "https://startupsmagazine.co.uk/wassist-raises-1-1m-to-bring-no-code-ai-agents-to-whatsapp-commerce",
+  "https://techfundingnews.com/openai-wants-shopping-in-chatgpt-wassist-raises-1-1m-to-keep-it-on-whatsapp/",
+  "https://wassist.app/",
+  "https://wassist.app/news/wassist-raises-1-1m-pre-seed/",
+  "https://app.dealroom.co/news/feed/wassist-raises-1-1m-to-bring-no-code-ai-agents-to-whatsapp-commerce"
+ ]
+}

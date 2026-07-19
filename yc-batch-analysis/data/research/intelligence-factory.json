@@ -1,0 +1,30 @@
+{
+ "name": "Intelligence Factory",
+ "slug": "intelligence-factory",
+ "batch_confirmed": true,
+ "batch_note": "YC company page live; yctierlist.com/s26/ (Spring 2026) page and P26 batch lists include it.",
+ "one_liner": "Human Intelligence for Robots — general-purpose manipulation intelligence trained the way humans learn",
+ "website": "",
+ "location": "San Francisco, CA",
+ "team_size": "5",
+ "founded": "2026",
+ "funding": "YC standard deal; no other funding disclosed",
+ "sector": "Robotics",
+ "subsector": "robot foundation models / manipulation training data supply chain",
+ "what_they_do": "Intelligence Factory builds general-purpose manipulation intelligence intended to work on any robot in diverse, unconstrained environments. Their thesis is that robots should be trained the way humans learn — by seeing, doing, and feeling — implying a human-demonstration/teleoperation data supply chain feeding VLA-style models. Founders Yash Sinha and Jalaj Shukla have spent ~5 years deploying robots across the full pipeline from data collection and model building to last-mile deployment; the company appears pre-product with no public customers or demo.",
+ "business_strategy": "This is a bet on the scarcest input in robotics: high-quality embodied training data and the models trained on it, positioned as robot-agnostic 'intelligence' rather than a vertical robot product. The 'seeing, doing, and feeling' framing suggests differentiation via multimodal (including tactile/force) human data — a real gap, since most VLA training data lacks force sensing. But the positioning collides head-on with the best-funded companies in AI: Physical Intelligence, Skild, Figure, 1X, NVIDIA, and Google DeepMind are all chasing general robot intelligence with orders of magnitude more capital and data. For a 5-person seed company, the credible path is not 'general intelligence' but becoming the data supply chain (the Scale AI of robotics) or nailing one manipulation niche deeply — and it is not yet publicly clear which they will choose. With no visible traction, demo, or customers, the strategy currently reads as thesis-stage; execution evidence is the missing variable.",
+ "business_plan_gtm": "Likely GTM (inferred, little public info): sell manipulation data collection and/or fine-tuned manipulation policies to robot OEMs, warehouse-automation firms, and humanoid startups via design partnerships. Expansion would run from data services to licensed foundation-model APIs per robot platform. No public pricing or named customers.",
+ "revenue_model": {"type": "Unknown / pre-revenue", "detail": "Pre-revenue by all public signals. Most likely eventual model (inferred): data-as-a-service contracts and per-robot model licensing/usage fees to OEMs and integrators."},
+ "ai_strategy": {
+   "classification": "Robotics / embodied AI",
+   "depth": "proprietary models/hardware",
+   "how_they_leverage": "The product IS the model plus the human-derived training data pipeline: human demonstration (vision, action, plausibly force/tactile) at scale feeding general manipulation policies deployable across robot embodiments. Their value rises if embodied data remains the binding constraint as base VLMs improve; conversely, if frontier labs' vision-language backbones plus cheap simulation close the gap, a small proprietary-data player gets outscaled. Success requires a data-cost or data-quality advantage per hour of demonstration that big labs can't easily match."},
+ "critical_analysis": {
+   "strengths": ["Founders with ~5 years of real-world robot deployment across the full stack (ETH Zurich, UPenn GRASP, Dimensional, Blue Sky Robotics pedigrees)", "Attacks the genuine bottleneck in robotics — embodied training data and generalizable manipulation", "Robot-agnostic positioning avoids capital-intensive hardware"],
+   "risks": ["Directly competing with Physical Intelligence, Skild, Figure, Google DeepMind and NVIDIA on 'general robot intelligence' with seed-scale resources", "No visible product, customers, demo, or press — pure thesis risk at time of research", "Robot data collection is capital- and ops-heavy; unit economics of human demonstration are unproven", "Adjacent YC companies (e.g., Sensei — robotic training data at scale) crowd even the picks-and-shovels version of the play"],
+   "moat": "None demonstrable yet; a moat would have to be built from proprietary multimodal (especially force/tactile) demonstration data and per-embodiment deployment know-how.",
+   "competition": "Physical Intelligence, Skild AI, Covariant/Amazon, Figure, 1X, NVIDIA (GR00T), Google DeepMind Robotics; on the data-supply side Scale AI's robotics arm, Micro1/AGI-data players, and YC's Sensei."},
+ "outlook_2029": "Most likely acqui-hired by a larger robotics/AI lab for team and data pipeline, or pivoted into a focused data-supply or vertical-manipulation business; standalone category leadership is a long shot against the capital asymmetry. What must go right: pick a defensible niche fast, sign design partners who fund data collection, and demonstrate data-efficiency advantages that attract a strong Series A.",
+ "scores": {"market_size": 8, "defensibility": 3, "ai_depth": 7, "team_fit": 6, "overall_promise": 4},
+ "sources": ["https://www.ycombinator.com/companies/intelligence-factory", "https://yctierlist.com/s26/intelligence-factory/", "https://www.extruct.ai/data-room/ycombinator-companies-p26/", "https://www.ycombinator.com/companies/sensei"]
+}

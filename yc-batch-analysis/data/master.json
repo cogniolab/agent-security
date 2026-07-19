@@ -1,0 +1,1518 @@
+[
+ {
+  "name": "9 Mothers",
+  "one_liner": "AI counter-drone defense: affordable robot that tracks and kills drones at 60 mph; ~$200M valuation, batch standout",
+  "sector": "defense",
+  "website": "",
+  "sources_enum": [
+   "inc.com",
+   "search",
+   "ycarchive"
+  ],
+  "slug": "9-mothers"
+ },
+ {
+  "name": "AbInitio Bio",
+  "one_liner": "Intelligence layer for drug manufacturing",
+  "sector": "biotech",
+  "website": "",
+  "sources_enum": [
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "abinitio-bio"
+ },
+ {
+  "name": "Adialante",
+  "one_liner": "Cancer screening without barriers",
+  "sector": "healthcare",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "search"
+  ],
+  "slug": "adialante"
+ },
+ {
+  "name": "Advanced Metal Research",
+  "one_liner": "Machine intelligence for welding / metal fabrication",
+  "sector": "robotics",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "advanced-metal-research"
+ },
+ {
+  "name": "AgentPhone",
+  "one_liner": "Single API to give any AI agent its own phone number",
+  "sector": "agent infrastructure",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "search",
+   "ycarchive"
+  ],
+  "slug": "agentphone"
+ },
+ {
+  "name": "AICE",
+  "one_liner": "Submarine drones (part of the batch's defense cluster per StartGround)",
+  "sector": "defense",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "ycarchive"
+  ],
+  "slug": "aice"
+ },
+ {
+  "name": "Akkari",
+  "one_liner": "AI execution system managing customer operations from initial sales calls through customer success",
+  "sector": "sales / customer success",
+  "website": "",
+  "sources_enum": [
+   "pmf",
+   "search"
+  ],
+  "slug": "akkari"
+ },
+ {
+  "name": "Allowance",
+  "one_liner": "Scoped payment credentials for AI agents",
+  "sector": "fintech",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "allowance"
+ },
+ {
+  "name": "Amboras",
+  "one_liner": "AI-native Shopify: builds and continuously optimizes your e-commerce store autonomously",
+  "sector": "B2B software / e-commerce",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "amboras"
+ },
+ {
+  "name": "Andco",
+  "one_liner": "YC Spring 2026 company (listed on yctierlist.com/s26/; product details not confirmed via search)",
+  "sector": "unknown",
+  "website": "",
+  "sources_enum": [
+   "gapfill"
+  ],
+  "slug": "andco"
+ },
+ {
+  "name": "Apollo Atomics",
+  "one_liner": "Small modular nuclear reactors to power AI data centers; $24M seed, 20+ GW of LOIs (Cambridge, MA)",
+  "sector": "energy",
+  "website": "",
+  "sources_enum": [
+   "pmf",
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "apollo-atomics"
+ },
+ {
+  "name": "Ara",
+  "one_liner": "IDE built for the agent era",
+  "sector": "developer tools",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "ara"
+ },
+ {
+  "name": "Ardent",
+  "one_liner": "Postgres database sandboxes in seconds with zero migration, for coding agents to test against production-like databases",
+  "sector": "agent infrastructure",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "ardent"
+ },
+ {
+  "name": "Arga Labs",
+  "one_liner": "Real-world sandbox that mirrors production on every pull request with digital twins to test code and agents",
+  "sector": "dev tools",
+  "website": "",
+  "sources_enum": [
+   "pmf"
+  ],
+  "slug": "arga-labs"
+ },
+ {
+  "name": "Arlo",
+  "one_liner": "Counter-drone systems; high-frequency radars that detect and track small/low-signature nano drones",
+  "sector": "defense",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "search",
+   "ycarchive"
+  ],
+  "slug": "arlo"
+ },
+ {
+  "name": "Armature",
+  "one_liner": "Observability stack for watching what coding agents are doing",
+  "sector": "developer tools",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "armature"
+ },
+ {
+  "name": "Asendia AI",
+  "one_liner": "AI recruiters for staffing agencies and enterprise",
+  "sector": "hr/recruiting",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "ycarchive"
+  ],
+  "slug": "asendia-ai"
+ },
+ {
+  "name": "Aseon Labs",
+  "one_liner": "Robotic pit-stops for self-driving cars",
+  "sector": "robotics",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "aseon-labs"
+ },
+ {
+  "name": "Astraea",
+  "one_liner": "AI operating system for clinical development; automates clinical trial biometrics into CDISC-compliant, FDA-ready outputs",
+  "sector": "healthcare",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "astraea"
+ },
+ {
+  "name": "Autostep",
+  "one_liner": "Measure the ROI of knowledge work",
+  "sector": "productivity / analytics",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "autostep"
+ },
+ {
+  "name": "Auxos",
+  "one_liner": "Simulated audiences for marketing, product, and research teams to test product, pricing, and positioning before going live",
+  "sector": "marketing / research",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "auxos"
+ },
+ {
+  "name": "BenchSpan",
+  "one_liner": "Platform for running AI agent benchmarks quickly and collaboratively",
+  "sector": "AI agent infrastructure / evals",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "benchspan"
+ },
+ {
+  "name": "BentoLabs",
+  "one_liner": "Monitoring and learning layer for long-running agents",
+  "sector": "developer tools",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "bentolabs"
+ },
+ {
+  "name": "Callab",
+  "one_liner": "AI voice agents for legacy telephony systems",
+  "sector": "ai voice",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "search",
+   "ycarchive"
+  ],
+  "slug": "callab"
+ },
+ {
+  "name": "CentralComs",
+  "one_liner": "AI agents for property managers working inside AppFolio, Buildium, and Yardi to run maintenance and communications",
+  "sector": "real estate",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "centralcoms"
+ },
+ {
+  "name": "Chert",
+  "one_liner": "Twilio for iMessage: send and receive iMessages at scale for agentic conversations",
+  "sector": "B2B infrastructure / messaging",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "chert"
+ },
+ {
+  "name": "Cignara",
+  "one_liner": "Policy-bound AI agents that automate sales and customer support for large B2C enterprises across voice and chat",
+  "sector": "sales / customer support",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "cignara"
+ },
+ {
+  "name": "Clara",
+  "one_liner": "Building the AI primary care doctor",
+  "sector": "healthcare",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "search"
+  ],
+  "slug": "clara"
+ },
+ {
+  "name": "Clawvisor",
+  "one_liner": "Authorization layer for agent infrastructure",
+  "sector": "security",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "clawvisor"
+ },
+ {
+  "name": "Cohesion",
+  "one_liner": "Your public equities agentic teammate",
+  "sector": "fintech",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "ycarchive"
+  ],
+  "slug": "cohesion"
+ },
+ {
+  "name": "Complir",
+  "one_liner": "Vanta for physical products",
+  "sector": "infrastructure",
+  "website": "",
+  "sources_enum": [
+   "startground.com"
+  ],
+  "slug": "complir"
+ },
+ {
+  "name": "Datost",
+  "one_liner": "YC Spring 2026 company (listed on yctierlist.com/s26/; product details not confirmed via search)",
+  "sector": "unknown",
+  "website": "",
+  "sources_enum": [
+   "gapfill"
+  ],
+  "slug": "datost"
+ },
+ {
+  "name": "Dayjob",
+  "one_liner": "AI agents for industrial logistics; rebuilds complex logistics schedules (e.g., waste management) in minutes",
+  "sector": "industrials",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "search",
+   "ycarchive"
+  ],
+  "slug": "dayjob"
+ },
+ {
+  "name": "Dispatch",
+  "one_liner": "Reusable autonomous cargo-return vehicles to bring space-manufactured products (pharma, semiconductors, tissue) back to Earth",
+  "sector": "space",
+  "website": "",
+  "sources_enum": [
+   "insights.teamignite.ventures",
+   "search",
+   "ycarchive"
+  ],
+  "slug": "dispatch"
+ },
+ {
+  "name": "Drafted",
+  "one_liner": "AI models for residential architecture: makes designing custom homes faster and more accessible (Launch HN, YC P26)",
+  "sector": "real estate / architecture",
+  "website": "",
+  "sources_enum": [
+   "gapfill"
+  ],
+  "slug": "drafted"
+ },
+ {
+  "name": "Drip",
+  "one_liner": "The operating system for enterprise deal execution",
+  "sector": "b2b saas",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "ycarchive"
+  ],
+  "slug": "drip"
+ },
+ {
+  "name": "Eden Robotics",
+  "one_liner": "Autonomous robots and an operating system for industrial work (scored 61.8 in Fluenta's P26 batch report)",
+  "sector": "robotics",
+  "website": "",
+  "sources_enum": [
+   "gapfill"
+  ],
+  "slug": "eden-robotics"
+ },
+ {
+  "name": "Enjamb",
+  "one_liner": "Runs the entire drug program for biopharma teams from discovery to FDA approval with AI agents",
+  "sector": "AI agents / B2B",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "enjamb"
+ },
+ {
+  "name": "Expanse",
+  "one_liner": "Helps teams recover wasted GPU and HPC capacity by predicting resources compute jobs need",
+  "sector": "infrastructure",
+  "website": "",
+  "sources_enum": [
+   "insights.teamignite.ventures",
+   "search",
+   "ycarchive"
+  ],
+  "slug": "expanse"
+ },
+ {
+  "name": "Florin",
+  "one_liner": "Banking, payments, cards, and treasury in one account built for startups on a single real-time ledger",
+  "sector": "fintech",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "florin"
+ },
+ {
+  "name": "Fuchsia",
+  "one_liner": "Vanta for hardware",
+  "sector": "infrastructure",
+  "website": "",
+  "sources_enum": [
+   "startground.com"
+  ],
+  "slug": "fuchsia"
+ },
+ {
+  "name": "General Instinct",
+  "one_liner": "Frontier models on edge devices",
+  "sector": "ML infrastructure",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "general-instinct"
+ },
+ {
+  "name": "Gigacatalyst",
+  "one_liner": "YC Spring 2026 company (listed on yctierlist.com/s26/; product details not confirmed via search)",
+  "sector": "unknown",
+  "website": "",
+  "sources_enum": [
+   "gapfill"
+  ],
+  "slug": "gigacatalyst"
+ },
+ {
+  "name": "Gojiberry",
+  "one_liner": "AI go-to-market agents for B2B teams: find buyers showing intent, enrich, reach out, follow up, book qualified meetings",
+  "sector": "AI agents",
+  "website": "",
+  "sources_enum": [
+   "pmf",
+   "search"
+  ],
+  "slug": "gojiberry"
+ },
+ {
+  "name": "GUILD",
+  "one_liner": "AI-native defense contractor making aerospace parts faster and cheaper; turns technical requirements into production-ready workflows",
+  "sector": "defense/manufacturing",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "guild"
+ },
+ {
+  "name": "Harbor",
+  "one_liner": "AI-native CRO / system of record for clinical trial operations that replaces legacy EDC systems",
+  "sector": "healthcare",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "harbor"
+ },
+ {
+  "name": "HEVN",
+  "one_liner": "Global USD banking and payments API/CLI for teams and AI agents, moving money via sponsor banks and stablecoin rails",
+  "sector": "fintech",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "hevn"
+ },
+ {
+  "name": "Hexa",
+  "one_liner": "YC P26 startup (product details not confirmed via search)",
+  "sector": "unknown / B2B",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "hexa"
+ },
+ {
+  "name": "Hub.xyz",
+  "one_liner": "Robot training data / world models supply chain play",
+  "sector": "robotics infrastructure",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "hub-xyz"
+ },
+ {
+  "name": "Humwork",
+  "one_liner": "Connects agents to human experts in 30 seconds",
+  "sector": "marketplace",
+  "website": "",
+  "sources_enum": [
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "humwork"
+ },
+ {
+  "name": "Hyper",
+  "one_liner": "Company brain to power agentic development: company-specific context from Slack, docs, and conversations for coding agents",
+  "sector": "AI agent infrastructure / knowledge",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "hyper"
+ },
+ {
+  "name": "Indexable",
+  "one_liner": "Sandbox infrastructure for AI agents: fork and snapshot environments in 26 milliseconds",
+  "sector": "AI agent infrastructure / sandboxes",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "indexable"
+ },
+ {
+  "name": "InLoop Robotics",
+  "one_liner": "Robotic warehouse staff",
+  "sector": "robotics",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "inloop-robotics"
+ },
+ {
+  "name": "InstaAgent",
+  "one_liner": "Helps consumer brands create, distribute, test and learn from personalized social creative",
+  "sector": "consumer",
+  "website": "",
+  "sources_enum": [
+   "insights.teamignite.ventures"
+  ],
+  "slug": "instaagent"
+ },
+ {
+  "name": "Intelligence Factory",
+  "one_liner": "Human intelligence for robots \u2014 robot training data supply chain",
+  "sector": "robotics infrastructure",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "intelligence-factory"
+ },
+ {
+  "name": "Interfaze",
+  "one_liner": "YC Spring 2026 company (listed on yctierlist.com/s26/; product details not confirmed via search)",
+  "sector": "unknown",
+  "website": "",
+  "sources_enum": [
+   "gapfill"
+  ],
+  "slug": "interfaze"
+ },
+ {
+  "name": "Juno",
+  "one_liner": "AI personal health assistant/companion for people living with chronic illness",
+  "sector": "healthcare/consumer",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "juno"
+ },
+ {
+  "name": "Keyframe Labs",
+  "one_liner": "Visual AI avatars and multimodal agents",
+  "sector": "AI agents",
+  "website": "",
+  "sources_enum": [
+   "insights.teamignite.ventures"
+  ],
+  "slug": "keyframe-labs"
+ },
+ {
+  "name": "Kinect",
+  "one_liner": "Brand layer for commerce",
+  "sector": "commerce",
+  "website": "",
+  "sources_enum": [
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "kinect"
+ },
+ {
+  "name": "Klaimee",
+  "one_liner": "Liability insurance for the agentic world: you deploy agents, we cover you",
+  "sector": "insurance",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "klaimee"
+ },
+ {
+  "name": "Klarify",
+  "one_liner": "AI software for therapists and mental health practices",
+  "sector": "healthcare",
+  "website": "",
+  "sources_enum": [
+   "ycarchive"
+  ],
+  "slug": "klarify"
+ },
+ {
+  "name": "Korso",
+  "one_liner": "Intelligence layer for manufacturing",
+  "sector": "industrials",
+  "website": "",
+  "sources_enum": [
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "korso"
+ },
+ {
+  "name": "Kuli",
+  "one_liner": "AI coworker that makes marketers 10x more efficient",
+  "sector": "marketing",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "kuli"
+ },
+ {
+  "name": "Lab0",
+  "one_liner": "AI forward-deployed engineer to make enterprise software work",
+  "sector": "B2B software / AI agents",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "lab0"
+ },
+ {
+  "name": "Lattice Health",
+  "one_liner": "AI governance as a managed service for hospitals, reporting on clinical AI models",
+  "sector": "healthcare",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "search",
+   "ycarchive"
+  ],
+  "slug": "lattice-health"
+ },
+ {
+  "name": "Light Anchor",
+  "one_liner": "Builds AI-run consumer brands that operate at the speed of compute",
+  "sector": "consumer",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "light-anchor"
+ },
+ {
+  "name": "Lightsprint",
+  "one_liner": "Collaborative product development with cloud agents",
+  "sector": "dev tools",
+  "website": "",
+  "sources_enum": [
+   "pmf",
+   "search"
+  ],
+  "slug": "lightsprint"
+ },
+ {
+  "name": "Limrun",
+  "one_liner": "Cloudifies local development utilities (Xcode, Android emulators) so cloud coding agents can build mobile apps",
+  "sector": "developer tools",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "limrun"
+ },
+ {
+  "name": "Linzumi",
+  "one_liner": "Team chat to command all your company's coding agents",
+  "sector": "developer tools / AI agents",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "linzumi"
+ },
+ {
+  "name": "Lumius",
+  "one_liner": "Fast, smart, accessible 3D ultrasound for everyone",
+  "sector": "healthcare",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "search"
+  ],
+  "slug": "lumius"
+ },
+ {
+  "name": "Maquoketa",
+  "one_liner": "The intelligence layer for one-way attack drones",
+  "sector": "defense",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "ycarchive"
+  ],
+  "slug": "maquoketa"
+ },
+ {
+  "name": "Memory Store",
+  "one_liner": "Shared memory store for AI agents",
+  "sector": "agent infrastructure",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "memory-store"
+ },
+ {
+  "name": "Minicor",
+  "one_liner": "Windows desktop automations at scale: connects AI agents to legacy desktop apps that have no API",
+  "sector": "AI agent infrastructure / RPA",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "minicor"
+ },
+ {
+  "name": "Mochatrade",
+  "one_liner": "Self-custodial perpetual futures on 50+ US stocks with up to 20x leverage for global traders, no US brokerage account needed",
+  "sector": "fintech",
+  "website": "",
+  "sources_enum": [
+   "gapfill"
+  ],
+  "slug": "mochatrade"
+ },
+ {
+  "name": "Modern",
+  "one_liner": "AI-native OS for IT that replaces ServiceNow",
+  "sector": "b2b saas",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "modern"
+ },
+ {
+  "name": "Mount",
+  "one_liner": "AI agent insurance carrier: red-teams agent workflows and insures residual risk with agent liability coverage",
+  "sector": "b2b saas",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "mount"
+ },
+ {
+  "name": "Nephrogen",
+  "one_liner": "Stanford spin-out developing curative genetic medicines for kidney and pancreatic diseases using AI-engineered gene delivery",
+  "sector": "biotech",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "nephrogen"
+ },
+ {
+  "name": "Netter",
+  "one_liner": "Helps companies regain control over their (network/spend) operations",
+  "sector": "b2b saas",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "netter"
+ },
+ {
+  "name": "Oddpool",
+  "one_liner": "Institutional infrastructure for prediction markets: access, search, and analyze every venue from one place",
+  "sector": "fintech",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com"
+  ],
+  "slug": "oddpool"
+ },
+ {
+  "name": "Omni",
+  "one_liner": "Rebuilding how banks and fintechs lend to small businesses, from document intake to underwriting",
+  "sector": "fintech",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "omni"
+ },
+ {
+  "name": "Ontora",
+  "one_liner": "AI agents that interview every employee to map how work gets done",
+  "sector": "hr/recruiting",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "ycarchive"
+  ],
+  "slug": "ontora"
+ },
+ {
+  "name": "OpenProse",
+  "one_liner": "A natural language agent framework: write the future into existence",
+  "sector": "developer tools",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "ycarchive"
+  ],
+  "slug": "openprose"
+ },
+ {
+  "name": "Ornadyne",
+  "one_liner": "Flapping-wing reconnaissance drones that look, fly, and sound like birds",
+  "sector": "robotics",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "ornadyne"
+ },
+ {
+  "name": "Panacea",
+  "one_liner": "AI-native FDA regulatory services for biotech and medical device companies: experienced FDA consultants paired with an AI platform",
+  "sector": "healthcare / regulatory",
+  "website": "",
+  "sources_enum": [
+   "gapfill"
+  ],
+  "slug": "panacea"
+ },
+ {
+  "name": "Pavoot",
+  "one_liner": "AI agent for events",
+  "sector": "B2B software / events",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "pavoot"
+ },
+ {
+  "name": "PerfectBit",
+  "one_liner": "Correct by construction AI training data verified against physics simulators, scientific databases and formal proof systems",
+  "sector": "AI infrastructure",
+  "website": "",
+  "sources_enum": [
+   "pmf"
+  ],
+  "slug": "perfectbit"
+ },
+ {
+  "name": "PLAN0 AI",
+  "one_liner": "AI-native construction cost estimation and analytics software",
+  "sector": "construction",
+  "website": "",
+  "sources_enum": [
+   "insights.teamignite.ventures",
+   "ycarchive"
+  ],
+  "slug": "plan0-ai"
+ },
+ {
+  "name": "Plena Health",
+  "one_liner": "AI operating system for specialty medical practices, automating referrals, fax intake, scheduling, and collections",
+  "sector": "healthcare",
+  "website": "",
+  "sources_enum": [
+   "insights.teamignite.ventures",
+   "search",
+   "ycarchive"
+  ],
+  "slug": "plena-health"
+ },
+ {
+  "name": "Ploy",
+  "one_liner": "Swarms of marketing and web design agents that monitor your site and proactively launch campaigns, content, and optimizations",
+  "sector": "marketing",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "ploy"
+ },
+ {
+  "name": "primitive",
+  "one_liner": "Building communication rails between agents",
+  "sector": "agent infrastructure",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "primitive"
+ },
+ {
+  "name": "Prism",
+  "one_liner": "AI-native recruiting agency",
+  "sector": "hr/recruiting",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "ycarchive"
+  ],
+  "slug": "prism"
+ },
+ {
+  "name": "ProjectX",
+  "one_liner": "InfinityOS, an agent-native cloud computer OS for heavy parallel workflows on the web",
+  "sector": "AI agent infrastructure / productivity",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "projectx"
+ },
+ {
+  "name": "qomplement",
+  "one_liner": "AI-native ERP",
+  "sector": "b2b saas",
+  "website": "",
+  "sources_enum": [
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "qomplement"
+ },
+ {
+  "name": "ReasonBlocks",
+  "one_liner": "Runtime layer for AI agents",
+  "sector": "developer tools",
+  "website": "",
+  "sources_enum": [
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "reasonblocks"
+ },
+ {
+  "name": "Regbase",
+  "one_liner": "YC Spring 2026 company (listed on yctierlist.com/s26/; likely regulatory/compliance; details not confirmed via search)",
+  "sector": "compliance (unconfirmed)",
+  "website": "",
+  "sources_enum": [
+   "gapfill"
+  ],
+  "slug": "regbase"
+ },
+ {
+  "name": "RentAHuman",
+  "one_liner": "Marketplace for AI agents to hire humans",
+  "sector": "marketplace",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "ycarchive"
+  ],
+  "slug": "rentahuman"
+ },
+ {
+  "name": "Replicas",
+  "one_liner": "Background coding agents for engineering teams (cloud harness runner)",
+  "sector": "developer tools",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "search",
+   "ycarchive"
+  ],
+  "slug": "replicas"
+ },
+ {
+  "name": "River Markets",
+  "one_liner": "Professional trade execution services for prediction markets",
+  "sector": "fintech",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com"
+  ],
+  "slug": "river-markets"
+ },
+ {
+  "name": "Rudus",
+  "one_liner": "AI for concrete contractors: identifies concrete structures and eliminates manual quantity calculation (Launch HN, YC P26)",
+  "sector": "construction",
+  "website": "",
+  "sources_enum": [
+   "gapfill"
+  ],
+  "slug": "rudus"
+ },
+ {
+  "name": "Runtime",
+  "one_liner": "Sandboxed coding agents for everyone on a team",
+  "sector": "developer tools",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "runtime"
+ },
+ {
+  "name": "Saffron",
+  "one_liner": "AI-native technical assessments: evaluates how well software engineers use AI agents to build, debug, and ship on a real codebase",
+  "sector": "hr/recruiting",
+  "website": "",
+  "sources_enum": [
+   "gapfill"
+  ],
+  "slug": "saffron"
+ },
+ {
+  "name": "Salesgraph",
+  "one_liner": "Context layer for sales",
+  "sector": "sales",
+  "website": "",
+  "sources_enum": [
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "salesgraph"
+ },
+ {
+  "name": "Sazabi",
+  "one_liner": "Observability stack for AI agents",
+  "sector": "developer tools",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "sazabi"
+ },
+ {
+  "name": "Scope",
+  "one_liner": "Infrastructure layer for agent experience",
+  "sector": "agent infrastructure",
+  "website": "",
+  "sources_enum": [
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "scope"
+ },
+ {
+  "name": "Shepherd",
+  "one_liner": "Ingests every tool your team uses into one unified memory that you can index and agents can act on",
+  "sector": "AI agent infrastructure / memory",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "shepherd"
+ },
+ {
+  "name": "Sherpa",
+  "one_liner": "Turns more website visitors into customers",
+  "sector": "marketing / conversion",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "sherpa"
+ },
+ {
+  "name": "shotwell.ai",
+  "one_liner": "Robot training data and world models supply chain",
+  "sector": "robotics infrastructure",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "shotwell-ai"
+ },
+ {
+  "name": "Silmaril",
+  "one_liner": "First self-healing prompt injection defense: protects AI agents by automatically retraining defenses",
+  "sector": "security / AI agents",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "silmaril"
+ },
+ {
+  "name": "Simi (Lamina Labs)",
+  "one_liner": "Fastest AI whiteboard explainer video generator",
+  "sector": "marketing / content",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "simi-lamina-labs"
+ },
+ {
+  "name": "Smartbase",
+  "one_liner": "AI-native ERP",
+  "sector": "b2b saas",
+  "website": "",
+  "sources_enum": [
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "smartbase"
+ },
+ {
+  "name": "Smol Machines",
+  "one_liner": "Ship software faster with portable, self-contained virtual machines",
+  "sector": "dev tools",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co"
+  ],
+  "slug": "smol-machines"
+ },
+ {
+  "name": "Soria",
+  "one_liner": "AI Bloomberg Terminal",
+  "sector": "fintech",
+  "website": "",
+  "sources_enum": [
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "soria"
+ },
+ {
+  "name": "StableBrowse",
+  "one_liner": "Browser infrastructure for AI agents",
+  "sector": "agent infrastructure",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "stablebrowse"
+ },
+ {
+  "name": "Stage",
+  "one_liner": "Code review designed for mixed human and agent teams",
+  "sector": "developer tools",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "stage"
+ },
+ {
+  "name": "Standard Signal",
+  "one_liner": "Hedge fund where AI researches and executes every trade",
+  "sector": "fintech",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "ycarchive"
+  ],
+  "slug": "standard-signal"
+ },
+ {
+  "name": "Standout",
+  "one_liner": "Agentic hiring marketplace giving every talent and company an autonomous agent that represents them",
+  "sector": "hr/recruiting",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "pmf",
+   "search",
+   "ycarchive"
+  ],
+  "slug": "standout"
+ },
+ {
+  "name": "Superlog",
+  "one_liner": "Observability that installs itself and fixes bugs (agentic observability)",
+  "sector": "developer tools",
+  "website": "",
+  "sources_enum": [
+   "insights.teamignite.ventures",
+   "search",
+   "ycarchive"
+  ],
+  "slug": "superlog"
+ },
+ {
+  "name": "Superset",
+  "one_liner": "IDE for the agents era: orchestrates CLI coding agents across isolated git worktrees with review workflows",
+  "sector": "developer tools",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "superset"
+ },
+ {
+  "name": "Surtr",
+  "one_liner": "ParallexOS, an open operating system for counter-UAS that fuses radar/RF/camera/acoustic sensor data with AI threat classification",
+  "sector": "defense",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "surtr"
+ },
+ {
+  "name": "Synphony",
+  "one_liner": "Robots and software for farms",
+  "sector": "robotics",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "synphony"
+ },
+ {
+  "name": "Taiga",
+  "one_liner": "AI-powered medical billing agency",
+  "sector": "healthcare",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "taiga"
+ },
+ {
+  "name": "Tasklet",
+  "one_liner": "AI agent platform that automates any business process in plain English",
+  "sector": "productivity / workflow automation",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "tasklet"
+ },
+ {
+  "name": "tday.com",
+  "one_liner": "Automatically turns product features into (marketing/docs) content",
+  "sector": "B2B software / marketing",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "tday-com"
+ },
+ {
+  "name": "Tenet",
+  "one_liner": "Low-cost mass-producible defense systems, starting with attack drones, via design-for-manufacturing",
+  "sector": "defense",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "search",
+   "ycarchive"
+  ],
+  "slug": "tenet"
+ },
+ {
+  "name": "TesterArmy",
+  "one_liner": "Agents that test web and mobile apps",
+  "sector": "developer tools / QA",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "testerarmy"
+ },
+ {
+  "name": "Thomas",
+  "one_liner": "The first AI founder, a virtual human that runs his own companies",
+  "sector": "AI agents",
+  "website": "",
+  "sources_enum": [
+   "pmf"
+  ],
+  "slug": "thomas"
+ },
+ {
+  "name": "Tolmo",
+  "one_liner": "Fleets of AI security agents on a live production knowledge graph that triage, verify impact, and remediate security issues autonomously",
+  "sector": "security",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "tolmo"
+ },
+ {
+  "name": "Totalis",
+  "one_liner": "Derivative layer for prediction markets",
+  "sector": "fintech",
+  "website": "",
+  "sources_enum": [
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "totalis"
+ },
+ {
+  "name": "Trellis",
+  "one_liner": "Agent that runs short-term rental operations end to end: messaging guests, dispatching cleaners and maintenance, back office",
+  "sector": "AI agents",
+  "website": "",
+  "sources_enum": [
+   "pmf"
+  ],
+  "slug": "trellis"
+ },
+ {
+  "name": "Twolabs",
+  "one_liner": "Humanoid robots for elder care",
+  "sector": "robotics",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "twolabs"
+ },
+ {
+  "name": "Userlens",
+  "one_liner": "AI customer-success agents that detect churn risk and manage renewals",
+  "sector": "b2b saas",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "search",
+   "ycarchive"
+  ],
+  "slug": "userlens"
+ },
+ {
+  "name": "Velum Labs",
+  "one_liner": "Operating system for data quality across any stack",
+  "sector": "data engineering",
+  "website": "",
+  "sources_enum": [
+   "ycarchive"
+  ],
+  "slug": "velum-labs"
+ },
+ {
+  "name": "Voquill",
+  "one_liner": "AI coworker for pathologists, starting with voice-driven report generation",
+  "sector": "healthcare",
+  "website": "",
+  "sources_enum": [
+   "insights.teamignite.ventures",
+   "ycarchive"
+  ],
+  "slug": "voquill"
+ },
+ {
+  "name": "Wato",
+  "one_liner": "Control point for AI agents at work: shared memory, reusable workflows, connected tools, and living artifacts",
+  "sector": "agent infrastructure",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "wato"
+ },
+ {
+  "name": "Wealor",
+  "one_liner": "AI-native platform for wealth managers",
+  "sector": "fintech",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "ycarchive"
+  ],
+  "slug": "wealor"
+ },
+ {
+  "name": "WithAI",
+  "one_liner": "Custom command centers for hedge funds",
+  "sector": "fintech",
+  "website": "",
+  "sources_enum": [
+   "neweconomies.co",
+   "ycarchive"
+  ],
+  "slug": "withai"
+ },
+ {
+  "name": "Zenbu",
+  "one_liner": "IDE built for the agent era",
+  "sector": "developer tools",
+  "website": "",
+  "sources_enum": [
+   "search",
+   "startground.com",
+   "ycarchive"
+  ],
+  "slug": "zenbu"
+ },
+ {
+  "name": "Zibra Labs",
+  "one_liner": "HPC infrastructure to make large-scale backtesting faster, cheaper, easier across cloud",
+  "sector": "fintech infrastructure",
+  "website": "",
+  "sources_enum": [
+   "insights.teamignite.ventures",
+   "ycarchive"
+  ],
+  "slug": "zibra-labs"
+ },
+ {
+  "name": "Zolvo",
+  "one_liner": "Replaces the back office of commercial lenders with AI: data ingestion, reconciliation, collections, funder monitoring",
+  "sector": "fintech",
+  "website": "",
+  "sources_enum": [
+   "search"
+  ],
+  "slug": "zolvo"
+ }
+]

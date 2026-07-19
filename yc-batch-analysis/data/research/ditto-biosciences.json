@@ -1,0 +1,30 @@
+{
+ "name": "Ditto Biosciences",
+ "slug": "ditto-biosciences",
+ "batch_confirmed": false,
+ "batch_note": "Ditto Bio is a Y Combinator WINTER 2026 (W26) company, not Spring 2026/P26. YC LinkedIn tag 'YC W26' and yctierlist /w26/ path both confirm Winter 2026. Included per chunk assignment but flagged.",
+ "one_liner": "Evolutionary-biology treatments for autoimmune conditions",
+ "website": "https://www.dittobio.com/",
+ "location": "San Francisco Bay Area (inferred from team's UCSF/Berkeley base)",
+ "team_size": "3 (founders)",
+ "founded": "2025",
+ "funding": "YC standard deal (~$500K) inferred; no separate round disclosed publicly",
+ "sector": "Biotech",
+ "subsector": "AI-driven drug discovery / immunology (parasite-derived therapeutics)",
+ "what_they_do": "Ditto Bio discovers autoimmune-disease drugs by mining the biology of parasites — viruses, ticks, and worms that evolved proteins to modulate the human immune system over millions of years. The team uses AI to search 1M+ such proteins and identify natural, drug-like candidates that hit clinically validated human immune targets, then engineers them into therapeutics. Customer/end market is autoimmune-disease treatment (ultimately pharma partners/patients).",
+ "business_strategy": "Ditto's wedge is a differentiated discovery source — evolution's own immune-modulating proteins — rather than de novo design, betting that nature's pre-optimized molecules yield better-behaved drug candidates than brute-force generative approaches. Anchoring on clinically validated targets lowers biological risk while the novelty sits in the molecule source, a sensible way to de-risk a discovery platform. The scientific-founder team (Harvard/Berkeley/UCSF/UCSD PhDs in host-parasite biology and evolution) is genuinely differentiated for this specific approach. The strategic question is monetization path: platform/partnership vs. building an asset pipeline, and whether the parasite-protein angle produces a durable pipeline rather than a one-off hit.",
+ "business_plan_gtm": "Most likely a discovery-platform + pipeline hybrid: advance internal autoimmune assets while partnering/licensing to pharma for validation and capital. GTM is design-partner/BD-led with pharma, not a product-sales motion. Long, milestone-gated biotech timelines; revenue is years out via milestones and licensing.",
+ "revenue_model": {"type": "Services & outcome-based", "detail": "Inferred: pharma partnerships/licensing and milestone payments on discovered assets, and/or building proprietary drug candidates to advance or out-license. Pre-revenue; standard biotech economics."},
+ "ai_strategy": {
+   "classification": "Vertical AI application",
+   "depth": "deep integration",
+   "how_they_leverage": "AI is used to screen and prioritize 1M+ parasite-derived proteins against validated human immune targets — a search-and-prediction problem over an unusual, proprietary biological dataset. The moat is less the model than the curated evolutionary-protein corpus plus deep host-parasite domain expertise driving what to look for. As base bio-models (e.g. protein language models) improve, the data source and biological insight, not generic modeling, are what defend the position."},
+ "critical_analysis": {
+   "strengths": ["Genuinely novel and defensible discovery angle (parasite-evolved immune modulators)", "Exceptional domain-expert founding team in evolution/host-parasite biology", "Anchors on clinically validated targets, lowering biological risk", "Large unmet need and market in autoimmune disease"],
+   "risks": ["Biotech timelines are long, binary, and capital-hungry; value years away", "Discovery novelty doesn't guarantee developable, safe, deliverable drugs (immunogenicity of foreign proteins is a real hazard)", "Will need major pharma capital/partnerships, ceding economics", "Crowded AI-drug-discovery field competing for the same targets and partners"],
+   "moat": "Potentially strong via the proprietary parasite-protein dataset and specialized team, but unproven until candidates show real preclinical/clinical validation.",
+   "competition": "AI-bio discovery peers (Xaira, Generate:Biomedics, EvolutionaryScale-type approaches) and immunology-focused biotechs; among YC, other AI-drug-discovery entrants."},
+ "outlook_2029": "By 2029 most likely still preclinical/early-clinical, sustained by pharma partnerships or a Series A/B, with value tied to one or two lead autoimmune assets. Success requires converting the parasite-protein platform into at least one validated, developable candidate and securing a credible pharma partner.",
+ "scores": {"market_size": 7, "defensibility": 7, "ai_depth": 6, "team_fit": 8, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/ditto-biosciences", "https://www.dittobio.com/", "https://www.ycombinator.com/launches/PNb-ditto-bio-evolutionary-therapies-for-autoimmune-disease", "https://yctierlist.com/w26/ditto-biosciences/"]
+}

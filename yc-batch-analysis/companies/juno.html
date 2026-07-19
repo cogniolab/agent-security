@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Juno — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Juno</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">24/7 AI personal health assistant for the 1B+ people living with chronic illness</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Healthcare · consumer AI health companion for chronic illness</span>
+    <span><a href="https://junocompanion.com/" rel="noopener">junocompanion.com</a></span>
+    <span><b>HQ:</b> San Francisco, CA (founders from UCL, London)</span><span><b>Team:</b> 2</span><span><b>Founded:</b> 2025</span><span><b>Funding:</b> YC standard deal; no other funding disclosed</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Juno is an AI health assistant for people with chronic conditions (fibromyalgia, long COVID, POTS, ME/CFS, EDS, endometriosis, lupus, MS, and more). It builds a longitudinal health profile from conversations, biometrics, and medical history, then provides personalized symptom guidance, continuous tracking, pattern detection, and appointment-ready PDF summaries for doctors. Public figures range from 80,000+ users (YC&#x27;s post, &#x27;6 months in&#x27;) to 150,000+ patients with ~70% month-over-month growth in later coverage.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The wedge is a chronically underserved, high-engagement population that mainstream healthcare structurally fails: patients who wait years for diagnoses (founder Isaac Tolley waited 14 years; co-founder Marshall Gould lives with ME/CFS) and who manage symptoms daily between sparse appointments. Consumer-direct is the right first motion — no payer sales cycle, viral spread through condition communities, and daily-use data accumulation that clinical tools never capture. The authentic founder-market fit is a real distribution asset in trust-sensitive communities. Strategic vulnerabilities: general assistants (ChatGPT, Claude) already answer health questions free and are improving fast, so Juno must win on longitudinal memory, condition-specific UX, and clinician-facing artifacts rather than raw answer quality; and consumer health subscriptions for a financially strained population face hard monetization ceilings. The sensible sequencing is consumer scale first, then B2B2C (payers, pharma real-world evidence, health systems) where the longitudinal chronic-illness dataset becomes genuinely valuable — but that path brings regulatory and privacy exposure the company must engineer for early.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Target: consumers with complex chronic conditions, reached through condition-specific communities (Reddit, TikTok, Facebook groups) where word-of-mouth is strong; growth of ~70% MoM suggests organic/community-led acquisition. Freemium consumer app with paid subscription is the standard motion (pricing not confirmed publicly). Expansion: wearable/biometric integrations, clinician-report features as premium, then partnerships with providers, payers, or pharma for real-world evidence.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Consumer subscription</span>
+     <p style='margin:6px 0'>Freemium-to-subscription consumer app is the near-certain model (inferred; pricing not found publicly). Longer term, B2B2C licensing or de-identified real-world-evidence partnerships are plausible second acts.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>Vertical AI application</span>
+     <span class='tag'>AI depth: application layer</span>
+     <p style='margin:6px 0'>Built on frontier LLM APIs, with value added through longitudinal patient profiles (symptoms, biometrics, history), condition-specific guardrails and knowledge, pattern detection across time-series data, and doctor-ready outputs. The moat-relevant asset is the accumulating longitudinal chronic-illness dataset and the trust of a hard-to-reach community, not the model. As base models improve, generic health chat commoditizes; Juno&#x27;s defense is memory, structured tracking, and workflow artifacts that a general chatbot doesn&#x27;t maintain — a real but narrow layer.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="94" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">4</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="94" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">4</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Lived-experience founders with authentic credibility in chronic-illness communities (UCL-incubated; covered by UCL News)</li><li>Rapid organic traction: 80k-150k users within months, ~70% MoM growth reported</li><li>Chronic illness = daily engagement and longitudinal data, unlike episodic health apps</li><li>Large underserved market (1B+ globally) with desperate unmet need</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>ChatGPT/Claude health memory features could absorb the core use case; thin technical differentiation</li><li>Medical-advice liability and regulatory exposure (FDA SaMD boundary, EU AI Act, UK MHRA) as guidance gets more personalized</li><li>Monetizing chronically ill consumers — often income-constrained — is hard; willingness-to-pay ceilings</li><li>Clinical-credibility risk: one high-profile harmful recommendation could destroy community trust</li><li>2-person team scaling a healthcare product to 150k users invites safety/QA gaps</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Weak-to-moderate: community trust and longitudinal user data create switching costs, but no proprietary model or regulatory barrier yet; brand-in-community is the main defense.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>General assistants (ChatGPT, Claude) as default substitutes; condition-tracking apps (Bearable, Visible, Guava Health), women&#x27;s-health players for endometriosis (Flo), and prior YC consumer-health companions.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Plausibly the category brand for AI chronic-illness support with a few hundred thousand paying subscribers and B2B2C revenue, or acquired by a digital-health platform (Teladoc-type, payer, or consumer-health app) for its engaged population and dataset; the squeeze scenario is absorption by general assistants. What must go right: convert scale to paid without stalling growth, stay ahead of general-model memory features, and cross the clinical-credibility chasm (advisors, evidence, safety infrastructure) before regulators or an adverse event force the issue.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/juno-chat" rel="noopener">ycombinator.com/companies/juno-chat</a> · <a href="https://www.ycombinator.com/launches/QT7-juno-ai-health-assistant-for-chronic-illness" rel="noopener">ycombinator.com/launches/QT7-juno-ai-health-assistant-for-ch…</a> · <a href="https://junocompanion.com/" rel="noopener">junocompanion.com/</a> · <a href="https://www.ucl.ac.uk/news/2026/jul/ucl-ai-health-startup-selected-influential-business-accelerator" rel="noopener">ucl.ac.uk/news/2026/jul/ucl-ai-health-startup-selected-influ…</a> · <a href="https://x.com/ycombinator/status/2057823798091510200" rel="noopener">x.com/ycombinator/status/2057823798091510200</a> · <a href="https://yctierlist.com/s26/juno-chat/" rel="noopener">yctierlist.com/s26/juno-chat/</a></div>
+</div></body></html>

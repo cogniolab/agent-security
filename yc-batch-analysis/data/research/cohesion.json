@@ -1,0 +1,45 @@
+{
+ "name": "Cohesion",
+ "slug": "cohesion",
+ "batch_confirmed": true,
+ "batch_note": "YC LinkedIn post explicitly 'Cohesion (YC P26)'; listed in neweconomies.co Spring 2026 batch coverage and Extruct P26 database.",
+ "one_liner": "Your public equities agentic teammate",
+ "website": "",
+ "location": "San Francisco, CA",
+ "team_size": "3",
+ "founded": "2026",
+ "funding": "YC standard ($500K); no separate round disclosed",
+ "sector": "Fintech",
+ "subsector": "AI research agents for institutional public-equity investors",
+ "what_they_do": "Cohesion builds AI agents that act as a research teammate for institutional public-equities investors: the agents monitor the analyst's coverage universe across earnings, filings, news, and non-traditional sources (podcasts, X/Twitter) and generate differentiated insights. Live with 10+ fundamental long/short and long-only equity funds representing $10B+ combined AUM. Founded by Devon Krapcho (5+ years hedge fund analyst at Long Path Partners), Matthew McBrien, and Matt Munns (built AI for investors at T. Rowe Price).",
+ "business_strategy": "Cohesion picked the classic buy-side wedge — coverage monitoring and synthesis — where value is immediate (analysts drown in earnings season) and willingness to pay is high, but where competition is already dense: AlphaSense, Hebbia, Rogo, BlueFlame, Brightwave, and Bloomberg/FactSet AI features all target the same workflow. Their differentiation claims are (a) an 'agentic teammate' that proactively monitors a coverage list rather than a query tool, and (b) ingestion of non-traditional alpha sources (podcasts, X) that legacy terminals underweight. Founder DNA from an actual fundamental fund and T. Rowe AI work is real fit for a persona-driven product; the early traction (10+ funds, $10B+ AUM) suggests strong pull. Strategically, the danger is that 'differentiated insight' from public data commoditizes fast as every fund gets the same models — Cohesion must either embed into fund workflow deeply enough to become the analyst's system of record or win on proprietary source coverage. A 3-person team selling to institutions will need to scale sales carefully; fund clients are demanding, compliance-heavy, and slow to expand seats.",
+ "business_plan_gtm": "Sales-led/design-partner motion targeting fundamental hedge funds and long-only managers (mid-size funds first, where no internal AI team exists); expansion path is seats per fund, then multi-strategy and larger asset managers. Pricing not public; institutional research tools typically run five-to-six-figure annual subscriptions per team (inferred).",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: annual per-seat/per-team subscriptions to funds, typical of institutional research software; possibly usage tiers for agent monitoring volume. Not publicly stated."},
+ "ai_strategy": {
+  "classification": "Vertical AI application",
+  "depth": "application layer",
+  "how_they_leverage": "Agents built on frontier LLMs continuously monitor a defined coverage universe, parse earnings/transcripts/filings plus podcasts and social data, and push synthesized, thesis-relevant insights — proactive agents rather than reactive chat. Value depends on retrieval breadth, financial-domain scaffolding, and workflow fit rather than proprietary models; improving base models raise the floor for everyone, including in-house fund tooling, so durable edge must come from data pipelines, fund-specific context (positions, theses), and trust/compliance integration."},
+ "critical_analysis": {
+  "strengths": [
+   "Authentic founder-market fit: ex-hedge fund analyst plus T. Rowe Price AI builder",
+   "Early institutional traction (10+ funds, $10B+ combined AUM) at P26 stage",
+   "Proactive monitoring-agent framing matches how analysts actually work (coverage lists), vs. query-based incumbents",
+   "High willingness-to-pay customer base with clear ROI (analyst time)"
+  ],
+  "risks": [
+   "Crowded, well-funded field: Hebbia, Rogo, AlphaSense, Brightwave, BlueFlame, plus Bloomberg/FactSet incumbency and funds' in-house LLM builds",
+   "Insight from public data commoditizes as models improve — 'differentiation' is a moving target",
+   "Small ICP: the fundamental-equity fund universe is limited, seat counts are small, and consolidation is shrinking it",
+   "Enterprise/compliance requirements (SOC2, data handling of MNPI concerns) burden a 3-person team"
+  ],
+  "moat": "Thin for now; potential moat is becoming the analyst's persistent system of record (theses, coverage context, historical agent output) which raises switching costs — data-network effects across funds are unlikely given confidentiality.",
+  "competition": "Hebbia, Rogo, AlphaSense, Brightwave, BlueFlame AI, Finchat/Fiscal.ai, Bloomberg AI; YC peers building finance research agents (e.g., Ellipsis-style tools) in adjacent batches."},
+ "outlook_2029": "Most likely a solid niche vendor that gets acquired by a market-data platform (AlphaSense, FactSet, S&P) consolidating AI research tooling; outright category win requires displacing Hebbia/Rogo momentum in a limited-ICP market. Must go right: rapid logo growth beyond the first 10 funds, deep workflow lock-in, and proving persistent alpha-relevant differentiation.",
+ "scores": {"market_size": 6, "defensibility": 4, "ai_depth": 5, "team_fit": 8, "overall_promise": 6},
+ "sources": [
+  "https://www.ycombinator.com/companies/cohesion",
+  "https://www.linkedin.com/posts/y-combinator_cohesion-yc-p26-is-your-public-equities-activity-7450588902345850881-aa_-",
+  "https://www.neweconomies.co/p/y-combinator-spring-2026-batch",
+  "https://www.extruct.ai/data-room/ycombinator-companies-p26/"
+ ]
+}

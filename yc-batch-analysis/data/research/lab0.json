@@ -1,0 +1,57 @@
+{
+ "name": "Lab0",
+ "slug": "lab0",
+ "batch_confirmed": true,
+ "batch_note": "LinkedIn 'Lab0 (YC P26)', founder profile 'Lab0 (YC P26)', YC company page, yctierlist /s26/ (Spring 2026) page.",
+ "one_liner": "Automated AI forward-deployed engineers (AI FDEs) that compress enterprise software implementation from months to weeks",
+ "website": "https://lab0.ai",
+ "location": "",
+ "team_size": "Small founding team (founder Sujay Srivastava; exact count not public)",
+ "founded": "2025-2026 (inferred from batch)",
+ "funding": "YC standard deal; no priced round publicly disclosed. Reported $3M+ ARR, tripled in 3 months after YC acceptance.",
+ "sector": "B2B Software",
+ "subsector": "Agentic enterprise software implementation / post-sales delivery automation",
+ "what_they_do": "Lab0 builds an 'AI forward-deployed engineer' that automates post-sales delivery for enterprise software: discovery, solution design, configuration, testing, and go-live. It is multi-platform (ServiceNow, SAP, Salesforce, Workday) rather than locked to one vendor, and works with software vendors and system integrators — Adobe and several SIs are cited as customers. The pitch is compressing months-long implementations done by armies of SI consultants and FDEs into weeks.",
+ "business_strategy": "The wedge is the enterprise-software implementation layer — a massive services market (SIs like Accenture/Deloitte bill hundreds of billions annually) that AI can attack because configuration work is structured, documented, and testable. Selling to vendors (Adobe) and SIs rather than around them is astute sequencing: it converts would-be blockers into channels and rides the 729% surge in FDE demand created by enterprise AI deployments. Multi-platform openness positions Lab0 against single-vendor tools (e.g., ServiceNow's own AI) and gives it neutrality SIs value. The $3M ARR claim, if durable, indicates real pull. Risks in the strategy: each platform (SAP vs. Workday) is its own deep domain, so breadth may dilute quality; and SIs adopting Lab0 are simultaneously incentivized to build or buy equivalents since implementation hours are their revenue.",
+ "business_plan_gtm": "Sales-led, partner-channel motion: land with software vendors' delivery orgs and system integrators who resell/deploy the AI FDE on their engagements. Expansion path is per-platform coverage growth and direct enterprise deals. Pricing likely per-implementation or outcome/seat-based against services budgets (inferred).",
+ "revenue_model": {
+  "type": "Services & outcome-based",
+  "detail": "Most likely priced against implementation-services budgets — per-project or capacity-based contracts with vendors/SIs, potentially evolving to platform subscription. Inferred; $3M+ ARR reported but pricing structure not public."
+ },
+ "ai_strategy": {
+  "classification": "AI agent product",
+  "depth": "deep integration",
+  "how_they_leverage": "Agentic systems that read discovery documents, design solutions, and execute configuration/testing inside enterprise platforms — leveraging frontier models for reasoning plus platform-specific tooling, sandboxed validation, and test harnesses. Benefits directly as base models improve (agents get more reliable at long-horizon config tasks), but the same improvement lowers barriers for platform vendors and SIs to build in-house equivalents; the durable asset is platform-specific execution scaffolding and implementation playbook data."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Enormous services TAM (enterprise implementation/SI market) with obvious AI-substitution economics",
+   "Reported $3M ARR tripling in 3 months — top-decile traction for the batch",
+   "Channel-friendly positioning (vendors and SIs as customers) defuses the natural blockers",
+   "Multi-platform neutrality differentiates vs. vendor-native AI (ServiceNow, Salesforce Agentforce)"
+  ],
+  "risks": [
+   "Platform vendors are building native implementation AI and control the APIs/sandboxes Lab0 depends on",
+   "SIs are conflicted customers — they monetize hours Lab0 eliminates and may build internal equivalents (Accenture/Deloitte have large AI budgets)",
+   "Enterprise implementations have long-tail edge cases; a public failed go-live is severely damaging",
+   "Depth across four major platforms is a large engineering surface for a seed team"
+  ],
+  "moat": "Moderate potential: implementation playbooks, platform scaffolding, and outcome data compound, but no structural lock-in yet; channel relationships are the near-term defense.",
+  "competition": "Vendor-native AI (ServiceNow AI agents, Salesforce Agentforce, SAP Joule/Build), SI-internal automation (Accenture, Deloitte AI delivery tooling), and YC/startup peers automating consulting-type delivery work (e.g., Distyl-style enterprise AI deployment firms)."
+ },
+ "outlook_2029": "If reliability holds, Lab0 could be a breakout of the batch — the neutral 'implementation layer' for enterprise AI-era software, plausibly $50M+ ARR or a strategic acquisition by a major SI or platform vendor. What must go right: maintain quality across platforms, keep SI channels aligned, and outpace vendor-native agents; failure mode is being squeezed into a single-platform niche.",
+ "scores": {
+  "market_size": 9,
+  "defensibility": 5,
+  "ai_depth": 7,
+  "team_fit": 6,
+  "overall_promise": 7
+ },
+ "sources": [
+  "https://www.ycombinator.com/companies/lab0",
+  "https://lab0.ai/",
+  "https://lab0.ai/ai-fde",
+  "https://www.linkedin.com/company/lab0-hq",
+  "https://yctierlist.com/s26/lab0/"
+ ]
+}

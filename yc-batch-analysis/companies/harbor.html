@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harbor — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Harbor</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">AI-native CRO and system of record for clinical trial operations</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Healthcare · clinical trial operations / AI-native CRO + EDC</span>
+    <span><a href="https://runharbor.com/" rel="noopener">runharbor.com</a></span>
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Team:</b> 2 (founders Albert and Nate; small team)</span><span><b>Founded:</b> 2025-2026 (approx.)</span><span><b>Funding:</b> Y Combinator (Spring 2026); no other disclosed rounds</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Harbor began as an AI-native system of record (electronic data capture) for clinical trial data, reaching seven trials and ~$187k contracted software revenue, then expanded into full-service trial execution as an AI-native contract research organization. It sells regulated CRO services (project management, monitoring, data management, query resolution, database lock) built on its own software that automates study build, data capture, query generation, monitoring, and signing. First CRO contract signed at $1.93M over three years; customers are drug and medical-device sponsors.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The sequencing is the interesting part: enter with software (EDC/system of record) to gain workflow control and trust, then move up-stack to capture the far larger services line — the $82B CRO market where trials spend 45% of development budgets. Selling services rather than software sidesteps the brutal sales cycle of displacing Medidata/Veeva seat-by-seat, and lets AI-driven cost advantage show up directly in trial bids. The risk in the strategy is that CRO work is reputation- and scale-gated (sponsors pick CROs that have run many trials), so a two-person startup must win via small biotech/device sponsors who are price-sensitive and underserved by big CROs. This is the classic &#x27;AI-enabled full-stack services&#x27; play (a la Lindus Health) — sound wedge, but it converts a software margin profile into a services one, and execution risk on regulated deliverables is concentrated in a tiny team.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Target segment: small-to-mid biotech and medical-device sponsors running early/mid-phase trials who find legacy CROs slow and expensive. Motion is founder-led enterprise sales with long contract cycles ($1.93M/3yr first CRO deal), seeded by the earlier software-only customer base (7 trials). Expansion path: land data-management scope, expand into monitoring and full trial execution; software revenue (~$187k contracted) persists as a base layer.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Services &amp; outcome-based</span>
+     <p style='margin:6px 0'>Multi-year CRO service contracts (first: $1.93M over 3 years) layered on top of SaaS-like software revenue for the EDC/system of record (~$187k contracted). Hybrid services + software model, stated publicly in their YC launches.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>AI-enabled service</span>
+     <span class='tag'>AI depth: deep integration</span>
+     <p style='margin:6px 0'>AI automates the labor core of CRO work — query generation and resolution, source verification, monitoring, record reconciliation — inside a system of record they own, so structural cost per trial falls versus human-heavy incumbents. Owning the EDC gives them a proprietary data loop (trial data + operational exhaust) that pure-software or pure-services rivals lack. They depend on general-purpose frontier models for extraction/reasoning; as base models improve their service margin should widen rather than erode, since the moat is the regulated workflow wrapper and accumulated trial data, not the model.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Smart wedge-to-services sequencing: system of record first, then CRO contracts — real revenue evidence ($187k software, $1.93M services)</li><li>Domain pairing: one founder with 4 years in clinical trials/regulatory at a device startup, one strong engineer (Google, Ramp, employee #1 at prior YC startup)</li><li>AI attacks the actual cost center (services are the biggest line item of the $82B CRO spend), not a thin software adjacency</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>CRO selection is reputation- and audit-gated; a 3-year $1.9M contract on a 2-person team is heavy delivery risk — one failed audit or missed database lock could be existential</li><li>Services revenue scales with people and oversight, diluting the software-margin story investors may be underwriting</li><li>Incumbents (IQVIA, Medidata/Dassault, Veeva) are embedding AI into EDC and trial ops; Lindus Health and other AI-native CROs are ahead on the same thesis</li><li>Regulatory exposure: GCP/21 CFR Part 11 compliance for AI-generated queries and monitoring is unproven ground</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Moderate and earnable rather than existing: the owned system of record plus regulated delivery track record compounds, but nothing today prevents a well-funded copy; switching costs only bite once trials are live on their stack.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Legacy CROs (IQVIA, ICON, Medpace, Fortrea), EDC/eClinical incumbents (Medidata, Veeva, Castor), and AI-native CROs like Lindus Health; adjacent YC clinical-ops startups automating trial workflows.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Most likely a solid niche AI-native CRO for small sponsors doing $5-30M revenue, or acquired by a mid-tier CRO/eClinical vendor for its software stack. To be a category winner it must convert early trials into clean regulatory track record and prove AI-driven gross margins meaningfully above the ~30% CRO norm; the biggest thing that must go right is flawless delivery on the first few full-service trials.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/runharbor" rel="noopener">ycombinator.com/companies/runharbor</a> · <a href="https://www.ycombinator.com/launches/Qb6-harbor-ai-native-cro-for-clinical-trial-operations" rel="noopener">ycombinator.com/launches/Qb6-harbor-ai-native-cro-for-clinic…</a> · <a href="https://www.ycombinator.com/launches/PiF-harbor-ai-system-of-record-for-clinical-trial-data" rel="noopener">ycombinator.com/launches/PiF-harbor-ai-system-of-record-for-…</a> · <a href="https://yctierlist.com/s26/runharbor/" rel="noopener">yctierlist.com/s26/runharbor/</a> · <a href="https://runharbor.com/" rel="noopener">runharbor.com/</a></div>
+</div></body></html>

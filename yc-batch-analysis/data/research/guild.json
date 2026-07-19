@@ -1,0 +1,50 @@
+{
+ "name": "GUILD",
+ "slug": "guild",
+ "batch_confirmed": "uncertain",
+ "batch_note": "Conflicting evidence: one search summary tied GUILD to the P26 (Spring 2026) batch, but a summary of its YC profile states Summer 2026, and no Spring 2026 roundup (neweconomies, startground, teamignite) or 'YC P26' branding could be verified. Founded 2025 by Kaya Celebi and Erim Gurlemis, NYC, 2 employees. Treat batch as unverified — plausibly S26 rather than Spring 2026.",
+ "one_liner": "AI-native defense contractor making aerospace parts faster and cheaper; turns technical requirements into production-ready workflows",
+ "website": "https://www.guildai.co/",
+ "location": "New York, NY",
+ "team_size": "2",
+ "founded": "2025",
+ "funding": "YC standard deal; no other funding disclosed",
+ "sector": "Industrials & Defense",
+ "subsector": "AI-driven defense contracting / aerospace parts supply chain (neoprime model)",
+ "what_they_do": "GUILD is an AI-native defense contractor that wins government contracts for aerospace parts, turns technical requirements into production-ready workflows, and executes through integrated partner factories from RFQ to delivery. Its 'company brain' connects requirements, pricing, supplier capability, compliance, manufacturing, finance, and delivery so each contract executed makes the next faster and cheaper. It predicts government demand, sources or manufactures parts cheaper and faster than incumbent suppliers, and operates across US (DoD/'Department of War') and NATO markets — a software-orchestrated take on the prime/sub contracting stack.",
+ "business_strategy": "GUILD applies the proven Neoprime playbook one layer down from Anduril: not building weapons, but arbitraging the DoD's parts-procurement inefficiency, where thousands of small contracts (DLA solicitations, aerospace spares) go to slow, expensive legacy suppliers. The wedge — AI reading solicitations, matching supplier capability, pricing, and handling compliance paperwork — attacks the genuine bottleneck (bid-and-execute overhead), and an asset-light model orchestrating partner factories avoids capex while accumulating a proprietary dataset of what wins and what it costs. The flywheel claim (each contract makes the next cheaper) is credible in this niche because past-performance ratings compound in government contracting. Risks to the strategy: this exact wedge is crowded (DLA-bid-automation startups and AI-defense-supplier plays are proliferating), margins on build-to-print parts are thin, and winning bids is easier than delivering them — quality escapes or late deliveries destroy the past-performance asset the whole model depends on. A 2-person team is very early for a business whose bottleneck is execution, not software.",
+ "business_plan_gtm": "GTM is winning government solicitations directly (DLA/DoD small-parts contracts are numerous, small-dollar, and open to newcomers), then scaling contract volume as past performance accrues; NATO markets as expansion. Vertical integration with supplier partners plus capital to finance production. Effectively contracts-as-GTM — no traditional sales motion; growth is bid-win-rate times execution capacity.",
+ "revenue_model": {
+  "type": "Government contracts",
+  "detail": "Revenue from fulfilling government parts contracts at a margin over orchestrated manufacturing cost; software is internal leverage, not a product sold. Early revenue plausible (small DLA awards are winnable quickly) but likely minimal; margin expansion depends on the AI-driven cost advantage being real."
+ },
+ "ai_strategy": {
+  "classification": "Vertical AI application",
+  "depth": "application layer",
+  "how_they_leverage": "LLMs parse solicitations and technical data packages, generate bids/pricing, map requirements to supplier capabilities, and automate compliance and program-management paperwork — replacing the overhead armies that make legacy suppliers expensive. The durable asset is the proprietary loop of bid outcomes, supplier performance, and cost actuals, not the models themselves. Heavy dependence on frontier providers; as base models improve, solicitation-parsing commoditizes, so advantage must shift to accumulated past performance, supplier network, and execution data."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Attacks a validated inefficiency: DoD parts procurement is slow, overpriced, and structurally open to new entrants via small contracts",
+   "Asset-light orchestration model scales without factory capex while past-performance ratings compound",
+   "Contracts-as-GTM means revenue can start early without a sales team",
+   "Defense-spending supercycle (US + NATO rearmament) provides sustained demand tailwind"
+  ],
+  "risks": [
+   "Execution risk dominates: winning bids via AI is easy to copy, delivering conformant aerospace parts on time through third-party factories is not; one quality escape damages the flywheel",
+   "Crowded emerging niche (multiple AI-native DLA/defense-parts startups plus incumbents like Xometry and legacy build-to-print suppliers)",
+   "Thin margins on commodity parts; working-capital needs grow linearly with contract volume",
+   "2-person team with no disclosed manufacturing or government-contracting pedigree; DFARS/ITAR compliance burden is heavy"
+  ],
+  "moat": "Weak today; the intended moat — compounding past-performance ratings, supplier-capability data, and cost actuals — is real in government contracting but takes years and flawless delivery to accrue.",
+  "competition": "Xometry and ADM API (aerospace parts marketplaces), legacy build-to-print suppliers, other AI-native defense-supply startups (e.g., several 2025-2026 YC and a16z-backed DLA-automation plays), and ultimately primes' own supply-chain arms."
+ },
+ "outlook_2029": "Most likely a modest but real contracts business ($5-30M revenue) if delivery quality holds, with acquisition by a Xometry-type marketplace or a neoprime as the probable exit; category leadership requires out-executing several similarly positioned startups on operations, not AI. Must go right: early contract wins converted into spotless past performance, and a capital raise to finance working capital and a real ops team.",
+ "scores": {"market_size": 7, "defensibility": 4, "ai_depth": 5, "team_fit": 4, "overall_promise": 5},
+ "sources": [
+  "https://www.ycombinator.com/companies/guild",
+  "https://www.guildai.co/",
+  "https://www.ycombinator.com/companies/industry/defense",
+  "https://www.ycombinator.com/companies/industry/manufacturing"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "name": "Dispatch",
+ "slug": "dispatch",
+ "batch_confirmed": true,
+ "batch_note": "Confirmed Spring 2026 / P26. Payton Case's LinkedIn lists 'YC P26'; YC Launch page uses P-prefixed slug (Pnf); YC directory lists Spring 2026. (yctierlist uses /s26/ path for Spring pages.)",
+ "one_liner": "Reusable autonomous cargo-return vehicles to bring space-manufactured products (pharma, semiconductors, tissue) back to Earth",
+ "website": "https://dispatch.space/",
+ "location": "San Francisco, CA",
+ "team_size": "2",
+ "founded": "2025",
+ "funding": "$500K pre-seed from Y Combinator (sole investor at this stage, June 2026)",
+ "sector": "Aerospace & Space",
+ "subsector": "space logistics / in-orbit manufacturing return vehicles",
+ "what_they_do": "Dispatch builds refurbishable, autonomous reentry vehicles that host and return payloads for companies manufacturing ultra-high-value materials (semiconductors, pharma, biotech, tissue) that can only be made in microgravity. Customers manufacture in orbit; Dispatch's vehicles bring products back to Earth, then swap a single-use heat shield and fly again. The roadmap runs from 'Free Flyer 1' (targeted mid-2027) toward an uncrewed orbital manufacturing station (targeted ~2029).",
+ "business_strategy": "Dispatch attacks the most constrained, least-served link in the in-space-manufacturing value chain: return, not launch — a smart wedge given NASA pays ~2x more to bring cargo down than up and downmass slots are scarce. By making heat shields cheap (claimed 100x cost reduction, validated at full scale in the Mojave) and vehicles refurbishable, they aim to turn reentry from a bespoke event into scheduled 'delivery-truck' logistics. Sequencing from cargo-return service to owning the orbital factory is a classic 'sell shovels first, then own the mine' play that de-risks the capital-heavy station. The core strategic bet is that in-space manufacturing demand actually materializes at volume this decade; if it stays a handful of experiments, the return market is too thin to sustain the vehicle business.",
+ "business_plan_gtm": "Design-partner / anchor-customer motion with in-space manufacturing firms (pharma crystallization, semiconductor/optical fiber, tissue) plus likely government/NASA downmass contracts as a bridge market. Expansion path: dedicated cargo-return service → hosted payloads → owned uncrewed manufacturing station capturing more of the stack. Pricing posture likely per-mission / per-kg downmass; capital-intensive with long lead times.",
+ "revenue_model": {"type": "Hardware + contracts", "detail": "Per-mission cargo-return service fees and hosted-payload contracts; later, recurring revenue from operating an owned orbital manufacturing platform. Government downmass contracts are a plausible early revenue bridge (inferred)."},
+ "ai_strategy": {
+   "classification": "Non-AI",
+   "depth": "proprietary models/hardware",
+   "how_they_leverage": "This is a hardware/aerospace company, not an AI product — differentiation is proprietary low-cost heat-shield and reentry-vehicle engineering plus autonomous guidance. Autonomy in flight/reentry is embedded control, not a generative-AI story. Value creation is physical: cost-down manufacturing and reusability, not model quality."},
+ "critical_analysis": {
+   "strengths": ["Founders are ex-Astranis with 4 years building GEO comms satellites together — credible hard-tech pedigree", "Attacks the genuinely underserved downmass/return bottleneck rather than crowded launch", "Demonstrated full-scale heat-shield test at claimed 100x cost reduction — real technical progress", "Refurbishable/reusable design targets structurally lower per-mission cost"],
+   "risks": ["Entire thesis depends on in-space manufacturing demand scaling this decade — still largely unproven at volume", "Extremely capital-intensive; $500K pre-seed is a rounding error vs. what hardware to orbit requires", "Long, binary technical milestones (first flight mid-2027, station ~2029) with high failure cost", "Competition from Varda, Inversion Space, SpaceX/Dragon downmass and other reentry startups", "Regulatory (FAA reentry licensing, ITAR) and range/launch dependency risk"],
+   "moat": "Potentially strong if the low-cost refurbishable heat-shield/vehicle claims hold and compound with flight heritage; today it is promising but unproven and capital-gated.",
+   "competition": "Varda Space Industries and Inversion Space (most direct on reentry/return), Stoke Space on reusability, and SpaceX Dragon downmass as the incumbent alternative."},
+ "outlook_2029": "By 2029 Dispatch is most likely either a leading independent downmass/return provider having flown Free Flyer missions, or an acquisition target for a larger space-logistics or in-space-manufacturing player. Success requires hitting the 2027 first-flight milestone, raising substantial follow-on hardware capital, and real customer manufacturing volume materializing.",
+ "scores": {"market_size": 6, "defensibility": 7, "ai_depth": 1, "team_fit": 8, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/dispatch", "https://dispatch.space/", "https://payloadspace.com/exclusive-in-orbit-manufacturing-startup-dispatch-emerges-from-stealth/", "https://newspaceeconomy.ca/2026/04/01/dispatch-emerges-from-stealth-pioneering-refurbishable-reentry-vehicles-and-uncrewed-space-stations-for-scalable-in-orbit-manufacturing/", "https://www.ycombinator.com/launches/Pnf-dispatch-satellites-for-manufacturing-in-space"]
+}

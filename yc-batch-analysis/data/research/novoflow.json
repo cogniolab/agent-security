@@ -1,0 +1,30 @@
+{
+ "name": "Novoflow",
+ "slug": "novoflow",
+ "batch_confirmed": false,
+ "batch_note": "Novoflow is YC X25/P25 (Spring 2025), NOT Spring 2026 (P26). Multiple sources — YC LinkedIn ('Novoflow YC X25'), the company's own LinkedIn ('Novoflow (YC X25)'), and VC Corner ('went ... to Y Combinator's Spring 2025 batch') — confirm the prior batch. Included here for completeness with minimal analysis.",
+ "one_liner": "AI employees that automate medical operations for clinics with universal EHR integration",
+ "website": "https://www.novoflow.io/",
+ "location": "San Francisco Bay Area",
+ "team_size": "",
+ "founded": "2025",
+ "funding": "$3.1M (led by angel Justin Hamilton; N1 Ventures, Multifaceted Capital, Standard Partners Fund)",
+ "sector": "Healthcare",
+ "subsector": "Clinical operations automation / AI voice agents + EHR",
+ "what_they_do": "Novoflow builds 'AI employees' that automate medical clinic operations — scheduling, billing, claim filing, prescription fulfillment — via a universal bridge into EHR systems (Epic, Athena, Medent, legacy HL7 feeds). Its first product is a multilingual voice agent that handles inbound/outbound calls, books and reschedules appointments directly in the EHR, and recovers cancellations, reportedly reclaiming up to $50k/month and cutting admin time ~40%. Founded by teenage founders Mathieu Rihet and Georges Casassovici.",
+ "business_strategy": "Batch mismatch (YC Spring 2025, not 2026), so analysis is kept brief: Novoflow's wedge is the universal EHR integration layer plus a voice front-end aimed at the acute pain of clinic front-desk labor and missed-revenue recovery, which is a strong, ROI-provable land motion. Sound wedge in a crowded healthcare-AI-agent field; defensibility hinges on the EHR-integration breadth and workflow data.",
+ "business_plan_gtm": "Target segment is outpatient clinics/medical groups. Motion is ROI-led sales (missed-revenue recovery pitch). Expansion from scheduling/voice into billing, claims, and broader back-office automation. Pricing likely per-clinic/per-seat SaaS or per-outcome; not fully public.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: per-clinic/per-agent SaaS subscription, possibly outcome-linked to recovered revenue. Not fully stated publicly."},
+ "ai_strategy": {
+   "classification": "AI agent product",
+   "depth": "deep integration",
+   "how_they_leverage": "Multilingual voice agents plus computer-use agents act inside EHRs to complete scheduling/billing tasks. Value stems from the universal EHR integration and workflow execution rather than proprietary models; likely rides frontier speech/LLM stacks. Base-model improvements raise capability, so moat depends on integration breadth and clinical workflow data."},
+ "critical_analysis": {
+   "strengths": ["Clear, provable ROI (missed-revenue recovery, admin-time reduction)", "Universal EHR integration including legacy HL7 is a real technical barrier", "Raised $3.1M with notable angels"],
+   "risks": ["Wrong batch for this study (Spring 2025)", "Very crowded clinic-automation / healthcare voice-agent space", "Healthcare integration, compliance (HIPAA), and safety burdens are heavy", "Moat rests on integrations that larger players can also build"],
+   "moat": "Moderate: universal EHR integration breadth and accumulated clinic workflow data; not yet durable in a crowded field.",
+   "competition": "Numerous healthcare voice/agent startups and clinic-automation players; incumbent EHR vendors adding AI."},
+ "outlook_2029": "Not assessed in depth given the batch mismatch; on the merits, most likely a mid-market clinic-automation player competing hard on EHR breadth and ROI, plausible acquisition target for an EHR or RCM vendor.",
+ "scores": {"market_size": 6, "defensibility": 4, "ai_depth": 5, "team_fit": 6, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/novoflow", "https://www.linkedin.com/company/novoflow", "https://www.thevccorner.com/p/novoflow-ai-healthcare-startup", "https://www.novoflow.io/"]
+}

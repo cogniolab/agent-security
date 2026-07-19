@@ -1,0 +1,30 @@
+{
+ "name": "Advanced Metal Research",
+ "slug": "advanced-metal-research",
+ "batch_confirmed": true,
+ "batch_note": "YC company page lists Advanced Metal Research as P26 (Spring 2026), 3 employees, active; yctierlist uses an /s26/ (Spring 2026) path. Note: yctierlist /s26/ paths denote Spring 2026 per protocol.",
+ "one_liner": "Machine intelligence for American welding — robotic welding cells with vision-based seam tracking and inspection",
+ "website": "https://advancedmetalresearch.com/",
+ "location": "Los Angeles, CA",
+ "team_size": "3",
+ "founded": "",
+ "funding": "",
+ "sector": "Robotics",
+ "subsector": "welding automation / industrial robotics + computer vision",
+ "what_they_do": "Advanced Metal Research (AMR) builds American-made robotic welding cells that combine computer vision for real-time seam tracking and post-weld inspection, turning welding from a scarce manual craft into a closed-loop manufacturing system that learns from every weld. Its products are branded Rosie and War Machine, plus an open robotics stack for welding automation. The pitch targets a structural US welder shortage (AWS projects ~320,500 new welders needed by 2029 with 157,000+ retiring).",
+ "business_strategy": "AMR's wedge is the acute and worsening US welder labor shortage, which converts automation from a cost-optimization to a capacity-survival purchase for fabricators — a strong demand tailwind. The differentiated bet versus traditional robotic-welding integrators (which require expensive fixturing and pre-programmed paths) is a vision-driven closed loop: real-time seam tracking plus post-weld inspection that adapts to part variability and improves from every weld, lowering the setup burden that keeps automation out of high-mix, low-volume American job shops. Positioning as 'American welding' and building a domestic stack aligns with reshoring/defense-industrial tailwinds and is a credible GTM narrative. The strategic questions are moat depth and sequencing: with a 3-person team competing against established welding-robot OEMs and integrators, AMR must prove its vision/learning loop yields a real accuracy-and-setup advantage and build a proprietary weld-data asset before better-resourced players close the gap.",
+ "business_plan_gtm": "Target segment is US metal fabricators and job shops (with adjacency to defense/industrial manufacturing) hit by the welder shortage; go-to-market is hardware-led sales of robotic welding cells, likely starting with design-partner deployments. Expansion path runs from individual cells toward an open, learning welding-automation stack that compounds a proprietary weld dataset across installs. Pricing posture is unstated but most plausibly capital-equipment sale and/or robotics-as-a-service with support contracts (inferred).",
+ "revenue_model": {"type": "Hardware + contracts", "detail": "Inferred: sells or leases robotic welding cells (capital equipment) with likely recurring software/support or robotics-as-a-service contracts; specifics not publicly disclosed."},
+ "ai_strategy": {
+   "classification": "Robotics / embodied AI",
+   "depth": "deep integration",
+   "how_they_leverage": "Computer vision drives real-time seam tracking and automated post-weld inspection, creating a closed loop where the system adapts to each part and learns from every weld rather than executing static pre-programmed paths. Value comes from proprietary vision models plus a growing weld-process dataset on custom robotic hardware, largely insulated from frontier-LLM commoditization. The learning loop across deployed cells is the intended data moat, though it must reach enough installed volume to compound."},
+ "critical_analysis": {
+   "strengths": ["Rides a strong, quantified structural tailwind (US welder shortage / reshoring / defense-industrial demand)", "Vision-based adaptive welding lowers the setup/fixturing barrier that blocks automation in high-mix shops", "Credible technical founding team: NASA systems engineer (real-time telemetry for 19 spacewalks) plus an actual welding foreman and a prior founder", "Learning-from-every-weld loop and domestic 'American welding' positioning fit current industrial policy tailwinds"],
+   "risks": ["Established welding-robot OEMs and integrators (Fanuc, ABB, Yaskawa/Motoman, Path Robotics) are well-funded and entrenched", "Hardware business is capital-intensive with long, service-heavy industrial sales cycles", "Tiny 3-person team must simultaneously build hardware, vision software, and go-to-market", "Moat depends on accumulating enough weld data across installs to matter; early on the vision/learning edge is unproven"],
+   "moat": "Prospective moat is a proprietary vision-and-weld-process dataset compounding across deployed cells plus setup-time advantages; currently early and unproven against resourced incumbents.",
+   "competition": "Competes with Path Robotics (closest analog: AI/vision-guided welding robots), traditional robot OEMs (Fanuc, ABB, Yaskawa) and their integrators, and manual/offshore welding capacity."},
+ "outlook_2029": "Most likely a niche but growing player in AI-guided welding automation serving US fabricators and defense-industrial customers, with upside to category contender if its vision/learning loop demonstrably beats incumbents and a plausible acquisition path by a robot OEM. What must go right: proven setup-time and quality advantages, enough deployments to build a real data moat, and disciplined hardware scaling from a very small team.",
+ "scores": {"market_size": 7, "defensibility": 6, "ai_depth": 6, "team_fit": 7, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/advanced-metal-research", "https://advancedmetalresearch.com/", "https://yctierlist.com/s26/advanced-metal-research/", "https://www.ycombinator.com/companies/industry/robotics"]
+}

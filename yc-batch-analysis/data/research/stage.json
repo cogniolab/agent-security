@@ -1,0 +1,30 @@
+{
+ "name": "Stage",
+ "slug": "stage",
+ "batch_confirmed": true,
+ "batch_note": "YC LinkedIn post tags 'Stage (YC P26)'; Launch YC page and Spring 2026 batch lists (startground.com) include it.",
+ "one_liner": "Code review platform for mixed human and AI-agent engineering teams",
+ "website": "https://www.ycombinator.com/companies/stage",
+ "location": "San Francisco, CA (inferred; founders previously NYC)",
+ "team_size": "2",
+ "founded": "2025-2026",
+ "funding": "YC standard deal (~$500K); no other funding publicly disclosed",
+ "sector": "Developer Tools",
+ "subsector": "AI-era code review",
+ "what_they_do": "Stage is a code review platform built for teams drowning in AI-generated PRs. When a PR is opened, Stage groups the diff into small, logically ordered 'chapters' so reviewing feels like reading a book rather than scanning an unordered diff, claiming 5x faster review and merge. Customers are engineering teams using coding agents heavily; users include engineers at Legora, n8n, and Branch. Founders Charles and Dean Stratakos are Stanford CS grads who worked at the same quant trading firm (Five Rings Capital).",
+ "business_strategy": "Smart wedge choice: they attack the review bottleneck rather than the crowded review-bot market — the insight that bots (Greptile, CodeRabbit, Graphite) catch bugs but don't help humans understand large agent-written diffs is genuinely differentiated positioning. The obvious strategic threat is that this is a feature-sized product sitting directly on GitHub's turf, and both GitHub/Copilot and the agent vendors (Cursor, Anthropic, OpenAI) are actively building review surfaces; Graphite has already raised large rounds for the 'modern review' position. Stage's bet is that review UX for human comprehension is a big enough standalone job to build a company on, and that GitHub's decade-stale UI won't move fast. Sound as a wedge; questionable as an endgame without expanding into the broader merge/CI workflow.",
+ "business_plan_gtm": "Bottom-up PLG: free 14-day trial with a launch discount (25% off 3 months), landing individual teams at AI-forward startups and expanding seat-wise. Target segment is high-velocity startup engineering teams using coding agents; expansion path is from review UX into merge queue, agent-feedback loops, and review policy for agent-authored code. Per-seat SaaS pricing posture.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Per-seat team subscription with free trial and launch discounts, standard dev-tool SaaS."},
+ "ai_strategy": {
+  "classification": "Copilot / productivity AI",
+  "depth": "application layer",
+  "how_they_leverage": "LLMs are used to semantically decompose and order diffs into readable chapters and summarize intent — AI applied to human comprehension rather than autonomous review. They ride on frontier models via API; as base models improve, chaptering quality improves for free, but the same improvement makes it trivial for GitHub, Cursor, or Graphite to replicate. Their durable value must come from workflow ownership, not model capability."},
+ "critical_analysis": {
+  "strengths": ["Correct diagnosis: review comprehension, not bug-catching, is the emerging bottleneck as agents write more code", "Riding a secular tailwind — agent-generated PR volume only grows", "Early logo traction (Legora, n8n, Branch) and a clean PLG motion", "Tight founding team with long working history"],
+  "risks": ["GitHub owns the review surface and distribution; a Copilot review-UX update could erase the differentiation overnight", "Well-funded adjacent players (Graphite, CodeRabbit, Greptile, Cursor) can add diff-chaptering as a feature", "Thin technical moat — the core is prompt-driven diff organization", "If agents become trusted enough to merge autonomously, the human-review market itself shrinks"],
+  "moat": "Minimal today; the plausible moat is workflow lock-in and review-behavior data if they become the default review layer, but nothing structural prevents fast-follow.",
+  "competition": "Graphite, CodeRabbit, Greptile (YC), Baz, GitHub/Copilot code review itself; within P26, part of a crowded agent-era dev-tooling cluster."},
+ "outlook_2029": "Most likely acquired by a larger dev-tools platform (Graphite, GitHub, Cursor) as review UX, or squeezed if incumbents ship comparable comprehension features. Standalone success requires expanding from review reading into the full agent-code merge pipeline and hitting escape velocity on teams before GitHub modernizes.",
+ "scores": {"market_size": 6, "defensibility": 3, "ai_depth": 4, "team_fit": 7, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/stage", "https://www.ycombinator.com/launches/QQz-stage-code-review-platform-for-humans-and-agents", "https://www.linkedin.com/posts/y-combinator_stage-yc-p26-is-a-code-review-platform-activity-7462864738247532545-2SM8", "https://news.ycombinator.com/item?id=47796818", "https://startground.com/y-combinator-spring-2026-startups/"]
+}

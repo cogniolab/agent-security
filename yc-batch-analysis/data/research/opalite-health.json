@@ -1,0 +1,30 @@
+{
+ "name": "Opalite Health",
+ "slug": "opalite-health",
+ "batch_confirmed": false,
+ "batch_note": "Multiple independent sources (LinkedIn company tag 'YC W26', yctierlist.com/w26/ path, StartupHub 'yc-w2026', PitchBook/Tracxn) place Opalite Health in the Winter 2026 (W26) batch, Demo Day ~March 2026 — NOT Spring 2026 / P26. Founded 2025.",
+ "one_liner": "Real-time translation and interpretation for patients and providers",
+ "website": "https://opalitehealth.com/",
+ "location": "San Francisco, CA",
+ "team_size": "",
+ "founded": "2025",
+ "funding": "Backed by Y Combinator, Sterling Road, Vaelion Ventures, Forum Ventures, Rebel Fund (pre-seed, amount undisclosed)",
+ "sector": "Healthcare",
+ "subsector": "AI medical interpretation / clinical communication",
+ "what_they_do": "Opalite is an AI-powered medical interpreter that lets healthcare providers communicate with non-English-speaking patients in real time across 150+ languages. It runs inside clinical workflows including the EHR, is available 24/7, and adds clinical-accuracy safeguards plus audit trails. It positions as replacing traditional phone/video human interpretation services at >50% lower cost.",
+ "business_strategy": "Opalite targets the entrenched, expensive language-access requirement in US healthcare (federally mandated for facilities receiving federal funds), where incumbents like LanguageLine and Cyracom charge per-minute rates. The wedge is cost plus latency: instant AI interpretation embedded in the EHR versus waiting minutes for a human interpreter to connect. Claiming quality superior to certified interpreters is a bold positioning that invites clinical-safety scrutiny but, if substantiated, is a strong differentiator. Sequencing from live hospital deployments into nationwide clinic rollout is sensible, though healthcare procurement cycles and compliance (patient safety, liability for mistranslation) are the gating constraints.",
+ "business_plan_gtm": "Sales-led into hospitals and clinic networks, landing via EHR-integrated deployments already live in hospitals and rolling out to clinics nationwide. Value prop is quantified cost savings (millions/year) and time saved per session (~20%). Pricing posture undisclosed but positioned well below per-minute human interpretation.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: likely per-provider/per-facility SaaS or per-session usage pricing benchmarked against per-minute interpreter costs. Not explicitly disclosed."},
+ "ai_strategy": {
+   "classification": "Vertical AI application",
+   "depth": "deep integration",
+   "how_they_leverage": "Applies speech-to-speech translation models tuned for clinical terminology, wrapped with accuracy safeguards and EHR integration. Value comes from domain adaptation (medical vocabulary), workflow embedding, and compliance features rather than a proprietary base model; the founders' MD + ex-Apple Gen AI engineering pairing supports credible clinical tuning. As frontier speech/translation models improve, generic capability commoditizes, so defensibility rests on clinical validation, EHR distribution, and liability-grade accuracy."},
+ "critical_analysis": {
+   "strengths": ["Strong founder fit: native Chinese-speaking MD with 200+ publications plus Berkeley EECS engineer who shipped Gen AI at Apple", "Already live in hospitals with clear, quantifiable ROI vs costly incumbents", "Deep EHR/workflow integration raises switching costs"],
+   "risks": ["Clinical liability: mistranslation in medical settings carries safety and legal exposure; 'better than certified interpreters' claims will draw regulatory and malpractice scrutiny", "Base translation capability commoditizes as frontier speech models improve, squeezing the moat toward integration and compliance", "Healthcare sales cycles and compliance certification slow the nationwide rollout", "Incumbents (LanguageLine, Cyracom, AMN) can add AI and leverage existing hospital contracts"],
+   "moat": "Moat is clinical validation, EHR distribution, and compliance/audit tooling rather than model IP — moderate and defensible only if quality-safety leadership is sustained.",
+   "competition": "LanguageLine Solutions, Cyracom, AMN Language Services (incumbents); emerging AI interpretation startups. Competes on cost, latency, and clinical accuracy."},
+ "outlook_2029": "Plausible category contender in AI medical interpretation if it sustains clinical-accuracy leadership and locks in EHR distribution; most likely a strong niche winner or acquisition target for a language-services or EHR incumbent. Must go right: clinical safety validation and payer/provider trust at scale.",
+ "scores": {"market_size": 6, "defensibility": 5, "ai_depth": 5, "team_fit": 8, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/opalite-health", "https://www.ycombinator.com/launches/PF8-opalite-health-helping-healthcare-providers-speak-any-language", "https://yctierlist.com/w26/opalite-health/", "https://www.linkedin.com/company/opalite-health", "https://www.startuphub.ai/ai-news/claudes-corner/2026/claudes-corner-opalite-health-yc-w2026"]
+}

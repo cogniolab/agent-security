@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trellis — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Trellis</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Agents that run short-term rental operations end to end: guest messaging, dispatching cleaners and maintenance, back office</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Real Estate &amp; Proptech · AI agents for short-term rental / vacation rental operations</span>
+    <span><a href="https://www.trellistech.com/" rel="noopener">www.trellistech.com</a></span>
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Team:</b> 5</span><span><b>Founded:</b> 2026</span><span><b>Funding:</b> YC standard deal (Spring 2026); no seed round publicly disclosed</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Trellis sells autonomous AI agents to short-term rental property managers that run operations end to end: answering guest messages, dispatching and coordinating cleaners and maintenance vendors, filing claims and costs, and sending owner updates, with full context on guests, properties, and issue history. Reported traction of roughly $500-614K ARR within about two months of launch, across ~35 customers and ~3,000 listings, growing ~15% week over week, with at least one customer running day-to-day operations with no human involvement.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The wedge is labor replacement rather than software replacement: STR property management is a thin-margin, ops-heavy business where the biggest line item is coordination labor, so an agent that closes the loop (message -&gt; dispatch -&gt; verify -&gt; bill) attacks spend an order of magnitude larger than PMS software budgets. Positioning against incumbents (Guesty, Hostaway, Breezeway, Turno) is &#x27;we do the work, they give you dashboards&#x27; — a credible framing while incumbents bolt on copilots. Founder-market fit is unusually strong: one founder built AI guest-service agents at Conduit (YC W24) and ran a ~$2M-revenue STR management company, so the playbooks the agents execute are lived, not imagined. The main strategic question is category ceiling and durability: STR is a fragmented, cyclical niche, and the end-to-end claim depends on maintaining reliability across messy vendor networks; the sensible sequencing is to own STR ops fully, then expand into adjacent hospitality/property ops where the same agent loop applies.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Sales-led to professional STR property managers (portfolio operators with dozens-to-hundreds of listings), where ROI is a direct headcount offset. Per-listing pricing is the industry norm and likely their posture (inferred). Expansion path: more listings per customer, upsell of additional agent &#x27;roles&#x27; (maintenance, accounting, owner relations), and eventually adjacent property-management verticals.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>SaaS subscription</span>
+     <p style='margin:6px 0'>Inferred per-listing monthly subscription (standard in STR software), priced against the cost of ops staff rather than against PMS tools; ~$500K ARR on ~3,000 listings implies roughly $14-17/listing/month blended.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>AI agent product</span>
+     <span class='tag'>AI depth: application layer</span>
+     <p style='margin:6px 0'>LLM agents built on frontier models handle multi-turn guest communication and orchestrate real-world workflows (dispatch, follow-up, billing) with an operational context layer (guest, property, vendor, issue history) as the differentiator. The moat attempt is the closed-loop execution and accumulated operational data, not the models; better base models mostly help them (higher reliability, lower cost) but also lower the barrier for incumbents to replicate the messaging layer.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="94" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">4</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="212" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">9</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Exceptional early traction: ~$500-614K ARR in ~2 months with 15% w/w growth is top-decile for the batch</li><li>Deep founder-market fit (ex-Conduit YC W24 STR agents; ran a 150+ listing management company)</li><li>Attacks labor spend, not software spend — much larger per-customer TAM and clear ROI story</li><li>Full-loop execution (dispatch, claims, billing) is harder to replicate than guest-messaging AI alone</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Incumbent PMS platforms (Guesty, Hostaway) own the system of record and are adding AI; they can bundle &#x27;good enough&#x27; agents for free</li><li>Crowded niche: Besty, HostAI, and Conduit itself do AI guest messaging; differentiation rests on the harder ops loop</li><li>STR demand is cyclical and regulation-exposed (city STR bans directly shrink customer inventory)</li><li>Agent failure modes with real guests and real vendors (missed cleanings, wrong refunds) create churn risk; early ARR from a hot launch may not retain</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Modest today — the operational context graph and vendor-coordination workflows compound with usage, but the underlying capability is replicable by well-funded PMS incumbents. Speed and depth of the execution loop are the defense.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Guesty and Hostaway (PMS incumbents adding AI), Breezeway/Turno (ops tooling), Besty AI and HostAI (AI guest comms), Conduit (YC W24). Longer term, Airbnb itself absorbing host tooling.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Plausible category leader in AI-run STR operations if reliability holds and per-listing economics support moving upmarket to large managers; acquisition by a PMS incumbent (Guesty/Hostaway) or hospitality platform is the most likely exit path. Must go right: retention of the early cohort, expansion beyond guest messaging into the full back office, and surviving incumbent bundling.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/trellistech" rel="noopener">ycombinator.com/companies/trellistech</a> · <a href="https://www.ycombinator.com/launches/Q15-trellis-autonomous-agents-for-short-term-rentals" rel="noopener">ycombinator.com/launches/Q15-trellis-autonomous-agents-for-s…</a> · <a href="https://www.productmarketfit.tech/p/trellis-yc-p26-pitch-deck-and-how" rel="noopener">productmarketfit.tech/p/trellis-yc-p26-pitch-deck-and-how</a> · <a href="https://www.trellistech.com/" rel="noopener">trellistech.com/</a> · <a href="https://www.linkedin.com/posts/y-combinator_trellis-yc-p26-builds-ai-agents-that-run-activity-7452732959024996352-WVWe" rel="noopener">linkedin.com/posts/y-combinator_trellis-yc-p26-builds-ai-age…</a></div>
+</div></body></html>

@@ -1,0 +1,48 @@
+{
+ "name": "Hyper",
+ "slug": "hyper",
+ "batch_confirmed": true,
+ "batch_note": "Confirmed P26: 'Launch HN: Hyper (YC P26)' on Hacker News, YC directory page (companies/hyper-4), and yctierlist.com/s26/hyper-4/ (s26 path = Spring 2026).",
+ "one_liner": "Self-driving 'company brain': silently learns from every team tool and injects real-time company context into AI agents",
+ "website": "",
+ "location": "",
+ "team_size": "",
+ "founded": "2026 (approx.)",
+ "funding": "Y Combinator (Spring 2026); no other disclosed rounds",
+ "sector": "AI Infrastructure",
+ "subsector": "organizational memory / context layer for agentic development",
+ "what_they_do": "Hyper continuously extracts knowledge from a company's tools — Google Docs, Slack, Gmail, Calendar, GitHub PRs, Granola meeting transcripts — and structures it into a temporal knowledge graph of 'facts' (subject-predicate-object records with introduced/invalidated timestamps and typed edges like 'supersedes' or 'is in tension with'). That context is then injected in real time into existing AI tools, so coding agents (Claude Code, Cursor) and other AI employees operate with persistent company-specific memory instead of forgetting decisions between sessions. Customers are AI-first software teams.",
+ "business_strategy": "Hyper attacks YC's own 'company brain' RFS: the thesis that agent reasoning is now good enough and the bottleneck is memory/context. Their differentiation is architectural — automatic, always-on ingestion ('self-driving', no manual curation) and a temporal fact graph that models contradiction and supersession, versus RAG-style search (Glean) or developer-managed memory stores (Mem0, Zep, Letta). Wedging in via coding agents is smart sequencing: agentic development has the clearest, most painful context gap and developers adopt bottom-up. The strategic problem is that this is one of the most crowded squares on the 2026 board — Hyperspell, Wato, GBrain, and multiple W26/P26 peers pitch near-identical visions, Glean and Atlassian/Notion own enterprise connectors, and the labs themselves are shipping native memory (Claude/ChatGPT org memory, MCP context servers). Winning requires being meaningfully better at extraction quality and trust (permissions, provenance) — attributes that are hard to demo and easy for incumbents to fast-follow.",
+ "business_plan_gtm": "Target: AI-first startups and dev teams using coding agents heavily. Motion: bottom-up PLG — connect Slack/Docs/GitHub, value shows up inside tools developers already use; Launch HN and Product Hunt presence indicate a developer-community-led motion. Expansion: from engineering context to whole-company knowledge (sales, ops), then enterprise deployments with permissioning. Pricing not public; likely per-seat SaaS.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: per-seat or per-workspace subscription typical of context/memory layers, possibly with usage-based ingestion tiers. Not publicly stated."},
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "deep integration",
+  "how_they_leverage": "LLM pipelines convert raw 'episodes' (messages, docs, PRs, meetings) into a structured temporal knowledge graph with typed relationships, then serve that as context to third-party agents — a genuine data-engineering layer above the model rather than a wrapper. The data loop is real: the longer a team runs Hyper, the more decision history it uniquely holds, creating switching costs. Key dependence: if frontier labs make long-horizon organizational memory native (a stated direction for Anthropic/OpenAI), Hyper's layer risks being absorbed into the platform; their defense is cross-tool neutrality and graph quality."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Correct problem diagnosis (context, not reasoning, is the agent bottleneck) validated by YC's own RFS and strong HN reception",
+   "Technically thoughtful design: temporal facts with invalidation and typed contradiction edges beat naive RAG for decision history",
+   "Accumulating decision-history graph creates real switching costs once installed"
+  ],
+  "risks": [
+   "Extremely crowded category: Hyperspell, Wato, GBrain, Glean, Notion/Atlassian AI, and lab-native memory all converge on the same layer",
+   "Platform absorption risk: OpenAI/Anthropic shipping org-level memory or MCP-native context could commoditize the category overnight",
+   "Trust/permissions burden: silently reading all Slack/email/docs is a hard security sell beyond small AI-native startups",
+   "Extraction quality failures (wrong or stale 'facts' injected into agents) are highly visible and erode trust quickly"
+  ],
+  "moat": "Thin-to-moderate: connectors are commodity, the temporal graph and accumulated team history are the only compounding assets; defensibility depends on staying ahead on extraction quality until data lock-in matures.",
+  "competition": "Hyperspell (YC, 'your company brain'), Wato (YC S26, shared agent memory), GBrain, Glean, Atlassian Rovo, Notion AI; memory infra devtools Mem0, Zep, Letta; and native memory from OpenAI/Anthropic."
+ },
+ "outlook_2029": "Most likely acquired by a larger workflow or agent-platform company for its graph tech and team, or squeezed by lab-native memory; a standalone winner outcome requires becoming the neutral cross-tool context standard for enterprises before platforms bundle it. Must go right: visibly superior context quality in coding-agent workflows, and early enterprise-grade permissioning to escape the AI-startup niche.",
+ "scores": {"market_size": 7, "defensibility": 4, "ai_depth": 6, "team_fit": 5, "overall_promise": 5},
+ "sources": [
+  "https://news.ycombinator.com/item?id=48387095",
+  "https://www.ycombinator.com/companies/hyper-4",
+  "https://www.ycombinator.com/launches/QKg-hyper-the-self-driving-company-brain",
+  "https://yctierlist.com/s26/hyper-4/",
+  "https://colrows.com/blogs/yc-company-brain-rfs/",
+  "https://www.producthunt.com/products/hyper-11"
+ ]
+}

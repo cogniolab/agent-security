@@ -1,0 +1,30 @@
+{
+ "name": "Polsia",
+ "slug": "polsia",
+ "batch_confirmed": false,
+ "batch_note": "No evidence Polsia is a YC company at all: no ycombinator.com company page found, and its $30M round (May 2026) lists Sound Ventures, True Ventures, Offline Ventures, Adjacent, Tekton, Drysdale, Vaynerfund — no Y Combinator. Founder Ben Cera built it solo out of Paris on ~$1M pre-seed. It appears in P26 batch commentary articles only as an industry example of agent-run companies, which likely caused the mix-up.",
+ "one_liner": "Solo-founder, zero-employee AI operating system that plans, codes, markets, and manages companies (raised $30M at $250M valuation)",
+ "website": "https://polsia.com",
+ "location": "Paris, France",
+ "team_size": "1 (founder only, ~9 AI agents)",
+ "founded": "2025",
+ "funding": "~$1M pre-seed, then $30M at $250M valuation (May 2026) from Sound Ventures, True Ventures, Offline Ventures, Adjacent, Tekton, Drysdale, Vaynerfund",
+ "sector": "B2B Software",
+ "subsector": "Autonomous company-running AI agents",
+ "what_they_do": "Polsia is an AI platform that autonomously builds and runs businesses: given an idea it writes code, does research, runs cold outreach and paid ads, handles customer support and admin, working 24/7. Founder Ben Cera (ex-employee #2 at CloudKitchens) runs the whole company through his own product, reporting ~$10M ARR run rate with zero employees; Trustpilot reviews (~2.1/5) cite incomplete task execution and lost credits as reliability problems.",
+ "business_strategy": "The company itself is the demo: staying solo is the marketing, and the public agent-run fundraise generated distribution no ad budget could buy. Strategy analysis kept brief since it is out of scope for this batch (not a confirmed YC Spring 2026 company).",
+ "business_plan_gtm": "PLG/viral consumer-prosumer motion driven by founder's public narrative; credit-based product sold to solopreneurs and small businesses.",
+ "revenue_model": {"type": "Usage-based", "detail": "Credit-based purchases for agent task execution (users report losing credits on failed actions), likely alongside subscription tiers."},
+ "ai_strategy": {
+   "classification": "AI agent product",
+   "depth": "application layer",
+   "how_they_leverage": "Orchestrates frontier-model agents across the full stack of company operations; the narrative and orchestration layer, not proprietary models, is the asset. Reliability gap between story and execution (2.1/5 Trustpilot) is the core exposure as expectations rise with base models."},
+ "critical_analysis": {
+   "strengths": ["Best-in-class distribution narrative; ~$10M ARR with one person", "Extreme capital efficiency"],
+   "risks": ["Product reliability badly trails the story (2.1/5 Trustpilot, failed-task credit loss)", "'AI that runs your company' is the most contested promise in software; every agent platform competes here", "Solo-founder key-person risk at a $250M valuation"],
+   "moat": "Essentially narrative and speed; little visible technical or data moat.",
+   "competition": "General agent platforms (Manus, Devin/Cognition, Lindy, OpenAI/Anthropic agent products) and vertical agent startups."},
+ "outlook_2029": "High-variance: either grows into a real autonomous-business platform or deflates when reliability fails to match the $250M story. Not a YC Spring 2026 company, so excluded from batch ranking.",
+ "scores": {"market_size": 7, "defensibility": 3, "ai_depth": 5, "team_fit": 6, "overall_promise": 4},
+ "sources": ["https://en.ain.ua/2026/05/25/ai-startup-polsia-with-no-employees-raised-30m-in-funding/", "https://pulse2.com/polsia-30-million-at-250-million-valuation-raised-for-ai-operations-platform/amp/", "https://www.angelsround.com/p/polsia", "https://gtmnow.com/gtm-192-inside-the-company-that-raised-30m-at-a-250m-valuation-with-0-employees-ben-cera-polsia/", "https://quasa.io/media/what-yc-s-latest-batch-p26-x26-reveals-about-where-ai-is-heading"]
+}

@@ -1,0 +1,30 @@
+{
+ "name": "Earendil Robotics",
+ "slug": "earendil-robotics",
+ "batch_confirmed": false,
+ "batch_note": "Earendil Robotics is a Y Combinator SUMMER 2026 (S26) company, not Spring 2026/P26. LinkedIn and Extruct S26 batch list both place it in Summer 2026 (in-progress batch, Demo Day ~Sept 2026). Included per chunk assignment but flagged.",
+ "one_liner": "cUAS solutions for the modern warfighter enabling air defense at the small-unit level, plus a Drone Warfare Academy",
+ "website": "https://earendil.io/",
+ "location": "USA (inferred)",
+ "team_size": "small (early stage)",
+ "founded": "2025-2026",
+ "funding": "YC standard deal (~$500K) inferred; no separate round disclosed publicly",
+ "sector": "Industrials & Defense",
+ "subsector": "counter-UAS (cUAS) / small-unit air defense",
+ "what_they_do": "Earendil Robotics builds counter-UAS systems that let small military units detect, engage, and destroy hostile drones using advanced sensors, autonomous interceptors, and integrated kill-chain systems. Its product line spans spotting through interception, complemented by a 'Drone Warfare Academy' that trains soldiers to counter enemy drone threats in contested environments. Customers are military end-users and defense procurement, informed by frontline combat experience.",
+ "business_strategy": "Earendil is riding the single hottest defense trend of the decade — the proliferation of cheap FPV/attack drones exposed by the Ukraine war — and positioning at the underserved small-unit tier where organic air defense barely exists. Bundling hardware (sensors + interceptors) with a training academy is a shrewd land-and-expand: the academy creates relationships, doctrine lock-in, and recurring touchpoints while the interceptor hardware scales. Combat-proven credibility and covering the full kill chain differentiate it from point-solution sensor or jammer vendors. The strategic risk is a brutally crowded, fast-moving cUAS field and the classic defense-startup problem of converting pilots into programs of record against slow procurement and entrenched primes.",
+ "business_plan_gtm": "Government/defense-contract motion — pilots and demonstrations with military units, aiming to convert to procurement programs; the Drone Warfare Academy doubles as a GTM and relationship-building wedge. Expansion path: small-unit cUAS kits → broader integrated air-defense systems and allied/export markets. Revenue via hardware sales plus training/service contracts.",
+ "revenue_model": {"type": "Hardware + contracts", "detail": "Defense hardware sales (sensors, interceptors) plus training-academy and service/support contracts; ultimately government procurement programs of record. Government-contract-dependent."},
+ "ai_strategy": {
+   "classification": "Robotics / embodied AI",
+   "depth": "deep integration",
+   "how_they_leverage": "AI/autonomy powers drone detection, tracking, and autonomous interception across the kill chain — computer vision and onboard guidance for interceptors operating in GPS/comms-denied, contested environments. Value comes from embedded autonomy in hardware plus combat-informed doctrine, not from frontier LLMs. Durability rests on hardware performance and real-world tuning against evolving threats rather than base-model progress."},
+ "critical_analysis": {
+   "strengths": ["Attacks a validated, exploding need (small-unit counter-drone defense) proven in current conflicts", "Full kill-chain coverage differentiates from point solutions", "Academy bundling builds doctrine lock-in and recurring relationships", "Founders/company cite real frontline combat experience — strong credibility for defense buyers"],
+   "risks": ["Extremely crowded, fast-moving cUAS market (Anduril, Allen Control Systems, Epirus, many startups)", "Defense procurement is slow, capital-heavy, and pilots often stall before programs of record", "Hardware-heavy and capital-intensive for an early team", "Rapidly co-evolving threat (drones adapt faster than procurement cycles)", "Export/ITAR and regulatory constraints"],
+   "moat": "Moderate at best — combat-proven credibility, integrated kill-chain, and academy relationships help, but hardware cUAS is contested and well-funded incumbents loom.",
+   "competition": "Anduril, Epirus, Allen Control Systems, DroneShield, and numerous cUAS startups; among YC, other defense/drone entrants (e.g. Perseus Defense, Seeing Systems)."},
+ "outlook_2029": "By 2029 most likely either a specialist cUAS vendor with early defense contracts and allied-market traction, or squeezed/acquired as larger primes and well-funded defense-tech players consolidate the space. Success requires converting pilots into a durable program of record and staying ahead of a fast-adapting threat.",
+ "scores": {"market_size": 8, "defensibility": 5, "ai_depth": 5, "team_fit": 7, "overall_promise": 6},
+ "sources": ["https://earendil.io/", "https://www.ycombinator.com/companies/industry/defense", "https://www.extruct.ai/data-room/ycombinator-companies-s26/", "https://www.linkedin.com/company/earendil-robotics"]
+}

@@ -1,0 +1,30 @@
+{
+ "name": "Surtr",
+ "slug": "surtr",
+ "batch_confirmed": true,
+ "batch_note": "YC LinkedIn post tags 'Surtr Defense Systems (YC P26)'; YC company page live (companies/surtr-defense-systems); appears in YC 2026 defense/industrials lists (Los Angeles).",
+ "one_liner": "ParallaxOS: hardware-agnostic open operating system for counter-drone defense with AI threat classification and fire control",
+ "website": "https://www.surtrdefense.com",
+ "location": "Los Angeles, CA (inferred from YC LA industrials listing)",
+ "team_size": "2-5 (early; not publicly stated)",
+ "founded": "2025-2026",
+ "funding": "YC standard deal (~$500K); no other funding publicly disclosed",
+ "sector": "Industrials & Defense",
+ "subsector": "counter-UAS command & control software",
+ "what_they_do": "Surtr Defense Systems builds ParallaxOS, an open, hardware-agnostic operating system for counter-UAS: it ingests sensor data from any radar, RF detector, EO/IR camera, or acoustic array, fuses it into a single operational picture, applies AI-driven threat classification, and recommends engagements — with open task interfaces to control effectors and mandatory human-in-the-loop authorization for every engagement. Customers are militaries and defense integrators; note the chunk's 'ParallexOS' spelling is rendered 'ParallaxOS' in sources.",
+ "business_strategy": "The wedge is deliberate non-competition: incumbents (Anduril's Lattice, Raytheon/RTX KuRFS+Coyote stacks) sell closed, vertically integrated kill chains, and every sensor/effector vendor without its own C2 is locked out or subordinated. Surtr positions as the neutral OS layer — 'we don't compete with hardware partners on contracts and don't monetize their data' — the Android-vs-iPhone play against Anduril's Apple model. This is strategically coherent: the counter-UAS market is exploding (Ukraine, drone incursions over Europe/US bases), procurement increasingly demands open architectures (e.g., US Army's modular open systems mandates), and hundreds of sensor vendors need a best-in-class fusion/C2 brain. The hard truth: defense OS plays live or die on program-of-record wins with multi-year sales cycles, incumbents (Anduril, Dedrone/Axon, D-Fend, Epirus) have head starts and lobbying muscle, and 'open neutral layer' is exactly what primes promise and then undercut. Execution risk is extreme for a seed-stage team; the market pull, however, is among the strongest of any category in the batch.",
+ "business_plan_gtm": "Government/defense sales-led: partner with sensor and effector OEMs who lack C2 software, pursue SBIR/OTA pilots and allied-nation trials, then convert to programs of record. The partner-channel motion (making hardware vendors' products better) is the distribution shortcut around prime-contractor gatekeeping. Revenue via software licenses/contracts; expansion from counter-UAS C2 into broader air-defense battle management.",
+ "revenue_model": {"type": "Government contracts", "detail": "Defense software licensing through pilots, SBIR/OTA agreements, and eventually per-site or per-program licenses bundled with partner hardware (inferred; no public pricing)."},
+ "ai_strategy": {
+  "classification": "Vertical AI application",
+  "depth": "deep integration",
+  "how_they_leverage": "AI does multi-sensor fusion and threat classification (distinguishing drones from birds/clutter across radar, RF, EO/IR, acoustic modalities) and generates engagement recommendations, with humans authorizing every shot. This is edge-deployed, latency-critical, proprietary-data ML — not frontier-LLM dependent — so improvement in base models neither saves nor threatens them; their edge compounds from operational sensor data partners contribute, which incumbents guard jealously."},
+ "critical_analysis": {
+  "strengths": ["Enormous, urgently funded market: counter-UAS is a top procurement priority across NATO after Ukraine and repeated base incursions", "Open, hardware-agnostic positioning aligns with explicit government push for modular open architectures and against vendor lock-in", "Neutrality ('we don't compete with our partners') gives every non-Anduril hardware vendor a reason to channel them"],
+  "risks": ["Anduril's Lattice is the entrenched, battle-deployed default with billions in capital; Dedrone (Axon), D-Fend, and primes all sell competing C2", "Defense sales cycles (2-5 years to program of record) can outlast seed capital; YC-speed and DoD-speed conflict", "Open-layer strategies get squeezed: primes integrate around you or acquire your niche once validated", "Safety/ITAR/certification burden for fire-control software is heavy for a tiny team; one misclassification incident is existential"],
+  "moat": "Potentially strong if won: certified integrations across many sensors/effectors plus operational data create high switching costs; today the moat is only positioning.",
+  "competition": "Anduril (Lattice), Dedrone by Axon, D-Fend Solutions, Epirus, Hidden Level, MyDefence, primes' organic C2 (RTX, Northrop FAAD C2), and YC defense peers (e.g., Ares Industries adjacent space)."},
+ "outlook_2029": "Most likely outcomes: acquired by a prime or large defense-tech firm needing an open C2 story, or alive with a handful of pilots but pre-program-of-record and capital-strained. The category-winner path requires 1-2 flagship government wins plus a critical mass of OEM integrations by 2027, making ParallaxOS the de facto open counter-UAS standard.",
+ "scores": {"market_size": 9, "defensibility": 6, "ai_depth": 7, "team_fit": 5, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/surtr-defense-systems", "https://www.surtrdefense.com/", "https://www.linkedin.com/posts/y-combinator_surtr-defense-systems-yc-p26-is-building-activity-7460403503870504960-_nOu", "https://www.ycombinator.com/companies/industry/defense", "https://www.extruct.ai/hub/surtrdefense-com/"]
+}

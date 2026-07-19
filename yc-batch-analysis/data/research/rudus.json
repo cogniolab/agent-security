@@ -1,0 +1,30 @@
+{
+ "name": "Rudus",
+ "slug": "rudus",
+ "batch_confirmed": true,
+ "batch_note": "Launch HN titled 'Rudus (YC P26)'; YC directory and yctierlist /s26/ (Spring 2026) both list it.",
+ "one_liner": "AI takeoff and estimation platform for concrete contractors — computer vision reads plan sets and produces full quantity takeoffs automatically.",
+ "website": "https://www.rudus.ai/",
+ "location": "San Francisco, CA (inferred from YC norm; not explicitly confirmed)",
+ "team_size": "",
+ "founded": "2025",
+ "funding": "YC standard ($500K); no other rounds disclosed publicly.",
+ "sector": "B2B Software",
+ "subsector": "construction estimating / AI takeoffs for concrete subcontractors",
+ "what_they_do": "Rudus automates 'takeoff' — measuring and quantifying materials from construction plan sheets — for concrete subcontractors. Computer vision detects every concrete element (footings, walls, columns, slabs) across a drawing set, follows cross-references between sheets to resolve dimensions and detailing, and expands each element into full assembly line items (concrete, formwork, rebar) that an estimator would otherwise compute by hand over 100+ hours per bid. Contractors can bid 3-5x more work without hiring estimators.",
+ "business_strategy": "Classic vertical-AI wedge: pick one trade (concrete), one workflow (takeoff/estimating), where the pain is quantified (100+ hours per bid) and the buyer's ROI is direct (more bids won). Focusing on a single material lets them out-perform horizontal takeoff tools (Togal, Bluebeam, STACK, PlanSwift) that treat concrete generically and 'always miss' cross-referenced details — accuracy in one trade is the differentiator and the trust barrier incumbents can't quickly match. Demand tailwind is real (data-center construction boom is concrete-intensive). The strategy is sound but the playbook is widely known: every trade is getting an AI-takeoff startup, and the concrete-specific data advantage must compound quickly before horizontal players verticalize. Expansion logic — from takeoff into bidding, proposals, and project financials for the same contractor — is the standard land-and-expand path and plausible.",
+ "business_plan_gtm": "Target: US concrete subcontractors (fragmented, high willingness to pay, workflow unchanged in 20 years). Sales-led motion with fast time-to-value demos on the contractor's own plan sets; expansion from estimating seat into the broader bid workflow. Pricing not public; likely per-seat or per-project SaaS.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: annual SaaS subscription per estimator seat or tiered by bid volume, standard for takeoff software; possibly usage pricing per project. Not publicly stated."},
+ "ai_strategy": {
+  "classification": "Vertical AI application",
+  "depth": "deep integration",
+  "how_they_leverage": "Combines computer vision on plan drawings with domain logic (cross-sheet reference resolution, assembly expansion into concrete/formwork/rebar line items). Value is in the trade-specific data pipeline and correctness verification rather than a frontier model; improving multimodal base models (better document/drawing understanding) lower their COGS but also lower the barrier for competitors, so the durable asset is labeled concrete plan data and accuracy benchmarks."},
+ "critical_analysis": {
+  "strengths": ["Sharply quantified pain (100+ hours/bid) with direct revenue ROI for the buyer", "Trade-specific depth that horizontal takeoff tools demonstrably lack", "Structural demand tailwind from data-center and infrastructure construction"],
+  "risks": ["Crowded pattern: Togal.AI, Kreo, STACK, Beam AI and multiple YC construction-AI startups converging on automated takeoff", "Single-trade TAM is a niche; expansion into other trades dilutes the accuracy edge that justified the wedge", "Accuracy bar is unforgiving — a bad bid from a missed detail costs the contractor real money and kills trust", "Multimodal frontier models may commoditize drawing understanding within 2-3 years"],
+  "moat": "Modest: proprietary labeled concrete-plan data and cross-sheet reasoning heuristics, but no network effects; defensibility depends on staying meaningfully more accurate than horizontal tools.",
+  "competition": "Togal.AI, Kreo, STACK, PlanSwift/Bluebeam (manual incumbents), Beam AI; YC peers in construction estimating across batches (e.g., Handoff, Bild-adjacent AEC tools)."},
+ "outlook_2029": "Most likely a solid niche leader in concrete estimating that gets acquired by a construction-software consolidator (Procore, Autodesk, Foundation Software) or expands into adjacent trades. Must go right: sustained accuracy advantage and fast logo capture in a fragmented market before horizontal takeoff players close the gap.",
+ "scores": {"market_size": 5, "defensibility": 5, "ai_depth": 6, "team_fit": 6, "overall_promise": 6},
+ "sources": ["https://news.ycombinator.com/item?id=48374528", "https://www.ycombinator.com/companies/rudus", "https://yctierlist.com/s26/rudus/", "https://x.com/ycombinator/status/2054584954768519256", "https://www.rudus.ai/"]
+}

@@ -1,0 +1,57 @@
+{
+ "name": "Klarify",
+ "slug": "klarify",
+ "batch_confirmed": true,
+ "batch_note": "YC company page and LinkedIn 'Klarify (YC P26)'; press coverage states Spring 2026 batch; yctierlist /s26/ (Spring 2026) page exists.",
+ "one_liner": "AI agent ('Klara') that handles everything a therapist does except the therapy itself",
+ "website": "https://www.klarify.com (via YC profile)",
+ "location": "",
+ "team_size": "2 founders (Moody Abdul, CEO; Alexander Bergholm, CTO) plus early team",
+ "founded": "2025-2026 (inferred from batch)",
+ "funding": "YC standard deal; no other rounds publicly disclosed",
+ "sector": "Healthcare",
+ "subsector": "Mental health practice automation / therapist admin AI",
+ "what_they_do": "Klarify builds an AI 'operating system' for therapists and mental health practices centered on an agent named Klara that handles clinical notes, treatment plans, insurance claims, clinical letters, assessment reports, between-session resources, supervision prep, and client acquisition. It targets solo and small-practice therapists who effectively run small businesses alongside clinical work. The company reports 8,300+ therapists across five countries and is HIPAA, PHIPA, Quebec Law 25, and UK GDPR compliant, with contractual commitments not to train on clinical data.",
+ "business_strategy": "The wedge is the full non-clinical workload of the long-tail therapist market — a fragmented, underserved segment that incumbents (SimplePractice, TherapyNotes, Alma, Headway) serve with practice-management software or billing networks but not with an agent that does the work. Bundling documentation, billing, and client acquisition into one agent is a deliberate all-in-one play: each function alone is commoditized (AI scribes are crowded), but the bundle raises switching costs and captures more of the practice's spend. Multi-country compliance from day one (US, Canada, UK) is unusual sequencing and suggests a land-grab across the English-speaking long tail before US-centric rivals expand. The strategic risk is breadth: insurance claims and client acquisition are operationally heavy, and competing against both scribe startups and entrenched EHRs on all fronts simultaneously stretches a seed-stage team. Overall a sound wedge given the founder's prior AI-notes experience (Circleback.ai), but execution on billing is the make-or-break.",
+ "business_plan_gtm": "Bottom-up PLG to individual therapists and small practices, likely self-serve signup with therapist community/word-of-mouth distribution — the 8,300-therapist figure five countries in suggests low-friction adoption. Expansion path is from documentation into billing/claims (higher willingness to pay) and then practice growth services. Pricing not publicly detailed; likely per-clinician monthly subscription with tiering (inferred).",
+ "revenue_model": {
+  "type": "SaaS subscription",
+  "detail": "Almost certainly per-therapist monthly subscription with tiers for notes vs. full billing/growth features; possible future take-rate on insurance claims processed or client referrals (inferred — pricing not publicly stated)."
+ },
+ "ai_strategy": {
+  "classification": "AI agent product",
+  "depth": "application layer",
+  "how_they_leverage": "Frontier LLMs applied to session transcription/summarization, document generation, and claims workflows, wrapped in healthcare compliance and integrations. Value comes from workflow completeness and trust (signed compliance, no training on clinical data), not proprietary models. As base models improve, the scribe portion commoditizes further; durable value must come from the billing/claims execution layer and accumulated practice context. Heavy dependence on frontier labs for core capability."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Strong early traction claim (8,300+ therapists, five countries) for a batch-stage company",
+   "Second-time founder with directly relevant AI-notes experience (Circleback.ai) and enterprise sales background",
+   "Bundled wedge (notes + claims + growth) raises switching costs vs. point-solution scribes",
+   "Multi-jurisdiction compliance posture is a genuine barrier for copycats"
+  ],
+  "risks": [
+   "AI scribe/documentation space is intensely crowded (Upheal, Mentalyc, Blueprint, Eleos, plus general scribes) and prices are collapsing",
+   "Incumbent practice-management platforms (SimplePractice, Headway, Alma) can bundle AI features into products therapists already pay for",
+   "Insurance claims automation is operationally hard and varies by payer/jurisdiction; failure there undermines the whole bundle",
+   "Long-tail therapists are price-sensitive with meaningful churn risk"
+  ],
+  "moat": "Thin-to-moderate today: compliance breadth and workflow bundling create friction but no structural moat; accumulated per-practice clinical/billing context could become sticky over time.",
+  "competition": "Upheal, Mentalyc, Blueprint.ai, Eleos Health on documentation; SimplePractice/TherapyNotes/Headway/Alma as incumbent platforms; YC peers in AI scribing and healthcare billing (e.g., Sohar Health-type eligibility players)."
+ },
+ "outlook_2029": "Most likely outcomes are (a) a real business in the $10-30M ARR range as the agent-native alternative for independent therapists, or (b) acquisition by a practice-management/payer-network incumbent wanting its AI layer. Category leadership requires winning billing automation, not just notes — that is what must go right; if it stays a scribe-plus, it gets squeezed on price.",
+ "scores": {
+  "market_size": 6,
+  "defensibility": 4,
+  "ai_depth": 5,
+  "team_fit": 7,
+  "overall_promise": 6
+ },
+ "sources": [
+  "https://www.ycombinator.com/companies/klarify",
+  "https://www.ycombinator.com/launches/QKh-klarify-ai-agent-for-therapists",
+  "https://finance.yahoo.com/healthcare/articles/klarify-launches-ai-operating-system-142105396.html",
+  "https://www.linkedin.com/posts/y-combinator_klarify-yc-p26-is-building-ai-to-handle-activity-7460041109319323650-I5fQ",
+  "https://yctierlist.com/s26/klarify/"
+ ]
+}

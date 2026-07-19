@@ -1,0 +1,52 @@
+{
+ "name": "ProcIndex",
+ "slug": "procindex",
+ "batch_confirmed": false,
+ "batch_note": "Multiple search results summarizing the YC directory page (ycombinator.com/companies/procindex) consistently state ProcIndex is in the Summer 2025 (S25) batch, founded 2025. No P26/Spring 2026 evidence found; not present on Spring 2026 batch lists. Appears to have been mis-assigned to this chunk.",
+ "one_liner": "Full-stack AI accounting firm: agents automating quote-to-cash, AP, and month-end close",
+ "website": "https://procindex.com/",
+ "location": "San Francisco, CA",
+ "team_size": "2-4 (sources vary)",
+ "founded": "2025",
+ "funding": "YC-backed (S25); no other funding publicly disclosed",
+ "sector": "Fintech",
+ "subsector": "AI accounting operations / finance back-office agents",
+ "what_they_do": "ProcIndex builds AI agents that automate accounting operations end to end — accounts payable, accounts receivable, reconciliation, vendor workflows, and month-end close. It connects to existing ERPs (NetSuite, SAP, QuickBooks, Sage Intacct) and operates in the background with visibility into agent actions, claiming to make accounting teams ~33% more efficient. Founded by Neha Suresh (ex-Zoho accounting platform engineering lead, CMU) and Akash Thakur (ex-Apple).",
+ "business_strategy": "Not analyzed in depth because batch evidence indicates this is a Summer 2025 (S25) company, not Spring 2026. Briefly: it sits in the very crowded AI-accounting-agent category (alongside Basis, Truewind, Klarity, and several YC peers), wedging in via ERP-connected AP/close automation rather than replacing the ledger — a sensible but heavily contested position.",
+ "business_plan_gtm": "Sales-led motion targeting mid-market accounting/finance teams on existing ERPs; hiring sales roles (SDR, Sales Executive) per YC jobs pages, indicating an outbound enterprise motion.",
+ "revenue_model": {
+  "type": "SaaS subscription",
+  "detail": "Inferred: per-workflow or per-entity subscription pricing typical of AI accounting-agent vendors; pricing not publicly stated."
+ },
+ "ai_strategy": {
+  "classification": "Vertical AI application",
+  "depth": "application layer",
+  "how_they_leverage": "Suite of task-specific agents layered on top of incumbent ERPs to execute AP/AR/reconciliation/close workflows with human-visible audit trails. Value depends on workflow integration depth and ERP connectivity more than model ownership; improving base models mostly help rather than threaten them, but also lower the barrier for competitors."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Founder-market fit: CEO led engineering on Zoho's accounting platform",
+   "Rides-on-top-of-ERP wedge avoids rip-and-replace sales friction"
+  ],
+  "risks": [
+   "Among the most crowded AI verticals (accounting/close automation), with better-funded competitors",
+   "ERP vendors (NetSuite, SAP, Intuit) shipping native AI agents could compress the category",
+   "Wrong-batch assignment means this analysis is out of scope for the P26 cohort comparison"
+  ],
+  "moat": "Thin at this stage; integration depth and accounting-domain guardrails are replicable.",
+  "competition": "Basis, Truewind (YC), Klarity, Numeric, Prophix/incumbent close tools, and native ERP AI features."
+ },
+ "outlook_2029": "Not scored against the P26 batch since evidence places it in S25. Generic outlook: consolidation-prone category; likely acquired or squeezed unless it locks in mid-market ERP-attached distribution quickly.",
+ "scores": {
+  "market_size": 7,
+  "defensibility": 3,
+  "ai_depth": 4,
+  "team_fit": 6,
+  "overall_promise": 4
+ },
+ "sources": [
+  "https://www.ycombinator.com/companies/procindex",
+  "https://procindex.com/",
+  "https://www.ycombinator.com/companies/procindex/jobs"
+ ]
+}

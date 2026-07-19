@@ -1,0 +1,30 @@
+{
+ "name": "Eden Robotics",
+ "slug": "eden-robotics",
+ "batch_confirmed": true,
+ "batch_note": "Listed as P26 on Work at a Startup and in YC's Spring 2026 cohort directory; YC announced Eden I launch on X (May 2026).",
+ "one_liner": "Industrial semi-humanoid robots hired by the hour as usage-based labor, not sold as capex.",
+ "website": "https://edenrobotics.ai/",
+ "location": "San Francisco, CA",
+ "team_size": "4",
+ "founded": "2025",
+ "funding": "YC standard ($500K); no other rounds disclosed publicly.",
+ "sector": "Robotics",
+ "subsector": "robots-as-a-service for manufacturing & logistics",
+ "what_they_do": "Eden builds autonomous semi-humanoid robots and an operating layer for industrial work, starting with manufacturing and logistics tasks. Their launch product, Eden I, is an industrial semi-humanoid robot customers hire by the hour (starting around $10/hour) rather than purchase, positioning the robots as 'physical agents for hire' with plug-and-play deployment and no upfront capex.",
+ "business_strategy": "The wedge is a business-model innovation as much as a hardware one: by selling usage-based robotic labor instead of $100K+ machines, Eden lowers the adoption barrier for mid-market manufacturers and warehouses that incumbents (Figure, Agility, Fanuc integrators) ignore because those sell capex plus integration projects. The RaaS framing lets pricing anchor against human labor cost ($10/hour undercuts warehouse wages) rather than robot BOM cost. The strategic problem is that RaaS is capital-intensive and only works if utilization and reliability are high — a 4-person seed team competing against Figure ($B+ raised), Agility, Tesla Optimus, and Chinese humanoid makers (Unitree) racing down the cost curve faces a brutal hardware treadmill. Sequencing logic (narrow industrial tasks before general autonomy) is sound, but the moat must come from deployment data and ops density, neither yet demonstrated. High-beta bet: the model is right if the hardware works; the hardware is unproven.",
+ "business_plan_gtm": "Target segment is manufacturing and logistics operators; motion is direct/design-partner sales of hourly-priced robot deployments starting at ~$10/hour. Expansion path is task-by-task: prove one repetitive industrial workflow, add adjacent tasks per site, then more sites. Usage pricing doubles as the GTM hook (no capex approval needed).",
+ "revenue_model": {"type": "Usage-based", "detail": "Hourly rental of robot labor (from ~$10/hour) — effectively robots-as-a-service with recurring usage revenue; Eden retains ownership of hardware."},
+ "ai_strategy": {
+  "classification": "Robotics / embodied AI",
+  "depth": "proprietary models/hardware",
+  "how_they_leverage": "Value comes from autonomy software plus custom semi-humanoid hardware; co-founder Joey Humphreys has a robotics PhD (Nature Machine Intelligence publication, robot morphology work). Improving foundation/VLA models (from NVIDIA, Physical Intelligence, frontier labs) actually help them by commoditizing the control stack, but that same trend erodes differentiation for every small robotics startup; their durable edge must be fleet deployment data and hardware iteration speed."},
+ "critical_analysis": {
+  "strengths": ["Usage-based labor pricing removes the capex barrier that stalls most industrial robot sales", "Credible technical founder (robotics PhD, published research) paired with a commercial founder who bootstrapped a 7-figure business", "Huge structural tailwind: industrial labor shortages and reshoring"],
+  "risks": ["Competing on humanoid hardware against Figure, Agility, Tesla and low-cost Chinese OEMs with orders of magnitude more capital", "RaaS model requires heavy balance-sheet capital and high robot reliability/utilization to work economically", "4-person team, no disclosed deployments or revenue — extremely early relative to claims", "$10/hour pricing may be unsustainable versus real COGS of hardware, teleop fallback, and field ops"],
+  "moat": "Currently thin: no proprietary data flywheel or installed base yet. The business-model wedge is copyable by any funded humanoid company that chooses to lease instead of sell.",
+  "competition": "Figure, Agility Robotics, 1X, Tesla Optimus, Unitree; YC peers in industrial robotics (e.g., Mytra-adjacent warehouse automation, other P26 robotics startups)."},
+ "outlook_2029": "Most likely squeezed or acqui-hired by a larger humanoid or logistics-automation player; the capital intensity of hardware plus RaaS makes independent scaling hard from a $500K start. To be a winner they must land 2-3 lighthouse industrial customers with real utilization data in 12-18 months and raise a large Series A on it.",
+ "scores": {"market_size": 9, "defensibility": 3, "ai_depth": 7, "team_fit": 6, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/eden-robotics", "https://www.workatastartup.com/companies/eden-robotics", "https://x.com/ycombinator/status/2059650319680962672", "https://www.zeitgeist.bot/company/eden-robotics", "https://edenrobotics.ai/"]
+}

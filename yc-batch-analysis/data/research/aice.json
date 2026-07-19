@@ -1,0 +1,30 @@
+{
+ "name": "AICE",
+ "slug": "aice",
+ "batch_confirmed": true,
+ "batch_note": "YC company page (/companies/aice) and YC's LinkedIn post label AICE as YC P26 (Spring 2026). AICE is the post-pivot identity of AICE Power, which started in energy sensors and pivoted to subsea defense drones before Demo Day.",
+ "one_liner": "Autonomous submarine (subsea) drones for defense",
+ "website": "https://aicepower.com/",
+ "location": "San Francisco, CA",
+ "team_size": "2",
+ "founded": "2026",
+ "funding": "",
+ "sector": "Industrials & Defense",
+ "subsector": "autonomous underwater vehicles / naval defense",
+ "what_they_do": "AICE builds the next generation of underwater defense systems: autonomous swarms of modular marine drones to secure naval assets and coastal infrastructure against evolving underwater threats. The team was inspired by how cheap aerial drones reshaped warfare in Ukraine and believes the same shift is coming underwater, targeting cost-effective, highly modular subsea vehicles that operate in swarms and adapt quickly to mission needs. AICE (formerly AICE Power) pivoted from energy sensors and built its first modular subsea prototype within a week before Demo Day.",
+ "business_strategy": "AICE is applying the defining thesis of modern warfare — cheap, attritable, swarming autonomous drones — to the underdeveloped subsea domain, betting that the aerial-drone revolution seen in Ukraine will repeat underwater and that navies will need low-cost modular vehicles rather than a few exquisite, expensive platforms. The wedge (cost-effective, highly modular swarming AUVs) is validated by stated demand signals from naval operators and defense engineers for cheap, adaptable underwater vehicles, and the modular architecture is a smart sequencing choice that lets one platform address multiple missions (surveillance, asset protection, coastal defense). The strategic caveats are severe for a two-person, pre-revenue team that only recently pivoted: subsea hardware is hard (pressure, comms, autonomy underwater are unforgiving), the sales cycle is slow defense procurement, and well-funded incumbents (Anduril's Dive/Ghost Shark, Saildrone, HII) already field maritime autonomy. The strategy is directionally sound and well-timed, but execution and capital risk are front-loaded, and the very recent pivot means the technical and commercial thesis is still unproven.",
+ "business_plan_gtm": "Target segment is navies, defense primes, and critical-coastal-infrastructure operators; go-to-market is contract-/design-partner-led defense sales, typical of the sector, likely starting with prototypes and pilots. Expansion path runs from a single modular platform to swarms and multiple mission payloads on shared hardware. Pricing posture is undisclosed but most plausibly hardware unit sales plus sustainment/service contracts, emphasizing low unit cost versus legacy AUVs (inferred).",
+ "revenue_model": {"type": "Hardware + contracts", "detail": "Inferred: sells modular subsea drones to defense/naval customers with likely sustainment, payload, and service contracts; pre-revenue and terms not disclosed."},
+ "ai_strategy": {
+   "classification": "Robotics / embodied AI",
+   "depth": "proprietary models/hardware",
+   "how_they_leverage": "AI underpins autonomous navigation, coordination, and swarming for modular underwater vehicles operating in the comms-denied, GPS-denied subsea environment — the hard part is on-board autonomy rather than any frontier LLM. Value comes from proprietary autonomy software fused with custom subsea hardware, insulating it from base-model commoditization. Defensibility, if it materializes, will rest on underwater autonomy/swarm coordination and modular hardware IP, but this is very early and unproven post-pivot."},
+ "critical_analysis": {
+   "strengths": ["Rides a strong, well-timed thesis (cheap attritable swarming drones) into an underdeveloped subsea domain with rising naval demand", "Modular architecture enables multi-mission reuse and rapid iteration (prototype built in a week)", "Clear demand signals from naval operators for low-cost, adaptable underwater vehicles", "Defense/subsea tailwinds and reshoring/allied-navy budgets favor the category"],
+   "risks": ["Two-person, pre-revenue team with a very recent pivot; technical and commercial thesis largely unproven", "Subsea autonomy (pressure, comms/GPS denial, endurance) is exceptionally hard and capital-intensive hardware", "Slow, gated defense procurement lengthens the path to meaningful revenue", "Well-funded incumbents already field maritime autonomy (Anduril Dive Technologies/Ghost Shark, HII/REMUS, Saildrone)"],
+   "moat": "Prospective moat is proprietary underwater autonomy/swarm software plus modular low-cost hardware and defense relationships; currently minimal given the pre-revenue, freshly-pivoted stage.",
+   "competition": "Competes with Anduril (Dive Technologies, Ghost Shark), HII/REMUS, Saildrone, Kraken/Cellula, and YC defense peers building drone platforms (e.g. Albacore's drone submarines)."},
+ "outlook_2029": "Most likely either an early-stage subsea-defense contender with initial prototypes/pilots and some naval contracts, or squeezed/acquired if it can't raise the substantial capital needed to mature hard subsea hardware against funded incumbents. What must go right: prove underwater autonomy at low cost, land early defense pilots that convert to programs, expand the team, and raise significant hardware capital.",
+ "scores": {"market_size": 7, "defensibility": 5, "ai_depth": 6, "team_fit": 5, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/aice", "https://aicepower.com/", "https://www.linkedin.com/posts/y-combinator_aice-yc-p26-is-building-a-new-generation-activity-7467575836720836609-khNH", "https://www.pivotarchive.com/pivots/aice-power-sp26", "https://www.neweconomies.co/p/y-combinator-spring-2026-batch"]
+}

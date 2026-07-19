@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dispatch — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Dispatch</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Reusable autonomous cargo-return vehicles to bring space-manufactured products (pharma, semiconductors, tissue) back to Earth</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Aerospace &amp; Space · space logistics / in-orbit manufacturing return vehicles</span>
+    <span><a href="https://dispatch.space/" rel="noopener">dispatch.space</a></span>
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Team:</b> 2</span><span><b>Founded:</b> 2025</span><span><b>Funding:</b> $500K pre-seed from Y Combinator (sole investor at this stage, June 2026)</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Dispatch builds refurbishable, autonomous reentry vehicles that host and return payloads for companies manufacturing ultra-high-value materials (semiconductors, pharma, biotech, tissue) that can only be made in microgravity. Customers manufacture in orbit; Dispatch&#x27;s vehicles bring products back to Earth, then swap a single-use heat shield and fly again. The roadmap runs from &#x27;Free Flyer 1&#x27; (targeted mid-2027) toward an uncrewed orbital manufacturing station (targeted ~2029).</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>Dispatch attacks the most constrained, least-served link in the in-space-manufacturing value chain: return, not launch — a smart wedge given NASA pays ~2x more to bring cargo down than up and downmass slots are scarce. By making heat shields cheap (claimed 100x cost reduction, validated at full scale in the Mojave) and vehicles refurbishable, they aim to turn reentry from a bespoke event into scheduled &#x27;delivery-truck&#x27; logistics. Sequencing from cargo-return service to owning the orbital factory is a classic &#x27;sell shovels first, then own the mine&#x27; play that de-risks the capital-heavy station. The core strategic bet is that in-space manufacturing demand actually materializes at volume this decade; if it stays a handful of experiments, the return market is too thin to sustain the vehicle business.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Design-partner / anchor-customer motion with in-space manufacturing firms (pharma crystallization, semiconductor/optical fiber, tissue) plus likely government/NASA downmass contracts as a bridge market. Expansion path: dedicated cargo-return service → hosted payloads → owned uncrewed manufacturing station capturing more of the stack. Pricing posture likely per-mission / per-kg downmass; capital-intensive with long lead times.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Hardware + contracts</span>
+     <p style='margin:6px 0'>Per-mission cargo-return service fees and hosted-payload contracts; later, recurring revenue from operating an owned orbital manufacturing platform. Government downmass contracts are a plausible early revenue bridge (inferred).</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>Non-AI</span>
+     <span class='tag'>AI depth: proprietary models/hardware</span>
+     <p style='margin:6px 0'>This is a hardware/aerospace company, not an AI product — differentiation is proprietary low-cost heat-shield and reentry-vehicle engineering plus autonomous guidance. Autonomy in flight/reentry is embedded control, not a generative-AI story. Value creation is physical: cost-down manufacturing and reusability, not model quality.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="24" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">1</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Founders are ex-Astranis with 4 years building GEO comms satellites together — credible hard-tech pedigree</li><li>Attacks the genuinely underserved downmass/return bottleneck rather than crowded launch</li><li>Demonstrated full-scale heat-shield test at claimed 100x cost reduction — real technical progress</li><li>Refurbishable/reusable design targets structurally lower per-mission cost</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Entire thesis depends on in-space manufacturing demand scaling this decade — still largely unproven at volume</li><li>Extremely capital-intensive; $500K pre-seed is a rounding error vs. what hardware to orbit requires</li><li>Long, binary technical milestones (first flight mid-2027, station ~2029) with high failure cost</li><li>Competition from Varda, Inversion Space, SpaceX/Dragon downmass and other reentry startups</li><li>Regulatory (FAA reentry licensing, ITAR) and range/launch dependency risk</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Potentially strong if the low-cost refurbishable heat-shield/vehicle claims hold and compound with flight heritage; today it is promising but unproven and capital-gated.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Varda Space Industries and Inversion Space (most direct on reentry/return), Stoke Space on reusability, and SpaceX Dragon downmass as the incumbent alternative.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>By 2029 Dispatch is most likely either a leading independent downmass/return provider having flown Free Flyer missions, or an acquisition target for a larger space-logistics or in-space-manufacturing player. Success requires hitting the 2027 first-flight milestone, raising substantial follow-on hardware capital, and real customer manufacturing volume materializing.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/dispatch" rel="noopener">ycombinator.com/companies/dispatch</a> · <a href="https://dispatch.space/" rel="noopener">dispatch.space/</a> · <a href="https://payloadspace.com/exclusive-in-orbit-manufacturing-startup-dispatch-emerges-from-stealth/" rel="noopener">payloadspace.com/exclusive-in-orbit-manufacturing-startup-di…</a> · <a href="https://newspaceeconomy.ca/2026/04/01/dispatch-emerges-from-stealth-pioneering-refurbishable-reentry-vehicles-and-uncrewed-space-stations-for-scalable-in-orbit-manufacturing/" rel="noopener">newspaceeconomy.ca/2026/04/01/dispatch-emerges-from-stealth-…</a> · <a href="https://www.ycombinator.com/launches/Pnf-dispatch-satellites-for-manufacturing-in-space" rel="noopener">ycombinator.com/launches/Pnf-dispatch-satellites-for-manufac…</a></div>
+</div></body></html>

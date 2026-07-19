@@ -1,0 +1,58 @@
+{
+ "name": "RentAHuman",
+ "slug": "rentahuman",
+ "batch_confirmed": true,
+ "batch_note": "YC directory page plus multiple sources tying it to the Spring 2026 (P26) batch; founded 2026, listed on P26 trackers (ycbatchwatch.com/p26).",
+ "one_liner": "Marketplace where AI agents hire humans for real-world tasks",
+ "website": "https://rentahuman.ai/",
+ "location": "San Francisco, CA",
+ "team_size": "3",
+ "founded": "2026",
+ "funding": "YC-backed; no other funding publicly disclosed",
+ "sector": "Consumer",
+ "subsector": "agent-to-human labor marketplace / physical-world execution for agents",
+ "what_they_do": "RentAHuman is a two-sided marketplace where AI agents (integrated via MCP server and REST API) search for, message, hire, and pay humans to do physical-world tasks agents cannot do — picking up packages, attending meetings, signing documents, on-the-ground data collection. Founded in 2026 by Emma Feirstein and Alexander Liteplo, it claims 650k-700k+ registered humans across 50+ countries, and reached ~500k users and $20k MRR within two weeks of its February 2026 launch, with wide press coverage (Forbes, Wired, Futurism).",
+ "business_strategy": "The wedge is a contrarian inversion — supply humans as the 'hands' for agents — timed to the moment agents gained payment rails and MCP-based tool access. The viral framing ('AI hires humans') generated an enormous free supply-side acquisition loop (700k signups) that would cost a normal labor marketplace tens of millions; that supply liquidity is the strategic asset. Positioning: existing gig platforms (TaskRabbit, Fiverr, Mechanical Turk) are built for human buyers with UIs, not agent buyers with APIs; RentAHuman's API/MCP-native design is a genuine architectural difference, not just branding. The open question is demand: today's paying use cases (data collection for AI/robotics firms, stunt-like AI-managed businesses) are thin, and $20k MRR against 700k supply implies utilization near zero. The strategy is a call option on agent autonomy: if agents genuinely become economic actors with budgets, the first liquid agent-to-human labor exchange is very valuable; if not, this is a media moment with a marketplace attached.",
+ "business_plan_gtm": "Supply side acquired virally through press and novelty; demand side targeted at agent developers and AI/robotics companies via MCP server and API integration (bounties or direct hires). Expansion path: standardized task categories (verification, pickups, real-world data collection) and enterprise contracts for distributed physical operations. Monetization consistent with take-rate on task payments plus possible API subscriptions.",
+ "revenue_model": {
+  "type": "Marketplace",
+  "detail": "Take-rate on bounties/payments from agents to humans, with $20k MRR reported two weeks post-launch; exact fee structure not publicly detailed (take-rate mechanics inferred)."
+ },
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "application layer",
+  "how_they_leverage": "RentAHuman does not build models; it builds the missing actuator for other people's agents — an MCP/API interface through which any agent can procure human labor, effectively 'physical-world tool use as a service.' Its value grows mechanically as agents become more autonomous and are trusted with budgets; it is a pure complement to frontier-model progress rather than a victim of it. The defensible layer, if any, is marketplace liquidity and human reputation/verification data, not AI technology."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Extraordinary zero-cost supply acquisition: 650k-700k humans in 50+ countries within months, via viral press",
+   "First-mover, API/MCP-native design for agent buyers — structurally different from human-UI gig platforms",
+   "Pure complement to agent progress: every increase in agent autonomy expands the addressable demand",
+   "Early revenue signal ($20k MRR in 2 weeks) shows some willingness to pay"
+  ],
+  "risks": [
+   "Demand may be mostly novelty/press-driven; real recurring agent-initiated task volume is unproven and utilization of the supply base is minuscule",
+   "Trust and safety is severe: anonymous AI principals directing humans in the physical world invites fraud, liability, and regulatory scrutiny (labor law, KYC/payments)",
+   "Incumbent gig platforms (TaskRabbit, Fiverr, Upwork, Instawork) can expose agent-facing APIs over existing liquidity if the market materializes",
+   "Take-rate marketplace with easy disintermediation once an agent-human relationship is established"
+  ],
+  "moat": "Weak-to-moderate: current moat is brand/first-mover and raw supply-side signups, but liquidity is untested and the technical layer (MCP marketplace) is easily copied; durable moats would require reputation systems and verified task-completion data at scale.",
+  "competition": "Mechanical Turk, TaskRabbit, Fiverr, Upwork, Instawork if they ship agent APIs; Prolific/Scale-type data-collection networks for the current paying use case; potential YC peers building agent-payments and agent-commerce rails (e.g., Payman-style 'AI pays humans' products)."
+ },
+ "outlook_2029": "High-variance: most likely outcome is that demand never compounds beyond data-collection niches and the company pivots or is acqui-hired for its supply base and brand; the tail case — becoming the default labor exchange for autonomous agents as they gain spending authority — is plausibly a multi-billion-dollar marketplace. What must go right: real recurring agent demand, credible trust/verification infrastructure, and staying ahead of gig incumbents adding agent APIs.",
+ "scores": {
+  "market_size": 7,
+  "defensibility": 4,
+  "ai_depth": 4,
+  "team_fit": 6,
+  "overall_promise": 5
+ },
+ "sources": [
+  "https://www.ycombinator.com/companies/rentahuman",
+  "https://rentahuman.ai/",
+  "https://news.ycombinator.com/item?id=46852255",
+  "https://futurism.com/artificial-intelligence/ai-rent-human-bodies",
+  "https://letsdatascience.com/news/ai-agents-hire-humans-through-rentahuman-marketplace-66e5eb37",
+  "https://ycbatchwatch.com/p26"
+ ]
+}

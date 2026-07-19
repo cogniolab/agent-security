@@ -1,0 +1,47 @@
+{
+ "name": "Scope",
+ "slug": "scope",
+ "batch_confirmed": true,
+ "batch_note": "Confirmed P26: LinkedIn company page 'Scope (YC P26)', YC LinkedIn post 'Scope (YC P26) helps companies understand...', founder announcement 'Introducing Scope (YC P26)', listed in startground.com Spring 2026 overview.",
+ "one_liner": "Infrastructure layer for agent experience — helps software companies get discovered and used by AI agents",
+ "website": "",
+ "location": "San Francisco, CA",
+ "team_size": "",
+ "founded": "2025",
+ "funding": "YC standard deal; no other funding disclosed",
+ "sector": "B2B Software",
+ "subsector": "agent experience (AX) analytics / GEO-AEO optimization",
+ "what_they_do": "Scope lets software companies measure and improve how AI agents (Claude Code, Codex, Cursor, AI search engines) discover, choose, set up, and use their product. It runs real agent workflows and shows when an agent picks the customer vs. a competitor, where docs or product surfaces confuse the agent, and what to change; it also simulates AI search engines so teams can A/B test GEO/AEO changes before launch. Founded by Anand Arnaud-Pajaniradjane (Princeton interpretability research, then ML engineering in GEO/AEO).",
+ "business_strategy": "Scope bets that 'agent experience' becomes a budgeted discipline the way SEO and DX did: as agents increasingly mediate tool selection and usage, vendors need visibility into a funnel they cannot see. Choosing measurement/simulation as the wedge (rather than content rewriting, where GEO tools like Profound cluster) is sensible — analytics is the natural first purchase in a new channel and generates the data to later sell optimization. The category-creation risk is real: the market must believe agent-mediated discovery is material revenue before paying, and today's buyers are mostly devtools companies whose products agents already touch. The deeper structural risk is methodology fragility — agent behavior shifts with every model release, and labs could expose native analytics (or standardized agent-facing surfaces like MCP registries) that obsolete third-party simulation. Early timing is both the opportunity and the danger: Scope is early enough to define the category, but the category may be redefined under it by the labs.",
+ "business_plan_gtm": "Target: devtools/SaaS companies whose products are discovered and operated through coding agents and AI search; motion is founder-led sales and design partners, with expansion from measurement into remediation recommendations. Pricing not public; likely tiered SaaS by monitored workflows/queries (inferred).",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Not publicly stated; inferred subscription tiered by number of tracked agent workflows, competitors, and simulation runs, analogous to SEO/GEO tooling pricing."},
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "application layer",
+  "how_they_leverage": "Runs real and simulated agent workflows against customer products to produce funnel analytics for a channel humans can't observe directly; founder's interpretability background informs modeling of why agents choose one product over another. Heavy dependence on frontier labs cuts both ways: model updates invalidate benchmarks and require constant re-testing, but each new agent surface expands the thing Scope measures."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Early mover in 'agent experience' with a measurement wedge that naturally precedes optimization spend",
+   "Founder background (interpretability + GEO/AEO practice) matches the problem unusually well",
+   "Riding a structural shift: agent-mediated product discovery is growing regardless of which lab wins"
+  ],
+  "risks": [
+   "Category-creation risk: AX budgets don't exist yet at most companies; sales may be evangelical and slow",
+   "GEO/AEO space is already crowded (Profound, Athena, Peec, Scrunch) and could converge on agent-workflow analytics",
+   "Labs or registries (MCP directories, agent stores) could expose native discovery analytics, disintermediating simulation",
+   "Agent behavior is version-volatile, making measurements perishable and methodology costly to maintain"
+  ],
+  "moat": "Thin at present; a defensible position would come from longitudinal cross-model benchmark data and becoming the standard AX metric vendors report — neither is established yet.",
+  "competition": "GEO/AEO analytics players (Profound, Peec AI, Scrunch, Athena), agent-evals tooling, and potentially the labs' own developer/agent analytics; various YC W26/P26 agent-infrastructure peers."
+ },
+ "outlook_2029": "Binary outcome: if agent-mediated discovery becomes a recognized channel, Scope could be its Ahrefs and a strong acquisition target for a marketing/analytics platform; if labs standardize agent-facing surfaces with native analytics, it gets squeezed into a feature. Must convert early devtools adopters into a repeatable playbook and keep benchmarks credible across fast-moving model versions.",
+ "scores": {"market_size": 6, "defensibility": 4, "ai_depth": 5, "team_fit": 7, "overall_promise": 5},
+ "sources": [
+  "https://www.ycombinator.com/companies/scope",
+  "https://www.linkedin.com/company/tryscope",
+  "https://www.linkedin.com/posts/anand-arnaud-pajaniradjane_introducing-scope-yc-p26-the-platform-activity-7462573451334012928-F6aB",
+  "https://startground.com/y-combinator-spring-2026-startups/",
+  "https://www.linkedin.com/posts/y-combinator_scope-yc-p26-helps-companies-understand-activity-7459656078025338881-3qnt"
+ ]
+}

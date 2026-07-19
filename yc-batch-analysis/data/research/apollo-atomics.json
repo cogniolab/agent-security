@@ -1,0 +1,47 @@
+{
+ "name": "Apollo Atomics",
+ "slug": "apollo-atomics",
+ "batch_confirmed": true,
+ "batch_note": "YC LinkedIn post 'Apollo Atomics (YC P26)' and company LinkedIn '(YC P26)' confirm Spring 2026 batch.",
+ "one_liner": "Small modular nuclear reactors to power AI data centers; $24M seed, 20+ GW of LOIs",
+ "website": "https://www.apolloatomics.com/",
+ "location": "Cambridge, MA",
+ "team_size": "",
+ "founded": "2026",
+ "funding": "$24M seed backed by Sam Altman, with Genesis Fund, Intuition, New Era Ventures, Paperjet Ventures, and US NSF support",
+ "sector": "Energy & Climate",
+ "subsector": "compact nuclear (SMR) for data centers",
+ "what_they_do": "Apollo Atomics builds the most compact pressurized water reactors, targeting the highest uptime and sub-24-month deployment for data centers, industrial heat, and electricity. By redesigning one component of standard PWR technology — the steam generator — the plant becomes roughly 40x / an order of magnitude smaller, turning a decade-long construction project into a factory-built machine that fits on a truck. Customers are data center operators and hyperscalers sourcing 24/7 firm power for 2028–2035; the company claims 20+ GW of signed LOIs and plans a 1 MW demonstrator in 2027.",
+ "business_strategy": "The strategic insight is regulatory and supply-chain conservatism as a feature: instead of novel coolants (Oklo's fast reactor, Aalo's sodium-cooled XMR), Apollo keeps the PWR architecture regulators have licensed for 60 years and miniaturizes one component, which should compress NRC licensing risk while still achieving factory-built economics. The wedge — AI data center firm power — is currently the strongest demand signal in energy, and 20 GW of LOIs (however soft LOIs are) plus a Sam Altman-backed $24M seed buys credibility with hyperscalers. Sequencing is sensible: MIT research collaboration and a 1 MW demonstrator in 2027 before commercial units in 2028–2035. The honest caveat: they are years behind Oklo, Aalo (achieved criticality July 2026), X-energy and Kairos, capital requirements are in the billions, and LOIs convert to revenue only after licensing — the single hardest gate in the industry. As a venture bet it is well-constructed; as a business it is a decade-long execution gauntlet.",
+ "business_plan_gtm": "Direct enterprise/infrastructure sales to hyperscalers and data center developers signing long-horizon power agreements (LOIs now, PPAs/deployment contracts later); DOE/NSF and university partnerships de-risk the technical path. Expansion into industrial heat markets after the data-center beachhead. Effectively a milestone-driven capital-markets motion as much as a sales motion.",
+ "revenue_model": {"type": "Hardware + contracts", "detail": "Inferred: long-term power purchase agreements and/or reactor sales plus fuel and O&M contracts; pre-revenue until a licensed unit operates, with LOIs as pipeline evidence."},
+ "ai_strategy": {
+  "classification": "AI compute & energy infrastructure",
+  "depth": "proprietary models/hardware",
+  "how_they_leverage": "Apollo does not apply AI so much as sell the scarcest input of the AI buildout: firm 24/7 power. Its thesis is levered to continued frontier-model scaling and data center demand — if AI compute demand plateaus or grid/gas alternatives win, the premium for behind-the-meter nuclear shrinks. Proprietary value is in reactor engineering (compact steam generator design), not software."},
+ "critical_analysis": {
+  "strengths": [
+   "Deep technical founders: MIT nuclear PhD (Assil Halimi) paired with Tesla manufacturing experience (Drew Walker) — exactly the design+production combination SMRs need",
+   "Conservative technology choice (PWR) lowers licensing and fuel-supply risk versus exotic-coolant competitors",
+   "$24M seed with Sam Altman and NSF backing, MIT collaboration, and 20+ GW of LOIs signal unusual early validation",
+   "Rides the strongest structural demand curve in energy (AI data center power)"
+  ],
+  "risks": [
+   "NRC licensing timelines routinely slip years; the sub-24-month deployment claim is unproven and the 2027 demonstrator is only 1 MW",
+   "Requires orders of magnitude more capital than raised; financing risk across market cycles",
+   "Later than well-funded competitors (Oklo public, Aalo at criticality with $100M+, X-energy, Kairos, Last Energy) chasing the same hyperscaler contracts",
+   "LOIs are non-binding; hyperscalers hedge across many power vendors and may default to gas turbines and grid deals this decade"
+  ],
+  "moat": "Real if the compact steam generator design works and gets licensed — nuclear licensing itself becomes the moat (multi-year barrier to entry); until then the moat is team and design IP.",
+  "competition": "Oklo, Aalo Atomics, X-energy, Kairos Power, Last Energy, NuScale, Radiant; indirectly gas turbines, geothermal (Fervo), and grid PPAs for data centers."},
+ "outlook_2029": "By 2029 Apollo most likely has a licensed or near-licensed demonstrator and large contracted pipeline but little revenue — a well-funded pre-commercial company, with acquisition by or partnership with a hyperscaler/energy major plausible. Category-winner potential exists given design conservatism and team, but only if licensing stays on schedule and it raises hundreds of millions more. Must go right: 2027 demonstrator on time, NRC pathway progress, and LOI-to-contract conversion.",
+ "scores": {"market_size": 9, "defensibility": 7, "ai_depth": 3, "team_fit": 9, "overall_promise": 7},
+ "sources": [
+  "https://www.ycombinator.com/companies/apollo-atomics-inc",
+  "https://www.ycombinator.com/launches/QXj-apollo-atomics-the-modern-nuclear-company",
+  "https://www.apolloatomics.com/",
+  "https://finance.yahoo.com/sectors/energy/articles/apollo-atomics-announces-research-collaboration-150000203.html",
+  "https://glitchwire.com/news/apollo-atomics-is-building-nuclear-reactors-an-order-of-magnitude-smaller-than-e/",
+  "https://www.inc.com/lisa-bonos/5-companies-to-watch-from-y-combinators-spring-batch/91365219"
+ ]
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lattice Health — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Lattice Health</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Monitoring and governance-as-a-managed-service for deployed clinical/medical-imaging AI in hospitals</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Healthcare · Clinical AI governance / model monitoring and compliance</span>
+    <span><a href="https://www.latticehealthai.com" rel="noopener">www.latticehealthai.com</a></span>
+    <span><b>Team:</b> Solo or very small founding team (MD/MEng founder, Stanford CS PhD; exact count not public)</span><span><b>Founded:</b> 2025-2026 (inferred from batch)</span><span><b>Funding:</b> YC standard deal; no other funding publicly disclosed</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Lattice Health provides AI governance as a managed service for hospitals, focused first on deployed medical-imaging AI. It plugs in beside the imaging pipeline as a read-only observer and continuously measures each model&#x27;s agreement with radiologist reads, drift over time, and performance across patient subgroups. Output is a cryptographically signed daily report per stakeholder role covering drift, fairness, posture, and reader feedback, with missed reports treated as SLA events.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The wedge is compliance-grade evidence for hospital AI committees — a need created by the explosion of deployed imaging AI (hundreds of FDA-cleared models) colliding with emerging governance expectations (FDA PCCP guidance, Joint Commission/CHAI assurance frameworks, state AI laws). Read-only observation is a shrewd design choice: it avoids becoming a safety-critical system itself, sidesteps FDA classification questions, and makes vendor-neutral deployment politically easy inside hospital IT. The managed-service framing (&#x27;one signed PDF per role&#x27;) sells to under-resourced hospital governance committees rather than requiring data-science staffing. Risks in the strategy: the buyer (quality/compliance office) has small budgets and slow cycles; imaging-AI monitoring may be a feature that platform incumbents (Aidoc, Bayer Calantic, Sectra/PACS vendors) bundle; and &#x27;governance&#x27; markets often lag until regulation forces spend — timing depends on enforcement pressure that is still forming.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Direct sales/design-partner motion with hospital radiology and AI-governance committees; land with imaging AI monitoring, expand to all clinical AI models in the institution as governance mandates broaden. Likely priced per-model or per-institution annual contracts as a managed service (inferred). Health-system sales cycles imply slow initial growth.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>SaaS subscription</span>
+     <p style='margin:6px 0'>Managed-service subscription — likely annual per-hospital or per-monitored-model fees with SLA commitments. Inferred; pricing not public.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>Agent infrastructure (picks &amp; shovels)</span>
+     <span class='tag'>AI depth: deep integration</span>
+     <p style='margin:6px 0'>Lattice is meta-AI: statistical monitoring, drift detection, and subgroup fairness analysis over other vendors&#x27; clinical models, plus report generation. Its value is mostly independent of frontier-model progress — indeed, more deployed clinical AI means more demand. Modest LLM use for reporting; the hard parts are DICOM/PACS integration, ground-truth extraction from radiologist reads, and trustworthy metrics. Not exposed to model-provider squeeze; exposed instead to monitoring being commoditized as a platform feature.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Rides a structural tailwind: hospitals deploying dozens of AI models with no monitoring infrastructure, and regulators/accreditors starting to demand evidence</li><li>Read-only, vendor-neutral architecture lowers deployment friction and liability</li><li>Founder has rare clinical (MD, neurosurgery training) + technical (Stanford CS PhD) credibility for this buyer</li><li>Signed, role-sized reporting is a concrete, differentiated artifact vs. dashboard-ware</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Governance budgets are small and discretionary until regulation has teeth — market timing risk</li><li>Imaging AI platforms/marketplaces (Aidoc, Blackford, Bayer Calantic) and PACS vendors can bundle monitoring natively</li><li>Hospital sales cycles of 9-18 months strain a seed-stage solo-founder company</li><li>Ground truth for drift (radiologist agreement) is noisy; false alarms could erode trust</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Modest: integration depth into imaging pipelines and accumulated longitudinal performance data per hospital create stickiness, but the category could be absorbed by deployment platforms.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Aidoc/Blackford/Bayer Calantic orchestration platforms adding monitoring; general ML-monitoring vendors (Arize, Fiddler) if they verticalize; academic/health-system in-house efforts; CHAI-aligned assurance-lab startups.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Most likely a focused niche leader in clinical AI assurance serving dozens of health systems, or acquired by an imaging-AI platform or EHR/quality vendor as regulation matures. What must go right: governance requirements harden into mandates (Joint Commission/CMS), and Lattice becomes the default evidence layer before platforms bundle it.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/lattice-health" rel="noopener">ycombinator.com/companies/lattice-health</a> · <a href="https://www.latticehealthai.com/" rel="noopener">latticehealthai.com/</a> · <a href="https://www.linkedin.com/posts/y-combinator_lattice-health-latticehealthaicom-makes-activity-7470520225650896896-4vWU" rel="noopener">linkedin.com/posts/y-combinator_lattice-health-latticehealth…</a> · <a href="https://yctierlist.com/s26/lattice-health/" rel="noopener">yctierlist.com/s26/lattice-health/</a></div>
+</div></body></html>

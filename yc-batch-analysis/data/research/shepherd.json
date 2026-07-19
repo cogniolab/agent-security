@@ -1,0 +1,46 @@
+{
+ "name": "Shepherd",
+ "slug": "shepherd",
+ "batch_confirmed": true,
+ "batch_note": "Confirmed: YC directory page (ycombinator.com/companies/shepherd-3) in 2026 listings and P26 batch coverage identify Shepherd as part of the Spring 2026 (P26) batch.",
+ "one_liner": "Ingests every tool your team uses into one unified memory that you can index and agents can act on",
+ "website": "https://askshepherd.ai",
+ "location": "San Francisco, CA",
+ "team_size": "",
+ "founded": "2025",
+ "funding": "YC standard deal; no other funding disclosed",
+ "sector": "AI Infrastructure",
+ "subsector": "organizational memory / context layer for agents",
+ "what_they_do": "Shepherd runs in the background and automatically ingests Slack messages, calls, email, Notion, Google Drive/Docs, Calendar, GitHub, Linear, and Stripe into one unified company memory with no tagging required. Teams query it directly ('know everything happening at your company') and expose it to coding agents via MCP for Claude Code, Codex, and Cursor. CEO has a Stanford EE+CS background with published research.",
+ "business_strategy": "Shepherd's wedge is the horizontal context problem: agents are only as good as the organizational context they can access, and that context is fragmented across a dozen SaaS tools. Building the memory layer (rather than another agent) is the right altitude for the P26 era — every agent the customer adopts becomes a consumer of Shepherd rather than a competitor, and MCP gives a standardized distribution rail into Claude Code/Codex/Cursor. The problem is that this is one of the most contested layers in software: Glean owns enterprise search, Notion/Slack/Microsoft own the source data and are shipping native AI memory, and multiple memory startups (Letta, Mem0, Zep, Supermemory) attack from the infra side. A zero-setup, passive-ingestion product for startups is a plausible beachhead against Glean's heavyweight enterprise motion, but the strategy depends on winning trust for near-total data access from day one — the hardest permission ask in B2B — with a thin brand.",
+ "business_plan_gtm": "Target: startups and SMB teams already living in Slack/Notion/GitHub who want plug-and-play memory without enterprise-search deployment; bottom-up PLG motion (install integrations, value accrues passively), expanding to per-seat team plans and later security/compliance tiers for larger orgs. Pricing not public; likely per-seat SaaS (inferred).",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Not publicly stated; inferred per-seat subscription with tiers by integrations/retention, potentially plus usage-based API/MCP access for agent queries."},
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "deep integration",
+  "how_they_leverage": "Value is in the ingestion pipeline, entity resolution, and retrieval quality across heterogeneous tools — turning exhaust (messages, calls, commits) into structured memory agents can act on via MCP. Model-agnostic and structurally long model progress: better models make richer use of the same memory. The bet is that context aggregation, not model capability, is the binding constraint on useful agents; the threat is that labs and workspace incumbents build first-party connectors that make third-party memory redundant."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Right layer at the right time: agent adoption makes unified context a prerequisite, and MCP standardization is a tailwind",
+   "Zero-tagging passive ingestion removes the adoption tax that killed prior knowledge-management tools",
+   "Agent-agnostic position — every new agent is a customer of the memory, not a competitor"
+  ],
+  "risks": [
+   "Direct collision with Glean (moving down-market), Notion/Slack/Microsoft native AI, and lab-built connectors (e.g., Claude's native integrations) — the layer may be absorbed from both sides",
+   "Requires OAuth access to essentially all company data; security posture and trust are existential for a young startup",
+   "Crowded memory cohort (Mem0, Letta, Zep, Supermemory, other P26 memory startups) compressing differentiation",
+   "Retrieval quality across messy heterogeneous data is hard; a mediocre answer rate erodes the 'source of truth' claim quickly"
+  ],
+  "moat": "Potentially strong if achieved: accumulated organizational memory is high-switching-cost by nature. But the moat only exists after long tenure; at entry the product is replicable and incumbents own the source data.",
+  "competition": "Glean, Notion AI/Slack AI/Microsoft 365 Copilot on the incumbent side; Mem0, Letta, Zep, Supermemory and other agent-memory startups; lab-native connector ecosystems (MCP directories, ChatGPT connectors)."
+ },
+ "outlook_2029": "Most likely acquired by a workspace platform or agent lab wanting a cross-tool memory layer, or squeezed if native connectors reach parity. To win independently it must nail retrieval quality, pass enterprise security bars early, and make its memory the default MCP context source for popular coding/work agents.",
+ "scores": {"market_size": 8, "defensibility": 5, "ai_depth": 6, "team_fit": 6, "overall_promise": 6},
+ "sources": [
+  "https://www.ycombinator.com/companies/shepherd-3",
+  "https://askshepherd.ai/",
+  "https://www.extruct.ai/data-room/ycombinator-companies-p26/",
+  "https://www.productmarketfit.tech/p/yc-p26-batch-the-full-breakdown"
+ ]
+}

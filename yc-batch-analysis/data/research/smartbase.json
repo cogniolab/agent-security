@@ -1,0 +1,30 @@
+{
+ "name": "Smartbase",
+ "slug": "smartbase",
+ "batch_confirmed": true,
+ "batch_note": "yctierlist.com/s26/ (Spring 2026) page exists; listed in startground.com Spring 2026 batch overview and YC directory.",
+ "one_liner": "AI-native ERP for manufacturers",
+ "website": "https://smartbase.so/",
+ "location": "San Francisco, CA",
+ "team_size": "2 (co-founders Sam Goldman, CEO, and Taira, CTO)",
+ "founded": "2025",
+ "funding": "YC standard deal; no additional round publicly disclosed",
+ "sector": "B2B Software",
+ "subsector": "AI-native ERP / manufacturing back-office automation",
+ "what_they_do": "Smartbase builds an AI-native ERP for manufacturers that does the office work rather than just recording it: automating quoting, order entry, purchase-order drafting, supplier data reconciliation, and follow-ups without manual data entry. Customers are small-to-mid manufacturers; the first customer signed a ~$100k annual contract plus a $150k implementation fee, and the company went from $0 to $171k contracted ARR in six weeks.",
+ "business_strategy": "The wedge is 'the ERP that does the work' — attacking legacy manufacturing ERPs (Epicor, JobBOSS, Global Shop, Plex) whose users hate them but rarely switch, by leading with labor automation (quoting, order entry) that pays for itself in headcount rather than with a better system of record. This is the right insertion point: quoting/order-entry automation can be sold before a full ERP rip-and-replace, then expand into becoming the system of record — the classic wedge-then-platform sequencing. The $150k implementation fee on the first deal signals a services-heavy, sales-led motion, which is realistic for manufacturing but caps velocity and looks more like vertical-SaaS-plus-services than product-led hypergrowth. Key strategic question is whether incumbents (or well-funded quoting tools like Paperless Parts) bolt on AI agents faster than Smartbase can become trusted enough to own the ledger of record — history says ERP displacement is brutally slow, but AI-doing-the-work is the first genuinely new displacement vector in decades. They cite a $6B vertical with real switching appetite.",
+ "business_plan_gtm": "Target: SMB/mid-market manufacturers (job shops, custom manufacturers) drowning in manual quoting and order administration. Sales-led with paid implementations; land with quote/order automation, expand toward full ERP replacement. Pricing posture: high-ACV annual contracts (~$100k) plus large implementation fees, per first signed deal.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Annual SaaS contracts (~$100k first deal) plus one-time implementation fees ($150k first deal); over time likely per-site/per-module pricing. Based on publicly reported first-customer economics."},
+ "ai_strategy": {
+  "classification": "Vertical AI application",
+  "depth": "deep integration",
+  "how_they_leverage": "AI agents perform the ERP workflows themselves — reading RFQs and drawings to draft quotes, entering orders, drafting POs, reconciling supplier data, chasing terms — rather than offering a copilot beside a legacy ERP. Value scales directly with frontier model improvement (better document understanding and agentic reliability lowers their delivery cost), so they benefit from base-model progress but hold customer-specific process data and the system-of-record position as their own asset. CTO's AWS SageMaker inference background supports the enterprise AI infrastructure claim."},
+ "critical_analysis": {
+  "strengths": ["Exceptional early monetization: $0 to $171k contracted ARR in six weeks with a ~$250k first deal", "Wedge (quoting/order entry) monetizes labor savings, a budget line far larger than software budgets", "Manufacturing ERP incumbents are old, hated, and slow — genuine displacement appetite", "Complementary founders: repeat CEO plus ex-AWS SageMaker inference engineer"],
+  "risks": ["ERP replacement cycles are notoriously long; services-heavy implementations limit scaling velocity", "Incumbents (Epicor, ECI, Plex/Rockwell) and quoting specialists (Paperless Parts) are adding AI to entrenched installed bases", "N=1 revenue proof; $171k contracted ARR may rest on one or two customers", "Trust bar for an AI system that autonomously touches orders, POs, and money is very high; one bad error can kill a reference market"],
+  "moat": "Weak now, potentially strong later: becoming the system of record plus accumulated shop-specific process automation creates classic ERP lock-in, but only after surviving a long, service-intensive land phase.",
+  "competition": "Legacy manufacturing ERPs (Epicor, JobBOSS/ECI, Global Shop, Plex, NetSuite), modern manufacturing SaaS (Fulcrum), AI quoting tools (Paperless Parts), and multiple YC 'AI ERP/back-office for manufacturing' peers across recent batches."},
+ "outlook_2029": "Most likely a solid vertical SaaS company in the low tens of millions ARR if implementation can be productized; category-winner upside exists because ERP lock-in is winner-take-most within a niche. What must go right: repeatable sub-90-day implementations, error rates low enough for autonomy, and 20+ reference customers before incumbents' AI catches up.",
+ "scores": {"market_size": 7, "defensibility": 6, "ai_depth": 6, "team_fit": 7, "overall_promise": 7},
+ "sources": ["https://www.ycombinator.com/companies/smartbase", "https://smartbase.so/", "https://yctierlist.com/s26/smartbase/", "https://startground.com/y-combinator-spring-2026-startups/", "https://altss.com/companies/yc/smartbase"]
+}

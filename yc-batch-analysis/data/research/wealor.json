@@ -1,0 +1,47 @@
+{
+ "name": "Wealor",
+ "slug": "wealor",
+ "batch_confirmed": true,
+ "batch_note": "Altss YC profile identifies Wealor as YC P26 (Spring 2026); YC directory profile and YC's launch tweet corroborate; also listed in New Economies' Spring 2026 batch coverage.",
+ "one_liner": "AI-native platform for wealth managers: a centralized source of truth across wealth, tax, and legal with agents that automate operational work",
+ "website": "https://wealor.ai",
+ "location": "San Francisco, CA",
+ "team_size": "2 (founders)",
+ "founded": "2026",
+ "funding": "$500K raised (YC standard deal)",
+ "sector": "Fintech",
+ "subsector": "wealth management operations / RIA back-office AI",
+ "what_they_do": "Wealor builds a centralized, queryable source of truth for every client at a wealth-management firm, ingesting conversations, financial documents, tax returns, legal documents, custodial systems, and internal workflows. On top of it sit specialized agents — a Tax Planning Agent (reads returns, K-1s, tax lots to prepare conversion and gain-planning analysis), an Estate & Insurance Agent (reviews trusts, beneficiaries, coverage for gaps), and operational agents that execute account opening, subscriptions, and rebalancing across partner portals and legacy systems via APIs and browser automation. Founded by Karim Bouri (ML/software engineer, ex-private-investment structuring; Berkeley/Polytechnique/HEC/ENSAE) and Pierre Depuydt (ex-BCG, Tiffany & Co. finance; Polytechnique/X-HEC/Berkeley).",
+ "business_strategy": "The wedge is the operational drudgery of RIAs and multi-family offices — a fragmented, document-heavy workflow spread across custodians, tax, and legal that legacy wealth-tech (Addepar, Orion, Envestnet, Salesforce FSC) records but does not execute. Positioning as the cross-domain data layer plus execution agents (including browser automation against portals that lack APIs) is a sound response to the industry's integration mess, and tax/estate analysis is a high-value, fee-justifying deliverable advisors currently outsource or skip. The strategy's soundness hinges on two things: whether firms will trust agents with regulated, high-stakes client operations (errors in tax or trading are costly and E&O-liable), and whether Wealor can win distribution before incumbents bolt agents onto their entrenched systems of record — Addepar and Orion own the data relationships Wealor must ingest. Competing against well-funded peers attacking the same RIA-ops problem (e.g., Powder, Farther's internal stack, Jump, Zocks on the meeting side) means the differentiator must be execution depth across legacy systems, which is operationally hard to scale firm-by-firm.",
+ "business_plan_gtm": "Target segment is independent RIAs and multi-family offices with lean ops teams and fragmented tooling. GTM is sales-led with design-partner deployments (typical for regulated, integration-heavy products at this stage), landing with one high-pain workflow (tax planning or account opening) and expanding to the full ops layer. Pricing not public; likely per-advisor or per-firm SaaS with implementation, potentially priced against ops headcount saved (inferred).",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Likely annual per-firm/per-advisor subscription tiered by AUM or seats, possibly with onboarding fees. Inferred — no public pricing; company is very early ($500K raised, pre-scale)."},
+ "ai_strategy": {
+  "classification": "Vertical AI application",
+  "depth": "deep integration",
+  "how_they_leverage": "LLMs extract and normalize unstructured financial/tax/legal documents into a structured client graph, and agents act on it — analysis (Roth conversions, gain planning, estate gaps) plus execution via APIs and browser automation across legacy custodial portals. The defensible layer is not the model but the normalized cross-domain client data and the workflow/portal integrations; frontier-model improvement is a tailwind that raises extraction and reasoning quality. Dependence on general-purpose computer-use agents maturing is a double-edge: it enables their execution story but also lowers the barrier for competitors to replicate it."},
+ "critical_analysis": {
+  "strengths": [
+   "High-pain, high-willingness-to-pay vertical: RIA ops are manual, fragmented, and compliance-burdened",
+   "Cross-domain scope (wealth + tax + legal) targets work advisors currently can't deliver profitably",
+   "Execution agents (not just chat/copilot) aim at labor replacement, a stronger value claim",
+   "Credible founder pairing of ML engineering and wealth/strategy domain exposure"
+  ],
+  "risks": [
+   "Trust and liability barrier: firms are slow to let agents touch client accounts, tax positions, and trades; one error can kill a logo",
+   "Incumbent systems of record (Addepar, Orion, Envestnet, Salesforce FSC) control the data and can ship agent features to their installed base",
+   "Crowded emerging field (Powder, Jump, Zocks, Farther-style AI-native RIAs) with limited visible differentiation yet",
+   "Browser-automation integrations are brittle and scale poorly across heterogeneous custodian/portal stacks"
+  ],
+  "moat": "Potential moat is the accumulated, normalized client data graph and firm-specific workflow integrations — real switching costs if achieved, but nothing proprietary today; the concept is replicable and the moat must be earned deployment by deployment.",
+  "competition": "Powder (YC-adjacent, doc extraction for advisors), Jump and Zocks (advisor AI meeting/ops), Addepar/Orion/Envestnet adding AI, Salesforce FSC; more broadly AI-native RIAs like Farther building this in-house."},
+ "outlook_2029": "Base case is a solid niche vendor or acquisition target for a wealth-tech platform (Addepar/Orion class) seeking an agent layer; category-winner odds depend on landing enough mid-size RIAs to make its client-data graph the operating layer before incumbents ship credible agents. Must go right: early lighthouse RIA deployments with provable ops-cost reduction, spotless compliance record, and integration coverage across the top custodians.",
+ "scores": {"market_size": 6, "defensibility": 5, "ai_depth": 6, "team_fit": 6, "overall_promise": 6},
+ "sources": [
+  "https://www.ycombinator.com/companies/wealor",
+  "https://wealor.ai/",
+  "https://altss.com/companies/yc/wealor",
+  "https://x.com/ycombinator/status/2060372248201232401",
+  "https://www.neweconomies.co/p/y-combinator-spring-2026-batch",
+  "https://pitchbook.com/profiles/company/1366158-07"
+ ]
+}

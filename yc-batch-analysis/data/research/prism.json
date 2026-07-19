@@ -1,0 +1,57 @@
+{
+ "name": "Prism",
+ "slug": "prism",
+ "batch_confirmed": true,
+ "batch_note": "YC directory (companies/tryprism), YC LinkedIn post explicitly tags 'Prism (YC P26)', and yctierlist.com/s26/tryprism/ (Spring 2026 pages).",
+ "one_liner": "AI-native recruiting agency",
+ "website": "https://tryprism.com (YC directory slug: tryprism)",
+ "location": "London, United Kingdom",
+ "team_size": "4",
+ "founded": "2025",
+ "funding": "YC standard deal; no other funding publicly disclosed",
+ "sector": "B2B Software",
+ "subsector": "AI recruiting agency / talent sourcing",
+ "what_they_do": "Prism is an AI-native recruiting agency: companies brief them in a Slack channel, Prism's agents source, engage, and screen candidates, and the client only steps in to interview and make offers. They charge a contingency fee of 15% of first-year salary when a candidate they found signs. The claimed engine is a proprietary people-search system that scored 89.6 on a public sourcing benchmark, reportedly 21+ points above published baselines.",
+ "business_strategy": "The wedge is deliberate: rather than selling recruiting software to recruiters (a crowded, churn-prone market), Prism sells the outcome — hires — as a full-stack agency, capturing agency-level economics (15% of salary, i.e., $15-30k+ per placement) with AI doing the labor. This is the classic 'AI-enabled services' arbitrage: agency pricing with software margins. Positioning against traditional contingency agencies (Robert Half, boutiques) is on speed and cost-of-delivery; against sourcing software (LinkedIn Recruiter, Gem, Juicebox/PeopleGPT) it avoids competing on seats entirely. The risk in the sequencing is that services revenue scales with placements, not ARR, and the benchmark-led differentiation claim is hard for buyers to verify; long-term they must either build brand/liquidity like an agency or productize. Sound wedge, but the category is one of the most crowded AI-services plays in recent YC batches.",
+ "business_plan_gtm": "Target: startups and growth companies hiring technical and GTM roles who would otherwise use contingency recruiters. Motion is low-friction sales-led: brief via Slack, pay only on hire (15% of first-year salary), which removes adoption risk and undercuts 20-25% traditional agency fees. Expansion path is share-of-hires per client, then likely productizing the sourcing engine. Success-fee pricing is known and public.",
+ "revenue_model": {
+  "type": "Services & outcome-based",
+  "detail": "Contingency recruiting fee: 15% of first-year salary per successful placement, paid only on signed hires. Stated publicly on their launch."
+ },
+ "ai_strategy": {
+  "classification": "AI-enabled service",
+  "depth": "deep integration",
+  "how_they_leverage": "AI agents replace the recruiter's core labor loop — sourcing, outreach, engagement, and screening — so one small team can deliver agency throughput. The differentiator is a proprietary people-search/ranking engine (benchmark score 89.6 on a public sourcing benchmark), implying investment in retrieval and candidate-data infrastructure beyond prompt-wrapping. As base models improve, generic sourcing gets commoditized; their durable asset must be candidate-graph data, engagement outcome data (who replies, who accepts), and the benchmark-topping search layer."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Outcome-based pricing (15% of first-year salary) removes buyer risk and undercuts traditional 20-25% agency fees",
+   "Full-stack agency model captures far more value per customer than per-seat sourcing SaaS",
+   "Claimed benchmark-leading proprietary people-search engine suggests real technical differentiation, not a wrapper",
+   "Recruiting is a massive, fragmented services market ($150B+ globally) ripe for AI cost-structure disruption"
+  ],
+  "risks": [
+   "Extremely crowded space: dozens of AI recruiting startups (incl. many YC peers) plus LinkedIn itself moving into AI sourcing",
+   "Services revenue is lumpy and cyclical with hiring markets; placements don't compound like ARR",
+   "Candidate-side backlash to AI outreach and rising spam could degrade reply rates for everyone, eroding the model",
+   "Thin verifiable moat: benchmark claims are self-selected, and clients can multi-home across agencies at zero cost in a contingency model"
+  ],
+  "moat": "Currently thin-to-moderate: the sourcing engine and accumulating engagement/outcome data are the only defensible assets; contingency recruiting has no lock-in and clients routinely use multiple agencies simultaneously.",
+  "competition": "Traditional contingency agencies, LinkedIn Recruiter/AI, Juicebox (PeopleGPT), Mercor, Paraform, and multiple YC AI-recruiting startups (e.g., Apriora, OptimHire); the benchmark they topped was built by a direct competitor."
+ },
+ "outlook_2029": "Most likely outcome: a profitable niche AI recruiting agency or an acqui-hire target for a talent platform; category-winner odds are modest given crowding. To win big they must convert the sourcing-engine edge into a data flywheel and expand from placements into an always-on hiring layer for clients before contingency economics get competed down.",
+ "scores": {
+  "market_size": 8,
+  "defensibility": 4,
+  "ai_depth": 6,
+  "team_fit": 6,
+  "overall_promise": 6
+ },
+ "sources": [
+  "https://www.ycombinator.com/companies/tryprism",
+  "https://www.ycombinator.com/launches/QOK-prism-ai-native-recruiting-agency",
+  "https://yctierlist.com/s26/tryprism/",
+  "https://www.linkedin.com/posts/y-combinator_prism-yc-p26-is-an-ai-native-recruiting-activity-7462215458650427392-c6y7",
+  "https://www.workatastartup.com/companies/tryprism"
+ ]
+}

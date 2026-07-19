@@ -1,0 +1,30 @@
+{
+ "name": "Drafted",
+ "slug": "drafted",
+ "batch_confirmed": true,
+ "batch_note": "Launch HN explicitly titled 'Drafted (YC P26)'; YC directory lists Spring 2026.",
+ "one_liner": "Multimodal generative AI models for residential architecture — design a custom home's floor plans, elevations, and 3D model in seconds.",
+ "website": "https://drafted.ai",
+ "location": "San Francisco, CA",
+ "team_size": "9",
+ "founded": "2025",
+ "funding": "$17.5M raised from YC, Buckley Ventures, Patrick Collison, Ben Silbermann, Jack Altman, Samsung NEXT, Charlie Songhurst and others (reported ~$16-17.5M).",
+ "sector": "Real Estate & Proptech",
+ "subsector": "generative AI for residential architecture / home design",
+ "what_they_do": "Drafted builds multimodal generative models purpose-trained for residential architecture: users sketch a footprint, define rooms and constraints, and the system generates coherent, constraint-respecting floor plans, elevations and 3D home designs, exportable to CAD/PDF for the downstream design and construction process. Early traction is consumer-scale: ~120,000 users generated 325,000+ floor plans in one month. Customers span homeowners, builders, and architects.",
+ "business_strategy": "The wedge is proprietary domain models rather than a wrapper: generic diffusion/LLM models cannot produce buildable, dimensionally-consistent floor plans, so Drafted's constraint-aware architecture models attack a real technical gap. Strategically, they entered through the prosumer/consumer top-of-funnel (viral free design tool) to build a data flywheel of plans and edits, with the monetizable end-state likely in the builder/architect workflow where plans have dollar value. This sequencing — consumer scale first, professional depth second — mirrors Canva/Figma logic and is sound, though conversion from dreamers to paying builders is the unproven leap. Positioning against Autodesk/Revit is complementary-then-substitutive (export to CAD now, absorb workflow later). The $17.5M raise pre-Demo-Day signals investor conviction and buys time to bridge the consumer-to-pro chasm; key strategic risk is that home design frequency is low per user, so LTV depends on reaching professionals.",
+ "business_plan_gtm": "PLG/viral consumer motion (social and word-of-mouth drove 120K users in a month) with likely freemium-to-paid tiers, then upmarket expansion to custom-home builders, developers, and residential architects. Export interoperability (CAD, PDF) is the bridge into professional workflows; pricing posture not yet public.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: freemium consumer tool converting to paid subscription tiers for serious homeowners, builders and architects, possibly with usage-based generation credits. Not explicitly stated publicly."},
+ "ai_strategy": {
+  "classification": "Vertical AI application",
+  "depth": "proprietary models/hardware",
+  "how_they_leverage": "They train their own multimodal generative models for spatial/architectural design where frontier LLMs fail on geometric consistency and building constraints — genuine model differentiation, plus a growing data loop from hundreds of thousands of user-generated and edited plans. As base models gain spatial reasoning they face erosion at the edges, but domain training data, constraint solvers, and CAD-format output keep a defensible layer. Team includes researchers from Stanford, Autodesk, Brown, Adobe."},
+ "critical_analysis": {
+  "strengths": ["Explosive organic traction (120K users, 325K+ plans in one month) — rare in the batch", "Proprietary domain models where general-purpose AI genuinely underperforms", "Strong, well-capitalized team ($17.5M, elite angels) with mixed research + architecture DNA", "Data flywheel: every generated and edited plan improves the model"],
+  "risks": ["Consumer home design is a low-frequency, curiosity-heavy use case — viral users may not convert to revenue", "Autodesk/Higharc/TestFit and other AEC AI players could bundle similar generation into entrenched pro workflows", "Regulatory reality: plans still need licensed architects/engineers for permitting, capping how much value Drafted can capture", "Frontier multimodal models improving at spatial reasoning could narrow the technical gap"],
+  "moat": "Moderate and building: proprietary training data and constraint-aware generation are real, but the pro-workflow lock-in that would make it durable doesn't exist yet.",
+  "competition": "Higharc, TestFit, Finch3D, Autodesk Forma; YC peers ArchiLabs (AI CAD for AEC) and other P26 AEC startups; indirectly Planner 5D and consumer design tools."},
+ "outlook_2029": "Plausible category winner in AI-native home design if they convert consumer scale into builder/architect subscriptions; otherwise a strong acquisition target for Autodesk or a homebuilding platform. What must go right: monetization of the funnel and defensible penetration of professional workflows before incumbents bundle generation.",
+ "scores": {"market_size": 7, "defensibility": 7, "ai_depth": 8, "team_fit": 8, "overall_promise": 8},
+ "sources": ["https://news.ycombinator.com/item?id=48543908", "https://www.ycombinator.com/companies/drafted", "https://www.ycombinator.com/launches/Qa2-drafted-ai-design-a-home-instantly-using-ai", "https://aibusinessweekly.net/p/drafted-ai-home-design-funding-floor-plans", "https://x.com/ycombinator/status/2060390756154769500"]
+}

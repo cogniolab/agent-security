@@ -1,0 +1,30 @@
+{
+ "name": "Oddpool",
+ "slug": "oddpool",
+ "batch_confirmed": true,
+ "batch_note": "YC launch page, YC X/Twitter ('Oddpool ... YC P26'), and Dealroom ('launches from YC Spring 2026') confirm Spring 2026 (P26). Note yctierlist.com uses an /s26/ path for this Spring 2026 page.",
+ "one_liner": "Institutional infrastructure for prediction markets: access, search, and analyze every venue from one place",
+ "website": "https://www.oddpool.com/",
+ "location": "San Francisco Bay Area",
+ "team_size": "2",
+ "founded": "2026",
+ "funding": "",
+ "sector": "Fintech",
+ "subsector": "Prediction-market data infrastructure / market data API",
+ "what_they_do": "Oddpool is the institutional data layer for prediction markets. It captures every trade and order-book update across venues (currently Kalshi and Polymarket), normalizes them under universal tickers, and exposes them via a single API with tick-level history and full order-book depth back to March 2026. Features include whale-trade tracking (trades >$500 flagged in real time) and cross-venue arbitrage detection with net-of-fees profit pre-calculated, aimed at quant and institutional desks.",
+ "business_strategy": "Oddpool is running the classic 'sell picks and shovels to a gold rush' play: rather than bet on any single prediction-market venue, it becomes the normalized data and connectivity layer across all of them, monetizing the structural adoption of prediction markets by institutional/quant desks. This is a well-timed wedge — prediction-market volumes and legitimacy (Kalshi, Polymarket) surged into 2026, and institutions need Bloomberg/exchange-grade normalized data before they can trade at scale, which almost nobody supplies today. The universal-ticker normalization and historical tick data are the durable assets: whoever accumulates the cleanest cross-venue history and the widest venue coverage becomes the default data vendor, a genuinely winner-take-most position (cf. market-data incumbents). Key strategic risks are venue concentration (Kalshi/Polymarket could restrict or monetize their own data/APIs) and the small TAM if institutional prediction-market trading stalls. Strong founder pedigree (Bloomberg trading systems, ML at Microsoft) fits the data-infra thesis well.",
+ "business_plan_gtm": "Target segment is quant funds, prop desks, and institutional traders entering prediction markets. Motion is bottom-up developer/API adoption (data + alerts) expanding into enterprise data-subscription contracts. Expansion path: add venues, deepen history, layer analytics/execution. Pricing posture likely tiered API/data subscription (usage + enterprise seats).",
+ "revenue_model": {"type": "API & platform fees", "detail": "Data/API subscription with tiered access to real-time feeds, historical tick data, and analytics; likely usage-based plus enterprise data contracts. Inferred from a single-API market-data product; exact pricing not public."},
+ "ai_strategy": {
+   "classification": "Agent infrastructure (picks & shovels)",
+   "depth": "application layer",
+   "how_they_leverage": "Oddpool is primarily data/quant infrastructure rather than an AI product; ML/quant expertise underpins normalization, arbitrage detection, and signal features. Its data feeds could become the substrate for AI trading agents on prediction markets, so it benefits from AI adoption as a supplier rather than depending on frontier models itself. AI depth is modest; the value is the data asset."},
+ "critical_analysis": {
+   "strengths": ["Well-timed picks-and-shovels wedge into a fast-growing, legitimizing prediction-market space", "Normalized cross-venue data and historical tick archive are compounding, hard-to-replicate assets", "Founders with directly relevant Bloomberg trading-systems and ML backgrounds", "Neutral infra positioning avoids picking a venue winner"],
+   "risks": ["Venue dependence: Kalshi/Polymarket could restrict APIs or sell their own institutional data, squeezing the middle", "TAM is gated on institutional prediction-market trading actually scaling", "Regulatory uncertainty around prediction markets (CFTC posture) could chill institutional demand", "Low barrier for a well-funded data vendor (or Bloomberg/Kaiko-type incumbent) to enter once volumes justify it"],
+   "moat": "Emerging data moat: the most complete, normalized cross-venue history and widest venue coverage create switching costs and network effects; weak until coverage/history lead is decisive.",
+   "competition": "Prediction-market venues' own data offerings (Kalshi, Polymarket), crypto/market-data vendors (Kaiko, Amberdata), and other prediction-market analytics tools/startups."},
+ "outlook_2029": "Most likely the default institutional data vendor for prediction markets if the category scales — a small but defensible Bloomberg-of-prediction-markets — or an acquisition target for a market-data incumbent or a venue. What must go right: institutional prediction-market volume growth, maintaining a decisive venue-coverage/history lead, and surviving venue attempts to disintermediate data.",
+ "scores": {"market_size": 6, "defensibility": 6, "ai_depth": 3, "team_fit": 8, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/oddpool", "https://www.ycombinator.com/launches/QKF-oddpool-the-institutional-data-layer-for-prediction-markets", "https://app.dealroom.co/news/note/oddpool-launches-from-yc-spring-2026-institutional-data-layer-for-prediction-markets", "https://www.oddpool.com/", "https://yctierlist.com/s26/oddpool/"]
+}

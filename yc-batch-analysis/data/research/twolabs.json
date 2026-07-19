@@ -1,0 +1,51 @@
+{
+ "name": "Twolabs",
+ "slug": "twolabs",
+ "batch_confirmed": true,
+ "batch_note": "Explicit 'Twolabs (YC P26)' in YC LinkedIn post and founder LinkedIn profile. YC directory title currently reads 'Humanoid robot platform for builders' while launch materials emphasize elder care — possible early repositioning worth watching.",
+ "one_liner": "Humanoid robots for elder care",
+ "website": "https://www.twolabs.ai/",
+ "location": "San Francisco, CA",
+ "team_size": "2",
+ "founded": "2026",
+ "funding": "YC standard deal (Spring 2026); no additional round publicly disclosed",
+ "sector": "Robotics",
+ "subsector": "humanoid / semi-humanoid robots for caregiving and senior living",
+ "what_they_do": "Twolabs builds semi-humanoid caregiving robots for nursing homes, senior living communities, and care facilities, targeting everyday resident support: feeding, dressing, medication assistance, object retrieval, and social/emotional companionship. The company builds the full stack in-house — robot hardware (first design named 'Tobi'), VLA (vision-language-action) model training, and a 'social intelligence' layer. Founded by Danyal Ahmad and Sardor Rahmatulloev (Cornell CS; led a 40+ engineer autonomous-robotics team; ex-Meta Superintelligence Labs, GPU optimization and foundation-model training).",
+ "business_strategy": "The contrarian wedge is deliberate: while Figure, 1X, Tesla and Chinese humanoid makers chase logistics and manufacturing, Twolabs targets elder care, where the demand driver (caregiver shortage, aging demographics) is structural and willingness to pay is institutional. Strategically this is a barbell bet — the market pull is real and underserved, but they have chosen the hardest possible technical entry point: feeding and dressing frail humans are among the most difficult manipulation and safety problems in all of robotics, with near-zero tolerance for error and heavy liability exposure. A sounder sequencing would be non-contact tasks first (delivery, monitoring, companionship) and contact care much later; their launch list suggests they know this but the headline promise outruns near-term capability. Full-stack in-house (hardware + models) with a 2-person team is a capital-intensity mismatch that only works if they raise aggressively or narrow scope; competitors in China (e.g., wheelchair-convertible elder-care humanoids) are already demoing adjacent products. The 'platform for builders' framing on the YC directory hints at a fallback strategy of selling the robot platform rather than the care outcome.",
+ "business_plan_gtm": "B2B sales to nursing homes and senior living operators, presumably via paid pilots with a small number of design-partner facilities first. Robotics-as-a-service pricing (monthly per robot, benchmarked against a fraction of caregiver labor cost) is the likely posture (inferred). Expansion: from single-task pilots to broader daily-living assistance, then home care.",
+ "revenue_model": {
+  "type": "Hardware + contracts",
+  "detail": "Inferred robotics-as-a-service: recurring per-robot monthly fees to care facilities rather than hardware sales, priced against caregiver labor (US caregiver cost roughly $35-45K/year). Pre-revenue today."
+ },
+ "ai_strategy": {
+  "classification": "Robotics / embodied AI",
+  "depth": "proprietary models/hardware",
+  "how_they_leverage": "Training their own VLA models for manipulation plus a proprietary 'social intelligence' layer for resident interaction, on in-house hardware. This is a genuine deep-tech posture, but it competes for talent and compute with far better funded humanoid labs; improving open VLA foundations (pi/Physical Intelligence, NVIDIA GR00T) both help them and erode the model edge, pushing the durable value toward care-specific data, safety certification, and facility integration."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Structurally growing, underserved market: caregiver shortages are worsening and incumbent humanoid players ignore elder care",
+   "Institutional buyers (facility operators) with quantifiable labor pain, vs consumer robot buyers",
+   "Technically credible founders (Cornell robotics leadership, Meta Superintelligence Labs infra/training experience)",
+   "Full-stack control enables care-specific safety and form-factor choices generalist platforms won't make"
+  ],
+  "risks": [
+   "Chosen tasks (feeding, dressing) are near the frontier of manipulation research; years from safe deployment — risk of demo-to-deployment gap",
+   "Safety, liability, and regulatory exposure around frail populations is severe; one injury incident could end the company",
+   "Capital intensity of in-house hardware + model training vs a 2-person team and YC-scale funding; Figure/1X/Tesla and Chinese OEMs have orders of magnitude more resources",
+   "Care facilities are low-margin, slow-adopting buyers; long pilots and thin budgets make GTM grinding"
+  ],
+  "moat": "Prospective, not current: care-specific manipulation data, safety track record, and facility relationships could compound into a real moat, but nothing is defensible yet. Hardware itself will not be the moat.",
+  "competition": "General humanoid platforms (Figure, 1X, Tesla Optimus, Apptronik) if they enter care; Chinese elder-care humanoids (e.g., Shanghai RobotGym Qijia Q1); non-humanoid eldercare robotics (Intuition Robotics ElliQ, Labrador Systems); and the status quo of human caregivers plus telecare."
+ },
+ "outlook_2029": "Most likely still pre-scale: a handful of facility deployments doing constrained tasks, needing large follow-on capital, or acqui-hired by a bigger humanoid player wanting a care vertical. To beat that base case they must nail one narrow, safe, economically valuable task in facilities (likely retrieval/delivery/companionship, not feeding) and turn it into repeatable RaaS revenue before capital runs out.",
+ "scores": {"market_size": 8, "defensibility": 5, "ai_depth": 8, "team_fit": 6, "overall_promise": 5},
+ "sources": [
+  "https://www.ycombinator.com/companies/twolabs",
+  "https://www.twolabs.ai/",
+  "https://www.linkedin.com/posts/y-combinator_twolabs-yc-p26-is-building-humanoid-robots-activity-7465099442287902720-qH2_",
+  "https://www.linkedin.com/in/sardor-rahmatulloev/",
+  "https://x.com/aaron_epstein/status/2059523990964805976"
+ ]
+}

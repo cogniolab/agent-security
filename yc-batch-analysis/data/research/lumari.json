@@ -1,0 +1,23 @@
+{
+ "name": "Lumari",
+ "slug": "lumari",
+ "batch_confirmed": false,
+ "batch_note": "Not a Spring 2026 (P26) company. LinkedIn company and founder profiles brand it 'Lumari (YC X25)', i.e. Spring 2025 batch, and the product description (AI procurement automation for direct materials, RFQs, POs, supplier comms) matches that X25 company exactly. No evidence of a distinct Spring 2026 Lumari; domain-scoped searches of Spring 2026 batch lists returned no Lumari.",
+ "one_liner": "AI-powered procurement automation for direct materials and supply chain execution (RFQs, POs, supplier comms)",
+ "website": "https://lumari.ai",
+ "location": "San Francisco, CA",
+ "team_size": "5",
+ "founded": "2025",
+ "funding": "Y Combinator (X25); other rounds undisclosed",
+ "sector": "B2B Software",
+ "subsector": "AI procurement / supply chain execution agents",
+ "what_they_do": "Lumari deploys always-on AI agents that run direct-materials sourcing workflows end-to-end: managing RFQs, expediting purchase orders, and coordinating supplier communications on top of existing ERP systems with no rip-and-replace. Founded by Sam Lamba and Eshani Mehta (ex-Google, Tesla, Amazon, Stripe engineering backgrounds), selling to procurement teams from Fortune 500s to fast-growing manufacturers.",
+ "business_strategy": "",
+ "business_plan_gtm": "",
+ "revenue_model": {"type": "Unknown / pre-revenue", "detail": "Not analyzed in depth because the company is out of scope for this batch; likely enterprise SaaS with forward-deployed engineering, inferred from its FDE job postings."},
+ "ai_strategy": {"classification": "Vertical AI application", "depth": "application layer", "how_they_leverage": "AI agents automate procurement communications and workflows over existing ERP data. Not analyzed further; out of assigned batch scope."},
+ "critical_analysis": {"strengths": [], "risks": [], "moat": "", "competition": ""},
+ "outlook_2029": "",
+ "scores": {"market_size": 6, "defensibility": 4, "ai_depth": 4, "team_fit": 5, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/lumari", "https://www.linkedin.com/in/samarthlamba/", "https://www.ycombinator.com/launches/NYi-lumari-ai-digital-workers-for-supply-chain", "https://lumari.ai/"]
+}

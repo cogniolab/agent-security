@@ -1,0 +1,30 @@
+{
+ "name": "Mochatrade",
+ "slug": "mochatrade",
+ "batch_confirmed": true,
+ "batch_note": "YC directory profile and Indian press explicitly report Y Combinator Spring 2026 batch; YC launch post live (funding via YC + Pioneer Fund).",
+ "one_liner": "Self-custodial perpetual futures on 50+ US stocks, pre-IPO names, commodities and crypto for Indian traders — up to 50x leverage, INR/UPI on-ramp, no US brokerage account.",
+ "website": "https://mochatrade.app (inferred from @mochatradeapp handle; not directly verified)",
+ "location": "India / remote (founders IIT alumni; not explicitly confirmed)",
+ "team_size": "3 (founders; inferred)",
+ "founded": "2025",
+ "funding": "Pre-seed from Y Combinator and Pioneer Fund (undisclosed amount).",
+ "sector": "Fintech",
+ "subsector": "crypto-rails derivatives / cross-border retail trading",
+ "what_they_do": "Mochatrade lets Indian retail traders trade perpetual futures on 50+ US stocks (TSLA, NVDA, AAPL), pre-IPO names (SpaceX, Anthropic, Cerebras), indices, commodities and crypto with up to 50x leverage, 24/7. Funding is in INR via UPI with withdrawal to KYC-verified Indian bank accounts, removing the foreign-remittance (LRS) friction of owning US assets; execution is self-custodial, built on Hyperliquid.",
+ "business_strategy": "The wedge exploits a genuine structural arbitrage: India is the world's largest retail derivatives market (~60% of global equity derivatives volume, 140M+ trading accounts) but SEBI has curtailed domestic F&O and US access is throttled by LRS remittance limits — Mochatrade routes demand onto offshore crypto perp rails (Hyperliquid) with a localized INR/UPI front end. Positioning is against both Indian brokers (Zerodha/Groww, who cannot offer this legally) and global perp DEXs (raw Hyperliquid, which lacks INR rails and stock-perp UX). The strategy's fatal-flaw candidate is regulatory: this sits in the crosshairs of both SEBI/RBI (offshore derivatives, capital controls) and potentially US regulators, and their 'most regulated pathways' claim is untested. Sequencing (India first, then other emerging markets with capital controls) is coherent, and take-rate economics on leveraged volume are attractive — but the entire model depends on regulatory forbearance the way early crypto exchanges did. High risk, high reward.",
+ "business_plan_gtm": "Target: India's derivatives-native retail traders displaced by SEBI's F&O tightening; consumer PLG motion via trading-community virality, influencer channels, and the UPI on-ramp as the activation hook. Expansion to other capital-controlled emerging markets over time.",
+ "revenue_model": {"type": "Transaction & take-rate", "detail": "Trading fees/spread on perp volume plus likely funding-rate and liquidation economics on top of Hyperliquid rails; leveraged volume makes small take rates lucrative. Fee schedule not public — model inferred from standard perp-exchange economics."},
+ "ai_strategy": {
+  "classification": "Non-AI",
+  "depth": "thin wrapper",
+  "how_they_leverage": "Not an AI company; the product is crypto-financial infrastructure (self-custodial perps on Hyperliquid). Any AI usage would be incidental (support, risk monitoring). Its fate is uncoupled from frontier-model progress."},
+ "critical_analysis": {
+  "strengths": ["Massive, proven demand pool (Indian retail derivatives volume) with a regulatory dislocation creating urgency", "Building on Hyperliquid outsources exchange liquidity and infrastructure, keeping the team lean", "INR/UPI on/off-ramp is the real product differentiation versus raw DEX access"],
+  "risks": ["Severe regulatory risk: RBI/SEBI hostility to offshore derivatives and crypto rails could criminalize or block the on-ramp (payment-rail chokepoint)", "Synthetic US-stock perps face the same pressure that hit FTX/Binance stock tokens; US regulators may object to pre-IPO perps (SpaceX, Anthropic)", "Dependence on Hyperliquid for liquidity, uptime and pricing oracles — platform risk they don't control", "20-50x leverage retail products invite consumer-harm scrutiny and reputational blowups from liquidation events"],
+  "moat": "Thin technologically; the defensible asset would be the INR banking/UPI ramp and local trust — both fragile under regulatory pressure and replicable by other offshore platforms.",
+  "competition": "Raw Hyperliquid/dYdX/Aster front ends, offshore CEXs (Binance, Bybit, Delta Exchange India), Ostium (RWA perps); legal alternatives like Vested/INDmoney for spot US stocks."},
+ "outlook_2029": "Binary: either a large emerging-market perp franchise riding regulatory grey zones (crypto-exchange playbook) or shut down/geo-blocked by Indian enforcement. Survival requires nailing banking-rail resilience and jurisdiction structuring; expect at least one existential regulatory event before 2029.",
+ "scores": {"market_size": 8, "defensibility": 3, "ai_depth": 1, "team_fit": 6, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/mochatrade", "https://www.ycombinator.com/launches/QJd-mochatrade-us-stock-perps-for-indian-traders-with-up-to-50x-leverage", "https://indianstartupnews.com/funding/iitians-secure-funding-from-y-combinator-to-build-247-us-stock-perpetuals-platform-11806694", "https://mediabrief.com/mochatrade-raises-pre-seed-funding-from-y-combinator-and-pioneer-fund/", "https://x.com/ycombinator/status/2054018731479589362"]
+}

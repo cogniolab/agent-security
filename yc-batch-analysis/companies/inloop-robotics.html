@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InLoop Robotics — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>InLoop Robotics</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Robotic arms that pick and pack your orders — staff your warehouse with robots today</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Robotics · warehouse pick-and-pack automation, robots-as-a-service</span>
+    
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Team:</b> 4</span><span><b>Founded:</b> 2026</span><span><b>Funding:</b> YC standard deal; no other funding disclosed</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>InLoop deploys intelligent robotic arms that pick, pack, kit, and fulfill orders in warehouses, fulfillment centers, and factories. Robots are &#x27;hired by the month&#x27; at a flat fee, with paid pilots live in customer warehouses doing 300+ picks/hour across hundreds of SKUs. When a robot hits an edge case, a remote human teleoperator takes over so the line never stops — and each intervention becomes training data.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The wedge is commercial, not just technical: replacing $100k+ per-station integration projects with a monthly robot-employee subscription, which reframes automation as opex labor substitution that mid-size warehouses can actually buy. Human-in-the-loop teleop is the clever sequencing move — it lets them promise near-100% task completion today with imperfect models, while interventions generate proprietary manipulation data that steadily reduces teleop cost and improves margins (the Covariant/Physical Intelligence data flywheel run on a services chassis). Positioning is against both traditional integrators (slow, capex-heavy) and VLA-model startups that lack deployment; incumbents like RightHand Robotics and Covariant/Amazon target larger enterprise accounts. The strategy is sound but margin-fragile: RaaS with teleop backstop is capital- and ops-intensive, and unit economics only work if autonomy rates climb fast. Competition in warehouse picking is brutal and includes well-funded incumbents, so speed of deployment and SKU generalization are the whole game.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Target segment: e-commerce fulfillment centers, 3PLs, and factories with labor shortages, starting with paid pilots in customer warehouses. Sales-led motion with fast time-to-value (&#x27;hire a robot this month&#x27;) and flat monthly per-robot pricing instead of capex integration projects. Expansion is land-and-expand within a facility (one station to many) and across a customer&#x27;s network; teleop coverage enables new task types before full autonomy.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Hardware + contracts</span>
+     <p style='margin:6px 0'>Robots-as-a-Service: flat monthly fee per deployed robot &#x27;employee&#x27; covering hardware, autonomy software, and remote human fallback. Stated publicly in their launch materials.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>Robotics / embodied AI</span>
+     <span class='tag'>AI depth: proprietary models/hardware</span>
+     <p style='margin:6px 0'>Learned manipulation policies (likely VLA-style) handle the bulk of picks, with human teleoperation as the fallback loop; every intervention is labeled training data that expands SKU coverage and pushes autonomy rates up. This creates a genuine proprietary data flywheel tied to real warehouse distributions rather than lab demos. Improving open/foundation robot models (Physical Intelligence pi-series, NVIDIA GR00T) partly help them, but also lower the barrier for competitors; their durable edge must come from deployment data and operations, not model architecture.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Paid pilots live with 300+ picks/hour across hundreds of SKUs — real traction unusually early</li><li>Teleop fallback solves the reliability barrier that kills most warehouse-robotics sales</li><li>Monthly RaaS pricing matches how customers think about labor and slashes adoption friction</li><li>Deployment-generated manipulation data compounds into a moat</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Extremely crowded space: Covariant (Amazon), RightHand, Nimble (which pioneered this exact teleop+RaaS model), Ambi Robotics, Dexterity, plus humanoid players</li><li>Teleop-backed RaaS has heavy ops costs; margins depend on autonomy rate improving faster than competitors&#x27; prices fall</li><li>Capital intensity of hardware fleets is hard to fund at seed scale against rivals with hundreds of millions raised</li><li>4-person team must simultaneously do hardware, ML, teleop ops, and enterprise sales</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Thin today; potential moat is warehouse-native manipulation data plus switching costs once robots are embedded in a customer&#x27;s fulfillment flow. Nothing structural prevents a better-funded rival from matching the offer.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Nimble Robotics (closest analog), Covariant/Amazon, RightHand Robotics, Ambi Robotics, Dexterity, Pickle Robot; within YC-adjacent robotics, Sensei (training data) and various humanoid startups.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Most likely outcomes are acquisition by a logistics automation incumbent or 3PL, or survival as a mid-size regional RaaS operator; category winning requires out-executing far better-capitalized rivals. What must go right: autonomy rate rises enough to make teleop economics disappear, pilots convert to multi-site rollouts, and they raise a strong Series A before fleet capex bites.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/inloop-robotics" rel="noopener">ycombinator.com/companies/inloop-robotics</a> · <a href="https://www.ycombinator.com/launches/QPr-inloop-robotics-staff-your-warehouse-with-robots-today" rel="noopener">ycombinator.com/launches/QPr-inloop-robotics-staff-your-ware…</a> · <a href="https://www.linkedin.com/posts/y-combinator_inloop-robotics-yc-p26-is-building-what-activity-7462879880960061440-ELM8" rel="noopener">linkedin.com/posts/y-combinator_inloop-robotics-yc-p26-is-bu…</a> · <a href="https://yctierlist.com/s26/inloop-robotics/" rel="noopener">yctierlist.com/s26/inloop-robotics/</a> · <a href="https://www.linkedin.com/in/zakariea-sharfeddine/" rel="noopener">linkedin.com/in/zakariea-sharfeddine/</a></div>
+</div></body></html>

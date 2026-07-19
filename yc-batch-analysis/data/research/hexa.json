@@ -1,0 +1,44 @@
+{
+ "name": "Hexa",
+ "slug": "hexa",
+ "batch_confirmed": true,
+ "batch_note": "YC directory page (companies/hexa, 'Autonomous operations for industrial distributors') lists it in Spring 2026; founder Ishaan Makkar's profile reads 'Hexa (YC P26)'. Note: 'Hexa Agents' reported by Nordic9 as joining Winter 2026 appears to be a different company.",
+ "one_liner": "Autonomous sales and procurement operations for industrial distributors and manufacturers",
+ "website": "",
+ "location": "San Francisco, CA",
+ "team_size": "3",
+ "founded": "2026",
+ "funding": "Y Combinator (Spring 2026); no other disclosed rounds",
+ "sector": "B2B Software",
+ "subsector": "vertical AI agents for industrial distribution (RFQ intake, quoting, procurement)",
+ "what_they_do": "Hexa automates sales and procurement workflows for mid-market industrial distributors and high-volume manufacturers who run on legacy ERPs. Sales reps today hand-process RFQs arriving by email, PDF, Excel, and fax, so quoting takes hours and distributors lose 15%+ of revenue annually to slow responses; Hexa's AI agents plug into existing systems and work natively inside the ERP to source parts cheaper and quote faster, claiming 10%+ revenue growth for customers.",
+ "business_strategy": "Classic vertical-AI wedge into an unsexy, fax-and-Excel industry with acute, quantifiable pain (quote speed directly converts to win rate). Choosing to live inside the incumbent ERP rather than replace it is the right sequencing — distributors will not rip out Epicor/Infor/SAP, but they will bolt on agents that make existing reps faster. Positioning is against document-automation incumbents (Conexiom, Esker) that parse orders but don't reason or act, and against horizontal agent platforms that lack distribution-specific pricing/sourcing logic. The strategy is sound but the category is filling fast (Endeavor AI and several vertical-agent startups target the same distributors), and the wedge tasks (RFQ extraction + quote drafting) are close to what improving base models do out of the box — Hexa must quickly deepen into pricing intelligence and procurement optimization where proprietary transaction data compounds.",
+ "business_plan_gtm": "Target: mid-market industrial distributors and high-volume manufacturers on legacy ERPs. Motion: founder-led sales with ROI-anchored pitch (respond to more RFQs, win more bids, source cheaper); likely design-partner deployments at this stage. Expansion: land in quoting, expand into procurement/sourcing and eventually pricing optimization across the ERP. Pricing not public; likely per-seat or per-document/quote volume.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: annual SaaS contracts, possibly with usage-based components tied to RFQ/quote volume. Not publicly stated."},
+ "ai_strategy": {
+  "classification": "Vertical AI application",
+  "depth": "application layer",
+  "how_they_leverage": "LLMs extract and normalize messy multi-channel RFQs (email/PDF/Excel/fax), match line items to catalog/ERP data, and draft quotes and sourcing decisions as agents acting inside the ERP. Value comes from workflow integration and distributor-specific data (pricing history, supplier performance), not model novelty; heavy dependence on frontier models means the extraction layer commoditizes as models improve, so durable value must accrue in the ERP-embedded action layer and accumulated transaction data."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Large, digitally underserved market: US industrial distribution is a multi-hundred-billion-dollar sector still run on manual quoting",
+   "Clear, measurable ROI wedge (quote turnaround time to win-rate) that sells without an AI narrative",
+   "ERP-native integration approach lowers adoption friction and builds switching costs"
+  ],
+  "risks": [
+   "Crowded and converging space: Endeavor AI, Conexiom, Esker, and ERP vendors adding AI order/quote automation natively",
+   "RFQ parsing and quote drafting are commoditizing capabilities of base models — thin technical moat if they stay at the document layer",
+   "Solo-founder-led (small team of 3) enterprise sales into a conservative buyer persona is a slow GTM grind",
+   "Distributor data access depends on ERP integrations that incumbents can restrict or replicate"
+  ],
+  "moat": "Weak now; potential moat is accumulated pricing/sourcing data across distributors plus deep ERP embedment, but that requires reaching scale before incumbents bundle equivalent features.",
+  "competition": "Endeavor AI (AI order/quote automation for manufacturers/distributors), Conexiom, Esker (document automation), ERP incumbents (Epicor, Infor, SAP) adding AI, and multiple vertical-agent YC startups targeting industrial back offices."
+ },
+ "outlook_2029": "Most likely outcome is a mid-size vertical SaaS player or acquisition by an ERP/distribution-software vendor (Epicor-class) wanting an AI quoting layer; category winner status requires becoming the pricing/sourcing intelligence layer for distribution, not just an RFQ parser. Must go right: fast logo accumulation among mid-market distributors before ERP vendors ship native equivalents.",
+ "scores": {"market_size": 7, "defensibility": 4, "ai_depth": 5, "team_fit": 5, "overall_promise": 6},
+ "sources": [
+  "https://www.ycombinator.com/companies/hexa",
+  "https://www.ycombinator.com/companies?batch=Spring+2026"
+ ]
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cignara — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Cignara</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Policy-bound AI agents that automate sales and customer support for large B2C enterprises across voice and chat</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>B2B Software · enterprise AI customer support &amp; revenue automation (voice + chat)</span>
+    
+    <span><b>Team:</b> 7</span><span><b>Founded:</b> 2025-2026 (est.)</span><span><b>Funding:</b> $500K (YC standard deal, Jan 2026); no larger round publicly disclosed</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Cignara builds AI agents that handle B2C sales and customer-support conversations end-to-end over phone and chat for Fortune 500-scale enterprises, with governed, policy-bound actions grounded in the company&#x27;s knowledge base and workflows. The same engine can run as a real-time copilot for human agents. Founded by 2x YC founder Nalin Gupta (Auro Robotics, S15, acquired); LG is cited as an enterprise customer.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>Cignara is attacking the most crowded application category in AI (customer support automation) but has chosen a differentiated wedge: policy-bound, verifiable agent actions for very large B2C enterprises, rather than SMB deflection bots. The bet is that Fortune 500 buyers care less about raw conversational quality (now commoditized) and more about governance, auditability, and compliance with complex internal policies — a real gap left by Decagon, Sierra, and Intercom Fin. Framing support calls as retention/upsell moments (&#x27;automate the revenue cycle&#x27;) smartly reframes the product from cost center to revenue line, which supports larger contracts. The risk in the sequencing is obvious: enterprise sales cycles are long, the incumbents (Sierra at multi-billion valuation, Decagon, Salesforce Agentforce, Zendesk) are far better capitalized, and a 7-person P26 company must win lighthouse logos fast to matter. A repeat founder with an exit and an early LG relationship makes that plausible but not assured.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Enterprise sales-led motion targeting Fortune 500-scale B2C companies (telecom, consumer electronics, retail-type volume support), evidenced by an early &#x27;Founding Head of Enterprise GTM and Partnerships&#x27; hire. Likely lands with a contained use case (one support line or one workflow) and expands across channels (voice + chat) and into sales/retention. Pricing not public; enterprise contracts almost certainly negotiated, likely tied to conversation/resolution volume.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Usage-based</span>
+     <p style='margin:6px 0'>Not publicly stated; inferred to be enterprise contracts priced per conversation/resolution or per automated interaction (the dominant model in AI customer support, cf. Fin&#x27;s per-resolution pricing), likely with platform minimums. This is an inference.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>AI agent product</span>
+     <span class='tag'>AI depth: application layer</span>
+     <p style='margin:6px 0'>LLM-driven agents (almost certainly frontier models from labs, orchestrated) execute enterprise workflows under a policy/guardrail layer; the differentiation is the governance and verification scaffolding plus integration into customer profiles and enterprise systems, not proprietary models. Data loops from resolved conversations and policy encodings per customer create switching costs. As base models improve, raw conversation quality commoditizes further, which helps Cignara&#x27;s cost structure but erodes differentiation — their durable value must come from the policy-enforcement layer and enterprise integrations.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="71" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">3</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>2x YC founder with a prior acquisition (Auro Robotics) and enterprise credibility</li><li>Fortune 500 logo (LG) unusually early for a P26 company</li><li>Policy-bound/governed-action positioning matches the top enterprise objection to AI agents (compliance and brand risk)</li><li>Revenue-cycle framing (support-as-upsell) supports larger ACVs than deflection-only tools</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Brutally crowded category: Sierra, Decagon, Intercom Fin, Salesforce Agentforce, Zendesk, plus dozens of YC peers — late entrant with no capital advantage</li><li>Enterprise sales cycles vs. a 7-person team; incumbents can bundle agents into existing CX contracts</li><li>Policy/guardrail layers are being built into platforms and model-provider offerings, threatening the core differentiator</li><li>Voice AI reliability at Fortune 500 scale is unforgiving; one public failure can stall the pipeline</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Thin today; potential moat is per-customer policy encoding, workflow integrations, and audit infrastructure that make rip-and-replace painful, but nothing structurally defensible yet.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Sierra, Decagon, Intercom Fin, Forethought, Salesforce Agentforce, Zendesk AI; YC peers include PolyAI-style voice agents and numerous support-agent startups across recent batches.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Most likely outcome is acquisition by a CX platform or CCaaS vendor wanting a governed-agent layer, or being squeezed by better-capitalized leaders; category-winner odds are low given timing. To beat that, they must convert 3-5 Fortune 500 logos into referenceable, expanding deployments within 18 months and make the policy layer the industry&#x27;s trust standard.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/cignara" rel="noopener">ycombinator.com/companies/cignara</a> · <a href="https://www.ycombinator.com/launches/QYm-cignara-ai-agents-to-automate-b2c-sales-customer-support" rel="noopener">ycombinator.com/launches/QYm-cignara-ai-agents-to-automate-b…</a> · <a href="https://www.linkedin.com/posts/cignara_ycombinator-p26-ai-activity-7450632811402899456-BIen" rel="noopener">linkedin.com/posts/cignara_ycombinator-p26-ai-activity-74506…</a> · <a href="https://www.producthunt.com/products/cignara" rel="noopener">producthunt.com/products/cignara</a> · <a href="https://rocketreach.co/cignara-yc-p26-management_b6473b1ac811d9f7" rel="noopener">rocketreach.co/cignara-yc-p26-management_b6473b1ac811d9f7</a></div>
+</div></body></html>

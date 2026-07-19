@@ -1,0 +1,30 @@
+{
+ "name": "Pax Historia",
+ "slug": "pax-historia",
+ "batch_confirmed": false,
+ "batch_note": "Multiple independent sources (yctierlist.com/w26/pax-historia/, StartupHub.ai 'YC W2026', neweconomies.co W26 batch list, Extruct W26 database, founder/press tweets) place Pax Historia in YC Winter 2026 (W26, Demo Day March 2026), not Spring 2026/P26. Chunk assignment appears to be a batch mix-up.",
+ "one_liner": "AI-powered sandbox grand-strategy game where players create and play alternate-history worlds",
+ "website": "",
+ "location": "San Francisco, CA",
+ "team_size": "3",
+ "founded": "2024-2025",
+ "funding": "Backed by Y Combinator, Pace Capital, Z Fellows (amounts undisclosed)",
+ "sector": "Consumer",
+ "subsector": "AI-native gaming / UGC strategy games",
+ "what_they_do": "Map-based gaming platform combining sandbox creativity with grand-strategy depth: players define alternate-history scenarios ('what if the USSR never collapsed?'), publish presets to the community, and play them with AI-powered nations reacting dynamically. Reported ~35k DAU, 20M+ rounds played, ~5M AI requests/month via OpenRouter, token-based monetization (free/Patron/premium) plus a creator economy paying 10% commission to preset creators.",
+ "business_strategy": "Consumer UGC flywheel: creators publish scenarios, players spend tokens, creators earn commissions — a Roblox-style loop applied to LLM-driven strategy gaming. Real traction signals (highest-engagement launch tweet of its batch, coached by Garry Tan) suggest genuine consumer pull, which is rare for AI-native games.",
+ "business_plan_gtm": "Viral/community-led consumer growth (Reddit, TikTok short-form content hires, X). Monetizes via token purchases and subscription tiers; creator revenue share seeds supply.",
+ "revenue_model": {"type": "Consumer subscription", "detail": "Live token-based monetization: free tier plus Patron/premium subscriptions and token purchases; 10% creator commission. Effectively consumer subscription + microtransactions."},
+ "ai_strategy": {
+   "classification": "Vertical AI application",
+   "depth": "application layer",
+   "how_they_leverage": "LLMs (routed via OpenRouter, ~100B+ tokens/week at peak) simulate nation behavior and narrative outcomes in player-authored scenarios. Value comes from game design and community content, not proprietary models; improving base models directly improve the product but also lower the barrier for imitators."},
+ "critical_analysis": {
+   "strengths": ["Strong organic consumer traction (35k DAU, 20M rounds) with live monetization", "UGC creator economy creates content flywheel and some network effects"],
+   "risks": ["High inference cost against consumer price points; margin structure unproven", "Consumer AI-game churn risk once novelty fades; thin technical moat — mechanics are cloneable by studios or hobbyists"],
+   "moat": "Community/content library and brand among alt-history enthusiasts; little technical moat.",
+   "competition": "AI Dungeon/Latitude, Fable/Showrunner-style AI entertainment, traditional grand strategy (Paradox), and other YC AI-gaming startups."},
+ "outlook_2029": "Most likely a niche-but-real consumer game business or acqui-hire target for a gaming studio; category-winner outcome requires the UGC economy to compound like early Roblox. Note: analysis abbreviated because company is confirmed W26, not the assigned Spring 2026 batch.",
+ "scores": {"market_size": 5, "defensibility": 3, "ai_depth": 4, "team_fit": 6, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/pax-historia", "https://www.ycombinator.com/launches/PMu-pax-historia-user-ai-powered-gaming-platform", "https://yctierlist.com/w26/pax-historia/", "https://www.startuphub.ai/ai-news/claude's-corner/2026/claudes-corner-pax-historia-yc-w2026", "https://www.neweconomies.co/p/yc-w26-batch"]
+}

@@ -1,0 +1,50 @@
+{
+ "name": "Florin",
+ "slug": "florin",
+ "batch_confirmed": true,
+ "batch_note": "YC company profile exists and P26-batch roundups (productmarketfit.tech P26 breakdown context) associate Florin with the P26/Spring 2026 cohort; founded 2026, consistent with the batch.",
+ "one_liner": "Banking, payments, cards, and treasury in one account built for startups on a single real-time ledger",
+ "website": "",
+ "location": "San Francisco, CA",
+ "team_size": "3",
+ "founded": "2026",
+ "funding": "YC standard deal; no other funding disclosed",
+ "sector": "Fintech",
+ "subsector": "startup banking / financial operating system on an owned real-time ledger",
+ "what_they_do": "Florin brings banking, payments, corporate cards, and treasury into one account for startups, so founders can hold, move, and grow capital without stitching together multiple tools. Unlike BaaS platforms that resell another bank's rails, Florin says it is building the infrastructure end to end so money moves in real time on a single ledger it owns. Launching as an invite-only membership for venture-backed companies. Founders: Shaurya Aggarwal, Amol Pant, Aydin Sorensen.",
+ "business_strategy": "This is a direct run at Mercury and Brex/Ramp, differentiated on owning the ledger/rails rather than reselling partner-bank infrastructure — the same 'own the stack' thesis Column and Lead Bank validated. The startup-banking wedge is well-trodden but still attractive: venture-backed companies are high-balance, low-cost-to-serve customers acquired efficiently through the YC network, and the invite-only membership posture manufactures exclusivity in a commoditized category. The hard strategic question is credibility: building real banking infrastructure (charter or deep sponsor integration, compliance, risk) is a multi-year, capital-intensive effort that a 3-person 2026-founded team cannot have completed, so early product likely still rides partner rails while the owned-ledger vision is aspirational. Sequencing (deposits/cards first, then treasury and payments monetization) is standard; the differentiation claim will only become real if they actually internalize the rails before incumbents' network effects lock up the segment. High-risk, high-ambition strategy in a category with strong, well-capitalized incumbents.",
+ "business_plan_gtm": "Target segment is venture-backed startups, starting invite-only and expanding outward — a classic exclusivity-led PLG motion amplified by the YC founder network. Expansion path: from core accounts to cards, treasury yield, payments volume, then larger companies. Pricing posture unstated; likely free core account monetized via interchange, float/treasury spread, and payment fees (standard for the category).",
+ "revenue_model": {
+  "type": "Transaction & take-rate",
+  "detail": "Inferred (not publicly stated): interchange on cards, net interest margin / treasury spread on deposits, and payment transaction fees — the standard neobank-for-startups stack. Likely pre-revenue or minimal revenue at this stage."
+ },
+ "ai_strategy": {
+  "classification": "Non-AI",
+  "depth": "thin wrapper",
+  "how_they_leverage": "No public evidence that AI is core to the product; the pitch is infrastructure ownership and real-time ledger, not AI. At most, AI would appear in support, underwriting, or back-office automation (inferred). Their fate is largely independent of frontier-model progress, which cuts both ways in an AI-heavy batch: less model-provider risk, but no AI-driven differentiation."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Large, proven wedge: startup banking produced Mercury (>$10B valuation trajectory) and Brex/Ramp",
+   "'Own the ledger' positioning is a genuine differentiator if executed — better margins and product control than BaaS resellers",
+   "YC network provides an efficient, concentrated customer acquisition channel",
+   "High-balance customers make unit economics attractive early"
+  ],
+  "risks": [
+   "Mercury, Brex, and Ramp are entrenched with vastly more capital, features, and trust — displacement requires a 10x reason that 'nicer, unified account' may not provide",
+   "Building owned banking infrastructure is regulatory- and capital-intensive; a 3-person team claiming end-to-end rails faces a long credibility gap",
+   "Startup-banking customers are fickle post-SVB and multi-bank by default; deposit stickiness is low",
+   "Compliance/BSA-AML burden scales faster than headcount for young fintechs; a single failure is existential"
+  ],
+  "moat": "Currently none beyond positioning; the prospective moat (owned ledger/rails plus switching costs of being a company's financial OS) is years away and unproven. Honest assessment: thin moat against incumbents for the foreseeable future.",
+  "competition": "Mercury (YC S17-adjacent ecosystem darling), Brex (YC W17), Ramp, Arc, Rho, Meow, and infrastructure players Column and Lead Bank; also every-batch YC startup-banking entrants."
+ },
+ "outlook_2029": "Most likely squeezed by Mercury/Brex/Ramp or acquired for team/tech by a fintech platform; a small probability of carving a real niche if they genuinely internalize rails and win a distinct segment (e.g., real-time treasury for AI-era companies). What must go right: survive the credibility gap, reach deposit scale that funds infrastructure buildout, and avoid compliance missteps.",
+ "scores": {"market_size": 8, "defensibility": 3, "ai_depth": 1, "team_fit": 5, "overall_promise": 4},
+ "sources": [
+  "https://www.ycombinator.com/companies/florin",
+  "https://www.productmarketfit.tech/p/yc-p26-batch-the-full-breakdown",
+  "https://www.ycombinator.com/companies/industry/neobank",
+  "https://www.ycombinator.com/companies/industry/banking-and-exchange"
+ ]
+}

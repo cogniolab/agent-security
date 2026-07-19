@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>qomplement — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>qomplement</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">The agentic ERP for supply chain operations — AI-native replacement for NetSuite/SAP</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>B2B Software · AI-native ERP / supply chain operations automation</span>
+    <span><a href="https://www.qomplement.com/" rel="noopener">www.qomplement.com</a></span>
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Team:</b> 7</span><span><b>Founded:</b> 2025</span><span><b>Funding:</b> YC-backed; no other funding publicly disclosed</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>qomplement builds an agentic ERP for retail, logistics, and supply-chain companies, where AI agents execute workflows end to end: purchase order intake, vendor onboarding, item master updates, freight order processing, carrier invoicing, three-way matching, AP reconciliation, and inventory reconciliation. It positions as a replacement for NetSuite and SAP, claiming to cut 95% of manual data-entry work; it reports 1,000+ workflows running across 20+ companies in retail, logistics, and energy, processing 10,000+ documents/day. Founded by Andres Garza and Kerim Taray.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>Smart sequencing: rather than pitching a rip-and-replace ERP (historically fatal for startups), they land with one high-pain module (e.g., PO intake or AP matching), prove value in weeks, and expand module by module until they constitute the system of record — claiming full migrations in 2 months vs 12. The wedge exploits the fact that incumbent ERPs are systems of record with humans doing the work around them; qomplement inverts this by selling the work itself (agents) and backing into the record. The physical-economy focus (retail/logistics) is a deliberate pick of a segment underserved by both SAP&#x27;s cost structure and Silicon Valley&#x27;s attention, with McKinsey&#x27;s $2.9T manual-work figure as the narrative. The main strategic question is whether &#x27;replace the ERP&#x27; is credible at mid-market scale — migration risk aversion is extreme — or whether they plateau as an automation layer on top of incumbent ERPs, which is a good but much smaller business contested by many AP/procurement automation vendors.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Sales-led, design-partner-style motion targeting mid-market retail, logistics, and energy operators; land with a single painful workflow module, expand to adjacent modules, and eventually displace the incumbent ERP. Traction claimed: 20+ companies, 1,000+ workflows, 10k+ documents/day. Pricing not public; likely per-module/per-transaction contracts.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>SaaS subscription</span>
+     <p style='margin:6px 0'>Inferred: module-based enterprise subscriptions, likely with volume/transaction-based components for document processing. Not publicly stated.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>Vertical AI application</span>
+     <span class='tag'>AI depth: deep integration</span>
+     <p style='margin:6px 0'>Agents perform the ERP&#x27;s surrounding human labor — document extraction, cross-system data entry, vendor portal logins, three-way matching — end to end without human input, with the ERP data model underneath making agent actions auditable. Value scales with model improvement (better extraction/reasoning lowers their COGS and error rates), but the durable asset is workflow coverage, integration surface, and operational trust, not the models. The risk is that incumbents (SAP, NetSuite/Oracle, Microsoft) bolt equivalent agents onto systems that already own the data.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="212" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">9</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Correct wedge sequencing: land-with-one-module avoids the classic ERP rip-and-replace death trap</li><li>Real early traction for a P26 company: 20+ customers, 1,000+ workflows, 10k+ docs/day</li><li>Targets the physical economy (retail/logistics), a huge segment poorly served by incumbent ERP UX and pricing</li><li>Full-workflow execution (not copilot suggestions) creates hard switching costs once operations depend on it</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Incumbent response: SAP, Oracle/NetSuite, and Microsoft are all shipping agentic features on top of the data they already own</li><li>Crowded adjacency: dozens of AP automation, procurement, and freight-doc startups (incl. YC peers like Stockline, ERPNow) attack the same wedge workflows</li><li>Becoming a system of record for mid-market operators demands reliability and compliance maturity that takes years; one bad automated reconciliation can kill trust</li><li>If they stall as a layer on top of ERPs rather than replacing them, ACVs and defensibility drop sharply</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Moderate and growing: switching costs of being the operational system of record are real once achieved, but today&#x27;s moat is execution speed and workflow breadth rather than technology or data exclusivity.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Incumbents SAP, Oracle NetSuite, Microsoft Dynamics; AI-native ERP/ops peers Stockline (YC), ERPNow (YC), Doss, Campfire; workflow-level rivals in AP/procurement automation (Ramp, Tipalti, Zip, and AI document-processing vendors).</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Plausible category contender: if module-by-module displacement keeps converting, they could be the default AI-native ERP for mid-market physical-economy operators and a strong Series B+ company by 2029; the more likely median case is a valuable automation layer that gets acquired by an ERP or fintech platform. Must go right: reliability at system-of-record grade and out-executing incumbent agent roadmaps.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/qomplement" rel="noopener">ycombinator.com/companies/qomplement</a> · <a href="https://www.qomplement.com/" rel="noopener">qomplement.com/</a> · <a href="https://yctierlist.com/s26/qomplement/" rel="noopener">yctierlist.com/s26/qomplement/</a> · <a href="https://x.com/ycombinator/status/2057144326489063935" rel="noopener">x.com/ycombinator/status/2057144326489063935</a> · <a href="https://www.linkedin.com/posts/y-combinator_qomplement-yc-p26-automates-manual-data-entry-activity-7462910018737283073-skCY" rel="noopener">linkedin.com/posts/y-combinator_qomplement-yc-p26-automates-…</a> · <a href="https://startground.com/y-combinator-spring-2026-startups/" rel="noopener">startground.com/y-combinator-spring-2026-startups/</a></div>
+</div></body></html>

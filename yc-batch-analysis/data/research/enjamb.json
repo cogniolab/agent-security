@@ -1,0 +1,31 @@
+{
+ "name": "Enjamb",
+ "slug": "enjamb",
+ "batch_confirmed": true,
+ "batch_note": "Confirmed Spring 2026 / P26 per YC LinkedIn 'Enjamb (YC P26)' post. YC company page lists it as 'Enjamb Labs'.",
+ "one_liner": "Runs the entire drug program for biopharma teams from discovery to FDA approval with AI agents",
+ "website": "https://www.enjamb.ai/",
+ "location": "San Francisco, CA (inferred)",
+ "team_size": "small (early stage)",
+ "founded": "2025-2026",
+ "funding": "YC standard deal (~$500K) inferred; no separate round disclosed publicly",
+ "sector": "Healthcare",
+ "subsector": "biopharma R&D automation / clinical & regulatory AI agents",
+ "what_they_do": "Enjamb builds full-stack AI agents for biopharma R&D that run the operational work of a drug program — synthesizing clinical evidence, designing trials, doing statistical programming, and drafting/auditing regulatory submissions — in one auditable workspace layered on top of a customer's existing systems with no migration. The pitch targets the non-science overhead (spread across decades of siloed legacy systems) that dominates the $2.6B / 10+ year cost of shipping a drug. Enjamb reports early traction: 500+ users across top pharmas including J&J, AbbVie, Bristol Myers Squibb, Merck, and Sanofi within weeks of launch.",
+ "business_strategy": "Enjamb attacks the operational tax of drug development — the evidence synthesis, trial design, stats programming, and regulatory paperwork that consume time and money but aren't the underlying science — a large, high-value, deeply manual surface. The 'agents on top of existing systems, no migration' approach is a shrewd enterprise wedge that sidesteps the biggest adoption blocker in conservative, validated pharma IT environments. Landing 500+ users across five top-20 pharmas within weeks (if it converts to paid, sticky usage) is a strong signal of pull and unusual GTM velocity for the space. The strategic bet is that a single agentic workspace can span clinical + biostatistics + regulatory — each its own entrenched-vendor category (Medidata, SAS, Veeva, Certara) — so the risk is scope breadth vs. depth, plus the extreme validation, audit, and compliance bar (GxP, 21 CFR Part 11) required before pharma trusts agents on submission-grade work.",
+ "business_plan_gtm": "Enterprise/land-and-expand motion into biopharma R&D, clinical, biostatistics, and regulatory teams; early bottoms-up adoption across major pharmas suggests a fast-spreading design-partner + seat-expansion path. Expansion: from one workflow (e.g. clinical evidence or regulatory drafting) across the full program lifecycle. Pricing posture likely enterprise SaaS per-seat/per-program; auditability is a core selling point for regulated buyers.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: enterprise SaaS (per-seat and/or per-program) to biopharma, likely with usage components. Early users at major pharmas; conversion to paid enterprise contracts is the key unknown."},
+ "ai_strategy": {
+   "classification": "Vertical AI application",
+   "depth": "deep integration",
+   "how_they_leverage": "Enjamb deploys domain-specific AI agents that perform program-level knowledge work — evidence synthesis, trial design, statistical programming, and regulatory drafting/auditing — grounded in customers' existing data and systems with full audit trails. Value comes from workflow depth, integrations, and the ability to produce validated, submission-grade, auditable outputs, not from a raw base model. Dependence on frontier labs is real for reasoning, but the moat is the regulated-domain accuracy, verification, and proprietary process context; as base models improve, Enjamb's edge must remain the compliance/audit layer and R&D-specific integrations."},
+ "critical_analysis": {
+   "strengths": ["Attacks a massive, high-value pain (operational overhead of $2.6B/10-year drug programs)", "Impressive early traction — 500+ users across five top-20 pharmas within weeks", "'No migration, on top of existing systems' lowers the biggest pharma adoption barrier", "Auditable workspace directly targets the trust/compliance requirement of regulated buyers"],
+   "risks": ["Extremely broad scope (clinical + biostats + regulatory), each with entrenched incumbents — depth risk", "Submission-grade regulatory work demands near-perfect, validated accuracy; agent errors carry regulatory/legal consequences", "Early free/pilot usage may not convert to durable paid enterprise contracts", "GxP / 21 CFR Part 11 validation and security reviews create long enterprise sales cycles", "Incumbents (Veeva, Medidata, Certara, SAS) and other pharma-AI startups can add agentic features"],
+   "moat": "Potentially strong if it becomes the auditable agent-of-record across the drug-program workflow with deep integrations and validated accuracy; today the moat is early traction and workflow depth, not yet proven durable.",
+   "competition": "Veeva, Medidata (Dassault), Certara, SAS/biostatistics tools, and Saama-type analytics; among AI startups, pharma/clinical AI agents and regulatory-writing tools (e.g. Weave, Yseop-style, other YC bio-agent entrants)."},
+ "outlook_2029": "By 2029 most likely either a breakout leader as the AI-agent workspace for drug programs (if early pharma traction converts and compounds) or a strategic acquisition by a clinical/regulatory software incumbent. Success requires converting pilots into validated, paid enterprise deployments and proving submission-grade reliability across the full program lifecycle.",
+ "scores": {"market_size": 8, "defensibility": 6, "ai_depth": 7, "team_fit": 7, "overall_promise": 7}
+ ,
+ "sources": ["https://www.enjamb.ai/", "https://www.ycombinator.com/companies/enjamb-labs", "https://www.linkedin.com/posts/y-combinator_enjamb-yc-p26-is-building-full-stack-ai-activity-7465839066740097024-ZYrO", "https://www.enjamb.ai/platform/clinical-evidence"]
+}

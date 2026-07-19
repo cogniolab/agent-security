@@ -1,0 +1,30 @@
+{
+ "name": "Standout",
+ "slug": "standout",
+ "batch_confirmed": true,
+ "batch_note": "workatastartup.com lists 'Standout (P26)'; YC LinkedIn post tags 'Standout (YC P26)'.",
+ "one_liner": "Agentic hiring marketplace where every candidate and company is represented by an autonomous agent",
+ "website": "https://www.ycombinator.com/companies/standout",
+ "location": "San Francisco, CA",
+ "team_size": "3",
+ "founded": "2025",
+ "funding": "YC standard deal (~$500K); no other funding publicly disclosed",
+ "sector": "B2B Software",
+ "subsector": "agentic recruiting marketplace",
+ "what_they_do": "Standout gives every engineer and every hiring company an autonomous agent. Candidates run 'npx standout' in their terminal; the CLI evaluates how they actually think, build, and debug, then their agent negotiates with company agents and makes an introduction only when fit is real — including for roles that never hit the open market. They claim 10,000+ builders represented and 60+ startup customers ranging from P26 pre-seed teams to Series B companies and unicorns. Co-founder: Witold de La Chapelle.",
+ "business_strategy": "The wedge is clever on both sides: a CLI-based skills assessment is native to how engineers actually work (and to the agent era — it can evaluate real debugging behavior, not LeetCode), and 'agents negotiating before any human spends time' attacks the core inefficiency of recruiting — wasted screening hours and resume spam, which LLM-written applications have made catastrophically worse. Positioning vs. incumbents (LinkedIn, Hired, Wellfound, Mercor, Paraform) is that both sides get representation and matching happens agent-to-agent, compressing the funnel. Sequencing through the YC network (60+ startups from their own batch ecosystem) is the classic marketplace cold-start play. The structural doubt: two-sided recruiting marketplaces have repeatedly stalled (Hired, Triplebyte) because supply quality and demand liquidity are hard to hold simultaneously, and 'assessment as moat' has been tried and commoditized before.",
+ "business_plan_gtm": "Supply side: viral, frictionless developer acquisition via the npx CLI, free for talent. Demand side: success-fee-only pricing for companies, starting with YC-adjacent startups and expanding upmarket toward Series B/unicorns. Expansion path is from engineers into other technical roles, and from intros into a full agent-run hiring pipeline (scheduling, negotiation).",
+ "revenue_model": {"type": "Marketplace", "detail": "Success-only placement fees paid by companies; free for candidates. Effectively a contingency-recruiter take-rate compressed by automation."},
+ "ai_strategy": {
+  "classification": "AI agent product",
+  "depth": "application layer",
+  "how_they_leverage": "AI is used twice: LLM-driven assessment of real coding/debugging behavior via the CLI (proprietary evaluation data loop), and autonomous matchmaking agents that read private role specs and candidate evidence and decide when to introduce. The assessment corpus — verified evidence of how thousands of engineers work — is the data asset that improves matching over time. Dependence on frontier models is high but symmetric with competitors; their edge as base models improve is the proprietary evaluation and outcome (hire/no-hire) feedback data."},
+ "critical_analysis": {
+  "strengths": ["CLI assessment is a genuinely developer-native acquisition channel with viral potential (10k+ builders quickly)", "Success-only pricing removes adoption friction for startups", "Attacks a real, worsening pain: AI-generated resume spam makes signal scarce, and verified behavioral assessment is exactly the scarce signal", "Two-sided agent representation is a defensible framing if it becomes a persistent relationship, not a one-shot match"],
+  "risks": ["Recruiting marketplaces have a graveyard (Triplebyte, Hired) — liquidity and quality are brutally hard to sustain past the YC-network beachhead", "Mercor, Paraform, LinkedIn (with its own AI hiring agents) and every ATS vendor are converging on agentic matching with far more data and capital", "Assessment gaming: once stakes exist, candidates will optimize or delegate the CLI evaluation to their own AI", "Success-fee model produces lumpy, churny revenue and long cash cycles"],
+  "moat": "Modest: the proprietary behavioral-assessment corpus and hire-outcome feedback loop could compound, but network effects in recruiting are historically weaker than they look because both sides multi-home.",
+  "competition": "Mercor, Paraform (YC), Wellfound/A-list, LinkedIn AI hiring tools, Juicebox, plus contingency recruiters; several agentic-recruiting startups exist across recent YC batches."},
+ "outlook_2029": "Most likely a solid niche marketplace for AI-era startup engineering hires or an acquisition target for a larger talent platform (Mercor, LinkedIn, an ATS). Category-winner outcome requires the assessment data loop to become the trusted signal standard for technical hiring and liquidity to extend well beyond the YC ecosystem.",
+ "scores": {"market_size": 7, "defensibility": 4, "ai_depth": 6, "team_fit": 6, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/standout", "https://www.workatastartup.com/companies/standout", "https://www.linkedin.com/posts/y-combinator_standout-yc-p26-is-building-the-agentic-activity-7458183937450737664-OGDs", "https://www.linkedin.com/in/witold-dlc/", "https://www.neweconomies.co/p/y-combinator-spring-2026-batch"]
+}

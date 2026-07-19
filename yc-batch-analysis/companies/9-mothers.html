@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>9 Mothers — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>9 Mothers</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">AI counter-drone defense systems for the US Department of War</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Industrials &amp; Defense · counter-UAS / autonomous weapon systems</span>
+    <span><a href="https://9mothers.com/" rel="noopener">9mothers.com</a></span>
+    <span><b>HQ:</b> Austin, TX</span><span><b>Team:</b> 19</span><span><b>Founded:</b> 2024</span><span><b>Funding:</b> $1.6M in sales to the Department of War (revenue traction; seed round terms not public)</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>9 Mothers builds AI mission systems for the US military, starting with EDDA, a ~23kg autonomous turret that uses passive acoustic detection to hear small drones, cues a visual tracking model, and engages high-speed FPV suicide drones with a shotgun at 10-100 meters. The product is shipping and has generated $1.6M in sales to the US Government and its prime contractors. EDDA is the first of a planned four-product kill chain (Vor acoustic sensor, Atla belt-fed system, Gleipnir for Group 2 drones and Shahed-class munitions).</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>9 Mothers has chosen the fastest-growing pain point in modern warfare — cheap FPV attack drones — and attacked it with a low-cost, low-power, fully-autonomous-capable point-defense turret rather than expensive missile or jamming systems, giving it a favorable cost-per-shot exchange ratio against sub-$1k drones. The sequencing is disciplined: land a shipping hardware product with real DoW revenue first, then layer a full detect-track-engage kill chain (sensor, sustained-fire, and larger-threat interceptors) that increases wallet share and switching costs per installed base. Selling directly to the US Government and primes early is strategically sound for defense — it builds the program-of-record relationships and testing credibility that are the true moat in this sector — but it also ties growth to slow procurement cycles. The bet is that swarm and one-way-attack-munition threats scale faster than legacy air defense can adapt, opening a durable category for affordable, mass-deployable counter-drone hardware.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Target segment is the US Department of War and its prime contractors, with a sales-led, contract-driven motion anchored by an already-shipping product and $1.6M of realized sales. Expansion path runs from single-turret point defense to a full multi-product kill chain (sensors, sustained-fire, larger interceptors), deepening per-base spend. Pricing posture emphasizes low unit cost and sub-$10k cost-per-shot for higher-tier threats to win the economic exchange argument against adversary drones.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Hardware + contracts</span>
+     <p style='margin:6px 0'>Sells physical counter-drone hardware systems to US Government and prime contractors; likely blends unit hardware sales with follow-on service, ammunition/consumable, and sustainment contracts typical of defense procurement (partly inferred).</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>Robotics / embodied AI</span>
+     <span class='tag'>AI depth: proprietary models/hardware</span>
+     <p style='margin:6px 0'>AI is central to the fire-control loop: an acoustic detection model identifies drone sound signatures and a computer-vision tracking model locks and leads fast-moving FPV targets for autonomous engagement. The value comes from proprietary sensing plus real-time tracking on custom low-power hardware rather than from frontier LLMs, so the company is largely insulated from base-model commoditization. Its defensibility rests on edge autonomy, weapons integration, and government test data loops that improve targeting over time.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Shipping product with real DoW revenue ($1.6M), rare for a hardware defense startup at this stage</li><li>Attacks the fastest-growing and clearly underserved threat (cheap FPV/swarm drones) with a favorable cost-exchange model</li><li>Credible multi-product kill-chain roadmap that compounds installed-base value</li><li>Strong timing tailwind from Ukraine-driven drone warfare and rising US counter-UAS budgets</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Defense procurement is slow and lumpy; scaling from early sales to programs of record can stall for years</li><li>Well-capitalized incumbents (Anduril, Epirus, RTX) and other YC defense startups are crowding counter-UAS</li><li>Hardware manufacturing, safety/regulatory, and weapons-export constraints raise execution and margin risk</li><li>Effectiveness against evolving autonomous/swarm tactics must keep pace or the cost-exchange advantage erodes</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Moat is emerging from proprietary sensing/fire-control hardware plus early DoW relationships and test data, but at this stage it is thin and depends on converting sales into sticky programs of record.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Competes with Anduril, Epirus, RTX/Coyote, and D-Fend on counter-UAS, plus YC P26 defense peers building drone-defense fire control (e.g. Surtr Defense Systems / ParallaxOS).</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Most likely a credible mid-tier counter-drone specialist supplying US forces and primes, with upside to category contender if EDDA converts into a program of record and the full kill chain ships on schedule. What must go right: sustained DoW contracts beyond initial sales, manufacturing scale-up, and staying ahead of adversary drone evolution; acquisition by a larger defense prime is a plausible outcome.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/9-mothers-corporation" rel="noopener">ycombinator.com/companies/9-mothers-corporation</a> · <a href="https://www.founderland.ai/articles/yc-backed-9-mothers-ships-edda-ai-counter-drone-defense-syst-mpz85xvu" rel="noopener">founderland.ai/articles/yc-backed-9-mothers-ships-edda-ai-co…</a> · <a href="https://svpost.com/articles/9-mothers-launches-ai-counter-drone-system/" rel="noopener">svpost.com/articles/9-mothers-launches-ai-counter-drone-syst…</a> · <a href="https://www.inc.com/lisa-bonos/5-companies-to-watch-from-y-combinators-spring-batch/91365219" rel="noopener">inc.com/lisa-bonos/5-companies-to-watch-from-y-combinators-s…</a> · <a href="https://9mothers.com/" rel="noopener">9mothers.com/</a></div>
+</div></body></html>

@@ -1,0 +1,30 @@
+{
+ "name": "AICE Power",
+ "slug": "aice-power",
+ "batch_confirmed": true,
+ "batch_note": "SAME COMPANY as the 'aice' entry. AICE Power is the original (pre-pivot) name/identity — it began building plug-and-play energy sensors for commercial buildings, then pivoted before Demo Day to AICE (subsea defense drones). YC P26 (Spring 2026) confirmed via YC LinkedIn ('AICE Power YC P26') and Pivot Archive (aice-power-sp26). This file documents the energy-sensor origin; see aice.json for the current (post-pivot) defense company. Duplicate entity — likely a chunking artifact.",
+ "one_liner": "Plug-and-play energy sensors for commercial buildings (original venture; company later pivoted to AICE subsea defense drones)",
+ "website": "https://aicepower.com/",
+ "location": "San Francisco, CA",
+ "team_size": "2",
+ "founded": "2026",
+ "funding": "",
+ "sector": "Energy & Climate",
+ "subsector": "building energy monitoring / IoT sensors (pre-pivot)",
+ "what_they_do": "As AICE Power, the company originally built plug-and-play energy sensors for commercial buildings, giving owners visibility into energy consumption. The pitch was deployment on any site in one day at ~5% the cost of traditional Building Management Systems, with automatic anomaly detection and real-time alerts to cut energy bills (~20% claimed). The founders (Rémi Bouteiller and Gregoire Chomette) subsequently pivoted the company to AICE, building autonomous subsea defense drones, before Demo Day.",
+ "business_strategy": "In its energy-sensor incarnation, AICE Power's wedge was a fast, cheap, plug-and-play retrofit that undercut expensive, slow-to-install Building Management Systems (deploy in a day at ~5% of BMS cost), targeting the large installed base of commercial buildings with no real energy visibility. The strategic logic was sound on paper — low-friction hardware plus anomaly detection to deliver clear utility-bill ROI and land-and-expand across a portfolio — but the building-energy-monitoring space is crowded and margins on cheap sensors are thin, with long facility-management sales cycles. Notably, the founders chose to abandon this path and pivot hard to subsea defense drones before Demo Day, a strong revealed signal that they judged the energy-sensor market too small, too competitive, or too slow relative to the defense opportunity. The pivot itself — building a subsea prototype in a week — reflects a fast-iterating team optimizing for a bigger, better-timed market rather than doubling down on the original thesis.",
+ "business_plan_gtm": "As an energy-sensor company, the target was commercial building owners/operators and facility managers, with a hardware-led motion emphasizing one-day self-serve deployment and clear utility-savings ROI, expanding sensor-by-sensor across building portfolios. Pricing posture was undercutting traditional BMS (~5% of cost) on a likely hardware-plus-subscription basis (inferred). This GTM is now moot given the pivot to defense; see aice.json for the current motion.",
+ "revenue_model": {"type": "Hardware + contracts", "detail": "Pre-pivot (inferred): low-cost energy sensor hardware plus a monitoring/analytics SaaS subscription for anomaly detection and alerts. Now superseded by the AICE defense-hardware model after the pivot."},
+ "ai_strategy": {
+   "classification": "AI-enabled service",
+   "depth": "application layer",
+   "how_they_leverage": "In the energy-sensor product, AI/ML powered automatic anomaly detection and real-time alerts on building energy-consumption data — an analytics layer on top of cheap IoT hardware rather than any frontier-model dependence. Value came from the sensor deployment plus consumption data, not proprietary large models. This strategy is largely obsolete post-pivot; the company's current AI focus is subsea autonomy (see aice.json)."},
+ "critical_analysis": {
+   "strengths": ["Fast, cheap, plug-and-play deployment (one day, ~5% of BMS cost) is a genuine friction-reducer versus incumbents", "Clear, quantifiable ROI narrative (energy-bill reduction) for facility owners", "Fast-iterating, decisive founding team (demonstrated by a rapid, well-reasoned pivot)", "Anomaly detection adds recurring-software value on top of commodity sensors"],
+   "risks": ["Company has already abandoned this line of business — the energy-sensor thesis is discontinued", "Building energy-monitoring is crowded and margins on cheap sensors are thin", "Long facility-management/commercial-real-estate sales cycles slow growth", "As a duplicate/legacy entity, this entry does not reflect the company's current (defense) direction"],
+   "moat": "In the energy-sensor form the moat was weak (commoditizable sensors, modest data advantage); moot given the pivot away from this market.",
+   "competition": "As an energy-sensor product it competed with building-analytics/BMS players (e.g. 75F, Verdigris, Aquicore, traditional Honeywell/Siemens/JCI BMS). Now redirected to subsea defense (see aice.json)."},
+ "outlook_2029": "The energy-sensor venture is discontinued; the company's actual 2029 outlook is tied entirely to its AICE subsea-defense pivot (see aice.json). As an energy-monitoring business it would most likely have been squeezed in a crowded, thin-margin market, which the pivot implicitly acknowledges.",
+ "scores": {"market_size": 6, "defensibility": 3, "ai_depth": 3, "team_fit": 5, "overall_promise": 4},
+ "sources": ["https://www.pivotarchive.com/pivots/aice-power-sp26", "https://www.linkedin.com/posts/y-combinator_aice-power-yc-p26-makes-plug-and-play-energy-activity-7447289585883308032-4GNO", "https://www.youtube.com/watch?v=G_x4aWm05Os", "https://aicepower.com/", "https://www.ycombinator.com/companies/aice"]
+}

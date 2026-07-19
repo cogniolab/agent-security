@@ -1,0 +1,51 @@
+{
+ "name": "Velum Labs",
+ "slug": "velum-labs",
+ "batch_confirmed": true,
+ "batch_note": "Company's own LinkedIn page is titled 'Velum Labs (YC P26)' and founder bio says 'Y Combinator (P26)'. Conflicting signal: yctierlist.com lists it under a /w26/ path (that site normally uses /s26/ for Spring 2026), but the company's self-identification as P26 is treated as authoritative.",
+ "one_liner": "Operating system for data quality across any stack",
+ "website": "https://velum-labs.com/",
+ "location": "San Francisco, CA",
+ "team_size": "2 (founders; inferred)",
+ "founded": "2025",
+ "funding": "YC standard deal (Spring 2026); no separate round publicly disclosed",
+ "sector": "Developer Tools",
+ "subsector": "data quality / semantic control plane for the modern data stack",
+ "what_they_do": "Velum Labs builds an 'OS for data quality' — a semantic control plane that automatically monitors and enforces data quality across a company's data stack so bad data never reaches dashboards or AI systems. It observes query traffic, learns semantic definitions (building domain ontologies, with hypergraphs as the underlying representation), and enforces them via data contracts and pull requests, integrating with Snowflake, BigQuery, Databricks, dbt, and Looker. Founded by Benjamin Muñoz-Cerro (Stanford physics/math; 5 years of RL research for quantum computing at Harvard and Max Planck) and Alen Rubilar-Muñoz (mathematician/ML engineer; geometric deep learning for protein design, analog in-memory computing), childhood collaborators from Chile.",
+ "business_strategy": "The wedge is inference rather than configuration: incumbent data-observability tools (Monte Carlo, Anomalo, Soda) detect statistical anomalies, and semantic-layer tools (dbt, AtScale) require humans to hand-author definitions — Velum's bet is that learning the semantics automatically from query traffic and enforcing them in the development workflow (PRs, contracts) is a 10x reduction in the human cost of data governance. The timing thesis is strong: enterprises deploying AI on their data are discovering that semantic inconsistency, not pipeline breakage, is the binding constraint, and 'ontologies that power enterprise AI' rides that budget line (the Palantir-ontology framing for the mid-market). Risks in the strategy: this is a crowded, consolidating category (Metaplane sold to Datadog; observability is becoming a feature of platforms like Snowflake and Databricks themselves), and 'OS for data quality' is a platform ambition that two research-heavy founders must translate into a narrow, sellable first workflow. The research-first posture (hypergraph semantics) is either a genuine technical edge or a classic case of technology in search of a beachhead — the go-to-market execution will decide which.",
+ "business_plan_gtm": "Likely design-partner motion with mid-size data teams on Snowflake/dbt stacks, landing via a specific pain (broken metrics/dashboard trust) and expanding to org-wide contract enforcement. Bottom-up developer adoption through the PR-based workflow is plausible; pricing posture unknown, presumably tiered SaaS by data-stack size (inferred).",
+ "revenue_model": {
+  "type": "SaaS subscription",
+  "detail": "Inferred: annual subscription tiered by warehouse/tables/users monitored, consistent with data-observability category norms (Monte Carlo-style pricing). Likely pre-revenue or early design partners."
+ },
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "deep integration",
+  "how_they_leverage": "AI/ML is used to infer semantic definitions and ontologies from observed query traffic — a data-derived learning loop rather than a thin LLM wrapper — and the resulting ontology is itself positioned as the substrate that makes enterprise AI (agents, analytics copilots) reliable. Better base models increase demand for their product (AI on messy semantics fails) more than they threaten it, though LLMs also make it easier for incumbents to bolt on semantic inference."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Strong tailwind: enterprise AI adoption is exposing semantic/data-quality debt as the blocking constraint",
+   "Differentiated technical approach (learned ontologies from query traffic, hypergraph representation) vs rule-based incumbents",
+   "Enforcement-in-workflow (PRs, contracts) is stickier than alerting dashboards",
+   "Deeply technical founding team suited to a research-hard problem"
+  ],
+  "risks": [
+   "Crowded and consolidating category: Monte Carlo, Anomalo, Soda, Great Expectations, Metaplane (now Datadog), plus native quality features in Snowflake/Databricks/dbt",
+   "Platform ambition ('OS') without an obvious narrow beachhead; research-heavy founders with no visible enterprise GTM experience",
+   "Semantic inference must be near-perfect to be trusted for enforcement — wrong auto-learned definitions actively break pipelines",
+   "Enterprise data-governance sales cycles are long; two-person team burn vs sales cycle length"
+  ],
+  "moat": "Potentially real if the learned ontology compounds per customer (switching costs) and their semantic-inference research outperforms; today it is unproven technology differentiation in a feature-izable category.",
+  "competition": "Monte Carlo, Anomalo, Soda, Metaplane/Datadog, Great Expectations, Bigeye (observability); dbt semantic layer, Cube, AtScale, Select Star (semantics/catalog); Palantir ontology at the high end; warehouse-native quality tooling from Snowflake and Databricks."
+ },
+ "outlook_2029": "Most likely acquired by a data-platform or observability consolidator (Datadog, Databricks, Snowflake, dbt) for the semantic-inference technology; standalone success requires converting the research edge into a repeatable mid-market wedge before incumbents ship 'good enough' LLM-based semantic inference. Watch for named design partners and a concrete first workflow within 12 months.",
+ "scores": {"market_size": 6, "defensibility": 5, "ai_depth": 6, "team_fit": 6, "overall_promise": 5},
+ "sources": [
+  "https://www.ycombinator.com/companies/velum-labs",
+  "https://velum-labs.com/",
+  "https://velum-labs.com/about",
+  "https://www.linkedin.com/company/velum-labs-ai",
+  "https://yctierlist.com/w26/velum-labs/"
+ ]
+}

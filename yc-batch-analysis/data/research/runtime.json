@@ -1,0 +1,47 @@
+{
+ "name": "Runtime",
+ "slug": "runtime",
+ "batch_confirmed": true,
+ "batch_note": "Confirmed P26 via Launch HN title 'Runtime (YC P26)', company blog post 'Runtime is part of Y Combinator (P26)' at runtm.com, and LinkedIn 'Runtime (YC P26)'.",
+ "one_liner": "Sandboxed coding agents for everyone on a team",
+ "website": "https://www.runtm.com",
+ "location": "San Francisco, CA",
+ "team_size": "",
+ "founded": "2025",
+ "funding": "YC standard deal; no other funding disclosed",
+ "sector": "Developer Tools",
+ "subsector": "sandboxed coding-agent orchestration / agent governance",
+ "what_they_do": "Runtime sits between a company's team and the coding agents they use (Claude Code, Codex, OpenCode, Gemini, Copilot), providing millisecond-spinup sandboxes with live product previews, session-level observability down to tool calls, and configurable guardrails (RBAC, allowlists, encrypted secrets, skills). It lets non-engineers — PMs, designers, marketers, ops — safely make code changes and open PRs, accessible via Slack, Linear, Jira, Asana, Teams, CLI, or API.",
+ "business_strategy": "The wedge is the organizational, not technical, bottleneck of coding agents: agents are capable enough for non-engineers, but companies won't grant repo and prod access without isolation and control. Runtime positions as the neutral control plane above all agent vendors rather than competing with them — a sensible hedge against any single lab winning the coding-agent race. It competes below with sandbox primitives (E2B, Daytona, Modal) and above with the labs' own team products (Claude Code teams, Codex workspaces, Devin), which is the strategic squeeze point: if Anthropic/OpenAI ship good multi-user governance natively, the independent layer thins out. Sequencing via fast-growing YC scaleups as first customers is sound — they have the agent-adoption pain earliest and validate the 'everyone codes' expansion story. The bet only compounds if agent usage genuinely spreads beyond engineering; if it stays an engineering tool, Runtime collapses into a crowded dev-infra niche.",
+ "business_plan_gtm": "Initial segment: fast-growing startups (YC scaleups) wanting company-wide agent access; land through the platform/eng team, expand seat-wise into non-technical departments. Motion is a hybrid of bottom-up PLG (Slack/CLI entry points) and lightweight sales; pricing not public, most likely per-seat plus usage for sandbox compute (inferred).",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Pricing not public; inferred per-seat SaaS with usage-based compute for sandbox sessions, the standard pattern for agent-infra control planes."},
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "deep integration",
+  "how_they_leverage": "Runtime builds no models; it wraps third-party coding agents in sandboxing, observability, and policy. Its value grows as base models improve — better agents mean more non-engineers shipping code and more need for guardrails — making it structurally long frontier-model progress rather than threatened by it. The dependence risk is distribution, not capability: the labs own the agent relationship and could bundle equivalent governance."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Agent-agnostic position benefits from all coding-agent improvement without model risk",
+   "Clear, present pain (prod safety + non-engineer access) with live paying-adjacent usage at YC scaleups",
+   "Multi-surface distribution (Slack, Jira, Linear) meets non-technical users where they are"
+  ],
+  "risks": [
+   "Anthropic/OpenAI shipping native team sandboxes and RBAC would commoditize the layer",
+   "Crowded space: E2B, Daytona, Modal on sandboxes; Devin, Factory, Superset (YC P26) and others on adjacent 'agent workspace' framing",
+   "Thin switching costs early — sandboxes and guardrail configs are replicable",
+   "'Everyone on the team codes' adoption thesis is still unproven at enterprise scale"
+  ],
+  "moat": "Currently thin — the moat must be built from accumulated org-specific policy/config, cross-tool integrations, and audit history; the sandbox primitive itself is commodity.",
+  "competition": "E2B, Daytona, Modal (sandboxes); Devin/Cognition and Factory (agent platforms); lab-native offerings (Claude Code, Codex teams); YC P26 peers like Superset (agent-era IDE) and Tasklet."
+ },
+ "outlook_2029": "Most likely outcomes are acquisition by a lab or devtools platform wanting an enterprise governance layer, or a squeezed niche if labs bundle governance natively. To be a category winner it must convert early scaleup adoption into enterprise contracts and make its policy/audit layer the system of record for agent activity before incumbents ship equivalents.",
+ "scores": {"market_size": 8, "defensibility": 4, "ai_depth": 6, "team_fit": 6, "overall_promise": 6},
+ "sources": [
+  "https://www.ycombinator.com/companies/runtime",
+  "https://news.ycombinator.com/item?id=48225040",
+  "https://www.runtm.com/blog/runtime-yc-p26/",
+  "https://www.producthunt.com/products/runtime",
+  "https://startground.com/y-combinator-spring-2026-startups/"
+ ]
+}

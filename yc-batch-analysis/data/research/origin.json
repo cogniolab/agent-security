@@ -1,0 +1,30 @@
+{
+ "name": "Origin",
+ "slug": "origin",
+ "batch_confirmed": false,
+ "batch_note": "YC directory slug is 'origin-bio'; yctierlist.com/w26/origin-bio/ and Extruct's W26 breakdown place Origin in the Winter 2026 (W26) batch, NOT Spring 2026 / P26. YC page describes it as 'AI and Data for Cancer Therapeutics'.",
+ "one_liner": "Tools improving safety and efficacy of cell and gene therapies",
+ "website": "https://origin.bio/",
+ "location": "San Francisco, CA",
+ "team_size": "",
+ "founded": "2025",
+ "funding": "",
+ "sector": "Biotech",
+ "subsector": "AI for regulatory DNA / cell & gene therapy design + cancer datasets",
+ "what_they_do": "Origin uses AI to make cell and gene therapies safer by designing synthetic regulatory DNA ('switches and dials') that program precise, cell-state-specific gene expression, reducing off-target toxicity. Its model 'Axis' generates and screens regulatory DNA elements and predicts their function, reportedly outperforming DeepMind's AlphaGenome on regulatory-element activity. The company is also building a large patient-derived cancer single-cell dataset to license to pharma and AI companies.",
+ "business_strategy": "Origin attacks a real bottleneck in cell & gene therapy — toxicity from uncontrolled gene expression — by owning the design layer for regulatory DNA plus a proprietary experimental dataset that is the true moat. The dual play (a model like Axis plus a licensable patient-derived single-cell dataset) hedges monetization: sell design capability and/or sell data. Positioning against AlphaGenome signals frontier-model ambition but also invites direct comparison to well-funded academic and Big Tech genomics efforts. Success hinges on generating proprietary wet-lab validation data at scale that public models cannot replicate, and on converting that into pharma partnerships before capital-intensive biology exhausts runway.",
+ "business_plan_gtm": "Design-partner and licensing motion with pharma and biotech developers of cell/gene therapies; data licensing to pharma and AI companies. Long, milestone-driven biotech GTM tied to validated candidates and partnership deals rather than self-serve software.",
+ "revenue_model": {"type": "Services & outcome-based", "detail": "Inferred: data licensing plus therapy-design partnerships/milestone deals with pharma; possibly platform/model access fees. Capital-intensive, partnership-gated revenue."},
+ "ai_strategy": {
+   "classification": "Vertical AI application",
+   "depth": "proprietary models/hardware",
+   "how_they_leverage": "Trains a proprietary generative model (Axis) on the largest in-house experimentally validated regulatory-DNA dataset across many cell/tissue types, closing a data-generation loop that public models lack. Value comes from proprietary wet-lab data and a design-screen model that samples millions of functional candidates; defensibility improves as base genomics models improve only if Origin's private data stays ahead. Dependence on frontier labs is low — the differentiator is proprietary biology data, not a wrapped LLM."},
+ "critical_analysis": {
+   "strengths": ["Proprietary experimentally-validated regulatory-DNA and patient-derived single-cell datasets are a genuine, compounding moat", "Attacks a real clinical need (toxicity control) in a high-value therapeutic modality", "Technical founding team (UIUC CS, prior ML research incl. Automorphic YC S23) with model-building credibility"],
+   "risks": ["Capital and time intensity of wet-lab validation; biotech timelines and burn are unforgiving", "Benchmarks vs AlphaGenome are early and contested; scientific claims need peer validation", "Well-funded incumbents and academics (DeepMind, Dyno, academic genomics labs) compete on the same regulatory-genomics frontier", "Monetization is partnership-gated and slow; data-licensing willingness-to-pay unproven"],
+   "moat": "Strong if the proprietary validated-DNA and single-cell datasets scale faster than competitors can replicate — data is the durable asset, not the model architecture.",
+   "competition": "DeepMind (AlphaGenome), Dyno Therapeutics, academic regulatory-genomics labs; other AI-bio YC companies. Competes on data scale and design accuracy."},
+ "outlook_2029": "Most likely a data/design platform partnering with or acquired by pharma if Axis and its datasets prove out; risk of being squeezed by better-funded genomics labs. Must go right: peer-validated model performance and signed pharma partnerships that monetize the data moat before capital runs out.",
+ "scores": {"market_size": 7, "defensibility": 7, "ai_depth": 8, "team_fit": 7, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/origin-bio", "https://origin.bio/", "https://yctierlist.com/w26/origin-bio/", "https://www.extruct.ai/research/ycw26/"]
+}

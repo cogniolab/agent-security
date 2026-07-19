@@ -1,0 +1,47 @@
+{
+ "name": "Humwork",
+ "slug": "humwork",
+ "batch_confirmed": true,
+ "batch_note": "Confirmed P26: YC launch page, official YC video 'Introducing Humwork (YC P26)', and co-founder LinkedIn 'Co-founder at Humwork (YC P26)'.",
+ "one_liner": "Human experts as an API: connects stuck AI agents to verified domain experts in under 30 seconds",
+ "website": "https://humwork.ai/",
+ "location": "San Francisco, CA",
+ "team_size": "2",
+ "founded": "2025",
+ "funding": "Y Combinator (Spring 2026); no other disclosed rounds",
+ "sector": "B2B Software",
+ "subsector": "human-in-the-loop expert marketplace / escalation layer for AI agents",
+ "what_they_do": "Humwork operates an MCP server that lets AI agents (e.g., Claude Code, OpenClaw) escalate to a verified human expert — senior engineers, lawyers, marketers, designers — in under 30 seconds when they hit a wall. Example flows: a coding agent stuck in a debugging loop escalates to a senior engineer; a legal agent unsure about a clause escalates to a lawyer. Founders are Yash Goenka (CEO, 2x founder, prior LLM startup in 2021) and Rohan Datta (CTO, ex-Microgrid Labs data science, built an AI voice platform that automated 1M+ call minutes).",
+ "business_strategy": "The bet is that as agents do more real work, the scarce complement becomes on-demand human judgment — and whoever standardizes the escalation interface (via MCP) becomes the default 'human API'. It is a contrarian inversion of expert networks (GLG for agents, priced per interaction, latency-optimized) and of HITL tooling like HumanLayer, which routes to the customer's own humans rather than a supplied expert network. The two-sided marketplace problem is severe at this stage: expert supply must be verified, instantly available, and broad across domains, while demand depends on agent builders choosing to pay for escalation instead of retrying, model-upgrading, or pinging their own team. Sequencing through coding agents (largest agent population, measurable stuck-states) is sensible. The deeper strategic question is whether this is a durable market at all: every base-model improvement shrinks the set of problems worth a $X human escalation, so Humwork must continuously migrate up the judgment stack (taste, legal sign-off, accountability) where humans stay necessary.",
+ "business_plan_gtm": "Target: developers running coding agents first, then legal/marketing agent builders. Motion: bottom-up PLG via an MCP server that drops into existing agent stacks, amplified by YC network distribution; experts recruited as gig-style verified professionals. Expansion: from ad-hoc escalations to SLAs and enterprise 'human fallback' contracts. Pricing not public; presumably per-escalation with a take on expert payout.",
+ "revenue_model": {"type": "Marketplace", "detail": "Inferred: per-interaction fees paid by the agent/agent-owner with Humwork taking a percentage of the expert payout; enterprise escalation plans plausible later. Not publicly stated."},
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "application layer",
+  "how_they_leverage": "Humwork does not compete on models; it monetizes their failure modes by inserting a human-judgment API into agent loops via MCP. Its technical surface is routing/matching (getting the right verified expert in 30 seconds) and context handoff so the expert sees what the agent did. It is structurally short on model progress: as frontier models improve, escalation-worthy failures become rarer and higher-stakes, forcing the network toward premium accountability domains (legal, medical, security) rather than debugging help."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Clean, novel wedge with a standardizable interface (MCP) at the exact moment agent deployment is exploding",
+   "First-mover framing on 'humans as API' earns strong distribution (YC amplification, viral launch coverage)",
+   "Founders have relevant agent/voice-automation building experience"
+  ],
+  "risks": [
+   "Structural headwind: better base models shrink escalation demand — the TAM may erode faster than it forms",
+   "Two-sided cold start: guaranteeing verified expert availability in 30 seconds across domains is operationally brutal at low volume",
+   "Enterprises may prefer escalation to their own employees (HumanLayer-style) for context and confidentiality reasons; sending proprietary code/legal context to marketplace strangers is a hard security objection",
+   "Low switching costs and easily copied mechanic — expert networks (GLG-class), staffing platforms, or labs themselves could bolt this on"
+  ],
+  "moat": "Very thin today: the moat would be liquidity (expert coverage x response time) plus trust/verification reputation, both replicable by better-capitalized marketplaces; the MCP integration itself is commodity.",
+  "competition": "HumanLayer (YC, human approval/escalation to your own team), expert marketplaces (GLG, Intro, JustAnswer), talent networks like Mercor, and DIY escalation built into agent platforms by labs and framework vendors."
+ },
+ "outlook_2029": "Most likely acquired as a feature (by an agent-platform, staffing marketplace, or lab) or pivoted toward a specific high-accountability vertical (legal/compliance sign-off for agents); standalone category-winner odds are low given eroding escalation demand. Must go right: find a domain where paid human judgment is structurally mandatory (liability, regulation) and lock in expert supply there before the mechanic commoditizes.",
+ "scores": {"market_size": 5, "defensibility": 3, "ai_depth": 4, "team_fit": 6, "overall_promise": 4},
+ "sources": [
+  "https://www.ycombinator.com/companies/humwork",
+  "https://www.ycombinator.com/launches/PxH-humwork-connect-ai-agents-with-human-experts-in-30-seconds",
+  "https://humwork.ai/",
+  "https://x.com/ycombinator/status/2044445649538809985",
+  "https://blockchain.news/ainews/ai-agents-hiring-humans-y-combinator-backs-humwork-s-30-second-expert-hand-off-business-model-analysis"
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "name": "Salesgraph",
+ "slug": "salesgraph",
+ "batch_confirmed": true,
+ "batch_note": "Confirmed: founder LinkedIn 'co-founder @ salesgraph (yc p26)', yctierlist.com/s26/ (Spring 2026) page, YC launch amplified by @ycombinator.",
+ "one_liner": "Context layer for sales — proactive revenue agents that move enterprise deals forward",
+ "website": "",
+ "location": "San Francisco, CA",
+ "team_size": "2",
+ "founded": "2026",
+ "funding": "YC standard deal; no other funding disclosed",
+ "sector": "B2B Software",
+ "subsector": "AI sales enablement / deal-context automation",
+ "what_they_do": "Salesgraph builds a self-updating 'context graph' for enterprise sales by ingesting CRM records, call transcripts, Slack, email, Outreach, Zoom, and background research. Proactive agents DM reps in Slack 5 minutes before each call with briefs and next steps, and after calls generate follow-ups, committee maps, business cases, and pricing collateral. Founded by Ruhan Ponnada and Ricardo Nunez, early Mintlify employees who built the internal predecessor there.",
+ "business_strategy": "The wedge is the 99% of AE work between calls — prep, follow-up, business-case collateral — rather than the crowded call-recording layer itself. The structured 'context graph' framing is the differentiator claim against Gong/Clari (analytics on calls) and generic AI-SDR tools (top of funnel): Salesgraph targets mid-funnel enterprise deal execution, which is less automated today. Distribution inside Slack rather than another dashboard is smart for rep adoption. The strategic problem is that every layer of the stack is converging on this: Gong, Attention, Momentum and even Salesforce/HubSpot copilots all generate briefs and follow-ups from the same data, so the durable question is whether a dynamic deal graph produces materially better agent actions than RAG over the same sources. Founder-market fit is genuine (seller-engineer pairing, tool proven internally at Mintlify), but this is a knife-fight category.",
+ "business_plan_gtm": "Target: enterprise/mid-market B2B sales teams running committee-based deals; land via sales-led design-partner motion with VP Sales/RevOps, expand per-seat across the rev org. Slack-native delivery lowers rep-adoption friction. Pricing not public; per-seat SaaS is the norm here (inferred).",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Not publicly stated; inferred per-seat subscription for revenue teams, possibly tiered by integration/agent usage — the standard model in sales enablement."},
+ "ai_strategy": {
+  "classification": "AI agent product",
+  "depth": "application layer",
+  "how_they_leverage": "LLM agents run continuously over an integration-fed context graph to trigger proactive briefs, gap analyses, and collateral generation, rather than waiting for rep queries. Value comes from data plumbing plus the structured graph that gives agents deal state; the models themselves are frontier APIs, so improvement in base models raises output quality but also lowers the barrier for competitors doing RAG-based equivalents."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Authentic founder-market fit: engineer-turned-seller + seller-turned-engineer who built and used the product internally at Mintlify",
+   "Mid-funnel deal execution is less saturated than AI-SDR prospecting",
+   "Proactive Slack-native UX targets the real failure mode of sales tools (reps not opening them)"
+  ],
+  "risks": [
+   "Gong, Clari, Attention, Momentum and CRM-native copilots (Salesforce Einstein, HubSpot) are converging on the same briefs/follow-ups from the same data",
+   "Access to context depends on integrations into systems owned by incumbents who can build the feature themselves",
+   "Two-person team selling into enterprise sales orgs is a slow, heavy GTM",
+   "'Context graph' differentiation vs. straightforward RAG is unproven and hard to demo"
+  ],
+  "moat": "Weak today; potential moat is the accumulated per-account deal graph and workflow lock-in, but the underlying data lives in customers' systems and is portable.",
+  "competition": "Gong, Clari, Attention, Momentum, Rox, Salesforce/HubSpot AI copilots; YC peers like Ergo (W25) building AI layers on Salesforce."
+ },
+ "outlook_2029": "Most likely acquired by a revenue-stack incumbent (Gong, Clari, CRM vendor) as an AI deal-execution feature, or squeezed if incumbents replicate the workflow. Winning independently requires proving measurable win-rate/cycle-time lift and becoming the agent layer of record for deals before the platforms bundle it.",
+ "scores": {"market_size": 7, "defensibility": 3, "ai_depth": 5, "team_fit": 7, "overall_promise": 5},
+ "sources": [
+  "https://www.ycombinator.com/companies/salesgraph",
+  "https://www.linkedin.com/in/ruhanponnada/",
+  "https://yctierlist.com/s26/salesgraph/",
+  "https://x.com/RuhanPonnada/status/2036487971051110658",
+  "https://x.com/ycombinator/status/2048817962883391608"
+ ]
+}

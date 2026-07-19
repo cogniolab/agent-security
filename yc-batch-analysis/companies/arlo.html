@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arlo Industries — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Arlo Industries</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Passive distributed sensor mesh (&#x27;Mentat&#x27;) that tracks drones and missiles in 3D without emitting — replacing radar for counter-UAS</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Industrials &amp; Defense · counter-drone / passive aerial sensing</span>
+    <span><a href="https://arlo1.com" rel="noopener">arlo1.com</a></span>
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Team:</b> 3</span><span><b>Founded:</b> 2025 (inferred from P26 timing; not explicitly stated)</span><span><b>Funding:</b> YC standard deal; no additional round disclosed publicly</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Arlo Industries builds Mentat, a network of many low-cost passive sensor nodes that detect and track small, low-signature drones and missiles in 3D without emitting radiation, replacing expensive radar towers with a scalable mesh. Because nodes don&#x27;t emit, the network stays invisible to the threats it tracks. Cost grows linearly with nodes while tracking accuracy improves with density; the company has demonstrated the system to Ukrainian military units on the frontlines and to operators in Europe and the US. Customers are militaries and critical-infrastructure operators.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The wedge attacks radar&#x27;s two structural weaknesses against modern threats: legacy radars were designed to protect single centralized assets and are poor against low/slow/small drones, and their emissions make them targetable (anti-radiation weapons). A cheap, passive, distributed mesh inverts the cost-exchange ratio — the defining economics problem of the Shahed era. Positioning is asymmetric versus incumbents (Raytheon, RTX, Israeli primes) who are institutionally committed to exquisite emitting systems, and differentiated from acoustic-only players by multi-modal 3D tracking claims. Frontline Ukraine validation is the right sequencing: fastest procurement cycles, hardest test conditions, and credibility for later NATO/US sales. The strategy is sound but execution risk is extreme for a 3-person team: counter-UAS sensing is one of the most crowded defense categories, and passive-sensing physics (acoustic/RF/EO fusion) is contested terrain with many funded competitors.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Initial GTM through active-conflict users (Ukraine) and European operators where procurement is fast and need is existential, then leverage combat validation into NATO/US programs and critical-infrastructure protection. Likely hardware sales plus recurring software/network fees; pricing not public. Expansion path from point defense to persistent wide-area coverage meshes.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Hardware + contracts</span>
+     <p style='margin:6px 0'>Not publicly stated; inferred hardware node sales bundled with software subscriptions and government contracts, the standard defense-tech model.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>AI-enabled service</span>
+     <span class='tag'>AI depth: proprietary models/hardware</span>
+     <p style='margin:6px 0'>The core IP is sensor fusion — ML models that fuse weak passive signals (likely acoustic/RF/optical) across a distributed mesh into precise 3D tracks of low-signature targets. This is proprietary edge ML on proprietary hardware with a genuine data loop: every deployment (especially frontline Ukraine) generates labeled tracking data competitors can&#x27;t get. Largely insulated from frontier-lab dynamics; improvement in general-purpose foundation models neither helps nor threatens them much.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Attacks the cost-exchange problem, the single biggest pain in air defense today, with structurally better economics than radar</li><li>Passive operation is a real tactical advantage (non-targetable, covert) that emitting incumbents cannot retrofit</li><li>Frontline Ukraine demonstrations provide combat-relevant validation and data few startups have</li><li>Founder has 6+ years in the Israeli defense ecosystem and a Technion robotics/patent background</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Extremely crowded counter-UAS market: hundreds of funded competitors including Anduril, DroneShield, Dedrone, Fortem, MatrixSpace, plus Ukrainian domestic makers with better cost structures</li><li>3-person team versus a capital-intensive hardware + government-sales business; long procurement cycles outside active war zones</li><li>Unproven accuracy claims — passive 3D tracking of small drones at useful range is technically contested; no disclosed contracts or revenue</li><li>Defense sales require country-by-country regulatory (ITAR-equivalent) navigation and political relationships a young Indonesian-founded startup must build from scratch</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Potential moat from combat-generated training data and fused-mesh algorithms, but hardware sensing approaches are imitable; today the moat is thin and depends on winning deployments before better-funded rivals converge on passive meshes.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Anduril (Lattice + sensors), DroneShield, Dedrone/Axon, Fortem Technologies, MatrixSpace, Sky Sentries and Ukrainian acoustic-mesh systems (e.g., Zvook); within YC, multiple defense-sensing companies across recent batches.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Most likely outcomes are acquisition by a larger defense prime/platform (Anduril-style consolidators are actively buying sensing layers) or a niche position supplying European/Ukrainian customers; category-winner odds are low given competitive density. What must go right: a paid program of record or major Ukrainian/NATO deployment within 18 months, and demonstrated tracking accuracy that independent testing validates.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/arlo-industries" rel="noopener">ycombinator.com/companies/arlo-industries</a> · <a href="https://www.ycombinator.com/launches/QWQ-arlo-industries-we-track-drones-and-missiles-without-radar" rel="noopener">ycombinator.com/launches/QWQ-arlo-industries-we-track-drones…</a> · <a href="https://yctierlist.com/s26/arlo-industries/" rel="noopener">yctierlist.com/s26/arlo-industries/</a> · <a href="https://www.linkedin.com/posts/y-combinator_arlo-industries-yc-p26-builds-distributed-activity-7465084349344808960-uQ8I" rel="noopener">linkedin.com/posts/y-combinator_arlo-industries-yc-p26-build…</a> · <a href="https://thesmedia.id/posts/deo-the-24-year-old-behind-arlo-industries-mentat" rel="noopener">thesmedia.id/posts/deo-the-24-year-old-behind-arlo-industrie…</a> · <a href="https://www.linkedin.com/company/arlo1" rel="noopener">linkedin.com/company/arlo1</a></div>
+</div></body></html>

@@ -1,0 +1,36 @@
+{
+ "name": "Riverbank",
+ "slug": "riverbank",
+ "batch_confirmed": false,
+ "batch_note": "Multiple sources (LinkedIn company page 'Riverbank (YC S25)', founder Carter Pry's LinkedIn) identify Riverbank as a YC Summer 2025 (S25) company, not Spring 2026/P26. Written with minimal fields per protocol.",
+ "one_liner": "AI-native offensive red team from ex-NSA/DoD operators, blending AI agents with human pentesters",
+ "website": "",
+ "location": "San Francisco, CA",
+ "team_size": "1",
+ "founded": "2025",
+ "funding": "",
+ "sector": "Security",
+ "subsector": "offensive security / AI-native pentesting",
+ "what_they_do": "Riverbank is an ex-NSA and DoD team building an AI-native offensive red team, targeting the ~$3B pentesting market by blending AI agents with human operators. Founded 2025 by Carter Pry, based in San Francisco.",
+ "business_strategy": "",
+ "business_plan_gtm": "",
+ "revenue_model": {"type": "Unknown / pre-revenue", "detail": "Likely services/outcome-based pentesting engagements augmented by AI agents (inferred); not analyzed further as company is confirmed to be from a different batch (S25)."},
+ "ai_strategy": {
+  "classification": "AI-enabled service",
+  "depth": "application layer",
+  "how_they_leverage": "Uses AI agents to scale human red-team expertise across pentesting engagements (per YC company page). Not analyzed in depth due to batch mismatch."
+ },
+ "critical_analysis": {
+  "strengths": ["Ex-NSA/DoD operator pedigree is credible in offensive security"],
+  "risks": ["Crowded AI pentesting field (XBOW, Corgea, MindFort, Terra Security and others)", "Not part of the Spring 2026 batch under analysis"],
+  "moat": "Not assessed in depth; batch mismatch.",
+  "competition": "XBOW, Corgea (YC), MindFort, HackerOne AI red teaming."
+ },
+ "outlook_2029": "",
+ "scores": {"market_size": 6, "defensibility": 4, "ai_depth": 5, "team_fit": 7, "overall_promise": 5},
+ "sources": [
+  "https://www.ycombinator.com/companies/riverbank",
+  "https://www.linkedin.com/company/riverbanksecurity",
+  "https://www.linkedin.com/in/carterpry/"
+ ]
+}

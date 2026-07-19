@@ -1,0 +1,30 @@
+{
+ "name": "Interfaze",
+ "slug": "interfaze",
+ "batch_confirmed": true,
+ "batch_note": "YC directory profile lists Interfaze in the Spring 2026 batch (founded 2025, team of 5, San Francisco).",
+ "one_liner": "An AI model purpose-built for high-accuracy deterministic developer tasks — OCR, web scraping, structured data extraction — combining specialized DNN/CNN models with transformers.",
+ "website": "https://interfaze.ai (inferred from company name; not directly verified)",
+ "location": "San Francisco, CA",
+ "team_size": "5",
+ "founded": "2025",
+ "funding": "YC standard ($500K); no other rounds disclosed publicly.",
+ "sector": "AI Infrastructure",
+ "subsector": "task-specific models / structured extraction API",
+ "what_they_do": "Interfaze builds an AI model on a hybrid architecture — specialized DNN/CNN components fused with transformers — for developer tasks that demand deterministic, consistent output: OCR, web scraping, and structured data extraction. It targets the failure modes developers hit with general LLMs (hallucinated keys, broken JSON, inaccurate values) that today force chaining multiple open-source models. The team published a paper accepted at IEEE CAI 2026.",
+ "business_strategy": "The wedge bets against the 'one frontier model for everything' thesis: for high-volume deterministic tasks, general LLMs are too expensive, too slow, and too stochastic, so a specialized model that is cheaper and more consistent can win the workload. That logic is real today (structured extraction at scale is a genuine pain), and selling to developers as an API keeps GTM simple. The strategic hazard is severe, though: this is exactly the territory frontier labs keep absorbing — structured outputs, JSON mode, and vision-OCR improvements have already eaten several extraction startups' differentiation, and open models (Qwen-VL, DeepSeek-OCR class) are commoditizing document AI from below. Interfaze must convert a temporary accuracy/cost lead into workload lock-in (pipelines, fine-tuning on customer data) before the gap closes. Research credibility (IEEE CAI paper) helps recruiting and credibility but is not a moat. This is a race against the base-model curve with a narrow window.",
+ "business_plan_gtm": "Target: developers and data teams running high-volume OCR/scraping/extraction pipelines. Developer-led PLG: API with self-serve onboarding, docs and benchmarks; expansion via usage growth within accounts. Pricing not public; API usage pricing is the norm.",
+ "revenue_model": {"type": "API & platform fees", "detail": "Inferred: usage-based API pricing per page/token/request for extraction workloads, standard for model-API companies. Not publicly stated."},
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "proprietary models/hardware",
+  "how_they_leverage": "They train and serve their own hybrid architecture (specialized DNN/CNN + transformer) rather than wrapping frontier APIs, optimizing for determinism, consistency, and cost on narrow tasks. This makes them less dependent on frontier labs but directly exposed to them: every frontier release that improves OCR/structured output shrinks their addressable gap, so survival depends on staying ahead on cost-per-accurate-extraction and embedding into customer pipelines."},
+ "critical_analysis": {
+  "strengths": ["Real, quantifiable pain: LLM extraction failures (broken JSON, hallucinated fields) at production scale", "Proprietary model work with peer-reviewed research (IEEE CAI 2026) — rare depth for batch stage", "Cost/latency advantages of specialized models are structural for high-volume workloads"],
+  "risks": ["Frontier labs and open models are rapidly closing exactly this gap (structured outputs, vision-OCR); the differentiation window may be under 2 years", "Crowded document-AI/extraction space: Reducto, LlamaIndex (LlamaParse), Unstructured, Extend, plus AWS Textract/Google DocAI", "Small team maintaining a proprietary training stack against well-funded competitors", "Web scraping component adds legal/ToS exposure"],
+  "moat": "Weak-to-moderate: architecture and training pipeline are real IP, but the moat decays with every base-model release; durable defense requires customer-specific fine-tuning and pipeline lock-in.",
+  "competition": "Reducto (YC), Extend, Unstructured, LlamaParse, Tensorlake; hyperscaler document AI (Textract, Azure Document Intelligence); frontier-model structured-output features."},
+ "outlook_2029": "Most likely acqui-hired for the model team or squeezed as frontier/open models commoditize extraction; winner path is becoming the default cost-efficient extraction layer for high-volume pipelines. Must go right: sustained, benchmarked cost-accuracy lead and rapid conversion of that lead into embedded enterprise workloads.",
+ "scores": {"market_size": 6, "defensibility": 4, "ai_depth": 8, "team_fit": 6, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/interfaze", "https://www.ycombinator.com/companies?batch=Spring+2026", "https://startground.com/y-combinator-spring-2026-startups/"]
+}

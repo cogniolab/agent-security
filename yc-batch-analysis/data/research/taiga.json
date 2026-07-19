@@ -1,0 +1,30 @@
+{
+ "name": "Taiga",
+ "slug": "taiga",
+ "batch_confirmed": true,
+ "batch_note": "Confirmed Spring 2026: founder LinkedIn says 'Taiga (YC P26)', yctierlist.com/s26/taiga page, YC company page founded 2026.",
+ "one_liner": "AI-native medical billing agency for independent practices",
+ "website": "https://taigabilling.com",
+ "location": "San Francisco, CA",
+ "team_size": "2",
+ "founded": "2026",
+ "funding": "YC standard deal (~$500K); no other funding publicly disclosed",
+ "sector": "Healthcare",
+ "subsector": "revenue cycle management / autonomous medical billing",
+ "what_they_do": "Taiga is an AI-native medical billing company that automates the entire revenue cycle for independent doctor's offices: coding from clinical documentation (ICD-10/CPT), claim submission, and denial management. Practices upload visit data and Taiga's agents generate billing codes and push claims through, replacing outsourced billing agencies and in-house billers.",
+ "business_strategy": "The wedge is the smallest, most underserved end of the RCM market: independent practices that today rely on offshore billing agencies or overworked office staff, where 5-10% of revenue leaks to denials and undercoding. Rather than selling software to billers (the Athenahealth/Waystar model), Taiga positions as a full-stack AI agency that IS the biller, which lets it charge service-level economics while running on software margins. Founder-market fit is unusually literal (both founders grew up doing billing in their physician parents' practices, plus RL-environment experience on EHRs at Refresh, YC P25). The risk in the strategy is that autonomous RCM is one of the most crowded AI theses of 2024-2026; winning independent practices requires a high-touch, fragmented GTM against dozens of funded competitors, and the strategic differentiation beyond execution speed is not yet visible.",
+ "business_plan_gtm": "Target segment is independent and small-group practices. GTM is almost certainly direct founder-led sales into practices plus replacing incumbent billing agencies contract-by-contract; the natural expansion path is upmarket to MSOs and specialty groups and sideways into prior auth, eligibility, and payments. Pricing not public.",
+ "revenue_model": {"type": "Services & outcome-based", "detail": "Not publicly stated; almost certainly the standard billing-agency model of a percentage of collections (typically 3-7%), inferred from the 'AI-native billing agency' positioning. This aligns incentives and makes revenue scale with client volume."},
+ "ai_strategy": {
+   "classification": "AI agent product",
+   "depth": "application layer",
+   "how_they_leverage": "LLM agents read clinical documentation and payer rules to code visits, file claims, and work denials end-to-end, with the AI doing labor previously done by human billers. Value comes from workflow coverage and payer-specific edge-case handling, not proprietary models; they depend on frontier models and benefit as those improve. The durable asset would be a data loop of denial outcomes and payer behavior across clients, which they have not yet demonstrated at scale."},
+ "critical_analysis": {
+   "strengths": ["Deep, lived founder-market fit: both founders grew up doing billing in family practices", "Prior experience building RL environments for EHR operation at Refresh (YC P25), directly relevant to agents that operate billing portals", "Full-stack agency model captures service-level pricing with software costs", "Large, well-understood pain: billing consumes ~8-10% of US practice revenue"],
+   "risks": ["Extremely crowded space: Adonis, Candid Health, Infinitus, SmarterDx, Anterior, and multiple YC AI-RCM startups per batch attack the same problem", "Two-person team selling into a trust-heavy, compliance-heavy function where errors mean lost revenue and audit exposure", "Fragmented SMB-practice GTM is slow and churn-prone; EHR incumbents (Epic, Athenahealth) are adding native AI billing", "Little visible traction: no public customers, pricing, or metrics as of mid-2026"],
+   "moat": "Currently thin: no proprietary data or distribution. A moat could emerge from an outcomes data loop and switching costs of being the practice's biller of record, but neither is proven yet.",
+   "competition": "Candid Health, Adonis, Apero, SmarterDx, Cascade/Camber-style RCM automators, offshore billing agencies, and EHR-native billing (Athenahealth, Tebra); several other YC companies (e.g., Zentro, Delve into RCM adjacents) crowd the lane."},
+ "outlook_2029": "Most likely outcome is a modest acquisition by an RCM roll-up or EHR vendor, or getting squeezed between better-funded AI-RCM leaders and EHR-native features. To be a category winner they must prove materially better collection rates than agencies, land a repeatable practice-acquisition motion, and move upmarket before the space consolidates around 2-3 winners.",
+ "scores": {"market_size": 8, "defensibility": 3, "ai_depth": 5, "team_fit": 8, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/taiga", "https://www.ycombinator.com/launches/Q9k-taiga-ai-native-medical-billing-for-modern-practices", "https://yctierlist.com/s26/taiga/", "https://www.linkedin.com/in/adam-wax-20a6012aa/", "https://f4.fund/startups/usetaiga"]
+}

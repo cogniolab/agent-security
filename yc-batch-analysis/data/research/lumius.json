@@ -1,0 +1,30 @@
+{
+ "name": "Lumius",
+ "slug": "lumius",
+ "batch_confirmed": true,
+ "batch_note": "LinkedIn company page and YC's own LinkedIn post brand it 'Lumius (YC P26)'; also listed in Spring 2026 batch roundups.",
+ "one_liner": "Fast, smart, accessible 3D ultrasound for everyone",
+ "website": "https://www.lumius-imaging.com",
+ "location": "San Francisco Bay Area (per YC medical-device listings)",
+ "team_size": "",
+ "founded": "2025 (inferred from batch timing)",
+ "funding": "Y Combinator standard deal; no other rounds disclosed",
+ "sector": "Healthcare",
+ "subsector": "3D ultrasound imaging hardware + AI guidance",
+ "what_they_do": "Lumius is building an affordable, compact, portable 3D ultrasound system -- a '3D camera for the body' -- that renders a live volumetric view with AI assistance instead of the thin 2D slices clinicians must mentally reconstruct today. Existing 3D ultrasound is confined to cardiac/fetal niches at roughly 10x the cost of 2D machines. Initial use case is vascular access (central line placement), with blood clot detection, tumor diagnosis, and biopsy guidance as follow-ons.",
+ "business_strategy": "The strategy attacks ultrasound's real adoption bottleneck: skill. 2D ultrasound is cheap but operator-dependent; Lumius bets that live 3D plus AI guidance de-skills the exam enough to expand who can scan, echoing Butterfly's access thesis but with a volumetric differentiator. Starting with vascular access is a sound sequencing choice -- high-frequency, protocolized, clear ROI (fewer complications), and a plausibly lighter regulatory path than diagnostic oncology claims -- before expanding into clot detection and biopsy guidance where reimbursement is richer. The hard question is whether a seed-stage team can hit a price/performance point that GE, Philips, Butterfly, and Exo (which already ships silicon-based portable probes and has 3D ambitions) cannot quickly match; hardware imaging is capital-intensive and incumbents own distribution into hospitals. The plan is coherent but execution risk is among the highest in the batch.",
+ "business_plan_gtm": "Likely lands with emergency departments, ICUs, and vascular access teams via clinical champions and pilot sites; medical-device sales-led motion gated by FDA 510(k) clearance. Expansion path is procedure-by-procedure (central lines, then DVT/clot, biopsy). Pricing not disclosed; the 'affordable' positioning implies undercutting cart-based 3D systems, possibly with a device-plus-software-subscription model.",
+ "revenue_model": {"type": "Hardware + contracts", "detail": "Inferred: sale or lease of the ultrasound device, most plausibly paired with recurring software/AI-guidance subscription per probe (the Butterfly/Exo playbook). Pre-revenue; no pricing published."},
+ "ai_strategy": {
+   "classification": "Vertical AI application",
+   "depth": "proprietary models/hardware",
+   "how_they_leverage": "AI is embedded in the imaging pipeline: real-time volumetric reconstruction and on-the-fly guidance that tells minimally trained users what they are seeing and where to go, which is the de-skilling wedge. This is proprietary hardware plus in-house imaging/perception models trained on their own probe data, so improving frontier LLMs neither commoditize nor directly threaten it; the data loop (scans captured per procedure) compounds into better guidance models that new entrants cannot replicate without fleet deployment."},
+ "critical_analysis": {
+   "strengths": ["Attacks the genuine bottleneck (operator skill) rather than just price, with a differentiated live-3D approach", "Proprietary hardware + imaging models create real technical depth and a compounding scan-data loop", "Smart beachhead: vascular access is protocolized, high-volume, and complication reduction is an easy economic sell"],
+   "risks": ["Capital intensity and long timelines of imaging hardware are a poor fit for seed-stage cash; will need large follow-on rounds before revenue", "FDA clearance and clinical validation gate every expansion claim (guidance and diagnostic claims are harder than imaging claims)", "Well-funded incumbents and near-incumbents -- Butterfly Network, Exo, Clarius, GE, Philips -- own hospital distribution and can add 3D/AI features", "Cheap 2D plus AI-interpretation software (no new hardware) could deliver 80% of the benefit and undercut the value proposition"],
+   "moat": "Potentially strong if the 3D probe hardware works at low cost: device IP plus a proprietary volumetric training dataset. Today it is a thesis, not yet a moat -- nothing is cleared or deployed at scale.",
+   "competition": "Butterfly Network and Exo Imaging (portable, chip-based ultrasound with AI), Clarius, and the incumbent 3D systems from GE (Voluson) and Philips; AI-guidance software players like Caption Health (acquired by GE) attack the same de-skilling problem without new hardware."},
+ "outlook_2029": "By 2029 Lumius is most likely either an acquisition target for a strategics (GE, Philips, Butterfly) on the strength of its 3D tech, or still mid-slog through clearance and early hospital deployments; independent category leadership requires both a cleared device at a disruptive price and demonstrated outcome data in vascular access. Must go right: hardware cost targets, 510(k) timing, and raising substantial follow-on capital in a hardware-skeptical market.",
+ "scores": {"market_size": 7, "defensibility": 7, "ai_depth": 8, "team_fit": 6, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/lumius", "https://www.ycombinator.com/launches/QI0-lumius-the-3d-camera-for-the-body", "https://www.lumius-imaging.com/", "https://www.linkedin.com/company/lumius-imaging", "https://www.linkedin.com/posts/y-combinator_lumius-yc-p26-is-building-fast-smart-activity-7460056220280717312-rb7k"]
+}

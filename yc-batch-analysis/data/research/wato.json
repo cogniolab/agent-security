@@ -1,0 +1,46 @@
+{
+ "name": "Wato",
+ "slug": "wato",
+ "batch_confirmed": true,
+ "batch_note": "YC directory profile plus Altss and yctierlist.com/s26/ (Spring 2026) pages explicitly identify Wato as YC P26.",
+ "one_liner": "The control point for AI agents at work: shared memory, reusable workflows, connected tools, and living artifacts",
+ "website": "https://www.watolabs.com",
+ "location": "San Francisco, CA",
+ "team_size": "2",
+ "founded": "2026",
+ "funding": "YC standard deal ($500K, inferred); no other rounds disclosed",
+ "sector": "AI Infrastructure",
+ "subsector": "team-level agent workspace / shared memory and context layer",
+ "what_they_do": "Wato gives each team a shared, permissioned AI workspace so that agent work compounds instead of disappearing into individual chat threads. Teams connect approved integrations and MCP tools, build shared memory, publish reusable skills, run collaborative cloud agent sessions (with desktop/computer-use environments), host live artifacts and dashboards, and trace tool calls across the organization. It interoperates with the tools teams already use — Claude Code, Claude Desktop, Codex, Cursor, and other MCP-compatible environments. Founded by Rahul Rejeev and Arihan Varanasi.",
+ "business_strategy": "The insight is real: AI work product (context, prompts, tool setups, decisions) is trapped in individual accounts, so companies get no compounding from AI adoption. Wato's wedge is the team collaboration layer above the coding/agent tools rather than another agent — a 'GitHub for agent work' position that deliberately stays vendor-neutral via MCP so it rides every client rather than competing with them. The strategic problem is that this layer is exactly what the frontier labs are building natively: Anthropic (Claude team plans, projects, skills, memory) and OpenAI (shared projects, connectors) are pulling shared context into their own platforms, and horizontal incumbents (Notion, Glean, Atlassian) are adding agent memory. Winning requires becoming the cross-vendor system of record before any single vendor's ecosystem becomes good enough — a narrow window. The bet is defensible mainly in multi-tool enterprises that refuse single-vendor lock-in; sequencing from AI-forward startup teams outward is sensible but the wedge is not yet sharply differentiated from a dozen adjacent 'agent memory/orchestration' plays in the same batch cohort.",
+ "business_plan_gtm": "Target is AI-forward software teams already running multiple agents/tools, landing bottom-up with a free-ish team workspace and expanding to org-wide deployment with permissions, tracing, and governance as the enterprise hooks. PLG motion with MCP-based integration keeps switching costs low for adoption; pricing not public, likely per-seat SaaS with usage-based compute for cloud agent sessions (inferred).",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Likely per-seat team/enterprise subscription plus metered cloud agent-session compute. Inferred — pricing is not public and the product appears pre-revenue or very early."},
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "deep integration",
+  "how_they_leverage": "Wato does not build models; it builds the shared state around them — memory, skills, artifacts, tool connections, and traces — exposed to any MCP-compatible agent. Its value grows as agents get more capable, because more work flows through agents and the coordination/knowledge problem worsens; that makes it structurally long frontier-model progress rather than threatened by it. The existential dependence is on MCP-style open interop persisting: if labs close their ecosystems around native team memory, Wato's neutral layer gets bypassed."},
+ "critical_analysis": {
+  "strengths": [
+   "Correct diagnosis of a real, worsening pain: AI work does not compound across teams",
+   "Vendor-neutral MCP positioning rides all agent ecosystems instead of betting on one",
+   "Benefits from agent proliferation — tailwind strengthens as multi-agent work becomes normal",
+   "Organization-wide tracing/permissioning is a credible enterprise hook beyond collaboration"
+  ],
+  "risks": [
+   "Frontier labs are building native team memory/projects/skills — the most likely path is Wato's layer being absorbed by Anthropic/OpenAI platform features",
+   "Crowded 'agent memory/orchestration' cohort with weak differentiation signals; category language is still mushy",
+   "Two-person team selling what ultimately becomes an enterprise governance product — long GTM road",
+   "Cold-start problem: value depends on accumulated shared memory, so early product feels thin"
+  ],
+  "moat": "Prospective, not current: if it becomes the org's accumulated agent memory and workflow repository, switching costs get real. Today the moat is near-zero — everything it does is replicable by labs or workspace incumbents.",
+  "competition": "Anthropic/OpenAI native team features, Glean, Notion AI, Dust, and adjacent YC agent-infra plays (Trace, Tulsk-style shared-brain products, various P26 memory/orchestration startups)."},
+ "outlook_2029": "Most likely squeezed or acquired: the shared-agent-workspace layer is strategically valuable but sits directly in the labs' and workspace incumbents' expansion path, making acqui-hire or feature absorption the base case. To be a category winner, Wato must win multi-vendor enterprises fast and make its accumulated memory/tracing the system of record that IT standardizes on before native alternatives are good enough.",
+ "scores": {"market_size": 7, "defensibility": 3, "ai_depth": 6, "team_fit": 5, "overall_promise": 5},
+ "sources": [
+  "https://www.ycombinator.com/companies/wato",
+  "https://altss.com/companies/yc/wato",
+  "https://www.watolabs.com/",
+  "https://yctierlist.com/s26/wato/",
+  "https://x.com/ycombinator/status/2062232855879754137"
+ ]
+}

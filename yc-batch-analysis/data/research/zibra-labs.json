@@ -1,0 +1,47 @@
+{
+ "name": "Zibra Labs",
+ "slug": "zibra-labs",
+ "batch_confirmed": true,
+ "batch_note": "Search results explicitly state Zibra Labs 'was founded in 2026 and is part of YC Spring 2026'; YC directory profile, YC launch page, and YC's own X/LinkedIn posts corroborate.",
+ "one_liner": "HPC clusters that let quant trading firms run 100x more backtests — massively parallel workloads on spot instances across hyperscalers and neoclouds",
+ "website": "https://zibralabs.ai",
+ "location": "San Francisco, CA",
+ "team_size": "2",
+ "founded": "2026",
+ "funding": "YC standard deal ($500K, inferred); PitchBook profile exists but no further rounds disclosed",
+ "sector": "AI Infrastructure",
+ "subsector": "distributed compute runtime / quant backtesting at scale",
+ "what_they_do": "Zibra Labs builds a distributed runtime ('Ray-grade cluster execution') that lets quantitative trading firms run massively parallel simulation workloads — chiefly backtesting — on cheap spot instances spread across hyperscalers and neoclouds, claiming 100x more backtests at materially lower cost. Founders Zac Policzer and Ibrahim Rabbani were tech leads of Ray, the leading open-source compute platform used by xAI, Cursor, Bridgewater, Point72, Man Group, and Two Sigma. Beyond backtesting, the runtime generalizes to RL post-training, fine-tuning, long-horizon agent workloads, and batch inference.",
+ "business_strategy": "Textbook founder-led wedge: the team that built Ray is commercializing the failure modes they watched quant firms hit with it — fault-tolerant parallel simulation on preemptible spot capacity across clouds. Quant backtesting is a sharp beachhead because compute elasticity converts directly into research velocity (more strategy iterations per day), buyers are price-insensitive on ROI but sophisticated on infrastructure, and the founders' Ray pedigree is instantly credible to exactly this audience (Bridgewater, Two Sigma, Man Group already run Ray). The strategic tension: Anyscale (the Ray company) sits on the same open-source base with far more capital, and quant giants build in-house — so Zibra must win the mid-tier quant firms that can't staff a cluster team. The stated generalization to RL/fine-tuning/batch inference is the real prize (a much larger market than backtesting), but chasing it too early would dilute the wedge; sequencing quant-first, then AI workloads, is the right call. Multi-cloud spot arbitrage is also a genuine cost moat against single-cloud offerings as long as the scheduler is meaningfully better.",
+ "business_plan_gtm": "Sales-led motion into quantitative trading firms (mid-size funds without dedicated infra teams as beachhead), leveraging founder reputation in the Ray community for warm intros and technical trust. Land with a backtesting cost/throughput win, expand to the firm's broader research compute, then horizontally into AI training/inference workloads. Pricing not public; likely usage-based on compute under management or a platform fee plus savings share (inferred).",
+ "revenue_model": {"type": "Usage-based", "detail": "Most likely metered pricing on compute orchestrated (or a platform subscription plus a margin/savings-share on spot capacity across clouds). Inferred — no public pricing at this stage."},
+ "ai_strategy": {
+  "classification": "AI compute & energy infrastructure",
+  "depth": "proprietary models/hardware",
+  "how_they_leverage": "Zibra's product is not models but the distributed-systems layer beneath them: proprietary scheduling, fault tolerance, and spot-instance orchestration that make massive parallel workloads cheap and reliable. It is model-agnostic and benefits from AI progress on both sides — quant firms adopting ML-heavy research, and the explicit expansion into RL post-training, fine-tuning, agentic long-horizon workloads, and batch inference, where demand for elastic distributed compute is exploding. Its exposure to frontier labs is as customers/competitors for compute orchestration (Anyscale, Modal, SkyPilot), not as a dependency."},
+ "critical_analysis": {
+  "strengths": [
+   "Elite founder-market fit: ex-Ray tech leads selling Ray-grade infrastructure to firms already running Ray",
+   "Sharp, high-willingness-to-pay wedge where compute throughput equals research alpha",
+   "Multi-cloud spot orchestration is a structural cost advantage over single-cloud incumbents",
+   "Clear expansion path from quant backtesting into the much larger RL/fine-tuning/batch-inference market"
+  ],
+  "risks": [
+   "Anyscale commercializes the same open-source substrate with vastly more capital and could target quant verticals",
+   "Top quant firms famously build infrastructure in-house and treat it as proprietary edge — the biggest checks may never buy",
+   "Open-source alternatives (Ray itself, SkyPilot, Modal, AWS Batch) put constant pricing pressure on the orchestration layer",
+   "Two-person team selling mission-critical infrastructure to conservative financial institutions — long trust cycles"
+  ],
+  "moat": "Moderate: deep distributed-systems expertise and a scheduler tuned for preemptible multi-cloud simulation is hard to replicate quickly, but the substrate is open source and the moat depends on staying ahead of Anyscale and DIY builds; workload lock-in grows once firms port research pipelines onto it.",
+  "competition": "Anyscale, Modal, SkyPilot/open-source Ray deployments, cloud-native batch services (AWS Batch, GCP), in-house platforms at large quant funds; adjacent YC compute-orchestration startups."},
+ "outlook_2029": "Good odds of becoming the compute layer for mid-tier quant research or an attractive acquisition for Anyscale, a cloud, or a financial-data/infra platform; the downside case is niche-capped revenue if large funds stay in-house and Anyscale squeezes the middle. Must go right: land lighthouse quant logos fast, prove 10x cost/throughput publicly, and time the expansion into AI training/inference workloads before the wedge market saturates.",
+ "scores": {"market_size": 7, "defensibility": 6, "ai_depth": 7, "team_fit": 9, "overall_promise": 7},
+ "sources": [
+  "https://www.ycombinator.com/companies/zibra-labs",
+  "https://www.ycombinator.com/launches/QPY-zibra-labs-hpc-for-quant-trading-firms-running-backtesting-at-scale",
+  "https://x.com/ycombinator/status/2056766840991604991",
+  "https://zibralabs.ai/",
+  "https://pitchbook.com/profiles/company/1389041-38",
+  "https://www.zeitgeist.bot/company/zibra-labs"
+ ]
+}

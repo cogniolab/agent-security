@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kinect — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Kinect</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Brand layer for AI-native commerce: storefront agents that sell to visitors and represent the brand to ChatGPT, Gemini, and Perplexity</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>B2B Software · AI commerce / agentic storefronts &amp; brand data layer</span>
+    <span><a href="https://trykinect.ai/" rel="noopener">trykinect.ai</a></span>
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Team:</b> 2</span><span><b>Founded:</b> 2026</span><span><b>Funding:</b> YC standard deal; no other funding disclosed</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Kinect gives e-commerce brands AI agents that know their catalog, voice, and customer taste. On-site, the agents run concierge-style sales conversations and adapt/personalize product pages to customer segments in real time; off-site, Kinect maintains an enriched, brand-owned data layer (structured catalog, brand voice, fit notes, return reasons, segment nuance) exposed in formats external AI assistants like ChatGPT, Gemini, and Perplexity can consume. Founded by ex-Google engineers (Kratik Agrawal and co-founder); 9 D2C brands live with a reported ~20% average conversion lift.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The strategy pairs a today-ROI wedge (on-site conversion lift, immediately measurable, easy to sell) with a tomorrow-option (being the brand&#x27;s canonical data interface for agentic commerce as ChatGPT/Perplexity shopping traffic grows). That two-sided construction is smart: conversion optimization funds the company while the &#x27;brand layer for AI answers&#x27; — the actual venture-scale prize, effectively SEO/PIM for the agent era — matures. Positioning is against Shopify&#x27;s native AI features and CRO/personalization incumbents (Rebuy, Nosto, Dynamic Yield) on one side, and emerging agentic-commerce protocol players on the other. Chief strategic hazards: Shopify itself is the natural owner of both the storefront-agent and the agent-readable-catalog layers and could ship this platform-wide; and the off-site value depends on protocols (agentic checkout, product feeds) still being defined by OpenAI/Google/Shopify, where a seed startup has little leverage. The wedge is sound and the 20% lift claim compelling, but durability requires accumulating segment-level brand data that neither Shopify nor the assistants replicate.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Target: D2C/mid-market e-commerce brands, initially Shopify-centric (inferred). Sales-led design-partner motion at present (9 brands live), likely moving to self-serve app-store distribution. Pricing not public; conversion-lift positioning supports SaaS tiers or performance-linked pricing. Expansion: from conversion agent to the full brand data layer, then network effects as more assistants consume Kinect-formatted brand data.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>SaaS subscription</span>
+     <p style='margin:6px 0'>Monthly platform subscription tiered by traffic/SKU volume is most likely, possibly with a performance (revenue-share on incremental conversion) component. Inferred; pricing not publicly stated.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>AI agent product</span>
+     <span class='tag'>AI depth: application layer</span>
+     <p style='margin:6px 0'>LLM-driven sales agents (frontier-model APIs, inferred) grounded in a structured, brand-specific data layer: catalog enrichment, voice, fit/returns data, and segment behavior. The durable asset is that data layer and its distribution into external assistants, not the conversational model; as base models improve, their on-site agent gets better nearly free, while the off-site legibility layer becomes more valuable as agentic shopping traffic grows. Their exposure: assistants may standardize their own ingestion formats (e.g., agentic commerce protocols), reducing the need for an intermediary.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="94" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">4</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Rides the strongest secular shift in commerce: discovery moving from search to AI assistants</li><li>Dual value prop — measurable on-site conversion lift (20% avg across 9 live brands) funds the longer-term brand-layer bet</li><li>Ex-Google founding team with relevant data/ML infrastructure background</li><li>Early mover on &#x27;brand legibility to agents,&#x27; a category likely to exist in some form</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Shopify platform risk: native AI storefronts and agent-readable catalogs (plus its OpenAI/Perplexity partnerships) could make Kinect redundant</li><li>Agentic-commerce standards are being set by OpenAI/Google/Stripe/Shopify; an intermediary layer can be protocol&#x27;d out of existence</li><li>Crowded on-site personalization/CRO market with weak switching costs; 20% lift claims are common in the category and hard to attribute</li><li>Two-sided timing risk: agent-driven shopping volume may take years to materialize while the wedge commoditizes</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Thin today; potential moat is the accumulated brand+segment data layer and multi-assistant distribution, but only if they achieve scale before platforms standardize the interface.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Shopify native AI (Sidekick, catalog for agents), Rebuy, Nosto, Black Crow AI, Constructor; agentic-commerce infrastructure plays (Firmly.ai, Stripe/OpenAI agentic checkout ecosystem) and other YC P26 commerce-agent startups.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Most likely acquired by a commerce platform (Shopify app-ecosystem consolidation, Klaviyo/Rebuy-type buyer) or squeezed if platforms internalize the layer; the upside case — becoming the default brand-data interface for AI assistants — is real but low-probability for a seed player. What must go right: scale from 9 to hundreds of brands quickly, prove attribution rigor on the conversion lift, and get Kinect-formatted data adopted by at least one major assistant before protocols close the gap.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/kinect" rel="noopener">ycombinator.com/companies/kinect</a> · <a href="https://www.ycombinator.com/launches/Q1Q-kinect-e-commerce-stores-that-can-finally-sell" rel="noopener">ycombinator.com/launches/Q1Q-kinect-e-commerce-stores-that-c…</a> · <a href="https://trykinect.ai/" rel="noopener">trykinect.ai/</a> · <a href="https://www.linkedin.com/in/kratikagrawal/" rel="noopener">linkedin.com/in/kratikagrawal/</a> · <a href="https://startground.com/y-combinator-spring-2026-startups/" rel="noopener">startground.com/y-combinator-spring-2026-startups/</a></div>
+</div></body></html>

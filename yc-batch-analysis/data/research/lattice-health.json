@@ -1,0 +1,56 @@
+{
+ "name": "Lattice Health",
+ "slug": "lattice-health",
+ "batch_confirmed": true,
+ "batch_note": "YC company page; described as Spring 2026 batch; YC LinkedIn feature; yctierlist /s26/ (Spring 2026) page.",
+ "one_liner": "Monitoring and governance-as-a-managed-service for deployed clinical/medical-imaging AI in hospitals",
+ "website": "https://www.latticehealthai.com",
+ "location": "",
+ "team_size": "Solo or very small founding team (MD/MEng founder, Stanford CS PhD; exact count not public)",
+ "founded": "2025-2026 (inferred from batch)",
+ "funding": "YC standard deal; no other funding publicly disclosed",
+ "sector": "Healthcare",
+ "subsector": "Clinical AI governance / model monitoring and compliance",
+ "what_they_do": "Lattice Health provides AI governance as a managed service for hospitals, focused first on deployed medical-imaging AI. It plugs in beside the imaging pipeline as a read-only observer and continuously measures each model's agreement with radiologist reads, drift over time, and performance across patient subgroups. Output is a cryptographically signed daily report per stakeholder role covering drift, fairness, posture, and reader feedback, with missed reports treated as SLA events.",
+ "business_strategy": "The wedge is compliance-grade evidence for hospital AI committees — a need created by the explosion of deployed imaging AI (hundreds of FDA-cleared models) colliding with emerging governance expectations (FDA PCCP guidance, Joint Commission/CHAI assurance frameworks, state AI laws). Read-only observation is a shrewd design choice: it avoids becoming a safety-critical system itself, sidesteps FDA classification questions, and makes vendor-neutral deployment politically easy inside hospital IT. The managed-service framing ('one signed PDF per role') sells to under-resourced hospital governance committees rather than requiring data-science staffing. Risks in the strategy: the buyer (quality/compliance office) has small budgets and slow cycles; imaging-AI monitoring may be a feature that platform incumbents (Aidoc, Bayer Calantic, Sectra/PACS vendors) bundle; and 'governance' markets often lag until regulation forces spend — timing depends on enforcement pressure that is still forming.",
+ "business_plan_gtm": "Direct sales/design-partner motion with hospital radiology and AI-governance committees; land with imaging AI monitoring, expand to all clinical AI models in the institution as governance mandates broaden. Likely priced per-model or per-institution annual contracts as a managed service (inferred). Health-system sales cycles imply slow initial growth.",
+ "revenue_model": {
+  "type": "SaaS subscription",
+  "detail": "Managed-service subscription — likely annual per-hospital or per-monitored-model fees with SLA commitments. Inferred; pricing not public."
+ },
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "deep integration",
+  "how_they_leverage": "Lattice is meta-AI: statistical monitoring, drift detection, and subgroup fairness analysis over other vendors' clinical models, plus report generation. Its value is mostly independent of frontier-model progress — indeed, more deployed clinical AI means more demand. Modest LLM use for reporting; the hard parts are DICOM/PACS integration, ground-truth extraction from radiologist reads, and trustworthy metrics. Not exposed to model-provider squeeze; exposed instead to monitoring being commoditized as a platform feature."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Rides a structural tailwind: hospitals deploying dozens of AI models with no monitoring infrastructure, and regulators/accreditors starting to demand evidence",
+   "Read-only, vendor-neutral architecture lowers deployment friction and liability",
+   "Founder has rare clinical (MD, neurosurgery training) + technical (Stanford CS PhD) credibility for this buyer",
+   "Signed, role-sized reporting is a concrete, differentiated artifact vs. dashboard-ware"
+  ],
+  "risks": [
+   "Governance budgets are small and discretionary until regulation has teeth — market timing risk",
+   "Imaging AI platforms/marketplaces (Aidoc, Blackford, Bayer Calantic) and PACS vendors can bundle monitoring natively",
+   "Hospital sales cycles of 9-18 months strain a seed-stage solo-founder company",
+   "Ground truth for drift (radiologist agreement) is noisy; false alarms could erode trust"
+  ],
+  "moat": "Modest: integration depth into imaging pipelines and accumulated longitudinal performance data per hospital create stickiness, but the category could be absorbed by deployment platforms.",
+  "competition": "Aidoc/Blackford/Bayer Calantic orchestration platforms adding monitoring; general ML-monitoring vendors (Arize, Fiddler) if they verticalize; academic/health-system in-house efforts; CHAI-aligned assurance-lab startups."
+ },
+ "outlook_2029": "Most likely a focused niche leader in clinical AI assurance serving dozens of health systems, or acquired by an imaging-AI platform or EHR/quality vendor as regulation matures. What must go right: governance requirements harden into mandates (Joint Commission/CMS), and Lattice becomes the default evidence layer before platforms bundle it.",
+ "scores": {
+  "market_size": 5,
+  "defensibility": 5,
+  "ai_depth": 6,
+  "team_fit": 8,
+  "overall_promise": 6
+ },
+ "sources": [
+  "https://www.ycombinator.com/companies/lattice-health",
+  "https://www.latticehealthai.com/",
+  "https://www.linkedin.com/posts/y-combinator_lattice-health-latticehealthaicom-makes-activity-7470520225650896896-4vWU",
+  "https://yctierlist.com/s26/lattice-health/"
+ ]
+}

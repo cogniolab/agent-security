@@ -1,0 +1,49 @@
+{
+ "name": "Hub.xyz",
+ "slug": "hub-xyz",
+ "batch_confirmed": true,
+ "batch_note": "Confirmed P26/Spring 2026: Work at a Startup lists 'Hub.xyz (P26)', appears in Extruct's P26 batch data room, and a YC launch page exists ('Hub: real-world training data for frontier AI labs and robotics').",
+ "one_liner": "API and global contributor network for real-world training data for frontier AI labs and robotics",
+ "website": "https://hub.xyz/",
+ "location": "Palo Alto, CA",
+ "team_size": "10",
+ "founded": "2024",
+ "funding": "~$1.7M pre-seed (Sept 2025) plus Y Combinator (Spring 2026)",
+ "sector": "AI Infrastructure",
+ "subsector": "real-world / egocentric training data supply chain for physical AI",
+ "what_they_do": "Hub.xyz supplies real-world, human-captured training data to frontier AI labs, robotics companies, and Fortune 500s via an API and its HubApp contributor network of 500,000+ people across 100-150+ countries. Its catalog emphasizes egocentric data for physical AI: calibrated stereo RGB with dense metric depth, synced IMU, 6-DoF VIO, and 3D hand pose — advertising 54,000 hours of egocentric footage across 84 environments — with automated pipelines plus human-in-the-loop validation. The company reports a 7-figure data-delivery agreement with major AI/robotics customers.",
+ "business_strategy": "Their thesis is that internet-scale data is exhausted and lab differentiation now comes from edge-case, real-world data only humans can capture — so they position as the supply chain (marketplace + API) for that data rather than as a labeling shop. The wedge versus Scale/Surge/Mercor is physical-AI-specific capture (egocentric video with depth/IMU/hand-pose), which requires hardware-aware collection protocols and a distributed contributor network, not just annotator pools. Productizing delivery as an API ('request to data in under two minutes') is smart differentiation against bespoke data-services contracts. The strategic vulnerabilities: demand is concentrated in a handful of labs and humanoid companies that increasingly build in-house capture fleets (Physical Intelligence, Tesla, Figure), and world-model/synthetic-data progress could depress the price of real capture. A credible picks-and-shovels play, but revenue will be lumpy and customer-concentrated for years.",
+ "business_plan_gtm": "Target: frontier labs, robotics/humanoid companies, and Fortune 500 AI teams. Motion: direct enterprise sales for 6-7-figure data agreements, with the self-serve API as a lower-friction entry point; contributor supply acquired via HubApp gig-style network. Expansion: from egocentric video into broader multimodal and task-demonstration data; deepen recurring 'data subscription' relationships with labs.",
+ "revenue_model": {"type": "Usage-based", "detail": "Data-as-a-service: per-dataset / per-hour data delivery contracts (reported 7-figure agreement) and API-based ordering; effectively usage-based enterprise contracts. Model is evident from their launch materials rather than formally stated pricing."},
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "deep integration",
+  "how_they_leverage": "They sell the input, not the model: proprietary capture protocols (stereo RGB + depth + IMU + hand pose), automated QA pipelines, and a 500k-contributor network create a data asset labs cannot scrape. As base models improve, demand shifts toward exactly the scarce real-world edge-case data they supply — improving models are a tailwind, not a threat, unless synthetic/world-model data closes the sim-to-real gap faster than expected. Their own AI is in pipeline automation and validation, not frontier modeling."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Rides the strongest current in AI infra: physical AI / robotics data scarcity, with labs' budgets shifting from compute to data",
+   "Supply-side asset (500k+ contributors, 150+ countries) and sensor-rich capture protocol are operationally hard to replicate",
+   "Evidence of real demand: 7-figure data agreement and 54k hours of egocentric footage already collected",
+   "10-person team with pre-seed capital and YC — reasonable resourcing for the stage"
+  ],
+  "risks": [
+   "Customer concentration: a handful of labs/humanoid companies dominate demand and can vertically integrate capture (Physical Intelligence, Figure, Tesla all collect their own)",
+   "Scale AI, Surge, Mercor, and Encord are far better capitalized and can extend into egocentric/physical data",
+   "Synthetic data and world models (e.g., NVIDIA Cosmos-style pipelines) could deflate prices for real capture",
+   "Gig-network quality control and data-rights/privacy compliance across 150 countries is a persistent operational and legal exposure"
+  ],
+  "moat": "Moderate: the contributor network plus capture-protocol know-how and accumulated proprietary footage compound, but data suppliers historically struggle to hold margin against both in-housing customers and bigger data vendors.",
+  "competition": "Scale AI, Surge AI, Mercor, Encord (data supply); robotics-specific efforts like Dexterity/PI in-house capture; YC peer One Robot (world models for robot evals/training) attacks the same need synthetically."
+ },
+ "outlook_2029": "Plausibly one of the recognized suppliers of physical-AI training data with $10-50M revenue, or acquired by a large data vendor (Scale-class) or a humanoid-robotics company wanting captive data supply. Must go right: convert lumpy contracts into recurring data subscriptions and stay ahead of synthetic-data quality; the downside case is a services-like business squeezed between in-housing labs and bigger vendors.",
+ "scores": {"market_size": 8, "defensibility": 6, "ai_depth": 6, "team_fit": 6, "overall_promise": 7},
+ "sources": [
+  "https://www.ycombinator.com/launches/Qoe-hub-real-world-training-data-for-frontier-ai-labs-and-robotics",
+  "https://www.ycombinator.com/companies/hubxyz",
+  "https://hub.xyz/",
+  "https://www.workatastartup.com/companies/hubxyz",
+  "https://www.extruct.ai/data-room/ycombinator-companies-p26/",
+  "https://www.founderland.ai/articles/hubxyz-launches-training-data-api-as-ai-runs-out-of-internet-mpjigbgt"
+ ]
+}

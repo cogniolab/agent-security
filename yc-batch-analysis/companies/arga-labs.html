@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arga Labs — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Arga Labs</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Real-world sandboxes that mirror production on every pull request — digital twins of external services to test code and AI agents</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Developer Tools · agent/E2E testing infrastructure, ephemeral staging environments</span>
+    <span><a href="https://arga.ai (not directly verified; YC page: ycombinator.com/companies/arga-labs)" rel="noopener">arga.ai (not directly verified; YC page: ycombinator.com/companies/arga-labs)</a></span>
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Team:</b> 4</span><span><b>Founded:</b> 2025</span><span><b>Funding:</b> YC standard deal; no additional round disclosed publicly</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Arga Labs spins up an on-demand, production-like sandbox for every pull request, with &#x27;digital twins&#x27; of external SaaS dependencies (Stripe, Slack, Google Drive, etc.) that support the same APIs, MCP tool calls and SDKs as the real services, plus in-memory infrastructure (DB, Redis). Auto-generated end-to-end tests run inside the sandbox and failures are piped back to the developer&#x27;s coding agent so it can fix bugs autonomously. Customers are engineering teams shipping agent-written code and teams building multi-app AI agents.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The wedge is the widening gap between AI-accelerated code generation and stagnant testing capacity (&#x27;100x engineer, 1x tester&#x27;) — a genuinely acute pain as agent-written PR volume explodes. Positioning against incumbents is clever: staging environments (Vercel previews, Okteto) don&#x27;t fake third-party services, and API mocking tools (WireMock, Mockoon) don&#x27;t behave like real stateful systems, so high-fidelity twins occupy a defensible middle. The sequencing logic — per-PR sandboxes first, then a general environment layer for agent evaluation — rides two demand curves (CI testing and agent benchmarking) with one asset. Risks to the strategy: building and maintaining faithful twins of dozens of fast-changing SaaS APIs is a treadmill with high ongoing cost, and frontier labs plus CI incumbents (GitHub, Vercel) could bundle simulated environments. Sound wedge, but the moat depends on twin breadth/fidelity becoming a compounding catalog rather than a maintenance burden.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Bottom-up developer-led motion targeting startup and mid-market engineering teams already using coding agents; land via CI integration on GitHub PRs, expand into agent-evaluation workloads (thousands of parallel sandbox instances seeded via natural language). Pricing not public; likely usage-based per sandbox-hour/instance. Expansion path is from testing into becoming the default RL/eval environment layer for agents.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Usage-based</span>
+     <p style='margin:6px 0'>Not publicly stated; inferred usage-based pricing on sandbox instances/compute with a per-seat or per-repo SaaS floor, consistent with CI/infra norms.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>Agent infrastructure (picks &amp; shovels)</span>
+     <span class='tag'>AI depth: deep integration</span>
+     <p style='margin:6px 0'>AI is both the customer and a component: sandboxes exist so coding agents can test and self-correct, and LLMs are used to auto-generate E2E tests and seed environments from natural language. They are downstream beneficiaries of model improvement — better coding agents mean more agent-generated PRs needing verification — rather than being threatened by it. Dependence on frontier labs is as consumers, not competitors, though labs building their own RL environments (or buying environment startups) is a real adjacency risk.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Rides the strongest secular trend in software (agent-written code) with a complementary, not competitive, position to model labs</li><li>High-fidelity stateful twins are technically hard and accumulate into a catalog that is painful to replicate</li><li>Per-PR CI insertion point creates daily, workflow-embedded usage and natural usage-based pricing</li><li>Relevant founder backgrounds (Amazon internal dev tools; Stripe infrastructure)</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Twin maintenance treadmill: every upstream API change breaks fidelity, and coverage breadth is capital-intensive</li><li>Crowded adjacent space — RL-environment and sandbox startups (e.g., Kernel, Browserbase adjacents, other P26 env companies) plus incumbents like LocalStack for AWS</li><li>GitHub/Vercel/frontier labs could bundle &#x27;good enough&#x27; simulated staging into existing CI, commoditizing the wedge</li><li>Very early (4 people, no disclosed traction metrics), and enterprise buyers may resist routing test data through third-party twins</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Modest today; potential moat is a compounding catalog of faithful service twins plus failure-data loops from millions of test runs — neither is proven yet.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>LocalStack (AWS emulation), WireMock/Speedscale (API mocking), Signadot/Okteto (ephemeral environments), QA-agent startups (QA Wolf, Momentic YC W24), and RL-environment plays courting the same agent-eval budget.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Most likely a solid niche infrastructure vendor or an acquisition target for a CI/devtools platform (GitHub, Vercel, Datadog) once agent-generated code makes simulated staging table stakes. To be a category winner they must turn twin coverage into a network-effect catalog and win the agent-eval environment market before labs internalize it.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/arga-labs" rel="noopener">ycombinator.com/companies/arga-labs</a> · <a href="https://www.ycombinator.com/launches/PwC-arga-labs-on-demand-production-like-staging-for-every-pr" rel="noopener">ycombinator.com/launches/PwC-arga-labs-on-demand-production-…</a> · <a href="https://www.linkedin.com/posts/y-combinator_arga-labs-yc-p26-provides-perfect-replicas-activity-7449849534953836545-Rtsq" rel="noopener">linkedin.com/posts/y-combinator_arga-labs-yc-p26-provides-pe…</a> · <a href="https://x.com/ycombinator/status/2044083256489062800" rel="noopener">x.com/ycombinator/status/2044083256489062800</a> · <a href="https://www.workatastartup.com/companies/arga-labs" rel="noopener">workatastartup.com/companies/arga-labs</a></div>
+</div></body></html>

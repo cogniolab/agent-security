@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smol Machines — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Smol Machines</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Ship software faster with portable, self-contained virtual machines (smolVM: sub-200ms cold start micro-VMs)</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Developer Tools · micro-VM sandboxing / portable execution environments for software and coding agents</span>
+    <span><a href="https://github.com/smol-machines/smolvm" rel="noopener">github.com/smol-machines/smolvm</a></span>
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Team:</b> 1 (solo founder BinBin He)</span><span><b>Founded:</b> 2026</span><span><b>Funding:</b> YC standard deal; no additional round publicly disclosed</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Smol Machines builds smolVM, an open-source CLI for building and running portable, lightweight, self-contained virtual machines with sub-200ms cold starts on macOS (Hypervisor.framework), Linux (KVM), and Windows. Each workload gets true hardware isolation with its own guest kernel, and running VM state packs into a single .smolmachine archive that runs anywhere — &#x27;Electron for backend software,&#x27; solving works-on-my-machine. Users are developers and, strategically, teams needing fast isolated sandboxes for coding agents.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The wedge is a genuinely differentiated primitive — hardware-isolated VMs that start like containers and travel as one file — launched open-source via Show HN to win developer mindshare before monetizing. The timing thesis is that coding agents need exactly this: fast, disposable, truly isolated, snapshot-able execution environments, and the P26 batch&#x27;s throughline is agent infrastructure; the founder&#x27;s AWS/Firecracker-adjacent background is directly on point. Positioning cuts between Docker (weaker namespace isolation, no portable running state) and cloud sandbox vendors (E2B, Modal, Daytona) that rent the capability rather than shipping it as a local-first tool. The strategic risk is that this is a feature-sized company: Docker, Apple&#x27;s container efforts, and Firecracker-based platforms can converge on the same primitive, and open-source plus solo founder means the path from GitHub stars to revenue (hosted orchestration or enterprise) is long and unproven. Sound technical wedge; the business around it is not yet visible.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Bottom-up open-source developer adoption (Show HN launch, GitHub) with no published pricing; the plausible monetization is a hosted fleet/orchestration service or enterprise features for agent-sandbox workloads, following the standard OSS-infra playbook. Nearest-term paying segment: AI agent platforms needing secure execution sandboxes.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Unknown / pre-revenue</span>
+     <p style='margin:6px 0'>Open-source tool with no announced pricing; inferred future model is usage-based hosted sandboxes and/or enterprise licensing, per the OSS infrastructure playbook. Explicitly inferred — nothing public.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>Agent infrastructure (picks &amp; shovels)</span>
+     <span class='tag'>AI depth: application layer</span>
+     <p style='margin:6px 0'>The product contains no AI itself — it is systems software whose demand curve is driven by AI: coding agents need thousands of fast, truly isolated, snapshot-able sandboxes to run untrusted generated code, and smolVM&#x27;s sub-second hardware-isolated VMs are purpose-fit for that. Its fortunes rise with agent adoption regardless of which frontier lab wins, a favorable position; the corresponding exposure is that agent platforms (Anthropic, OpenAI, E2B) may build or buy their own sandbox layer.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="71" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">3</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="71" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">3</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Real technical differentiation: sub-200ms cold start with per-VM guest kernels and a portable running-state format</li><li>Founder has directly relevant AWS container/Firecracker-adjacent experience</li><li>Perfect macro timing — secure sandboxes for coding agents are an acute, growing need</li><li>Open-source launch generated strong early developer attention (Show HN, GitHub traction)</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>No visible revenue model; OSS-to-paid conversion is a long, capital-hungry road for a solo founder</li><li>Docker, Apple, and Firecracker/Cloud Hypervisor ecosystems can replicate the primitive; E2B/Modal/Daytona already monetize agent sandboxes as a service</li><li>Local-first tool may be bypassed as agent execution consolidates in the cloud platforms of frontier labs</li><li>Solo-founder execution risk across kernel-level engineering, community, and eventual GTM</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Thin: the .smolmachine format could become a de facto standard (format/ecosystem lock-in), but the underlying virtualization tech is replicable by well-resourced incumbents.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Docker/OrbStack, Firecracker and Kata Containers, E2B, Modal, Daytona, Fly.io Machines, CodeSandbox SDK, and cloud providers&#x27; own micro-VM sandboxes for agents.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Most likely outcome is acquihire/acquisition by an agent-platform or infra company that wants the sandbox primitive, or a beloved OSS tool with a modest hosted business; category-winner upside requires the .smolmachine format becoming the standard unit of portable agent execution. What must go right: convert OSS momentum into a hosted product and land agent-platform customers within 12-18 months.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/smol-machines" rel="noopener">ycombinator.com/companies/smol-machines</a> · <a href="https://github.com/smol-machines/smolvm" rel="noopener">github.com/smol-machines/smolvm</a> · <a href="https://news.ycombinator.com/item?id=47808268" rel="noopener">news.ycombinator.com/item?id=47808268</a> · <a href="https://yctierlist.com/s26/smol-machines/" rel="noopener">yctierlist.com/s26/smol-machines/</a> · <a href="https://svpost.com/articles/top-devtech-startups-yc-p26/" rel="noopener">svpost.com/articles/top-devtech-startups-yc-p26/</a> · <a href="https://byteiota.com/smolvm-portable-vms-boot-in-200ms-solve-works-on-my-machine/" rel="noopener">byteiota.com/smolvm-portable-vms-boot-in-200ms-solve-works-o…</a></div>
+</div></body></html>

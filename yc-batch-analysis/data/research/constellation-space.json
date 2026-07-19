@@ -1,0 +1,36 @@
+{
+ "name": "Constellation Space",
+ "slug": "constellation-space",
+ "batch_confirmed": false,
+ "batch_note": "Evidence points to Winter 2026 (W26), not Spring 2026/P26: yctierlist.com/w26/constellation-space/, LinkedIn company page 'Constellation Space (YC W26)', and the $6.5M seed announced March 2026 (W26 Demo Day timing). No P26 evidence found.",
+ "one_liner": "AI operating system for mega-scale satellite networks — predicts link failures and reroutes traffic in real time",
+ "website": "https://constellation-io.com",
+ "location": "Seattle, WA",
+ "team_size": "4 founders (Kamran Majid, Raaid Kabir, Omeed Tehrani, Laith Altarabishi)",
+ "founded": "2025",
+ "funding": "$6.5M seed (March 2026, led by SGH Capital, alongside YC)",
+ "sector": "Aerospace & Space",
+ "subsector": "autonomous satellite constellation network management (ConstellationOS)",
+ "what_they_do": "Constellation Space builds ConstellationOS, an AI-powered operating system for managing mega-scale satellite constellations: it ingests 100,000+ telemetry messages/second from satellites, ground stations, and weather systems, predicts link failures with claimed 90%+ accuracy, and autonomously reroutes traffic, executes handoffs, and rebalances load in under 2 seconds. Targets LEO operators (Starlink-class, Kuiper, emerging constellations) plus defense and telecom, in a market where network failures reportedly cost $2.5B/year. Founders come from SpaceX, NASA, and Blue Origin.",
+ "business_strategy": "Not analyzed in depth because the company is out of scope for the Spring 2026 batch (W26 company). Briefly: strong founder pedigree and a real scaling problem (ground-based orchestration breaks at 10,000+ nodes), but the largest operators (SpaceX, Amazon) build in-house, so the addressable customer set is second-tier constellations and defense — likely a government/defense-heavy path.",
+ "business_plan_gtm": "",
+ "revenue_model": {"type": "Unknown / pre-revenue", "detail": "Likely enterprise software contracts with satellite operators and government/defense customers (inferred; not analyzed in depth due to batch mismatch)."},
+ "ai_strategy": {
+  "classification": "AI compute & energy infrastructure",
+  "depth": "deep integration",
+  "how_they_leverage": "ML models over high-volume telemetry for predictive failure detection and autonomous network control — closer to specialized predictive/optimization ML than LLMs; low dependence on frontier labs."},
+ "critical_analysis": {
+  "strengths": ["SpaceX/NASA/Blue Origin founding team", "$6.5M seed provides real runway", "Genuine scaling pain as constellations grow to tens of thousands of nodes"],
+  "risks": ["Largest operators (Starlink, Kuiper) build network management in-house, shrinking the ICP", "Long defense/telecom sales cycles", "Out-of-batch for this study (W26)"],
+  "moat": "Potentially strong if embedded in operator control planes; not fully assessed.",
+  "competition": "In-house operator tooling, Kythera Space Solutions, Cognitive Space, legacy ground-segment vendors (Kratos, KSAT software)."},
+ "outlook_2029": "Not fully assessed (out of assigned batch); plausible defense-leaning infrastructure vendor or acqui-hire by a prime/operator.",
+ "scores": {"market_size": 6, "defensibility": 6, "ai_depth": 6, "team_fit": 8, "overall_promise": 6},
+ "sources": [
+  "https://www.ycombinator.com/companies/constellation-space",
+  "https://yctierlist.com/w26/constellation-space/",
+  "https://www.linkedin.com/company/constellation-io",
+  "https://constellation-io.com/",
+  "https://tracxn.com/d/companies/constellationspace/__aY0YCyn9UqcBO13vOEH2WbAzziRLCgFPxxL1Sryd3z4"
+ ]
+}

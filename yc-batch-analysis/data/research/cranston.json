@@ -1,0 +1,36 @@
+{
+ "name": "Cranston",
+ "slug": "cranston",
+ "batch_confirmed": false,
+ "batch_note": "Evidence indicates Cranston AI is a Fall 2025 (F25) company, not Spring 2026: YC LinkedIn post 'Cranston AI (YC F25)', Work at a Startup lists '(F25)', and no P26/Spring 2026 evidence found. Chunk one-liner matches this same company (cranston.ai).",
+ "one_liner": "AI tax prep and bookkeeping for CPA firms; agents read source documents and work returns in tax software",
+ "website": "https://cranston.ai",
+ "location": "San Francisco, CA (per YC profile listings)",
+ "team_size": "",
+ "founded": "2025",
+ "funding": "YC F25 ($500K standard); no larger round publicly disclosed",
+ "sector": "B2B Software",
+ "subsector": "AI back office for CPA firms (tax prep + bookkeeping agents)",
+ "what_they_do": "Cranston AI builds an AI back office for CPA firms: tax agents read client source documents, work the return inside the firm's existing tax software, and deliver reviewer-ready returns with workpapers attached, while bookkeeping agents keep client books current year-round. Founded 2025 by Sean O'Bannon (Stanford CS/AI dropout, previously founded ReMatter, $20M+ raised from Founders Fund/Index) and Max Minsker (previously ran a bootstrapped accounting firm that filed 10k+ returns). Reported $21.5K MRR with a dozen-plus customers within ~60 days of early launch.",
+ "business_strategy": "Not analyzed at full depth because the company is out of scope for the Spring 2026 batch (it is F25). Briefly: selling agents to CPA firms rather than replacing them is the pragmatic wedge — firms face a severe staffing shortage, and working inside their existing tax software (rather than forcing migration) lowers adoption friction. The category is intensely competitive (Black Ore, Basis, Filed, Materia/acquired, plus Intuit's own AI), so speed to firm lock-in during tax seasons matters.",
+ "business_plan_gtm": "Sales-led to small/mid CPA firms; land with tax prep during season, expand to year-round bookkeeping. Pricing likely per-return or per-client-entity (inferred).",
+ "revenue_model": {"type": "Usage-based", "detail": "Inferred per-return/per-engagement pricing to CPA firms, possibly hybrid with subscription; early traction reported as MRR."},
+ "ai_strategy": {
+  "classification": "AI agent product",
+  "depth": "application layer",
+  "how_they_leverage": "LLM agents combine document understanding (source docs, K-1s, 1099s) with computer-use-style operation of legacy tax software, plus workpaper generation for human reviewers — a human-in-the-loop autonomy model. Dependent on frontier models; differentiation lies in tax-domain scaffolding, accuracy verification, and software-operation reliability."},
+ "critical_analysis": {
+  "strengths": ["Founder pairing of strong technical founder with an operator who ran an accounting firm", "Works inside firms' existing tax software — low switching friction", "Acute CPA labor shortage drives urgent demand"],
+  "risks": ["Crowded space (Black Ore, Basis, Filed, Intuit) with heavy funding", "Seasonal revenue concentration in tax", "Accuracy/liability stakes in filed returns", "Out-of-batch for this study (F25)"],
+  "moat": "Thin early; potential lock-in via firm workflow integration and reviewed-return data loops.",
+  "competition": "Black Ore, Basis, Filed, Truewind, Puzzle, Intuit AI; multiple YC accounting-agent peers across 2024-2026 batches."},
+ "outlook_2029": "Not fully assessed (out of assigned batch); plausible outcomes are consolidation into a larger accounting-AI platform or steady niche growth if it survives the crowded field.",
+ "scores": {"market_size": 7, "defensibility": 4, "ai_depth": 5, "team_fit": 7, "overall_promise": 5},
+ "sources": [
+  "https://www.ycombinator.com/companies/cranston-ai",
+  "https://www.linkedin.com/posts/y-combinator_cranston-ai-yc-f25-does-your-companys-activity-7381357709260021761-bWDy",
+  "https://www.workatastartup.com/companies/cranston-ai",
+  "https://cranston.ai/get-cranston",
+  "https://fyicombinator.com/company/cranston-ai"
+ ]
+}

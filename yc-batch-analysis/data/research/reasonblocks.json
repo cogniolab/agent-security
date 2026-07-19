@@ -1,0 +1,56 @@
+{
+ "name": "ReasonBlocks",
+ "slug": "reasonblocks",
+ "batch_confirmed": true,
+ "batch_note": "Founder LinkedIn 'ReasonBlocks (YC P26)', YC LinkedIn/X posts tagging (YC P26), YC directory page.",
+ "one_liner": "Runtime layer that makes AI agents cheaper and more reliable",
+ "website": "YC directory: ycombinator.com/companies/reasonblocks (product site not confirmed in sources)",
+ "location": "San Francisco Bay Area (inferred from YC batch; not explicitly stated)",
+ "team_size": "2",
+ "founded": "2025-2026 (not explicitly stated; YC P26)",
+ "funding": "YC-backed; no other funding publicly disclosed",
+ "sector": "Developer Tools",
+ "subsector": "agent runtime / inference cost & reliability optimization",
+ "what_they_do": "ReasonBlocks is a runtime layer for production AI agents that catches failure modes (loops, dead ends, wasted tokens) mid-run, compresses irrelevant context, and builds a private library of successful reasoning patterns that is injected into future runs. On SWE-Bench Pro they claim a 52% token-cost reduction and 42% accuracy lift using the same underlying model. Founders are Sajeev Magesh (Stanford) and Rohan Vij (CMU), who have built together since childhood.",
+ "business_strategy": "The wedge targets the two loudest complaints of teams running agents in production — six-figure monthly inference bills and unreliability — without asking anyone to switch frameworks or models: a runtime that sits under existing agents is a low-friction insertion point. Positioning is 'picks and shovels' orthogonal to both frontier labs and agent frameworks (LangChain, LlamaIndex), and the private reasoning library creates a per-customer compounding loop: the more an agent runs, the cheaper and more reliable it gets, which is a genuinely good retention mechanic. The strategic vulnerability is squeeze from both sides: model providers are rapidly cutting token prices and shipping better self-correction (making the cost-saving pitch depreciate), while observability/eval platforms (LangSmith, Braintrust, Arize) and gateways (OpenRouter, Martian) can add mid-run intervention. A two-person team selling into production infrastructure must convert benchmark claims into named enterprise deployments quickly before the window closes.",
+ "business_plan_gtm": "Target: engineering teams running agents in production with significant inference spend. Motion is developer-led/bottom-up with the SWE-Bench Pro benchmark as the credibility hook, likely converting to usage contracts with heavier spenders. Pricing not public; percent-of-savings or usage-based pricing would be the natural posture.",
+ "revenue_model": {
+  "type": "Usage-based",
+  "detail": "Inferred: usage-based platform fee tied to tokens processed or runs, possibly priced against savings delivered; not publicly stated."
+ },
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "deep integration",
+  "how_they_leverage": "Runtime-level instrumentation of agent execution: detecting failure patterns mid-run, compressing context, and reusing stored successful reasoning traces per customer — effectively a memory/optimization layer between the agent and the model. The per-customer reasoning library is a data loop that compounds with usage and is model-agnostic. The existential question is durability as base models internalize self-correction and long-horizon memory: their value must migrate from 'fixing model weaknesses' to 'owning the customer's private execution knowledge,' or improvements at the frontier erode the pitch."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Quantified, benchmark-backed value prop (52% cheaper, 42% more accurate on SWE-Bench Pro) — rare clarity for infra pitches",
+   "Per-customer reasoning library creates compounding lock-in: switching away means giving up accumulated reliability gains",
+   "Attacks a real, urgent budget line (production agent inference spend) with a no-rework insertion point"
+  ],
+  "risks": [
+   "Frontier labs are the biggest competitor: falling token prices, built-in caching, and better self-correcting models directly depreciate the core value prop",
+   "Adjacent platforms (LangSmith, Braintrust, Arize, OpenRouter, Helicone) can add runtime intervention as a feature to existing distribution",
+   "Sitting in the hot path of production agents demands extreme reliability from a 2-person team; a runtime that breaks runs is instantly ripped out",
+   "Benchmark results on SWE-Bench Pro may not generalize across heterogeneous enterprise agent workloads"
+  ],
+  "moat": "Thin today, potentially real later: the accumulated private reasoning libraries are the only durable asset; the interception/compression techniques themselves are replicable by well-resourced neighbors.",
+  "competition": "LangSmith/LangChain, Braintrust, Arize, Helicone, OpenRouter/Martian (routing/cost), memory startups (Mem0, Zep), and ultimately OpenAI/Anthropic platform features; YC W26's Rubric AI works the adjacent reasoning-verification niche."
+ },
+ "outlook_2029": "Most likely squeezed into a feature of a larger agent-ops platform or acquired by one (LangChain, Braintrust, an inference provider); the winning path requires becoming the default memory/optimization layer for enterprise agent fleets before model-native capabilities catch up. Strong technical wedge, structurally exposed position.",
+ "scores": {
+  "market_size": 7,
+  "defensibility": 4,
+  "ai_depth": 7,
+  "team_fit": 6,
+  "overall_promise": 5
+ },
+ "sources": [
+  "https://www.ycombinator.com/companies/reasonblocks",
+  "https://x.com/ycombinator/status/2048862246911299991",
+  "https://www.linkedin.com/in/sajeevmagesh",
+  "https://www.linkedin.com/posts/y-combinator_reasonblocks-yc-p26-is-the-new-runtime-activity-7454636817645170688-nbWM",
+  "https://letsdatascience.com/news/y-combinator-highlights-infrastructure-for-ai-agents-0697ab1e"
+ ]
+}

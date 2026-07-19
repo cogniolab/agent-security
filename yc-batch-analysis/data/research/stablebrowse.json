@@ -1,0 +1,30 @@
+{
+ "name": "StableBrowse",
+ "slug": "stablebrowse",
+ "batch_confirmed": true,
+ "batch_note": "YC LinkedIn post explicitly tags 'StableBrowse (YC P26)'; company page live at ycombinator.com/companies/stablebrowse.",
+ "one_liner": "Browser infrastructure layer that gives AI agents persistent, structured memory of how websites work",
+ "website": "https://stablebrowse.com",
+ "location": "San Francisco, CA",
+ "team_size": "4",
+ "founded": "2026",
+ "funding": "YC standard deal (~$500K); no other funding publicly disclosed",
+ "sector": "AI Infrastructure",
+ "subsector": "browser automation infrastructure for agents",
+ "what_they_do": "StableBrowse converts dynamic websites into structured knowledge/execution graphs — encoding pages, actions, forms, transitions, and internal endpoints — so AI agents learn a site once and reuse that knowledge on every subsequent run instead of re-navigating visually. Customers are teams building agents that browse, scrape, fill forms, monitor prices, or operate inside authenticated portals. The company claims 70-80% lower token usage, 3-4x faster workflows, and up to 98% task success; early customers include Arzana, Allowance (YC agent wallet), EDUAbroad, and Puratech.",
+ "business_strategy": "The wedge is reliability and cost, the two things that break production browser agents built on raw screenshot/DOM loops. By caching site semantics as a graph, StableBrowse turns each customer run into an asset — a plausible data-network effect where popular sites get pre-mapped for everyone. Positioning is one layer above headless-browser infra (Browserbase, Hyperbrowser) and adjacent to agent frameworks (browser-use, Stagehand): they are not selling browsers, they are selling the memory layer on top. The strategic risk is that this layer is squeezed from both sides — frontier labs are rapidly improving native computer-use models, and browser-infra incumbents can add semantic caching as a feature. Sequencing (start with scraping/automation teams that feel pain today, prove ROI in tokens and success rate) is sensible, but durability depends on the graph corpus becoming a real moat before the capability commoditizes.",
+ "business_plan_gtm": "Bottom-up developer GTM targeting teams already running web agents in production; the P26 launch explicitly solicits design partners doing deep research, scraping, form-filling, and authenticated-portal work. Selling into other YC agent startups first (Allowance) is the classic batch-first motion. Pricing not yet public; expansion path is from single-workflow automation into becoming the default web-access layer for agent platforms.",
+ "revenue_model": {"type": "Usage-based", "detail": "Not publicly priced; almost certainly API/usage-based billing per browser session, task, or graph query, consistent with the browser-infra category (inferred)."},
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "deep integration",
+  "how_they_leverage": "They do not train frontier models; they build the deterministic scaffolding (structured state graphs, reliable actions, change detection) that makes any LLM-driven agent cheaper and more reliable on the web. Value comes from a compounding data asset — site graphs — rather than the model itself. The bear case is that as computer-use models improve, raw visual browsing gets cheap and reliable enough that a semantic caching layer matters less; the bull case is that structured, cached execution always beats re-inference on cost and latency, the way CDNs survived faster networks."},
+ "critical_analysis": {
+  "strengths": ["Attacks the two real production blockers for browser agents: brittleness and token cost, with quantified claims (98% success, 70-80% token savings)", "Site-graph corpus compounds with usage — a plausible data moat if they get scale", "Four technical founders in a category with intense current demand from agent builders"],
+  "risks": ["Direct squeeze from frontier labs' computer-use models (OpenAI Operator, Anthropic computer use) getting better and cheaper", "Well-funded adjacent incumbents (Browserbase, Hyperbrowser, browser-use) can bundle semantic caching into existing platforms", "Websites actively hostile to automation (bot detection, ToS, legal exposure around scraping authenticated portals)", "Crowded space with low switching costs today; early customers are tiny startups"],
+  "moat": "Weak today, potentially real later: the accumulated knowledge-graph corpus of how sites work is the only durable asset; everything else is replicable engineering.",
+  "competition": "Browserbase, Hyperbrowser, browser-use, Stagehand/Browserbase Director, Firecrawl, and frontier-lab native computer-use agents; multiple YC batches have browser-agent infra companies."},
+ "outlook_2029": "Most likely acquired by a larger agent-infra or browser-infra platform as a capability, or squeezed if computer-use models make semantic caching marginal. To be a standalone winner they must become the default web-memory layer for major agent frameworks within ~18 months, before the capability is bundled elsewhere.",
+ "scores": {"market_size": 7, "defensibility": 4, "ai_depth": 6, "team_fit": 6, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/stablebrowse", "https://stablebrowse.com/", "https://www.linkedin.com/posts/y-combinator_stablebrowse-yc-p26-is-the-browser-layer-activity-7465159864151867393-k8B8", "https://www.founderland.ai/articles/stablebrowse-launches-semantic-browser-layer-for-ai-agents-mpigr9co", "https://app.dealroom.co/companies/stablebrowse"]
+}

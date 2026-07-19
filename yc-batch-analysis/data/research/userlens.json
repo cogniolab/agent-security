@@ -1,0 +1,51 @@
+{
+ "name": "Userlens",
+ "slug": "userlens",
+ "batch_confirmed": true,
+ "batch_note": "Covered in P26/Spring 2026 batch roundups (productmarketfit.tech 'YC P26 Batch: The Full Breakdown', neweconomies.co 'Y Combinator Spring 2026 Batch'); YC directory profile live. Confidence high but no single primary 'P26' tag was directly quoted, hence note.",
+ "one_liner": "AI customer-success agents that detect churn risk and manage renewals",
+ "website": "https://userlens.io/",
+ "location": "",
+ "team_size": "",
+ "founded": "2025-2026 (inferred; founders' prior startup was Wudpecker)",
+ "funding": "YC standard deal (Spring 2026); no separate seed publicly disclosed",
+ "sector": "B2B Software",
+ "subsector": "agentic customer success / churn prediction and renewal management",
+ "what_they_do": "Userlens is an 'AI CSM' that monitors every customer account the way a top customer success manager watches their five biggest: its agents track feature adoption, usage trends, champion engagement, sentiment in Slack/Intercom, and open support tickets, then flag churn risk months before renewal, assemble QBR decks from the team's own playbook, and script what CSMs should say. It integrates with product analytics (PostHog, Amplitude, Mixpanel, Segment), CRMs (Salesforce, HubSpot, Attio), Stripe, and support tools. Reported traction: ~$307K ARR, 30 customers (including Smartly, ~$300M ARR), 300+ CSMs on the platform, claimed 127% MoM growth. Founded by Ankur Dahama and Hai Ta, who previously built Wudpecker (25K users, 1,000+ customers) and lived the churn-blindness problem themselves.",
+ "business_strategy": "The wedge is coverage of the long tail: incumbent CS platforms (Gainsight, ChurnZero, Vitally, Totango/Catalyst) are health-score dashboards that still require human CSMs to interpret and act, and economically only the top accounts get real attention. Userlens positions as doing the CSM work — detection plus prepared actions (QBR decks, talking points) — which converts CS from an analytics sale into a labor-augmentation sale with clearer ROI (renewal dollars saved per CSM). This is a sound reframing, but the category is strategically exposed: churn prediction is a 15-year-old promise that incumbents can credibly re-market with LLM features, and the integration surface (analytics + CRM + support) is commodity plumbing every competitor shares. Their sequencing — land with churn detection, expand into renewals and upsell execution ('agentic CSMs to upsell & renew 6+ figure deals' per the YC profile) — is the right direction, since owning revenue outcomes rather than alerts is what would separate them. Selling into mid-market SaaS first, where there are few or no CSMs, avoids head-on Gainsight competition until they have data advantages.",
+ "business_plan_gtm": "Sales-led into B2B SaaS companies' CS/revenue teams, with the anti-Gainsight pitch of fast setup on existing analytics/CRM data. Likely per-account or per-CSM-seat subscription pricing (inferred). Expansion: from churn alerts to renewal/upsell execution, moving from tool budget to headcount budget.",
+ "revenue_model": {
+  "type": "SaaS subscription",
+  "detail": "Inferred: annual subscription priced per monitored account tier or CSM seat; ~$307K ARR across 30 customers implies roughly $10K ACV, consistent with mid-market SaaS pricing."
+ },
+ "ai_strategy": {
+  "classification": "AI agent product",
+  "depth": "application layer",
+  "how_they_leverage": "LLM agents synthesize telemetry, CRM, and communication sentiment into account-level risk assessments and generate customer-facing artifacts (QBR decks, talking points) in the customer's own playbook style. Value comes from cross-source synthesis and workflow output, not proprietary models; as base models improve, the synthesis gets cheaper for everyone, so durable advantage must come from outcome data (which interventions actually saved renewals) — a loop they are well positioned to build but have not yet proven."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Clear, dollar-denominated ROI (saved renewals) versus dashboard incumbents that sell visibility",
+   "Founders personally experienced the problem at Wudpecker — authentic founder-market fit",
+   "Solid early traction for batch stage (~$307K ARR, 30 customers incl. one large anchor logo)",
+   "Broad integration surface creates whole-account context that point tools lack"
+  ],
+  "risks": [
+   "Gainsight, ChurnZero, Vitally, and Totango are all shipping AI copilots; incumbents own the CS budget and can bundle",
+   "Churn prediction accuracy is hard to prove and easy to over-claim; a few false negatives on big renewals destroys trust",
+   "Category crowding within YC itself (Berry and other AI-CS startups) and from CRM platforms (Salesforce, HubSpot AI)",
+   "Mid-market SaaS budget compression: CS tooling is an early line item to cut in downturns"
+  ],
+  "moat": "Thin at present — integrations and prompting are replicable. A real moat requires a proprietary outcome dataset linking interventions to renewal results across customers.",
+  "competition": "Gainsight, ChurnZero, Vitally, Totango/Catalyst (incumbent CS platforms adding AI), Berry (YC, AI customer success), Sturdy, Staircase AI (acquired by Gainsight), plus CRM-native AI from Salesforce/HubSpot."
+ },
+ "outlook_2029": "Most likely outcome is a solid mid-market niche player or acquisition by a CS/CRM incumbent wanting a genuine agentic product; category-winner status requires proving renewal-outcome lift with data and moving upmarket before Gainsight's AI catches up. Growth durability past the early-adopter cohort is the key watch item.",
+ "scores": {"market_size": 6, "defensibility": 4, "ai_depth": 5, "team_fit": 7, "overall_promise": 6},
+ "sources": [
+  "https://www.ycombinator.com/companies/userlens",
+  "https://userlens.io/",
+  "https://www.productmarketfit.tech/p/yc-p26-batch-the-full-breakdown",
+  "https://www.neweconomies.co/p/y-combinator-spring-2026-batch",
+  "https://pitchbook.com/profiles/company/513041-05"
+ ]
+}

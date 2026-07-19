@@ -1,0 +1,31 @@
+{
+ "name": "Kinect",
+ "slug": "kinect",
+ "batch_confirmed": true,
+ "batch_note": "Founder LinkedIn reads 'Co-Founder, Kinect (YC P26)'; YC company page ('Brand Layer for AI Native Commerce') and Launch YC page live; in startground Spring 2026 overview.",
+ "one_liner": "Brand layer for AI-native commerce: storefront agents that sell to visitors and represent the brand to ChatGPT, Gemini, and Perplexity",
+ "website": "https://trykinect.ai/",
+ "location": "San Francisco, CA",
+ "team_size": "2",
+ "founded": "2026",
+ "funding": "YC standard deal; no other funding disclosed",
+ "sector": "B2B Software",
+ "subsector": "AI commerce / agentic storefronts & brand data layer",
+ "what_they_do": "Kinect gives e-commerce brands AI agents that know their catalog, voice, and customer taste. On-site, the agents run concierge-style sales conversations and adapt/personalize product pages to customer segments in real time; off-site, Kinect maintains an enriched, brand-owned data layer (structured catalog, brand voice, fit notes, return reasons, segment nuance) exposed in formats external AI assistants like ChatGPT, Gemini, and Perplexity can consume. Founded by ex-Google engineers (Kratik Agrawal and co-founder); 9 D2C brands live with a reported ~20% average conversion lift.",
+ "business_strategy": "The strategy pairs a today-ROI wedge (on-site conversion lift, immediately measurable, easy to sell) with a tomorrow-option (being the brand's canonical data interface for agentic commerce as ChatGPT/Perplexity shopping traffic grows). That two-sided construction is smart: conversion optimization funds the company while the 'brand layer for AI answers' — the actual venture-scale prize, effectively SEO/PIM for the agent era — matures. Positioning is against Shopify's native AI features and CRO/personalization incumbents (Rebuy, Nosto, Dynamic Yield) on one side, and emerging agentic-commerce protocol players on the other. Chief strategic hazards: Shopify itself is the natural owner of both the storefront-agent and the agent-readable-catalog layers and could ship this platform-wide; and the off-site value depends on protocols (agentic checkout, product feeds) still being defined by OpenAI/Google/Shopify, where a seed startup has little leverage. The wedge is sound and the 20% lift claim compelling, but durability requires accumulating segment-level brand data that neither Shopify nor the assistants replicate.",
+ "business_plan_gtm": "Target: D2C/mid-market e-commerce brands, initially Shopify-centric (inferred). Sales-led design-partner motion at present (9 brands live), likely moving to self-serve app-store distribution. Pricing not public; conversion-lift positioning supports SaaS tiers or performance-linked pricing. Expansion: from conversion agent to the full brand data layer, then network effects as more assistants consume Kinect-formatted brand data.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Monthly platform subscription tiered by traffic/SKU volume is most likely, possibly with a performance (revenue-share on incremental conversion) component. Inferred; pricing not publicly stated."},
+ "ai_strategy": {
+   "classification": "AI agent product",
+   "depth": "application layer",
+   "how_they_leverage": "LLM-driven sales agents (frontier-model APIs, inferred) grounded in a structured, brand-specific data layer: catalog enrichment, voice, fit/returns data, and segment behavior. The durable asset is that data layer and its distribution into external assistants, not the conversational model; as base models improve, their on-site agent gets better nearly free, while the off-site legibility layer becomes more valuable as agentic shopping traffic grows. Their exposure: assistants may standardize their own ingestion formats (e.g., agentic commerce protocols), reducing the need for an intermediary."},
+ "critical_analysis": {
+   "strengths": ["Rides the strongest secular shift in commerce: discovery moving from search to AI assistants", "Dual value prop — measurable on-site conversion lift (20% avg across 9 live brands) funds the longer-term brand-layer bet", "Ex-Google founding team with relevant data/ML infrastructure background", "Early mover on 'brand legibility to agents,' a category likely to exist in some form"],
+   "risks": ["Shopify platform risk: native AI storefronts and agent-readable catalogs (plus its OpenAI/Perplexity partnerships) could make Kinect redundant", "Agentic-commerce standards are being set by OpenAI/Google/Stripe/Shopify; an intermediary layer can be protocol'd out of existence", "Crowded on-site personalization/CRO market with weak switching costs; 20% lift claims are common in the category and hard to attribute", "Two-sided timing risk: agent-driven shopping volume may take years to materialize while the wedge commoditizes"],
+   "moat": "Thin today; potential moat is the accumulated brand+segment data layer and multi-assistant distribution, but only if they achieve scale before platforms standardize the interface.",
+   "competition": "Shopify native AI (Sidekick, catalog for agents), Rebuy, Nosto, Black Crow AI, Constructor; agentic-commerce infrastructure plays (Firmly.ai, Stripe/OpenAI agentic checkout ecosystem) and other YC P26 commerce-agent startups.",
+   "team_note": "Founders are ex-Google engineers; Kratik Agrawal is co-founder."},
+ "outlook_2029": "Most likely acquired by a commerce platform (Shopify app-ecosystem consolidation, Klaviyo/Rebuy-type buyer) or squeezed if platforms internalize the layer; the upside case — becoming the default brand-data interface for AI assistants — is real but low-probability for a seed player. What must go right: scale from 9 to hundreds of brands quickly, prove attribution rigor on the conversion lift, and get Kinect-formatted data adopted by at least one major assistant before protocols close the gap.",
+ "scores": {"market_size": 8, "defensibility": 4, "ai_depth": 5, "team_fit": 6, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/kinect", "https://www.ycombinator.com/launches/Q1Q-kinect-e-commerce-stores-that-can-finally-sell", "https://trykinect.ai/", "https://www.linkedin.com/in/kratikagrawal/", "https://startground.com/y-combinator-spring-2026-startups/"]
+}

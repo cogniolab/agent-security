@@ -1,0 +1,58 @@
+{
+ "name": "River Markets",
+ "slug": "river-markets",
+ "batch_confirmed": true,
+ "batch_note": "YC job listing explicitly titled 'River Markets (YC P26)', Work at a Startup '(P26)', yctierlist.com/s26/river-markets/, YC directory page.",
+ "one_liner": "Prime brokerage and professional trade execution for prediction markets",
+ "website": "https://www.rivermarkets.com/",
+ "location": "San Francisco, CA",
+ "team_size": "2",
+ "founded": "2026",
+ "funding": "YC-backed; no other funding publicly disclosed",
+ "sector": "Fintech",
+ "subsector": "prediction markets / prime brokerage & execution infrastructure",
+ "what_they_do": "River Markets is building the prime broker for prediction markets: one terminal, one account, and one API to trade across Kalshi, Polymarket, Polymarket US, and Novig, with cross-exchange smart order routing and professional order types (icebergs, pegs, stop-losses, take-profits) managed by River rather than the venues. It claims 3 exchange integrations live, 6 proprietary execution algorithms, price improvement up to 50%, and paying users including 3 of the top 10 traders on Kalshi/Polymarket plus quant funds on the API. Founded 2026 by Oscar Levy and Antonin Parrot.",
+ "business_strategy": "Classic 'sell tools to the gold rush' sequencing applied to the fastest-growing asset class of 2025-26: as prediction-market volume institutionalizes (Kalshi's growth, Polymarket's US re-entry, ICE/CME interest), professional traders face fragmented liquidity and retail-grade venue UIs — exactly the gap prime brokers and EMS/OMS vendors filled in equities and crypto. Starting with execution (SOR + synthetic order types) is the right wedge because it produces measurable price improvement immediately and builds the order-flow relationships needed to layer on true prime services (margin, netting, custody, financing) later — where the real economics live. Risks to the thesis: venues are vertically integrating pro features, CFTC treatment of an intermediating layer is unsettled (broker/FCM registration questions), and the market's institutional depth is still speculative. But the crypto analogy (FalconX, Talos, Hidden Road — the latter acquired for $1.25B) shows this layer can be very valuable if event contracts keep scaling. Well-timed, focused strategy with genuine early proof from the exact target users.",
+ "business_plan_gtm": "Target: professional/prop traders and quant funds active on Kalshi and Polymarket — a small, identifiable, high-value segment reachable via direct sales and demo scheduling. Land with terminal + API execution, expand into portfolio/order management and eventually prime-brokerage services (cross-venue margin, financing). Pricing not public; likely commission/markup per contract or volume-tiered API fees.",
+ "revenue_model": {
+  "type": "Transaction & take-rate",
+  "detail": "Inferred: per-contract commissions or basis-point markups on routed volume, plus API/terminal subscription for funds — the standard brokerage/EMS model; exact pricing not publicly stated."
+ },
+ "ai_strategy": {
+  "classification": "Non-AI",
+  "depth": "thin wrapper",
+  "how_they_leverage": "Core product is market infrastructure — smart order routing, execution algorithms, and account aggregation — not an AI product; the 6 proprietary execution algos are quantitative rather than LLM-based. AI is at most incidental (research tooling, possible future agent-driven trading clients hitting their API). Their exposure to AI progress is indirect but positive: AI trading agents and event-contract speculation both increase volume through professional rails."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Riding a steep secular wave: prediction markets are institutionalizing rapidly, and fragmentation across Kalshi/Polymarket/Novig makes cross-venue execution genuinely valuable",
+   "Validated by the hardest customers first: 3 of the top 10 traders on Kalshi/Polymarket and quant funds already paying",
+   "Execution layer creates a natural expansion path into high-margin prime services (margin, netting, custody) with strong lock-in",
+   "Measurable value prop (up to 50% price improvement) shortens sales cycles with professional traders"
+  ],
+  "risks": [
+   "Venue vertical integration: Kalshi and Polymarket are building pro tools, APIs, and institutional coverage themselves and control access terms",
+   "Regulatory overhang: intermediating CFTC-regulated event contracts may force broker/FCM registration, capital requirements, and state-by-state complexity; Polymarket access rules remain fluid",
+   "Market-size dependency: if prediction-market volumes plateau or remain concentrated in one dominant venue, cross-venue routing loses its rationale",
+   "Small professional-trader TAM today; brokerage economics need scale, and incumbent brokers (IBKR already offers Kalshi-linked event contracts) can move in"
+  ],
+  "moat": "Early but promising: execution-algo quality and venue integrations are replicable, yet prime-brokerage relationships, netting/margin infrastructure, and order-flow scale compound into a real moat if they get there first — mirroring crypto prime brokers.",
+  "competition": "Venues' own pro offerings (Kalshi API/terminal, Polymarket institutional), Interactive Brokers' event contracts, crypto-native EMS/prime players expanding in (Talos, FalconX), and YC peers in the batch like Sequence Markets (cross-venue trading system) plus prediction-market tooling startups (e.g., Verso, Stand)."
+ },
+ "outlook_2029": "If event contracts keep institutionalizing, River is well-positioned to be the FalconX/Hidden Road of prediction markets — a likely acquisition target for an exchange, broker, or crypto prime at attractive multiples; the downside case is niche tooling for a market that consolidates to one venue with good native execution. Must go right: regulatory clarity on intermediation, sustained multi-venue fragmentation, and winning the small pool of professional flow before venues lock it up.",
+ "scores": {
+  "market_size": 7,
+  "defensibility": 6,
+  "ai_depth": 2,
+  "team_fit": 7,
+  "overall_promise": 7
+ },
+ "sources": [
+  "https://www.rivermarkets.com/",
+  "https://www.ycombinator.com/companies/river-markets",
+  "https://www.ycombinator.com/companies/river-markets/jobs/g5LISeQ-founding-engineer-river-markets-yc-p26",
+  "https://x.com/ycombinator/status/2059274262091796579",
+  "https://yctierlist.com/s26/river-markets/",
+  "https://www.workatastartup.com/companies/river-markets"
+ ]
+}

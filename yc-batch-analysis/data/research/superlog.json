@@ -1,0 +1,30 @@
+{
+ "name": "Superlog",
+ "slug": "superlog",
+ "batch_confirmed": true,
+ "batch_note": "Show HN titled 'Superlog (YC P26)'; YC LinkedIn post tags P26; founder LinkedIn reads 'Superlog (YC P26)'.",
+ "one_liner": "Agentic observability: installs itself, keeps instrumentation in sync with your code, and ships a fix PR when things break",
+ "website": "https://github.com/superloglabs/superlog",
+ "location": "San Francisco, CA",
+ "team_size": "2",
+ "founded": "2026",
+ "funding": "YC standard deal (~$500K); no other funding publicly disclosed",
+ "sector": "Developer Tools",
+ "subsector": "AI-native observability / self-healing software",
+ "what_they_do": "Superlog is an open-core observability tool: a wizard scans a customer's repo and auto-instruments it with OpenTelemetry, re-running daily so logs, alerts, and dashboards stay in sync with the code. It covers failure modes, endpoint performance, per-tenant usage, and LLM/upstream cost by callsite, tenant, and model. When an incident fires, an agent investigates with full code context and posts one mergeable fix PR per incident into Slack. Founders: Nicolò Magnante and Arseniy Shishaev.",
+ "business_strategy": "The wedge is the two most-hated parts of observability — instrumentation toil and 3 a.m. debugging — collapsed into 'it installs itself and fixes the bug.' Positioning against Datadog/Grafana is asymmetric: incumbents monetize data ingestion and dashboards, so 'vendor-neutral OTel, keep your telemetry if you leave' plus open-source distribution directly attacks Datadog's lock-in and pricing resentment. Including LLM cost observability targets the fastest-growing new spend line for exactly the AI-native startups most likely to adopt. The strategic weakness: incident-fixing agents are being built by everyone (Datadog Bits AI, Resolve/Cleric, Traversal, PagerDuty), and auto-instrumentation is a feature incumbents can copy; open-core observability also has a hard monetization history. The sequencing — open-source adoption first, monetize hosted/agent tier later — is standard and sensible but slow-burn.",
+ "business_plan_gtm": "PLG via open source (GitHub) and Show HN, targeting small AI-native engineering teams without dedicated SRE. Land with free self-install, convert to a hosted/paid tier for the incident-fixing agent, retention anchored by daily re-instrumentation being continuously useful. Expansion from startups toward mid-market as trust in agentic fixes grows.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Open-core: free OSS with paid hosted platform / agent tier, likely priced per seat or with usage-based telemetry+agent-run components (pricing not public; inferred from open-core positioning)."},
+ "ai_strategy": {
+  "classification": "AI agent product",
+  "depth": "deep integration",
+  "how_they_leverage": "AI runs the full loop: code-aware auto-instrumentation (repo scanning), incident investigation across telemetry and source, and generation of mergeable fix PRs — agents doing SRE work rather than dashboards for humans. They benefit directly as frontier coding models improve (better fixes for free), but that same improvement lowers the barrier for Datadog or Cursor-class tools to bolt on incident agents; their defensible layer is the continuously synced code-to-telemetry mapping, which is the context the fixing agent needs."},
+ "critical_analysis": {
+  "strengths": ["Zero-effort onboarding attacks observability's real adoption barrier (instrumentation debt)", "Closing the loop from alert to merged fix PR is a categorically better promise than dashboards", "Vendor-neutral OTel and open source are the right anti-Datadog positioning for the current cost-backlash moment", "LLM-cost observability rides a new, unowned budget line"],
+  "risks": ["Datadog, Grafana, New Relic, Sentry are all shipping AI incident agents with massive install bases", "Crowded AI-SRE cohort (Cleric, Traversal, Resolve.ai, Parity and several YC peers) — little differentiation window", "Auto-generated fixes in production are trust-sensitive; one bad PR erodes the core promise", "Open-core observability monetization is historically hard against free Grafana and entrenched Datadog spend"],
+  "moat": "Thin: OSS community plus the code-to-telemetry sync engine are replicable; a moat would only emerge from becoming the default OTel-native agentic stack before incumbents ship equivalents.",
+  "competition": "Datadog (Bits AI), Grafana, Sentry (Seer), New Relic, Honeycomb; AI-SRE startups Cleric, Traversal, Resolve.ai, and multiple recent YC observability-agent companies."},
+ "outlook_2029": "Most likely acquired by an observability or dev-platform incumbent for the auto-instrumentation and fix-agent tech, or squeezed as incident AI becomes a checkbox feature. Standalone success requires the OSS project to become the default self-instrumenting stack for AI-native startups within 12-24 months.",
+ "scores": {"market_size": 7, "defensibility": 3, "ai_depth": 6, "team_fit": 5, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/superlog", "https://github.com/superloglabs/superlog", "https://news.ycombinator.com/item?id=48195021", "https://www.linkedin.com/posts/y-combinator_superlog-yc-p26-is-the-observability-tool-activity-7460018473205706752-uqy3", "https://svpost.com/articles/top-devtech-startups-yc-p26/"]
+}

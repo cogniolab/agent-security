@@ -1,0 +1,57 @@
+{
+ "name": "Lightsprint",
+ "slug": "lightsprint",
+ "batch_confirmed": true,
+ "batch_note": "LinkedIn founder profile and company X handle both say 'Lightsprint (YC P26)'; YC launch page. (One aggregator garbled the batch name as 'Pro Rata 2026' but primary sources say P26.)",
+ "one_liner": "Collaborative AI-native product development platform: visual planning, parallel cloud coding agents, and PR preview environments for whole teams",
+ "website": "https://lightsprint.ai",
+ "location": "",
+ "team_size": "3 founders (Ben Ong; Benedict Chan, ex-VP Eng Chainlink / CTO BitGo; Heng Hong Lee, ex-Meta, ex-Director of Eng at Fazz)",
+ "founded": "2025-2026 (inferred from batch)",
+ "funding": "YC standard deal; no other funding publicly disclosed",
+ "sector": "Developer Tools",
+ "subsector": "Team layer for agentic software development (SDLC for AI coding)",
+ "what_they_do": "Lightsprint is a collaborative platform where product teams plan visually, then execute with fleets of parallel cloud coding agents, with every PR getting an automatic live preview environment. A requirement is decomposed into a structured, annotatable plan the whole team approves; agents then build components simultaneously. It targets mixed teams — PMs and non-engineers can ship production changes without waiting on engineers, positioning it as the 'missing team layer' for AI-powered development.",
+ "business_strategy": "The wedge is a real gap: coding agents today are single-player (one dev's IDE/terminal), while software is a team sport — planning, review, and context sit outside the agent loop. Lightsprint bundles plan-mode collaboration (Linear/Jira territory), agent orchestration (Devin/Cursor background-agent territory), and preview environments (Vercel territory) into one AI-native SDLC. The PM-as-builder angle expands the buyer beyond engineering. The strategic problem is that they are attacking a corridor where the best-funded companies in software are converging from three sides: Cursor/Anthropic/OpenAI (Codex) adding team and cloud-agent features, Linear/Atlassian adding agent integration, and Vercel owning previews. For a seed team, winning requires the incumbents to stay single-player-focused longer than seems likely; the counter-argument is that a purpose-built team-first product can define the category before IDE-centric players retrofit collaboration. Credible infrastructure-heavy founding team (Chainlink, BitGo, Meta) fits the parallel-agent orchestration challenge.",
+ "business_plan_gtm": "PLG motion aimed at product teams (PMs + engineers) at startups and mid-size companies; self-serve app (app.lightsprint.ai) with likely per-seat plus agent-usage pricing (inferred). Expansion from single teams to org-wide SDLC adoption; non-engineer seats expand the account beyond the eng org.",
+ "revenue_model": {
+  "type": "SaaS subscription",
+  "detail": "Likely per-seat subscription with usage-based compute charges for cloud agent execution — the emerging standard for agentic devtools. Inferred; pricing not public."
+ },
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "application layer",
+  "how_they_leverage": "Orchestrates third-party frontier coding models as parallel cloud agents; its own value-add is the collaboration layer (visual plans, approvals, annotations), parallelization infrastructure, and preview environments — not model IP. Better base models directly improve the product, but the same improvement strengthens competitors (Cursor cloud agents, Devin, Codex) who may absorb the team layer; defensibility depends on owning team workflow and planning context, the data agents need to act correctly."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Correctly identified gap: agentic coding lacks a multiplayer/team layer, and SDLC tools lack agents",
+   "Strong technical founding team (Chainlink VP Eng, BitGo CTO, Meta/Fazz engineering leadership)",
+   "Bundling planning + execution + preview creates a coherent AI-native workflow rather than a point tool",
+   "PM/non-engineer buyer expands market beyond crowded developer-seat competition"
+  ],
+  "risks": [
+   "Direct collision course with the most aggressive players in software: Cursor, Devin/Cognition, OpenAI Codex, Claude Code teams features, GitHub Copilot Workspace",
+   "Linear, Atlassian, and Vercel each own a piece of the bundle and are adding AI rapidly — squeeze from both sides",
+   "Category churn: agentic-dev UX paradigms are shifting quarterly; today's 'team layer' abstraction may be obsoleted by model-native collaboration",
+   "PLG in devtools demands exceptional polish; a 3-founder team competes with thousand-person orgs"
+  ],
+  "moat": "Thin: workflow lock-in and accumulated planning context are the only plausible moats, and both are early; no proprietary technology barrier.",
+  "competition": "Cursor (background/cloud agents), Cognition Devin, OpenAI Codex, GitHub Copilot Workspace, Factory.ai, and YC peers building agent-team orchestration; adjacent pressure from Linear/Jira on planning and Vercel on previews."
+ },
+ "outlook_2029": "Most likely acquired (talent/product) by a larger agentic-devtools or SDLC player, or squeezed as incumbents bundle team features. The upside case — becoming the default team layer for agentic development — requires nailing a sticky planning-approval workflow and riding a partner ecosystem before Cursor/Cognition-class players go multiplayer.",
+ "scores": {
+  "market_size": 8,
+  "defensibility": 3,
+  "ai_depth": 5,
+  "team_fit": 7,
+  "overall_promise": 5
+ },
+ "sources": [
+  "https://www.ycombinator.com/companies/lightsprint",
+  "https://www.ycombinator.com/launches/QSs-lightsprint-the-collaborative-product-development-platform",
+  "https://lightsprint.ai/",
+  "https://x.com/lightsprintai/status/2057607939456971248",
+  "https://www.linkedin.com/in/benj-ong/"
+ ]
+}

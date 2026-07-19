@@ -1,0 +1,51 @@
+{
+ "name": "Expanse",
+ "slug": "expanse",
+ "batch_confirmed": true,
+ "batch_note": "Launch HN explicitly titled 'Expanse (YC P26)'; also listed in Ignite Ventures' YC Spring 2026 coverage.",
+ "one_liner": "Helps teams recover wasted GPU and HPC capacity by predicting resources compute jobs need",
+ "website": "https://expanse.sh/",
+ "location": "",
+ "team_size": "4",
+ "founded": "2026 (inferred; formed around the P26 batch)",
+ "funding": "YC standard deal; no other funding disclosed",
+ "sector": "AI Infrastructure",
+ "subsector": "GPU/HPC cluster utilization and job resource prediction",
+ "what_they_do": "Expanse is an intelligence layer for HPC and GPU clusters that predicts, at job-submission time, what resources a compute job actually needs, right-sizing requests before they hit the scheduler. It also suggests code/config optimizations and predicts job failures before they burn GPU-hours. Customers are teams running serious ML training or HPC workloads; they cite clusters running at 30-40% effective utilization and ~59% of compute wasted across 122k jobs on one national-scale cluster (~$8.5M/month at cloud rates).",
+ "business_strategy": "The wedge is clever: rather than selling more compute (a crowded, capital-intensive game), they sell software that recovers the 50-60% of existing GPU capacity that is wasted through over-requested resources and failed jobs. This aligns with the dominant cost line of the AI era and requires no workflow changes, lowering adoption friction. Positioning is against both scheduler incumbents (SLURM tooling, Run:ai/NVIDIA, cluster observability vendors) and the default of doing nothing; their differentiation is prediction before execution rather than monitoring after. The team (Edinburgh HPC centre + quant-fund infrastructure backgrounds) fits the problem unusually well. The main strategic question is whether utilization optimization is a product or a feature that NVIDIA (Run:ai), hyperscalers, and neocloud providers absorb into their platforms — the wedge is sound but the endgame likely requires expanding into a broader compute-orchestration layer.",
+ "business_plan_gtm": "Initial GTM is design-partner/pilot motion aimed at ML training teams and HPC operators, including a discounted pilot offer to fellow YC companies where they audit waste then deploy with no workflow changes. Natural expansion path is from single-cluster pilots to fleet-wide deployment at national labs, universities, quant funds, and GPU neoclouds. Pricing not public; a share-of-savings or per-node/per-GPU subscription is the natural posture.",
+ "revenue_model": {
+  "type": "SaaS subscription",
+  "detail": "Not publicly stated; inferred to be per-cluster/per-GPU subscription or savings-linked pricing, since the value proposition is quantifiable dollar savings on compute. Currently pilot/pre-revenue stage (inferred)."
+ },
+ "ai_strategy": {
+  "classification": "AI compute & energy infrastructure",
+  "depth": "deep integration",
+  "how_they_leverage": "They train predictive models (including graph-based approaches, e.g. the co-founder's GNN work on SLURM queue-wait prediction) on cluster telemetry and job metadata to predict resource fit and failure risk. The value comes from proprietary data loops: every job run on a customer cluster improves the predictor. They are largely insulated from frontier-model progress — better base models increase GPU demand and thus the value of utilization recovery; they do not depend on frontier labs for their core models."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Directly attacks the single largest cost line in AI (GPU compute) with quantifiable ROI",
+   "Rare team-problem fit: national supercomputing centre (EPCC) plus quant-fund infrastructure experience",
+   "No-workflow-change deployment lowers adoption friction versus scheduler replacements",
+   "Data-loop dynamics: predictions improve with every job observed on customer clusters"
+  ],
+  "risks": [
+   "NVIDIA (Run:ai), hyperscalers, and cluster-management incumbents could bundle resource prediction as a feature",
+   "Savings-based value props are hard to attribute and easy to churn once initial waste is squeezed out",
+   "HPC/national-lab sales cycles are slow and procurement-heavy; enterprise ML teams may prefer in-house tooling",
+   "Per-cluster model generalization is unproven — accuracy may degrade across heterogeneous environments"
+  ],
+  "moat": "Modest today; the moat, if it develops, is the cross-cluster telemetry dataset and scheduler-integration depth. The concept itself is replicable by well-resourced platform vendors.",
+  "competition": "NVIDIA Run:ai, ClearML, Anyscale, cluster observability tools (Grafana-based stacks), scheduler vendors (SchedMD/SLURM ecosystem), and YC peers in GPU efficiency/orchestration (e.g. Shadeform, various P26 inference-optimization startups)."
+ },
+ "outlook_2029": "Most likely outcomes are acquisition by a GPU cloud, NVIDIA-ecosystem vendor, or observability platform, or a pivot up-stack into full compute orchestration. To be a standalone winner they must convert pilots into fleet-wide deployments at large labs/neoclouds before incumbents bundle equivalent prediction. Strong team and timing; feature-vs-product risk is the defining question.",
+ "scores": {"market_size": 8, "defensibility": 5, "ai_depth": 7, "team_fit": 8, "overall_promise": 7},
+ "sources": [
+  "https://news.ycombinator.com/item?id=48356312",
+  "https://www.ycombinator.com/launches/QCF-expanse-unlock-wasted-gpu-capacity",
+  "https://www.ycombinator.com/companies/expanse",
+  "https://expanse.sh/",
+  "https://insights.teamignite.ventures/p/yc-spring-2026-companies-we-backed"
+ ]
+}

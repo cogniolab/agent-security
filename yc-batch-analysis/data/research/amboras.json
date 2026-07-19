@@ -1,0 +1,46 @@
+{
+ "name": "Amboras",
+ "slug": "amboras",
+ "batch_confirmed": true,
+ "batch_note": "YC's LinkedIn post reads 'Amboras (YC P26) is the AI-native Shopify'; multiple profiles confirm Spring 2026 batch.",
+ "one_liner": "AI-native Shopify: builds and continuously optimizes your e-commerce store autonomously",
+ "website": "https://www.amboras.com/",
+ "location": "San Francisco, CA",
+ "team_size": "3",
+ "founded": "2025",
+ "funding": "YC standard deal; no other funding disclosed publicly",
+ "sector": "B2B Software",
+ "subsector": "AI-native e-commerce platform",
+ "what_they_do": "Amboras is an AI-native commerce platform: merchants describe what they want and the system builds the storefront, adds products, generates images and copy, runs A/B tests, adjusts prices, and continuously optimizes conversion autonomously. It targets SMB merchants who would otherwise use Shopify plus an app stack; early beta merchants reportedly saw conversion-rate improvements exceeding 80%.",
+ "business_strategy": "The bet is that e-commerce platforms get rebuilt AI-first rather than AI being bolted onto Shopify — the same 'full-stack rewrite' logic the founders reached after their Shopify dev tool (EcomCoder, 1,000+ users) showed them point fixes weren't enough. Attacking Shopify head-on is audacious: Shopify has ecosystem lock-in (apps, themes, payments, logistics) and is shipping its own AI (Sidekick, Magic) aggressively, so Amboras must win merchants for whom autonomy outweighs ecosystem breadth — likely new and small merchants with no switching costs. Undercutting on ops labor (the store 'runs itself') is a real wedge for solopreneur brands, and published SaaS pricing from day one signals a volume PLG play. The open question is whether autonomous optimization is a durable advantage or a feature Shopify replicates; the counter-argument is that an AI-native data model (agent-operable end to end) is genuinely hard to retrofit. High risk, high ceiling; strategy is coherent but success depends on out-executing an incumbent with vastly more merchant data.",
+ "business_plan_gtm": "PLG self-serve targeting new and small DTC merchants; public tiered pricing at roughly $39 (Basic), $105 (Grow), $399 (Advanced) per month plus custom Enterprise. Expansion path: start with store creation for new merchants, then migrate existing Shopify stores as autonomy proves ROI; multi-store support in mid tiers points at agencies and portfolio operators.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Published subscription tiers (~$39/$105/$399/mo plus Enterprise); likely to add payments/transaction take-rate over time as with all commerce platforms (inferred)."},
+ "ai_strategy": {
+  "classification": "AI agent product",
+  "depth": "deep integration",
+  "how_they_leverage": "AI is the operator, not a copilot: agents generate storefronts and content, then close the loop by reading analytics and autonomously launching tests and price changes — a genuine data flywheel where every merchant's experiments improve the optimization policy. Almost certainly built on frontier-lab models for generation, with the defensible part being the commerce-native action space and cross-merchant conversion data. Better base models strengthen rather than threaten them, provided the platform owns the merchant relationship and data loop."},
+ "critical_analysis": {
+  "strengths": [
+   "Founders are second-time e-commerce operators (scaled a board-game brand to $200K/mo on Shopify; built EcomCoder to 1,000+ users) — they are their own ICP",
+   "Autonomous optimization loop creates a compounding cross-merchant data advantage if it works",
+   "Clear PLG economics with published pricing; cheap to try for new merchants",
+   "Reported >80% CVR improvements in early betas (self-reported, small sample)"
+  ],
+  "risks": [
+   "Shopify's ecosystem gravity plus its own AI roadmap (Sidekick/Magic) could neutralize the differentiation for mainstream merchants",
+   "Platform completeness problem: payments, tax, logistics, app integrations take years to match, and merchants churn over missing table-stakes features",
+   "Crowded AI-storebuilder field (Wix AI, Locus Founder, numerous agents-on-Shopify startups) compresses pricing",
+   "Autonomy backfiring (bad price changes, off-brand content) erodes merchant trust quickly"
+  ],
+  "moat": "Prospective, not current: a cross-merchant optimization dataset and an AI-operable commerce stack could compound, but today the moat is thin and the product is replicable in parts.",
+  "competition": "Shopify (plus Sidekick), Wix/Squarespace AI builders, BigCommerce; startups like Locus Founder and AI store-management agents built on top of Shopify."},
+ "outlook_2029": "Base case: a strong niche platform for AI-first solopreneur and long-tail merchants, or acquisition by a commerce incumbent wanting an AI-native stack; category-winner outcome requires the autonomy gap versus Shopify to stay wide for several years. Must go right: retention of early merchants, rapid platform completeness, and provable autonomous CVR/revenue lift at scale.",
+ "scores": {"market_size": 8, "defensibility": 5, "ai_depth": 7, "team_fit": 7, "overall_promise": 6},
+ "sources": [
+  "https://www.ycombinator.com/companies/amboras",
+  "https://www.ycombinator.com/launches/QRm-amboras-your-self-improving-online-store",
+  "https://www.amboras.com/",
+  "https://www.leap.site/en/ec-guide/store-setup/amboras-pricing-guide/",
+  "https://www.linkedin.com/posts/y-combinator_amboras-yc-p26-is-the-ai-native-shopify-activity-7463634827804631040-44iX"
+ ]
+}

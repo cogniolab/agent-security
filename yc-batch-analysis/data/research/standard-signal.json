@@ -1,0 +1,30 @@
+{
+ "name": "Standard Signal",
+ "slug": "standard-signal",
+ "batch_confirmed": true,
+ "batch_note": "Founder LinkedIn reads 'Standard Signal (YC P26)'; yctierlist.com/s26/ (its Spring 2026 path) and YC company page confirm. Announced April 2, 2026.",
+ "one_liner": "Hedge fund where AI researches and executes every trade end-to-end, no human in the loop",
+ "website": "https://standardsignal.com",
+ "location": "San Francisco, CA (inferred)",
+ "team_size": "1-3 (founder-led, early)",
+ "founded": "2026",
+ "funding": "YC standard deal (~$500K) for the management company; fund AUM not publicly disclosed",
+ "sector": "Fintech",
+ "subsector": "AI-native hedge fund / autonomous asset management",
+ "what_they_do": "Standard Signal is a hedge fund whose custom-trained reasoning models perform the entire investment loop autonomously: continuously researching markets and global events, identifying opportunities, and executing trades within strict risk parameters, with every decision logged in an explainable chain-of-thought audit trail. The strategy is live and the founder claims a Sharpe ratio above 3. Founder Michael Royzen previously co-founded Phind (YC S22), where he trained code LLMs that beat GPT-4 on HumanEval.",
+ "business_strategy": "This is a direct answer to YC's own Spring 2026 'AI-Native Hedge Funds' RFS — the wedge is not selling tools to funds but being the fund, capturing the full economics of alpha instead of SaaS margins. Positioning against incumbents (Renaissance, Two Sigma, Citadel) rests on the claim that reasoning LLMs can trade on fundamental, text-native insights that classical statistical methods miss — a genuinely different alpha source if true, but early Sharpe claims on short live track records and presumably small capital are close to meaningless statistically. The sound part of the strategy: a solo technical founder can now run a fund because AI replaces the analyst and execution stack, so costs are near-zero and any real edge is wildly profitable. The unsound part: capacity, alpha decay as frontier models democratize the same reasoning, and the brutal fact that fund businesses live or die on multi-year track records, which cannot be accelerated.",
+ "business_plan_gtm": "GTM is capital-raising, not customer acquisition: build a live audited track record, then raise external LP capital (likely friends/family and crypto/tech-adjacent LPs first, institutions much later). The explainable audit trail is partly an LP-trust and regulatory story. Expansion path is more strategies and larger AUM; 2-and-20-style economics rather than software pricing.",
+ "revenue_model": {"type": "Services & outcome-based", "detail": "Hedge fund economics — management and performance fees on AUM (standard 2-and-20 structure inferred; not publicly stated). Revenue scales with AUM and returns, not seats."},
+ "ai_strategy": {
+  "classification": "AI agent product",
+  "depth": "proprietary models/hardware",
+  "how_they_leverage": "They train custom reasoning models (not just API wrappers) that ingest real-time world data, form fundamental theses, and execute autonomously — the AI is the entire firm, not a copilot. Royzen's Phind background training competitive LLMs makes the proprietary-model claim credible. As frontier base models improve, their fine-tuning substrate improves, but so does every competitor's — durable edge must come from proprietary data pipelines, execution infrastructure, and compounding strategy research, exactly like classical quant."},
+ "critical_analysis": {
+  "strengths": ["Founder has rare, proven model-training pedigree (Phind) — one of few founders who can credibly train differentiated trading models", "Full capture of alpha economics beats SaaS margins if the edge is real", "Near-zero cost structure vs. incumbent funds; explainable audit trail is a real differentiator for LPs and regulators"],
+  "risks": ["A Sharpe >3 claim on a short, small-capital live period carries almost no statistical weight; alpha may vanish at scale or in a regime change", "Everyone with GPT-class models is hunting the same text-derived signals — alpha decay could be extremely fast", "Autonomous no-human-in-the-loop trading is a tail-risk machine: one bad model update or data poisoning event can blow up the fund and the brand", "Fund-raising treadmill: institutions require 3+ year track records; YC-style velocity doesn't apply to LP trust"],
+  "moat": "Potentially strong if the models genuinely generate persistent alpha — trading moats are self-reinforcing (returns fund research). Until a multi-year track record exists, the moat is unproven by definition.",
+  "competition": "Incumbent quants (Renaissance, Two Sigma, DE Shaw, XTX) all embedding LLMs; AI-native fund startups spawned by the same YC RFS and elsewhere (e.g., Aethon Fund, other P26 AI-fund entrants); Numerai-style crowd approaches."},
+ "outlook_2029": "Binary. Most likely outcome is a niche fund with modest AUM whose early edge decays, or a quiet wind-down/pivot back to AI tooling; the tail outcome is a genuinely AI-native fund with an audited 3-year record raising institutional capital. What must go right: the alpha survives scale and regime shifts, and no autonomous-trading blowup occurs while the track record accrues.",
+ "scores": {"market_size": 8, "defensibility": 5, "ai_depth": 9, "team_fit": 8, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/standard-signal", "https://standardsignal.com/", "https://www.linkedin.com/in/michaelroyzen/", "https://yctierlist.com/s26/standard-signal/", "https://modelence.com/yc-rfs-spring-2026/ai-native-hedge-funds", "https://www.founderland.ai/articles/the-race-to-build-fully-autonomous-ai-hedge-funds-mq6jgzt7"]
+}

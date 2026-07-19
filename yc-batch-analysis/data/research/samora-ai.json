@@ -1,0 +1,37 @@
+{
+ "name": "Samora AI",
+ "slug": "samora-ai",
+ "batch_confirmed": false,
+ "batch_note": "Multiple sources place Samora AI in YC Winter 2026 (W26), not Spring 2026: workatastartup.com lists 'Samora AI (W26)', yctierlist.com hosts it under /w26/, and launch coverage says 'backed by Y Combinator (W26)'. Written with minimal fields per protocol.",
+ "one_liner": "Multilingual voice agents with safe human escalation",
+ "website": "",
+ "location": "",
+ "team_size": "",
+ "founded": "",
+ "funding": "",
+ "sector": "B2B Software",
+ "subsector": "AI voice agents / contact-center automation",
+ "what_they_do": "Samora runs multilingual (20+ languages/dialects), domain-aware AI voice agents for inbound and outbound phone calls, handling deployment, monitoring, compliance guardrails, observability, and human escalation as a managed layer. Agents update CRMs, ticketing tools, and ATS platforms; reported ~$50K MRR within months of launch across financial services, recruitment, healthcare, and government customers.",
+ "business_strategy": "",
+ "business_plan_gtm": "",
+ "revenue_model": {"type": "Usage-based", "detail": "Likely per-minute/per-call usage pricing typical of voice-agent vendors (inferred); not analyzed further due to batch mismatch (W26)."},
+ "ai_strategy": {
+  "classification": "AI agent product",
+  "depth": "application layer",
+  "how_they_leverage": "Orchestrates speech and LLM models into production voice agents with code-switching, interruption handling, and human handoff. Not analyzed in depth due to batch mismatch."
+ },
+ "critical_analysis": {
+  "strengths": ["Fast early traction (~$50K MRR)", "Multilingual + managed-operations angle differentiates from DIY voice platforms"],
+  "risks": ["Extremely crowded voice-agent market (Retell, Vapi, Bland, ElevenLabs agents, many YC companies)", "Not part of the Spring 2026 batch under analysis"],
+  "moat": "Not assessed in depth; batch mismatch.",
+  "competition": "Retell AI, Vapi, Bland, ElevenLabs, Parloa, PolyAI, numerous YC voice-agent startups."
+ },
+ "outlook_2029": "",
+ "scores": {"market_size": 7, "defensibility": 3, "ai_depth": 4, "team_fit": 5, "overall_promise": 5},
+ "sources": [
+  "https://www.ycombinator.com/companies/samora-ai",
+  "https://www.ycombinator.com/launches/Par-samora-multilingual-and-production-grade-voice-agents",
+  "https://www.workatastartup.com/companies/samora-ai",
+  "https://yctierlist.com/w26/samora-ai/"
+ ]
+}

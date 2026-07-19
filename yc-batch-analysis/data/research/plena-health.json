@@ -1,0 +1,30 @@
+{
+ "name": "Plena Health",
+ "slug": "plena-health",
+ "batch_confirmed": true,
+ "batch_note": "YC directory and search results explicitly list Plena Health as part of the Spring 2026 batch (San Francisco, Healthcare).",
+ "one_liner": "AI operating system for specialty medical practices — automating referrals, fax intake, scheduling, and collections",
+ "website": "",
+ "location": "San Francisco, CA",
+ "team_size": "2 founders (Eyad — Waterloo eng, ex-Datadog/Shopify; Ahmed — ex-AWS tier-zero infrastructure)",
+ "founded": "2025",
+ "funding": "YC standard deal (~$500K); no other rounds public",
+ "sector": "Healthcare",
+ "subsector": "Clinical ops automation for specialty practices",
+ "what_they_do": "Plena automates the administrative workflows of independent specialty practices — referral processing, fax intake, scheduling, procedure compliance, and collections — end to end across the systems (EHR, fax, phone, billing) a practice already uses. Focus specialties: orthopedics, GI, dermatology, ophthalmology, ENT, urology, and multi-location groups. Reported 17x growth in 10 months and seven figures of committed ARR across six specialties and eight states, ~80% via word of mouth.",
+ "business_strategy": "Smart wedge choice: specialty practices (vs primary care, where Commure/Athena and scribe vendors swarm) have referral- and procedure-heavy workflows where lost faxes and slow scheduling directly leak revenue — so the ROI case is quantifiable in recovered referrals and collections. Going end-to-end across existing systems rather than selling a point solution (AI fax tool, AI scheduler) positions them as the ops layer, harder to rip out and defensible against single-workflow competitors. The 'operating system' framing is earned only if they own multiple adjacent workflows per customer; seven-figure committed ARR with 80% word-of-mouth growth in a referral-driven industry is a genuinely strong early signal. Main strategic tension: EHR incumbents (Epic, ModMed, Nextech) and well-funded healthcare-agent startups are converging on the same admin workflows.",
+ "business_plan_gtm": "Sales-led to independent specialty practices and multi-location groups, with word-of-mouth referral loops among physicians; land on one painful workflow (fax/referral intake), expand to scheduling and collections. Expansion path across specialties and states already demonstrated.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: per-provider or per-location monthly subscription, possibly with usage or collections-linked components; 'committed ARR' phrasing confirms recurring contracts."},
+ "ai_strategy": {
+   "classification": "AI agent product",
+   "depth": "deep integration",
+   "how_they_leverage": "LLM agents parse unstructured inbound faxes/referrals, act inside EHRs and practice systems, and execute scheduling/collections workflows — automation of clerical labor rather than clinical judgment, which keeps regulatory risk manageable. Deep system integrations and specialty-specific workflow knowledge are the durable layer; base-model improvements raise their reliability rather than threaten them."},
+ "critical_analysis": {
+   "strengths": ["Seven-figure committed ARR and 17x growth in 10 months — top-decile early traction for the batch", "80% word-of-mouth growth implies real product pull in a trust-driven market", "Strong infra-engineering founders with personal proximity to medicine"],
+   "risks": ["Crowded healthcare-admin AI field (Commure, Thoughtful AI, Tennr for fax/referrals, EHR-native AI) with Tennr especially close on referral/fax automation", "EHR vendors control the integration surface and can restrict or replicate", "Reliability bar is unforgiving: a scheduling or collections error harms patients and trust", "Independent-practice consolidation into PE-owned groups changes the buyer over time"],
+   "moat": "Integration depth and specialty workflow coverage per account create switching costs; limited data moat otherwise.",
+   "competition": "Tennr (YC, referral/fax automation) is the closest comparator; also Commure, Thoughtful AI, Luma Health, EHR incumbents (ModMed, Nextech, Epic)."},
+ "outlook_2029": "One of the stronger companies in this chunk: plausible category leader in specialty-practice back-office AI or an attractive acquisition for an EHR/RCM incumbent. Must maintain reliability while scaling integrations and out-execute Tennr and EHR-native features.",
+ "scores": {"market_size": 7, "defensibility": 6, "ai_depth": 6, "team_fit": 8, "overall_promise": 8},
+ "sources": ["https://www.ycombinator.com/companies/plena-health", "https://www.ycombinator.com/launches/QdQ-plena-health-the-ai-operating-system-for-specialty-medical-practices", "https://www.linkedin.com/posts/y-combinator_plena-health-is-building-the-ai-operating-activity-7467303969829199872-2Ru1", "https://www.extruct.ai/hub/plena-health/"]
+}

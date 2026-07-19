@@ -1,0 +1,51 @@
+{
+ "name": "Voquill",
+ "slug": "voquill",
+ "batch_confirmed": true,
+ "batch_note": "Multiple explicit confirmations: 'a Spring 2026 Y Combinator company' and 'YC P26' (NeuronFeed review, YC launch page and LinkedIn).",
+ "one_liner": "AI coworker for pathologists, starting with voice-driven report generation",
+ "website": "https://voquill.com/",
+ "location": "",
+ "team_size": "3 (founders; inferred)",
+ "founded": "2026",
+ "funding": "YC standard deal (Spring 2026); no separate round publicly disclosed",
+ "sector": "Healthcare",
+ "subsector": "voice AI scribe and revenue capture for pathology / medical labs",
+ "what_they_do": "Voquill is a realtime AI scribe for pathologists — an 'AI resident' that listens as the pathologist works a case and drafts the report automatically, learning each pathologist's reporting style from their historical cases and enforcing report-quality standards. It also suggests optimal CPT codes as the pathologist describes findings, targeting the $8B+ that labs reportedly leave unbilled. Current traction: ~25 pathologists at a leading Fortune 500 lab, saving each roughly 20% of daily case-writing time. Founders: Michael Gibson and Josiah Saunders (led the AI team and architected digital pathology systems at Techcyte) and Henry Habib (ex-Principal at Oliver Wyman building AI/automation for F500 firms). YC profile frames the larger ambition as 'the agentic OS for medical labs'.",
+ "business_strategy": "Smart wedge selection: general clinical-scribe giants (Nuance DAX/Microsoft, Abridge, Ambience) are fighting over ambulatory physician encounters, leaving pathology — a specialty with unique vocabulary, structured report formats, and no patient-conversation audio — effectively unserved. Pathology reporting is repetitive, template-heavy, and dictation-native, making it unusually well-suited to voice AI, and the style-learning angle addresses the specialty's biggest adoption objection (every pathologist reports differently). The sequencing logic is the strongest part of the strategy: land with time savings (scribe), attach to revenue with CPT-code capture (which converts the product from cost-saving to profit-generating and justifies outcome-based pricing), then expand into the lab's broader agentic workflow ('OS for medical labs'). Key strategic vulnerabilities: pathology is a relatively small specialty (~12-13K active US pathologists), so the scribe alone is a modest TAM and the OS expansion must actually happen; and LIS/digital-pathology incumbents (Epic Beaker, Techcyte itself, Paige, PathAI) could bundle reporting AI. Founder fit is excellent — two founders come directly from digital pathology infrastructure.",
+ "business_plan_gtm": "Sales-led into large reference labs and hospital pathology departments (the F500 lab anchor suggests an enterprise-first motion), with per-pathologist licensing and expansion across a lab's roster. CPT-code capture enables an outcome-linked upsell (share of recovered billing). Regulatory-light entry (documentation aid, not diagnostic device) keeps sales cycles shorter than diagnostic AI.",
+ "revenue_model": {
+  "type": "SaaS subscription",
+  "detail": "Inferred: per-pathologist-seat annual subscription for the scribe, with a likely outcome-based component (percentage of incremental CPT revenue captured) as the second product matures."
+ },
+ "ai_strategy": {
+  "classification": "Vertical AI application",
+  "depth": "application layer",
+  "how_they_leverage": "Speech-to-structured-report generation built on frontier speech and language models, differentiated by pathology-specific vocabulary, per-pathologist style models learned from historical case archives, and report-quality/CPT-coding logic. The style-learning corpus and lab-workflow integration are the defensible layers; raw transcription and drafting quality will commoditize as base models improve, which compresses the scribe but strengthens the case for their workflow/coding layer."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Underserved specialty niche with dictation-native workflows — high product-fit for voice AI",
+   "Strong founder-market fit: Techcyte digital-pathology AI leadership plus consulting/enterprise experience",
+   "F500 lab anchor customer with measured outcome (20% time savings) validates enterprise credibility early",
+   "CPT revenue-capture attaches the product to new revenue, not just cost savings — better pricing power and retention"
+  ],
+  "risks": [
+   "Small specialty TAM (~12-13K US pathologists); scribe-only outcome is a niche business unless the lab-OS expansion lands",
+   "Scribe commoditization: Nuance/Microsoft, Abridge, or Ambience could add pathology modes; base-model progress lowers the barrier",
+   "Deep LIS integration (Epic Beaker, Cerner, SCC) is slow and gatekept; incumbents control the workflow surface",
+   "Medico-legal exposure if AI-drafted reports introduce errors; quality bar in diagnostics is unforgiving"
+  ],
+  "moat": "Moderate potential: per-pathologist style corpora, pathology-specific report/coding logic, and lab integrations create switching costs, but the core scribe capability is not durably proprietary.",
+  "competition": "General medical scribes (Nuance DAX/Microsoft, Abridge, Ambience, Suki) if they verticalize; digital pathology platforms (Techcyte, Paige, PathAI, Proscia) adding reporting; legacy dictation (Dragon Medical); lab RCM/coding vendors (XiFin, Telcor) on the CPT side."
+ },
+ "outlook_2029": "Likely a category-defining niche product in pathology documentation with a credible shot at the broader lab-workflow OS; if expansion stalls, a natural acquisition for a digital-pathology platform, LIS vendor, or scribe major wanting the specialty. Must go right: converting the anchor-lab deployment into multi-lab enterprise contracts and shipping the CPT revenue-capture product before generalist scribes verticalize.",
+ "scores": {"market_size": 5, "defensibility": 5, "ai_depth": 5, "team_fit": 8, "overall_promise": 6},
+ "sources": [
+  "https://www.ycombinator.com/launches/QRY-voquill-voice-ai-for-pathologists",
+  "https://www.ycombinator.com/companies/voquill",
+  "https://voquill.com/",
+  "https://neuronfeed.com/startups/voquill",
+  "https://www.linkedin.com/posts/y-combinator_voquill-helps-pathologists-write-case-reports-activity-7463249768488779776-3lLa"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "name": "primitive",
+ "slug": "primitive",
+ "batch_confirmed": true,
+ "batch_note": "Listed in startground.com's YC Spring 2026 batch overview and described in search results as part of the Spring 2026 batch; YC company page live with active founding-engineer hiring.",
+ "one_liner": "Building communication rails between AI agents — the primitives for agents to talk to each other, humans, and systems",
+ "website": "",
+ "location": "San Francisco, CA",
+ "team_size": "4",
+ "founded": "2026",
+ "funding": "YC standard deal (~$500K); no other rounds public",
+ "sector": "AI Infrastructure",
+ "subsector": "Agent-to-agent communication infrastructure",
+ "what_they_do": "primitive builds the communication layer for AI agents: real-time, reliable, at-scale rails for agents to talk to other agents, to humans, and to systems. Customers are teams deploying multi-agent systems that today wire together ad-hoc queues, webhooks, and chat APIs. Founder Ethan Byrd previously founded Actual AI and worked in engineering at Microsoft, AWS, Facebook, and Google. (Note: distinct from getprimitive.ai, a different 'decision infrastructure for agents' product.)",
+ "business_strategy": "Classic picks-and-shovels timing bet: as multi-agent systems proliferate, someone becomes the Twilio/PubNub of agent communication. The wedge — a dedicated messaging/eventing layer purpose-built for agent semantics (identity, delegation, human-in-the-loop handoff) rather than repurposed pub/sub — is coherent, and being early lets them shape conventions. The strategic risk is that this layer gets standardized away: MCP, A2A (Google's agent-to-agent protocol), and framework-native messaging (LangGraph, OpenAI Agents SDK) are open efforts backed by the platforms, and infrastructure incumbents (Temporal, Confluent, Twilio) can extend downward into it. To win, primitive must convert protocol-era ambiguity into a hosted network with switching costs before the standards settle — a narrow window.",
+ "business_plan_gtm": "Developer-led/PLG motion targeting engineers building multi-agent products; hiring founding infrastructure engineers suggests platform build-out phase, likely design partners first. Pricing not public; developer-infra usage pricing is the natural posture.",
+ "revenue_model": {"type": "API & platform fees", "detail": "Inferred: usage-based API pricing per message/connection like Twilio/Ably; company is pre-revenue or early design-partner stage publicly."},
+ "ai_strategy": {
+   "classification": "Agent infrastructure (picks & shovels)",
+   "depth": "deep integration",
+   "how_they_leverage": "Not a model play: value is distributed-systems engineering (delivery guarantees, real-time fan-out, agent identity) applied to agent traffic. Improving base models increase agent deployment and thus traffic — a tailwind — but also raise the odds that big platforms bundle communication natively."},
+ "critical_analysis": {
+   "strengths": ["Rides a real, growing pain: multi-agent systems lack reliable communication infrastructure", "Experienced infra founder (Microsoft, AWS, Facebook, Google; second-time founder)", "Usage-based infra models compound with the agent economy"],
+   "risks": ["Open protocols (MCP, A2A) and agent frameworks may standardize this layer, leaving little room for a proprietary vendor", "Incumbent infra (Twilio, Ably, Temporal, Kafka/Confluent) can reposition for agents quickly", "Market timing: paying demand for agent-to-agent rails is still nascent; risk of being infrastructure ahead of its users", "Name collision/ambiguity (getprimitive.ai) creates discoverability friction"],
+   "moat": "Currently minimal; potential moat is a hosted network effect and protocol mindshare if they become the default rails early.",
+   "competition": "Google's A2A ecosystem, MCP tooling vendors, Ably/PubNub/Twilio, Temporal, LangChain/LangGraph platform, and several YC agent-infra peers (e.g., Pentagon 'control plane for agent-native work')."},
+ "outlook_2029": "Binary infrastructure bet: either becomes a default communication layer as multi-agent systems mainstream (large outcome), or is absorbed by open standards and framework bundling (most likely acqui-hire). Must land visible design partners and shape emerging protocols within 12-18 months.",
+ "scores": {"market_size": 7, "defensibility": 4, "ai_depth": 6, "team_fit": 7, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/primitive", "https://www.ycombinator.com/companies/primitive/jobs/IDlol7O-founding-infrastructure-engineer", "https://startground.com/y-combinator-spring-2026-startups/", "https://www.founderland.ai/articles/the-race-to-build-communication-infrastructure-for-ai-agents-mq6kng15", "https://svpost.com/articles/top-devtech-startups-yc-p26/"]
+}

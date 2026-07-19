@@ -1,0 +1,30 @@
+{
+ "name": "Andco",
+ "slug": "andco",
+ "batch_confirmed": true,
+ "batch_note": "yctierlist.com/s26/ (Spring 2026 pages) profiles it as a Spring 2026 B2B legaltech company; corroborated by P26 batch trackers. No YC launch page found in searches — evidence solid but slightly less direct than Launch HN companies.",
+ "one_liner": "AI for personal injury law firms: end-to-end case workup automation (records, case prep, demand-stage work) for PI attorneys.",
+ "website": "",
+ "location": "San Francisco, CA",
+ "team_size": "2 (founders; inferred)",
+ "founded": "2025",
+ "funding": "YC standard ($500K); no other rounds disclosed publicly.",
+ "sector": "Legal & Compliance",
+ "subsector": "personal injury case workup automation",
+ "what_they_do": "Andco builds AI for personal injury case workups, automating the document-heavy path from intake to demand: medical record retrieval and review, case chronology and preparation, and demand-package work for PI law firms. Buyers are contingency-fee PI firms that already spend heavily on case management, record retrieval, and demand letter preparation. (Product details are drawn from third-party batch profiles; the company has limited public presence.)",
+ "business_strategy": "PI law is one of the most monetizable legal verticals for AI — firms work on contingency, so anything that compresses time-to-settlement or increases demand quality converts directly into firm profit, and the ICP (thousands of small-to-mid PI firms) is clear. Andco's 'end-to-end case workup' framing positions against point solutions: EvenUp (demand letters, heavily funded), Supio, Eve, and record-retrieval vendors each own a slice, and Andco bets firms want one AI layer across the workflow. The strategic difficulty is entering a space where EvenUp already has scale, capital, and PI-specific data; a two-person P26 team must find an underserved sub-wedge (smaller firms, litigation-stage work, or full-stack automation) rather than fight head-on. Founder profile (CEO Ryan Xue: Layup YC W23 co-founder, first business hire at Origin, McKinsey/Google; CTO ex-Seek AI founding director of engineering) suggests strong operators, but this is a late entry into a crowded, well-funded category — differentiation and speed are everything.",
+ "business_plan_gtm": "Target: US personal injury law firms (small-to-mid contingency practices). Sales-led motion typical of legaltech — direct outreach and legal-industry channels, land with one workflow (records/demands), expand across the case lifecycle. Pricing not public; PI legaltech norms are per-case or per-seat fees.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: per-case or per-seat subscription fees, the dominant model in PI legaltech (EvenUp charges per demand package). Not publicly stated."},
+ "ai_strategy": {
+  "classification": "Vertical AI application",
+  "depth": "application layer",
+  "how_they_leverage": "LLMs over medical records and case files: extraction, chronology building, and demand-document generation, where accuracy against source records is the product. Dependent on frontier models for reasoning over long medical documents; the compounding asset is PI-specific data (settlement outcomes, adjuster responses, firm feedback loops) — which incumbents like EvenUp are accumulating faster."},
+ "critical_analysis": {
+  "strengths": ["High-monetization vertical: contingency economics make ROI immediate and provable", "Experienced repeat-founder team (YC W23 alum CEO, CTO with exits at Seek AI/DataFox lineage)", "End-to-end framing matches where the market is heading (firms consolidating point tools)"],
+  "risks": ["EvenUp (unicorn-scale funding) plus Supio, Eve, and Parrot already occupy PI AI — brutal competitive density", "Little public traction or product evidence; thin public footprint at Demo Day stage", "PI firms are relationship-driven, slow-switching buyers; distribution is expensive for a seed team", "Medical-record accuracy failures carry malpractice-adjacent stakes"],
+  "moat": "Weak at this stage; any moat must come from outcome data loops and workflow lock-in that better-funded incumbents are already building.",
+  "competition": "EvenUp, Supio, Eve, Parrot, Briefpoint; case-management incumbents Filevine, Litify, MyCase adding AI features."},
+ "outlook_2029": "Most likely squeezed by EvenUp/Supio or acquired by a case-management platform; survival path is dominating an underserved sub-segment (e.g., smaller firms or litigation-stage automation) with faster full-workflow coverage. Must go right: fast early logos and a differentiated wedge EvenUp doesn't prioritize.",
+ "scores": {"market_size": 6, "defensibility": 3, "ai_depth": 4, "team_fit": 7, "overall_promise": 4},
+ "sources": ["https://yctierlist.com/s26/andco/", "https://www.extruct.ai/data-room/ycombinator-companies-p26/", "https://www.ycombinator.com/companies?batch=Spring+2026"]
+}

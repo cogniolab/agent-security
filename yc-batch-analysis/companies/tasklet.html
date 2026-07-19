@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tasklet — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Tasklet</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Cloud AI agents that own entire business workflows, instructed in plain English</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>B2B Software · horizontal AI agent platform / knowledge-work automation</span>
+    <span><a href="https://tasklet.ai" rel="noopener">tasklet.ai</a></span>
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Team:</b> 8-9</span><span><b>Founded:</b> 2025</span><span><b>Funding:</b> $20M round (April 2026) at $175M post-money, led by Union Square Ventures and Lightspeed, with YC, Jeff Dean, and the Collison brothers participating</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Tasklet is a cloud agent platform where users describe a business task in plain English and an AI agent plans it, connects to the needed tools (thousands of built-in integrations, any HTTP API, or MCP servers), and executes it continuously: pulling reports, updating CRMs, triaging email, processing data. Agents run 24/7 in the cloud and take ongoing ownership of workflows rather than one-off tasks. Reported at $5M ARR by April 2026, up &gt;1,200% since January.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>This is a &#x27;bet on the models&#x27; strategy, stated explicitly by CEO Andrew Lee (Firebase YC S11 co-founder, sold to Google; then Shortwave): build the thinnest durable harness around frontier models and let capability improvements accrue to the product rather than be threatened by them. The wedge is horizontal automation for SMB/prosumer knowledge work, competing against Zapier&#x27;s deterministic workflows and against vertical agent startups by offering generality plus persistent cloud execution. Positioning directly overlaps OpenAI/Anthropic first-party agent ambitions and Zapier/Make&#x27;s AI pivots, so the strategy depends on out-executing on integrations breadth, reliability, and trust primitives (permissions, review, memory). The repeat-founder pedigree and USV/Lightspeed backing give it unusual credibility for a P26 company, and $5M ARR suggests real pull; the open question is whether horizontal agents retain customers as platforms bundle equivalent capability.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>PLG self-serve motion: individual operators and small teams adopt via plain-English task creation, then expand to team-wide automations; distribution boosted by Shortwave&#x27;s existing user base and the founders&#x27; audience. Expansion is seat- and workload-based growth into mid-market ops teams. Pricing is subscription tiers with usage/credit components.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>SaaS subscription</span>
+     <p style='margin:6px 0'>Subscription with usage-based credit components for agent runs (standard for agent platforms; tier details partly inferred). $5M ARR reported April 2026.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>AI agent product</span>
+     <span class='tag'>AI depth: application layer</span>
+     <p style='margin:6px 0'>Thin-by-design orchestration over frontier models (model-agnostic, leaning on the best available LLMs), with the company&#x27;s value in the harness: persistent cloud runtime, integration/MCP fabric, credentials, memory, and human-in-the-loop controls. They explicitly benefit as base models improve since agent reliability is their main constraint. The corresponding risk is that the same improvement lets model providers and workflow incumbents offer comparable agents natively.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="212" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">9</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="94" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">4</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">10</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Elite repeat founding team (Firebase co-founder Andrew Lee, Jonny Dimond) with agent experience from Shortwave</li><li>Fast real traction: $5M ARR and &gt;1,200% growth in four months</li><li>Strong signal investors (USV, Lightspeed, Jeff Dean, Collisons) and $20M war chest, rare at this stage</li><li>Persistent cloud execution + broad integrations is a genuinely better UX than chat-based agents for recurring work</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Directly in the blast radius of OpenAI/Anthropic first-party agents and ChatGPT/Claude task automation</li><li>Zapier, Make, Lindy, Relay.app, Gumloop and dozens of funded competitors converge on the same horizontal automation buyer</li><li>Horizontal breadth means shallow workflow ownership; verticalized agents may win the high-value use cases</li><li>Reliability/security failures of autonomous agents acting in customer systems could stall enterprise expansion</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Moat is prospective: integration breadth, accumulated task/workflow memory, and switching costs of agents embedded in operations. Today it is mostly execution speed and brand; the harness itself is replicable.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Zapier (AI agents), Lindy, Relay.app, Gumloop, Dust, OpenAI&#x27;s agent products, Anthropic&#x27;s Claude agents; YC peers building horizontal agent platforms in W26/P26.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Better-than-even odds of being a significant independent company or a premium acquisition (by a Zapier-class incumbent or a model lab wanting distribution), given team, capital, and traction. To be a category winner it must convert horizontal adoption into deep, hard-to-rip-out workflow ownership before first-party lab agents commoditize the harness.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/tasklet-2" rel="noopener">ycombinator.com/companies/tasklet-2</a> · <a href="https://sacra.com/c/tasklet/" rel="noopener">sacra.com/c/tasklet/</a> · <a href="https://yctierlist.com/s26/tasklet-2/" rel="noopener">yctierlist.com/s26/tasklet-2/</a> · <a href="https://tasklet.ai/" rel="noopener">tasklet.ai/</a> · <a href="https://blog.usv.com/tasklet" rel="noopener">blog.usv.com/tasklet</a> · <a href="https://www.cognitiverevolution.ai/always-bet-on-the-models-how-tasklet-puts-the-agency-in-agents-with-ceo-andrew-lee/" rel="noopener">cognitiverevolution.ai/always-bet-on-the-models-how-tasklet-…</a></div>
+</div></body></html>

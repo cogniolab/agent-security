@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gojiberry — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Gojiberry</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">AI go-to-market agents for B2B teams: find buyers showing intent, enrich, reach out, follow up, book qualified meetings</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>B2B Software · AI SDR / intent-based outbound sales agents</span>
+    <span><a href="https://gojiberry.ai/" rel="noopener">gojiberry.ai</a></span>
+    <span><b>Founded:</b> 2025 (inferred from &#x27;$0 to $2.5M ARR in 10 months&#x27; preceding the June 2026 Demo Day)</span><span><b>Funding:</b> YC standard deal; company reported as profitable</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Gojiberry AI sells an autonomous sales agent that learns a company&#x27;s business from its website, identifies prospects showing real-time buying and social intent signals (competitor engagement, job changes, funding announcements, company follows), pre-filters them against the ideal customer profile, runs personalized multichannel outreach across email and LinkedIn, handles replies, and books meetings. Customers are B2B sales/GTM teams; the company reports 2,000+ customers, $2.5M ARR reached in 10 months, ~30% MoM growth, profitability, and 2-5x higher reply rates versus generic outbound.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>In the most crowded category of the AI-agent era (AI SDRs), Gojiberry&#x27;s wedge is intent-first targeting rather than volume automation: instead of helping teams spam more, it claims to find the small set of buyers already in-market and reach them with context. That is the right positioning as mass AI outbound collapses reply rates industry-wide and email providers crack down — differentiation shifts from sending capacity to signal quality. Execution evidence ($2.5M ARR in 10 months, profitable, 2,000+ customers) suggests a PLG motion with real pull, rare among AI SDR peers burning cash on enterprise sales. The strategic vulnerabilities: intent data is largely sourced from third-party platforms (LinkedIn scraping risk, data-provider dependence), the category has 50+ funded competitors including Clay, Apollo, and prior YC batches&#x27; AI SDRs, and incumbents (HubSpot, Salesforce, Apollo) are bundling agents. Speed and product velocity, not structural advantage, is what they&#x27;re betting on — defensible only if they convert early scale into proprietary intent data and workflow lock-in.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Self-serve PLG targeting SMB and mid-market B2B teams: plug in a website and the agent runs within minutes, a deliberately low-friction onboarding. Volume of small accounts (2,000+ customers at ~$1.2K average ACV implied) rather than enterprise deals; expansion via seat/usage growth and moving upmarket with team features. Hiring SDRs itself (per YC jobs page) signals an emerging sales-assisted layer.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>SaaS subscription</span>
+     <p style='margin:6px 0'>Tiered subscription for the AI agent (likely priced per seat/lead volume); implied average ACV around $1-1.5K given 2,000+ customers and $2.5M ARR. Reported profitable — unusual for the category.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>AI agent product</span>
+     <span class='tag'>AI depth: application layer</span>
+     <p style='margin:6px 0'>LLM agents handle research, personalization, reply handling, and scheduling, layered on an intent-signal pipeline aggregated from social/web/funding data — the signal layer, not the LLM, is the claimed differentiator. Heavy dependence on frontier providers for the language layer; as base models improve, message-crafting commoditizes completely, so durable value must come from proprietary intent detection and outcome data (which messages convert per segment). Their data loop across 2,000+ customers&#x27; campaigns is a genuine, if replicable, asset.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="94" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">4</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Exceptional early traction: $2.5M ARR in ~10 months, 30% MoM, profitable, 2,000+ customers</li><li>Intent-first positioning matches the post-spam shift in outbound; measurable 2-5x reply-rate claims</li><li>Low-friction PLG onboarding (five minutes from URL to running agent) drives efficient acquisition</li><li>Capital-efficient model gives staying power while VC-subsidized competitors flame out</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Brutally crowded category: Clay, Apollo, 11x, Artisan, AiSDR, Regie, plus CRM incumbents bundling agents — feature-level differentiation erodes fast</li><li>Dependence on LinkedIn and third-party data sources; platform enforcement or API changes could gut the signal engine</li><li>Deliverability arms race: as all outbound becomes AI-personalized, reply-rate advantage mean-reverts</li><li>SMB-heavy base implies high churn; ARR quality may be weaker than headline growth suggests</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Thin structural moat; advantages are execution speed, capital efficiency, and an accumulating campaign-outcome dataset. Nothing prevents Clay or Apollo from replicating the intent-agent loop with more data.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Clay, Apollo.io, 11x (YC), Artisan (YC), AiSDR (YC), Regie.ai, Instantly/Smartlead on the sending side, and HubSpot/Salesforce agent bundles; numerous other P26/W26 AI-GTM startups.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Likely outcomes: a durable mid-size profitable business ($20-50M ARR) if intent data compounds and churn stays manageable, or acquisition by a GTM platform (Clay, HubSpot, ZoomInfo) consolidating the AI SDR wave; category-winner odds are limited by incumbent bundling. Must go right: keep signal quality ahead of commoditization, survive data-source dependence, and move upmarket before SMB churn catches up with growth.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://gojiberry.ai/" rel="noopener">gojiberry.ai/</a> · <a href="https://www.ycombinator.com/companies/gojiberry-ai" rel="noopener">ycombinator.com/companies/gojiberry-ai</a> · <a href="https://www.workatastartup.com/companies/gojiberry-ai" rel="noopener">workatastartup.com/companies/gojiberry-ai</a> · <a href="https://www.productmarketfit.tech/p/gojiberry-yc-p26-pitch-deck-how-scaled" rel="noopener">productmarketfit.tech/p/gojiberry-yc-p26-pitch-deck-how-scal…</a> · <a href="https://theaiagentindex.com/agents/gojiberry-ai" rel="noopener">theaiagentindex.com/agents/gojiberry-ai</a> · <a href="https://yctierlist.com/s26/gojiberry-ai/" rel="noopener">yctierlist.com/s26/gojiberry-ai/</a></div>
+</div></body></html>

@@ -1,0 +1,42 @@
+{
+ "name": "Akkari",
+ "slug": "akkari",
+ "batch_confirmed": true,
+ "batch_note": "YC profile and founder LinkedIn confirm Spring 2026 (P26); CEO listed as '2x YC founder (W11, P26)'.",
+ "one_liner": "AI execution system managing customer operations from initial sales calls through customer success",
+ "website": "https://akkari.io/",
+ "location": "",
+ "team_size": "5",
+ "founded": "2026",
+ "funding": "YC standard deal; no other funding disclosed publicly",
+ "sector": "B2B Software",
+ "subsector": "autonomous customer operations / revenue execution",
+ "what_they_do": "Akkari is an 'autonomous customer ops' system that runs operational work from the first sales call through onboarding, success and expansion. It ingests customer channels (Slack, calls, meetings, email, Discord) to capture every commitment, issue, request and opportunity, then executes and drives each loop to resolution rather than just logging it. Customers are B2B companies whose post-sale work is scattered across tools and people.",
+ "business_strategy": "The wedge is the unglamorous connective tissue between CRM, ticketing and CS platforms: commitments made in calls and Slack that today die in someone's notes. Rather than selling another system of record, Akkari positions as a system of action that sits across existing channels, which lowers adoption friction but also means it competes with Gong/Salesforce AI, Gainsight, and dozens of AI-SDR/AI-CSM startups converging on the same workflows. The founders' credibility (scaled OrderAhead to acquisition by Square, BLADE to $1.2B+ monthly volume) supports selling to operators, and starting from sales-call capture gives immediate visible value before expanding into execution. The strategic risk is that 'do the follow-up work across channels' is a capability every major CRM and CS suite is now shipping natively; Akkari must convert execution reliability into an owned dataset of customer commitments before incumbents bundle it. Sound as a wedge, but the category will be crowded and the moat must be earned through workflow depth, not the idea itself.",
+ "business_plan_gtm": "Target segment appears to be B2B startups and mid-market companies with high-touch customer relationships. Likely founder-led sales with design partners at this stage (team of 5, founded 2026); no public pricing. Expansion path is land in one motion (sales-call follow-through) and grow into full customer-lifecycle operations.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "No public pricing. Inferred: per-seat or per-account SaaS subscription, possibly with usage-based pricing on executed work as agentic pricing norms mature."},
+ "ai_strategy": {
+  "classification": "AI agent product",
+  "depth": "application layer",
+  "how_they_leverage": "LLMs extract commitments and open loops from unstructured conversation streams, and agents execute follow-up actions across tools. Value comes from orchestration and a growing proprietary record of customer commitments, not from model ownership; it almost certainly rides frontier-lab APIs. As base models improve, extraction accuracy commoditizes, so durable value depends on integrations, execution reliability, and the accumulated customer-ops data loop."},
+ "critical_analysis": {
+  "strengths": [
+   "Experienced repeat founders (OrderAhead acquired by Square; BLADE) with proven ability to scale operational products",
+   "Clear, painful problem: cross-channel commitments and follow-ups are genuinely dropped in most B2B companies",
+   "System-of-action positioning avoids rip-and-replace sales against CRMs"
+  ],
+  "risks": [
+   "Extremely crowded space: Gong, Salesforce/HubSpot AI, Gainsight, Clari, plus many YC-stage AI-CSM/AI-SDR startups target the same loops",
+   "Capability is likely to be bundled by incumbents that already own the channel data (call recorders, CRMs)",
+   "Autonomous execution in customer-facing workflows has high error cost; trust-building slows adoption",
+   "Thin public traction evidence so far; product breadth (sales through CS) risks doing many things shallowly"
+  ],
+  "moat": "Currently thin; potential moat is an accumulated graph of customer commitments and outcomes plus deep workflow integrations, none of which is proven yet.",
+  "competition": "Gong, Clari, Gainsight, Rocketlane, Salesforce Agentforce; YC peers building AI customer-success and revenue-ops agents (e.g., Spinal, various AI-CSM startups)."},
+ "outlook_2029": "Most likely acquired by a CRM/CS platform or squeezed into a niche if incumbents bundle commitment-tracking agents; a category-winner outcome requires becoming the trusted execution layer across channels with measurable retention/expansion lift. Founder pedigree raises the acquisition floor. Must go right: reliability of autonomous execution and fast land-and-expand before the window closes.",
+ "scores": {"market_size": 7, "defensibility": 4, "ai_depth": 5, "team_fit": 8, "overall_promise": 6},
+ "sources": [
+  "https://www.ycombinator.com/companies/akkari",
+  "https://akkari.io/"
+ ]
+}

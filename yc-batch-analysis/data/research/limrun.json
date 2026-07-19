@@ -1,0 +1,58 @@
+{
+ "name": "Limrun",
+ "slug": "limrun",
+ "batch_confirmed": true,
+ "batch_note": "LinkedIn 'Limrun (YC P26)', X handle 'lim.run (YC P26)', investor posts naming YC P26, yctierlist /s26/ (Spring 2026) page.",
+ "one_liner": "Cloud infrastructure that gives coding agents remote Xcode, iOS simulators, and Android emulators so they can build and test mobile apps from any sandbox",
+ "website": "https://lim.run",
+ "location": "",
+ "team_size": "~2-4 (founder Muvaffak Onuş; founding engineer Hasan Turken)",
+ "founded": "2025-2026 (inferred from batch)",
+ "funding": "Pre-seed including YC; Founders Capital (UK) and angel investors disclosed via LinkedIn posts; amounts not public",
+ "sector": "Developer Tools",
+ "subsector": "Agent sandbox infrastructure for mobile development",
+ "what_they_do": "Limrun 'cloudifies' local development utilities — Xcode builds, iOS simulators, Android emulators — exposing them as remote services via one CLI/SDK so cloud coding agents can build, run, and test mobile apps without a local machine. Agent-platform customers (Replit, Rork, Momentic, Minitap, and reportedly Cursor Cloud usage) embed it to offer mobile dev/testing, and app companies use it so cloud agents can iterate and merge PRs without local checkouts. Mission is to cloudify every local dev utility so agents can compose capabilities on the fly.",
+ "business_strategy": "Classic picks-and-shovels wedge at a real chokepoint: cloud agents are Linux containers, but mobile development legally and technically requires macOS/Xcode and emulators — a gap every agent platform hits. Selling to agent platforms (Replit, Rork) rather than end developers is smart sequencing: a handful of B2B infrastructure deals ride their customers' growth. macOS virtualization is genuinely hard (Apple licensing limits, hardware constraints), which filters casual entrants — founder's QA Wolf sandbox and Upbound/Kubernetes control-plane background fits precisely. Risks: the category has established mobile-cloud incumbents (BrowserStack, MacStadium, AWS Device Farm, Appetize.io) that could reposition for agents; the biggest customers (Cursor-scale platforms) may in-house it at volume; and Apple policy changes are an existential tail risk. Sound, focused strategy with a moderate ceiling unless the 'cloudify everything local' expansion materializes.",
+ "business_plan_gtm": "Developer-infrastructure PLG plus B2B deals with agent platforms: self-serve CLI/SDK for individual teams, usage contracts with agent companies embedding it. Expansion path: more local utilities as remote services, deeper CI/agent-framework integrations. Pricing likely usage-based per simulator/build-minute (inferred).",
+ "revenue_model": {
+  "type": "Usage-based",
+  "detail": "Metered cloud infrastructure — per-minute/per-instance pricing for simulators, emulators, and Xcode builds, with volume contracts for platform customers. Inferred from category norms; pricing not publicly detailed."
+ },
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "deep integration",
+  "how_they_leverage": "Limrun does not build models; it supplies the execution environments agents need, making it a beneficiary of frontier-model progress rather than a victim — better coding agents mean more mobile builds and test runs metered through Limrun. Defensibility rests on hard systems engineering (macOS virtualization at scale, low-latency emulator streaming, sandbox composition APIs), not AI. Main AI-ecosystem dependence is demand-side: it needs the cloud-agent paradigm to keep growing."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Real, painful chokepoint every cloud coding agent hits for mobile — clear pull, marquee early adopters (Replit, Rork, Momentic)",
+   "Founder-market fit: prior sandbox infrastructure at QA Wolf and Kubernetes control-plane depth from Upbound",
+   "Usage-based infra revenue scales with customers' agent growth without Limrun's own GTM effort",
+   "macOS/Apple-toolchain complexity deters casual competition"
+  ],
+  "risks": [
+   "Incumbent device-cloud vendors (BrowserStack, AWS Device Farm, MacStadium, Appetize) can add agent-first APIs quickly",
+   "Largest customers may vertically integrate once volumes justify it, capping expansion",
+   "Apple licensing/virtualization policy shifts could impair the core macOS offering",
+   "Niche TAM relative to general sandbox infra (E2B, Daytona, Modal) which could annex mobile as a feature"
+  ],
+  "moat": "Moderate for its size: engineering difficulty of compliant, scalable macOS/emulator clouds plus SDK integration lock-in with agent platforms; not defensible against a determined incumbent, but a real head start in the agent-native niche.",
+  "competition": "BrowserStack/Sauce Labs, AWS Device Farm, MacStadium, Appetize.io on device/mac clouds; E2B, Daytona, Modal on agent sandboxes; potential in-housing by Cursor/Replit-scale platforms."
+ },
+ "outlook_2029": "Likely a solid niche infrastructure business riding cloud-agent growth, with acquisition by a sandbox platform (E2B-class), device-cloud incumbent, or a major agent platform as the most probable exit. To be more than a niche, it must become the standard 'local capability layer' for agents beyond mobile before incumbents and generalist sandboxes converge on it.",
+ "scores": {
+  "market_size": 5,
+  "defensibility": 6,
+  "ai_depth": 5,
+  "team_fit": 8,
+  "overall_promise": 6
+ },
+ "sources": [
+  "https://www.ycombinator.com/companies/limrun",
+  "https://lim.run/",
+  "https://docs.limrun.com/docs",
+  "https://www.linkedin.com/company/limrun",
+  "https://yctierlist.com/s26/limrun/",
+  "https://startground.com/y-combinator-spring-2026-startups/"
+ ]
+}

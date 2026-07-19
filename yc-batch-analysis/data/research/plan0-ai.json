@@ -1,0 +1,30 @@
+{
+ "name": "PLAN0 AI",
+ "slug": "plan0-ai",
+ "batch_confirmed": true,
+ "batch_note": "yctierlist.com hosts it under /s26/ (which that site uses for Spring 2026), one press summary calls it a 'P2026 batch company', and its YC launch timing matches the Spring 2026 cohort.",
+ "one_liner": "AI-native construction cost estimation and analytics — 'the Bloomberg of construction'",
+ "website": "https://plan0.ai",
+ "location": "San Francisco Bay Area (inferred; YC company)",
+ "team_size": "3 (founders Arash, Shervin ex-Apple, Dimitris ex-Citadel/MIT)",
+ "founded": "2025-2026",
+ "funding": "YC standard deal (~$500K); no other rounds public",
+ "sector": "Real Estate & Proptech",
+ "subsector": "Construction cost intelligence / preconstruction estimating",
+ "what_they_do": "PLAN0 uses computer-vision models to analyze architectural plans and produce detailed construction cost estimates and analytics in minutes, for real estate developers, lenders, investors, and general contractors. Through industry partnerships it is assembling a database of historical and real-time localized cost data powering scenario analytics (e.g., concrete-vs-steel trade-offs, overrun stress tests, materials price hedging). Claims $20B of projects already running through the platform.",
+ "business_strategy": "The wedge is preconstruction estimating — slow, consultant-heavy, and error-prone — where a minutes-not-weeks vision-model workflow is a clear 10x. The more ambitious layer is the data play: aggregating localized, real-time cost data across customers to become the pricing reference ('Bloomberg of construction'), which is where durable value would sit since takeoff/estimating software itself is getting commoditized by multimodal models. Positioning against incumbents (RSMeans data, ProEst/Autodesk, Togal.AI, Handoff) hinges on whether the $20B-of-projects claim converts into proprietary cost observations competitors can't match. Sound sequencing — tool first, data network second — but the estimating-AI field is crowded and GC procurement cycles are slow.",
+ "business_plan_gtm": "Sales-led to developers, lenders, and GCs, with data partnerships to bootstrap the cost database; expansion from estimating into analytics/risk products for capital providers. Pricing not public.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: per-seat/per-project SaaS for estimating plus premium data/analytics tiers for lenders and investors; not publicly stated."},
+ "ai_strategy": {
+   "classification": "Vertical AI application",
+   "depth": "deep integration",
+   "how_they_leverage": "Vision models parse architectural drawings into quantity takeoffs; LLM/analytics layers map quantities to localized cost data. The defensible part is the proprietary cost-data loop, not the plan-parsing, which frontier multimodal models will increasingly do out of the box — pushing value to whoever owns the price data."},
+ "critical_analysis": {
+   "strengths": ["Strong technical founder mix (Apple, Citadel/MIT) for a data-heavy fintech-adjacent product", "Clear ROI story in a huge, low-digitization industry", "$20B project volume claim implies real early distribution"],
+   "risks": ["Crowded AI-takeoff space: Togal.AI, Handoff, Beam AI, Autodesk/Procore incumbents adding AI natively", "Multimodal frontier models commoditize plan-reading, the current wedge", "Cost-data flywheel needs scale before it defends anything; chicken-and-egg vs RSMeans/Gordian's entrenched data", "Construction buyers are conservative; long sales cycles for a seed-stage team"],
+   "moat": "Today thin (workflow + models); potential moat is the localized real-time cost database if project volume compounds.",
+   "competition": "Togal.AI, Handoff, ProEst (Autodesk), Gordian/RSMeans, Procore; YC peers in construction AI (e.g., Brickanta and other 2026 construction-cohort companies)."},
+ "outlook_2029": "Likely either a respected estimating platform acquired by Procore/Autodesk, or squeezed between incumbent data owners and commoditized takeoff AI. Winning requires converting early project volume into a cost-data network effect before 2027-28.",
+ "scores": {"market_size": 7, "defensibility": 5, "ai_depth": 6, "team_fit": 7, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/plan0-ai", "https://www.ycombinator.com/launches/QLl-plan0-ai-powered-construction-cost-estimates-analytics", "https://yctierlist.com/s26/plan0-ai/", "https://x.com/ycombinator/status/2054939805147168794", "https://www.marketscale.com/industries/engineering-and-construction/y-combinators-2026-real-estate-and-construction-cohort-bets-big-on-ai-agents-and-construction-intelligence", "https://plan0.ai/"]
+}

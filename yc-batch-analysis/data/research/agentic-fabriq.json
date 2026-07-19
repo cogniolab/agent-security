@@ -1,0 +1,30 @@
+{
+ "name": "Agentic Fabriq",
+ "slug": "agentic-fabriq",
+ "batch_confirmed": false,
+ "batch_note": "Evidence indicates Agentic Fabriq is NOT P26/Spring 2026. Its LinkedIn company page and co-founder profile say 'YC W26' (Winter 2026), yctierlist uses a /w26/ path, and a YC LinkedIn post referred to it as 'YC F25'. No P26/Spring 2026 confirmation found. Most consistent signal is W26 (Winter 2026, Demo Day March 2026). Included here for completeness but flagged as a batch mismatch.",
+ "one_liner": "Identity, governance, and permissioning control plane for AI agents ('Okta for Agents')",
+ "website": "https://www.agenticfabriq.com/",
+ "location": "",
+ "team_size": "",
+ "founded": "",
+ "funding": "",
+ "sector": "Security",
+ "subsector": "AI agent identity / access governance",
+ "what_they_do": "Agentic Fabriq is an identity, governance, and visibility layer that sits between AI agents and the tools, data, and users they act on. Teams add a TypeScript or Python SDK, register agents and tool connections, and set per-role policies so agents act only with the permissions of the invoking user, with the platform handling token exchange/authentication, enforcing least-privilege scopes, adding approval flows, and logging every action for audit. It positions itself as 'Okta for Agents.'",
+ "business_strategy": "Agentic Fabriq is riding the clearest infrastructure gap opened by enterprise agent adoption — who an agent is allowed to be, what it may touch, and how you prove what it did — and framing it as the familiar 'Okta for Agents' category to shortcut buyer understanding. The wedge (an SDK that brokers identity, token exchange, least-privilege scoping, approvals, and audit logs) is well-chosen because it removes the insecure shortcuts (shared API keys, overbroad service accounts) that block agents from production, making it a deployment blocker rather than a nice-to-have. The strategic vulnerability is that agent identity is a hotly contested land grab: incumbents Okta, Microsoft Entra, and the frontier model/agent platforms themselves are all moving into agent authorization, and standards (OAuth extensions, MCP auth) may commoditize the primitives. Success depends on becoming the default control plane through developer adoption and audit/compliance stickiness before identity incumbents fold the capability into existing enterprise IAM suites.",
+ "business_plan_gtm": "Target segment is enterprises and dev teams deploying customer-facing or internal AI agents; go-to-market is developer-led adoption via a TS/Python SDK that expands into a security/compliance sale to platform and security owners. Expansion path runs from per-agent identity into full governance, approval workflows, and audit as agent fleets grow. Pricing posture is undisclosed but most plausibly seat/agent-based or usage-based SaaS typical of identity platforms (inferred).",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: enterprise SaaS for agent identity/governance, likely priced per agent, per seat, or by usage/call volume, with security-and-compliance as the value driver; specifics not public."},
+ "ai_strategy": {
+   "classification": "Agent infrastructure (picks & shovels)",
+   "depth": "application layer",
+   "how_they_leverage": "Agentic Fabriq does not build models; it provides the identity and authorization plumbing that agents (built on any frontier model) need to act safely on behalf of users. Its value grows as agents proliferate and improve — better base models mean more agents in production, expanding demand for governance — so it is a beneficiary rather than a victim of model progress. The defensibility question is whether identity/audit becomes a sticky control plane or a commoditized standard absorbed by IAM incumbents."},
+ "critical_analysis": {
+   "strengths": ["Targets a real, deployment-blocking problem (agent identity, least-privilege, audit) that enterprises must solve to go to production", "Clear, legible positioning ('Okta for Agents') that accelerates enterprise understanding and buying", "Picks-and-shovels model benefits from overall agent adoption regardless of which models win", "Developer-friendly SDK wedge (TS/Python) enables bottom-up adoption"],
+   "risks": ["Crowded, contested category: Okta, Microsoft Entra, and model/agent platform vendors are all entering agent authorization", "Identity primitives may be commoditized by emerging standards (OAuth extensions, MCP auth)", "Enterprise security sales are slow and trust-heavy for a young startup", "Batch/positioning ambiguity (W26 vs F25 signals) aside, many YC peers are chasing the identical 'agent identity/governance' wedge"],
+   "moat": "Moat would come from becoming the embedded, audited control plane across an enterprise's agent fleet (switching costs + compliance lock-in), but today it is thin and threatened by IAM incumbents and standardization.",
+   "competition": "Competes with IAM incumbents (Okta, Microsoft Entra), model/agent platform native auth, and a cluster of YC agent-security startups (e.g. Multifactor and other 'identity for agents' entrants)."},
+ "outlook_2029": "Most likely either a specialized agent-governance vendor acquired by an identity/security incumbent, or squeezed as IAM giants and standards absorb agent authorization; category-winner outcome is possible but requires fast default-standard adoption. What must go right: rapid developer adoption, deep audit/compliance stickiness, and staying ahead of Okta/Entra and open standards.",
+ "scores": {"market_size": 7, "defensibility": 4, "ai_depth": 4, "team_fit": 6, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/agentic-fabriq", "https://www.agenticfabriq.com/", "https://www.linkedin.com/company/agentic-fabriq", "https://www.yctierlist.com/w26/agentic-fabriq/", "https://www.ycombinator.com/launches/OmE-agentic-fabriq-okta-for-agents"]
+}

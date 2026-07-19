@@ -1,0 +1,52 @@
+{
+ "name": "Gojiberry",
+ "slug": "gojiberry",
+ "batch_confirmed": true,
+ "batch_note": "Work at a Startup lists 'Gojiberry AI (P26)'; productmarketfit.tech covered 'Gojiberry (YC P26) Pitch Deck'; yctierlist.com /s26/ path corresponds to Spring 2026.",
+ "one_liner": "AI go-to-market agents for B2B teams: find buyers showing intent, enrich, reach out, follow up, book qualified meetings",
+ "website": "https://gojiberry.ai/",
+ "location": "",
+ "team_size": "",
+ "founded": "2025 (inferred from '$0 to $2.5M ARR in 10 months' preceding the June 2026 Demo Day)",
+ "funding": "YC standard deal; company reported as profitable",
+ "sector": "B2B Software",
+ "subsector": "AI SDR / intent-based outbound sales agents",
+ "what_they_do": "Gojiberry AI sells an autonomous sales agent that learns a company's business from its website, identifies prospects showing real-time buying and social intent signals (competitor engagement, job changes, funding announcements, company follows), pre-filters them against the ideal customer profile, runs personalized multichannel outreach across email and LinkedIn, handles replies, and books meetings. Customers are B2B sales/GTM teams; the company reports 2,000+ customers, $2.5M ARR reached in 10 months, ~30% MoM growth, profitability, and 2-5x higher reply rates versus generic outbound.",
+ "business_strategy": "In the most crowded category of the AI-agent era (AI SDRs), Gojiberry's wedge is intent-first targeting rather than volume automation: instead of helping teams spam more, it claims to find the small set of buyers already in-market and reach them with context. That is the right positioning as mass AI outbound collapses reply rates industry-wide and email providers crack down — differentiation shifts from sending capacity to signal quality. Execution evidence ($2.5M ARR in 10 months, profitable, 2,000+ customers) suggests a PLG motion with real pull, rare among AI SDR peers burning cash on enterprise sales. The strategic vulnerabilities: intent data is largely sourced from third-party platforms (LinkedIn scraping risk, data-provider dependence), the category has 50+ funded competitors including Clay, Apollo, and prior YC batches' AI SDRs, and incumbents (HubSpot, Salesforce, Apollo) are bundling agents. Speed and product velocity, not structural advantage, is what they're betting on — defensible only if they convert early scale into proprietary intent data and workflow lock-in.",
+ "business_plan_gtm": "Self-serve PLG targeting SMB and mid-market B2B teams: plug in a website and the agent runs within minutes, a deliberately low-friction onboarding. Volume of small accounts (2,000+ customers at ~$1.2K average ACV implied) rather than enterprise deals; expansion via seat/usage growth and moving upmarket with team features. Hiring SDRs itself (per YC jobs page) signals an emerging sales-assisted layer.",
+ "revenue_model": {
+  "type": "SaaS subscription",
+  "detail": "Tiered subscription for the AI agent (likely priced per seat/lead volume); implied average ACV around $1-1.5K given 2,000+ customers and $2.5M ARR. Reported profitable — unusual for the category."
+ },
+ "ai_strategy": {
+  "classification": "AI agent product",
+  "depth": "application layer",
+  "how_they_leverage": "LLM agents handle research, personalization, reply handling, and scheduling, layered on an intent-signal pipeline aggregated from social/web/funding data — the signal layer, not the LLM, is the claimed differentiator. Heavy dependence on frontier providers for the language layer; as base models improve, message-crafting commoditizes completely, so durable value must come from proprietary intent detection and outcome data (which messages convert per segment). Their data loop across 2,000+ customers' campaigns is a genuine, if replicable, asset."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Exceptional early traction: $2.5M ARR in ~10 months, 30% MoM, profitable, 2,000+ customers",
+   "Intent-first positioning matches the post-spam shift in outbound; measurable 2-5x reply-rate claims",
+   "Low-friction PLG onboarding (five minutes from URL to running agent) drives efficient acquisition",
+   "Capital-efficient model gives staying power while VC-subsidized competitors flame out"
+  ],
+  "risks": [
+   "Brutally crowded category: Clay, Apollo, 11x, Artisan, AiSDR, Regie, plus CRM incumbents bundling agents — feature-level differentiation erodes fast",
+   "Dependence on LinkedIn and third-party data sources; platform enforcement or API changes could gut the signal engine",
+   "Deliverability arms race: as all outbound becomes AI-personalized, reply-rate advantage mean-reverts",
+   "SMB-heavy base implies high churn; ARR quality may be weaker than headline growth suggests"
+  ],
+  "moat": "Thin structural moat; advantages are execution speed, capital efficiency, and an accumulating campaign-outcome dataset. Nothing prevents Clay or Apollo from replicating the intent-agent loop with more data.",
+  "competition": "Clay, Apollo.io, 11x (YC), Artisan (YC), AiSDR (YC), Regie.ai, Instantly/Smartlead on the sending side, and HubSpot/Salesforce agent bundles; numerous other P26/W26 AI-GTM startups."
+ },
+ "outlook_2029": "Likely outcomes: a durable mid-size profitable business ($20-50M ARR) if intent data compounds and churn stays manageable, or acquisition by a GTM platform (Clay, HubSpot, ZoomInfo) consolidating the AI SDR wave; category-winner odds are limited by incumbent bundling. Must go right: keep signal quality ahead of commoditization, survive data-source dependence, and move upmarket before SMB churn catches up with growth.",
+ "scores": {"market_size": 7, "defensibility": 4, "ai_depth": 5, "team_fit": 7, "overall_promise": 7},
+ "sources": [
+  "https://gojiberry.ai/",
+  "https://www.ycombinator.com/companies/gojiberry-ai",
+  "https://www.workatastartup.com/companies/gojiberry-ai",
+  "https://www.productmarketfit.tech/p/gojiberry-yc-p26-pitch-deck-how-scaled",
+  "https://theaiagentindex.com/agents/gojiberry-ai",
+  "https://yctierlist.com/s26/gojiberry-ai/"
+ ]
+}

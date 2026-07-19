@@ -1,0 +1,30 @@
+{
+ "name": "Soria",
+ "slug": "soria",
+ "batch_confirmed": true,
+ "batch_note": "Listed in startground.com Spring 2026 batch overview and Extruct P26 batch database; YC profile in 2026 directory.",
+ "one_liner": "AI Bloomberg Terminal — AI-native financial research terminal for sector specialists, starting with healthcare",
+ "website": "https://www.soriaanalytics.com/",
+ "location": "New York, NY",
+ "team_size": "3",
+ "founded": "2025",
+ "funding": "YC plus angels including the founders of GLG; amount undisclosed",
+ "sector": "Fintech",
+ "subsector": "AI-native investment research / alternative data terminal",
+ "what_they_do": "Soria is an AI-native financial research terminal for investors who specialize in a sector, starting with healthcare. Its agents convert hundreds of public and private sources into an always-on, expert-reviewed financial model, delivered to hedge funds, banks, and asset managers via terminal UI, MCP, API, warehouse sync, and a research feed; agents also proactively run research for clients. They report serving teams at many of the largest banks, hedge funds, and asset managers (collectively managing >$1T AUM) and won BattleFin's #1 New Data Vendor award.",
+ "business_strategy": "Rather than attacking Bloomberg horizontally — a graveyard strategy — Soria goes deep in one sector (healthcare) where the founder personally led coverage at Bank of America, owning the data layer (curated sources plus expert-reviewed live models) instead of wrapping an LLM over generic filings like Rogo or AlphaSense. That 'own the data, expand sector by sector' sequencing is the credible way to build terminal economics: sector specialists pay for depth incumbents can't match, and the always-on model plus proactive agent research is a genuinely different product from search-and-summarize tools. Distribution through MCP/API/warehouse sync smartly meets quant and fundamental workflows where they live rather than forcing a UI switch. Risks to the strategy: expert-in-the-loop review limits gross margin and scaling speed, sector-by-sector expansion means re-earning credibility in each vertical, and AlphaSense/Bloomberg/Daloopa can all point LLMs at the same public sources. Early enterprise logos and the GLG-founder backing suggest unusually strong commercial access for a 3-person seed company.",
+ "business_plan_gtm": "Target: healthcare-focused hedge funds, bank research desks, and asset managers — a concentrated, high-willingness-to-pay buyer set the founder knows personally from BofA. Sales-led enterprise motion with data-vendor channels (BattleFin) and GLG-network introductions; expand bottom-up into adjacent sectors after healthcare. Pricing not public but terminal/data-feed licensing norms imply five-to-six-figure annual seats/feeds.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: annual per-seat terminal subscriptions plus data-feed/API licensing (standard financial data vendor model, consistent with the BattleFin data-vendor positioning). Not publicly priced."},
+ "ai_strategy": {
+  "classification": "Vertical AI application",
+  "depth": "deep integration",
+  "how_they_leverage": "Agents continuously ingest hundreds of heterogeneous public and private sources and maintain living financial models, with domain-expert review as the accuracy backstop — the value is the curated data layer and model outputs, not the LLM itself. As frontier models improve, their extraction costs fall and reliability rises while the proprietary source relationships and reviewed model history remain theirs; the human-review layer should shrink over time, improving margins. Dependence on frontier labs is real but symmetric with all competitors."},
+ "critical_analysis": {
+  "strengths": ["Founder-market fit: CEO led coverage of this exact healthcare sector at Bank of America and advised hundreds of hedge funds", "Owns a curated data layer rather than wrapping public filings — harder to commoditize than summarize-the-10-K tools", "Reported early adoption inside major banks/funds plus GLG-founder backing gives rare enterprise distribution for a seed company", "Multi-channel delivery (terminal, MCP, API, warehouse sync) fits both fundamental and quant workflows"],
+  "risks": ["AlphaSense, Tegus, Daloopa, Hebbia, Rogo, and Bloomberg itself are all racing to AI-native research; the space is crowded and well-funded", "Expert-review loop constrains margins and speed; scaling to new sectors requires rebuilding domain depth each time", "Hedge-fund tooling churns fast if alpha or accuracy disappoints; one high-profile model error is costly", "Terminal ACVs face procurement pressure as funds consolidate data spend"],
+  "moat": "Moderate: proprietary/private source relationships, expert-reviewed model history, and sector trust compound over time, but the architectural pattern is replicable — the moat is depth per sector, not technology.",
+  "competition": "AlphaSense, Tegus, Daloopa, Hebbia, Rogo, BamSEC, and Bloomberg/FactSet/S&P incumbents adding AI research agents."},
+ "outlook_2029": "Plausible category leader in healthcare investment research with expansion into 2-3 adjacent verticals, or an attractive acquisition for AlphaSense/Bloomberg/S&P; being squeezed is possible if horizontal AI research platforms reach 'good enough' sector depth first. What must go right: healthcare dominance converts to reference-able ROI (alpha) and the sector playbook proves repeatable.",
+ "scores": {"market_size": 7, "defensibility": 6, "ai_depth": 6, "team_fit": 8, "overall_promise": 7},
+ "sources": ["https://www.ycombinator.com/companies/soria", "https://www.soriaanalytics.com/", "https://startground.com/y-combinator-spring-2026-startups/", "https://www.extruct.ai/data-room/ycombinator-companies-p26/", "https://www.ycombinator.com/companies/industry/asset-management"]
+}

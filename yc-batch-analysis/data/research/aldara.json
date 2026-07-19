@@ -1,0 +1,34 @@
+{
+ "name": "Aldara",
+ "slug": "aldara",
+ "batch_confirmed": false,
+ "batch_note": "Aldara is a YC Summer 2022 (S22) company, not Spring 2026: its LinkedIn page is 'Aldara (YC S22)' and Work at a Startup lists 'Aldara (S22)'. Founded 2022, Barcelona. The one-liner in the chunk matches this S22 company exactly; appears in this chunk in error.",
+ "one_liner": "Modern HOA manager automating back-office and operations with in-house AI",
+ "website": "",
+ "location": "Barcelona, Spain",
+ "team_size": "10",
+ "founded": "2022",
+ "funding": "~€2.7M ($2.93M) led by Y Combinator and Kfund, plus angels",
+ "sector": "Real Estate & Proptech",
+ "subsector": "HOA / homeowners-association management",
+ "what_they_do": "Aldara is a tech-enabled homeowners association (HOA) manager operating in Spain/Europe. It automates back-office and operational work with in-house AI to serve a large (~$50B), fragmented, poorly served property-management industry.",
+ "business_strategy": "",
+ "business_plan_gtm": "",
+ "revenue_model": {"type": "Services & outcome-based", "detail": "Inferred: recurring management fees per community/unit, delivered at software-enabled margins."},
+ "ai_strategy": {
+  "classification": "AI-enabled service",
+  "depth": "application layer",
+  "how_they_leverage": "Uses in-house AI to automate HOA back-office operations, competing on cost and service quality against traditional administrators. Not analyzed further because the company is not in the Spring 2026 batch."},
+ "critical_analysis": {
+  "strengths": ["Full-stack AI-enabled operator in a fragmented, low-NPS industry"],
+  "risks": ["Not scored in depth; company belongs to YC S22, outside this batch's scope"],
+  "moat": "",
+  "competition": "Traditional Spanish administradores de fincas; US analogs like Daisy and PURE Property Management."},
+ "outlook_2029": "",
+ "scores": {"market_size": 6, "defensibility": 5, "ai_depth": 4, "team_fit": 5, "overall_promise": 5},
+ "sources": [
+  "https://www.ycombinator.com/companies/aldara",
+  "https://www.linkedin.com/company/aldara-com/",
+  "https://capital-riesgo.es/en/articles/aldara-cierra-una-ronda-de-inversi-n-de-2-7-millones-liderada-por-y-combinator-y-kfund/"
+ ]
+}

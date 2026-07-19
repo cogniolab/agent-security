@@ -1,0 +1,45 @@
+{
+ "name": "Dayjob",
+ "slug": "dayjob",
+ "batch_confirmed": true,
+ "batch_note": "Search results describe Dayjob as 'backed by Y Combinator (Spring 2026)'; listed in neweconomies.co Spring 2026 batch coverage; YC LinkedIn promotion in the P26 window.",
+ "one_liner": "AI agents for industrial logistics — rebuilds complex short-haul truck schedules (e.g., waste management) in about 60 seconds",
+ "website": "",
+ "location": "London, UK",
+ "team_size": "5",
+ "founded": "2025 (est.)",
+ "funding": "YC standard ($500K); no separate round disclosed",
+ "sector": "Industrials & Defense",
+ "subsector": "AI scheduling/dispatch agents for short-haul industrial fleets (waste management first)",
+ "what_they_do": "Dayjob builds autonomous AI agents that run transport operations for industrial logistics fleets: its scheduling agent sits on top of existing ERPs, builds a full fleet schedule in ~60 seconds (vs. a planner's 60-90 minutes each morning), and continuously re-optimizes in real time as new jobs, driver changes, and exceptions occur. First vertical is waste management, where customers report 8%+ efficiency gains from day one, 50% improvement in hitting customer time slots, and one customer saw an £800K revenue uplift in year one. Live with 12 paying customers at $496K ARR, tracking to $1M ARR.",
+ "business_strategy": "Dayjob is applying the agent playbook to a genuinely neglected niche: short-haul industrial dispatch (waste, skips, aggregates) where plans are still built manually at 7am and legacy route optimizers (ORTEC, Routeware, AMCS in waste) are configuration-heavy batch tools, not real-time systems. The wedge is smart on three counts: (1) it sells labor replacement into an acute planner shortage ('cannot hire planners fast enough'), which converts to hard ROI; (2) sitting on top of the incumbent ERP avoids rip-and-replace and shortens sales cycles; (3) waste management is a sticky, unglamorous vertical that big logistics-AI players ignore. The 'scheduling is our first agent' framing signals a land-and-expand agent suite (dispatch, customer service, billing) — the right sequencing if scheduling proves out. Risks: vertical ERP vendors (AMCS, Routeware) can bundle optimization; classical OR solvers already do much of this and 'AI agent' may be partly repositioning; and per-vertical ops knowledge could slow horizontal expansion. Early ARR velocity ($496K with 12 customers, ~$40K ACV) is strong evidence of pull for a 5-person P26 team.",
+ "business_plan_gtm": "Sales-led into UK waste-management and short-haul fleet operators, landing on top of existing ERPs with fast time-to-value (day-one efficiency gains); expansion via additional agents per customer and adjacent industrial-logistics verticals (construction materials, field services), then geographic expansion. ~$40K implied ACV suggests mid-market annual contracts.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Annual software contracts, implied ~$40K ACV (from $496K ARR / 12 customers); likely priced per fleet/truck count. Pricing structure inferred from disclosed ARR and customer count."},
+ "ai_strategy": {
+  "classification": "AI agent product",
+  "depth": "deep integration",
+  "how_they_leverage": "Combines optimization/scheduling algorithms with LLM-driven agents that ingest messy ERP data, handle exceptions, and interact with operational context in real time — the agent layer handles the unstructured 'edge of plan' work that pure OR solvers can't. The real-time re-optimization loop over customer operational data compounds: each deployment's constraints and exception patterns improve the product. Moderate dependence on frontier models; the optimization core and vertical operational encoding are proprietary, so improving base models mostly lower their costs rather than commoditizing them."},
+ "critical_analysis": {
+  "strengths": [
+   "Real revenue traction for the stage: $496K ARR, 12 paying customers, quantified customer ROI (8%+ efficiency, £800K uplift case)",
+   "Acute planner labor shortage makes ROI immediate and budget available",
+   "Overlay-on-ERP architecture avoids rip-and-replace and incumbent procurement battles",
+   "Unfashionable vertical (waste) means less startup competition than generic freight AI"
+  ],
+  "risks": [
+   "Vertical ERP incumbents (AMCS, Routeware, Alpine) could bundle 'good enough' optimization into platforms they already own",
+   "Route optimization is a mature OR field (ORTEC, Optibus, Google OR-tools) — differentiation must stay in real-time exception handling",
+   "Small ICP per vertical; expansion requires re-learning operations vertical by vertical",
+   "UK/Europe mid-market fleets are slow adopters; scaling sales beyond founder-led motion unproven"
+  ],
+  "moat": "Moderate: per-customer operational encodings, ERP integrations, and exception-handling data create switching costs; underlying scheduling tech itself is replicable by well-resourced incumbents.",
+  "competition": "AMCS, Routeware, ORTEC, Alpine/waste-vertical software, Optibus (adjacent), classical TMS vendors; YC logistics-agent peers (e.g., Vooma, HappyRobot target freight rather than short-haul industrial)."},
+ "outlook_2029": "Good odds of being the category leader in AI dispatch for waste/short-haul industrial logistics in Europe with an expanding agent suite — or an attractive acquisition for AMCS-type vertical ERP consolidators. Must go right: maintain net revenue retention as agents expand per account, cross into a second vertical successfully, and outrun incumbent bundling.",
+ "scores": {"market_size": 6, "defensibility": 6, "ai_depth": 6, "team_fit": 7, "overall_promise": 7},
+ "sources": [
+  "https://www.ycombinator.com/companies/dayjob",
+  "https://www.neweconomies.co/p/y-combinator-spring-2026-batch",
+  "https://www.linkedin.com/posts/y-combinator_dayjob-is-ai-scheduling-for-waste-trucks-activity-7453096249261592577-iYd2",
+  "https://altss.com/companies/yc/dayjob"
+ ]
+}

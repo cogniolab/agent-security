@@ -1,0 +1,31 @@
+{
+ "name": "InLoop Robotics",
+ "slug": "inloop-robotics",
+ "batch_confirmed": true,
+ "batch_note": "Y Combinator's own LinkedIn labels it 'InLoop Robotics (YC P26)'; yctierlist.com/s26/ (Spring 2026) page exists; YC company and Launch YC pages live.",
+ "one_liner": "Robotic arms that pick and pack your orders — staff your warehouse with robots today",
+ "website": "",
+ "location": "San Francisco, CA",
+ "team_size": "4",
+ "founded": "2026",
+ "funding": "YC standard deal; no other funding disclosed",
+ "sector": "Robotics",
+ "subsector": "warehouse pick-and-pack automation, robots-as-a-service",
+ "what_they_do": "InLoop deploys intelligent robotic arms that pick, pack, kit, and fulfill orders in warehouses, fulfillment centers, and factories. Robots are 'hired by the month' at a flat fee, with paid pilots live in customer warehouses doing 300+ picks/hour across hundreds of SKUs. When a robot hits an edge case, a remote human teleoperator takes over so the line never stops — and each intervention becomes training data.",
+ "business_strategy": "The wedge is commercial, not just technical: replacing $100k+ per-station integration projects with a monthly robot-employee subscription, which reframes automation as opex labor substitution that mid-size warehouses can actually buy. Human-in-the-loop teleop is the clever sequencing move — it lets them promise near-100% task completion today with imperfect models, while interventions generate proprietary manipulation data that steadily reduces teleop cost and improves margins (the Covariant/Physical Intelligence data flywheel run on a services chassis). Positioning is against both traditional integrators (slow, capex-heavy) and VLA-model startups that lack deployment; incumbents like RightHand Robotics and Covariant/Amazon target larger enterprise accounts. The strategy is sound but margin-fragile: RaaS with teleop backstop is capital- and ops-intensive, and unit economics only work if autonomy rates climb fast. Competition in warehouse picking is brutal and includes well-funded incumbents, so speed of deployment and SKU generalization are the whole game.",
+ "business_plan_gtm": "Target segment: e-commerce fulfillment centers, 3PLs, and factories with labor shortages, starting with paid pilots in customer warehouses. Sales-led motion with fast time-to-value ('hire a robot this month') and flat monthly per-robot pricing instead of capex integration projects. Expansion is land-and-expand within a facility (one station to many) and across a customer's network; teleop coverage enables new task types before full autonomy.",
+ "revenue_model": {"type": "Hardware + contracts", "detail": "Robots-as-a-Service: flat monthly fee per deployed robot 'employee' covering hardware, autonomy software, and remote human fallback. Stated publicly in their launch materials."},
+ "ai_strategy": {
+   "classification": "Robotics / embodied AI",
+   "depth": "proprietary models/hardware",
+   "how_they_leverage": "Learned manipulation policies (likely VLA-style) handle the bulk of picks, with human teleoperation as the fallback loop; every intervention is labeled training data that expands SKU coverage and pushes autonomy rates up. This creates a genuine proprietary data flywheel tied to real warehouse distributions rather than lab demos. Improving open/foundation robot models (Physical Intelligence pi-series, NVIDIA GR00T) partly help them, but also lower the barrier for competitors; their durable edge must come from deployment data and operations, not model architecture."},
+ "critical_analysis": {
+   "strengths": ["Paid pilots live with 300+ picks/hour across hundreds of SKUs — real traction unusually early", "Teleop fallback solves the reliability barrier that kills most warehouse-robotics sales", "Monthly RaaS pricing matches how customers think about labor and slashes adoption friction", "Deployment-generated manipulation data compounds into a moat"],
+   "risks": ["Extremely crowded space: Covariant (Amazon), RightHand, Nimble (which pioneered this exact teleop+RaaS model), Ambi Robotics, Dexterity, plus humanoid players", "Teleop-backed RaaS has heavy ops costs; margins depend on autonomy rate improving faster than competitors' prices fall", "Capital intensity of hardware fleets is hard to fund at seed scale against rivals with hundreds of millions raised", "4-person team must simultaneously do hardware, ML, teleop ops, and enterprise sales"],
+   "moat": "Thin today; potential moat is warehouse-native manipulation data plus switching costs once robots are embedded in a customer's fulfillment flow. Nothing structural prevents a better-funded rival from matching the offer.",
+   "competition": "Nimble Robotics (closest analog), Covariant/Amazon, RightHand Robotics, Ambi Robotics, Dexterity, Pickle Robot; within YC-adjacent robotics, Sensei (training data) and various humanoid startups.",
+   "team_note": "Founders Zakariea Sharfeddine and Stepan Feduniak (CTO)."},
+ "outlook_2029": "Most likely outcomes are acquisition by a logistics automation incumbent or 3PL, or survival as a mid-size regional RaaS operator; category winning requires out-executing far better-capitalized rivals. What must go right: autonomy rate rises enough to make teleop economics disappear, pilots convert to multi-site rollouts, and they raise a strong Series A before fleet capex bites.",
+ "scores": {"market_size": 8, "defensibility": 5, "ai_depth": 7, "team_fit": 6, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/inloop-robotics", "https://www.ycombinator.com/launches/QPr-inloop-robotics-staff-your-warehouse-with-robots-today", "https://www.linkedin.com/posts/y-combinator_inloop-robotics-yc-p26-is-building-what-activity-7462879880960061440-ELM8", "https://yctierlist.com/s26/inloop-robotics/", "https://www.linkedin.com/in/zakariea-sharfeddine/"]
+}

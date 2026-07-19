@@ -1,0 +1,45 @@
+{
+ "name": "Allowance",
+ "slug": "allowance",
+ "batch_confirmed": true,
+ "batch_note": "Founder's LinkedIn reads 'CEO at Allowance (YC P26)'; YC launch page and third-party coverage describe it as a YC Spring 2026 (P26) startup.",
+ "one_liner": "Scoped payment credentials for AI agents",
+ "website": "https://useallowance.com/",
+ "location": "San Francisco, CA",
+ "team_size": "1",
+ "founded": "2026",
+ "funding": "YC standard deal; no other funding disclosed publicly",
+ "sector": "Fintech",
+ "subsector": "agent payments / spend controls",
+ "what_they_do": "Allowance is a spend-control layer that lets AI agents make purchases without ever seeing the user's real card. It issues scoped, one-time virtual card credentials with per-task/daily/monthly caps, merchant locks, expiration windows, and iPhone-based approval, so agents can shop, book travel, order food, or buy tickets safely. Initial customers are consumers using agents plus, plausibly, agent developers needing a payments guardrail.",
+ "business_strategy": "The wedge is the trust gap in agentic commerce: nobody wants to paste a real card into a prompt, so Allowance inserts itself as the credentialing and policy layer between agents and merchants. This is a classic picks-and-shovels bet on agent commerce volume, and virtual-card issuance via BaaS partners makes it fast to build — which is also the problem: Stripe (issuing + Agentic Commerce Protocol with OpenAI), Visa Intelligent Commerce, and Mastercard Agent Pay are all building scoped agent credentials natively, and a solo founder is racing networks who own the rails. The founder's background (Head of Product for Cash App Families — literally scoped spending permissions for teens — plus Venmo, Uber, Petal) is unusually on-thesis. The sound version of the strategy is to win the UX and policy layer for consumers or long-tail agent developers before network-level standards absorb the primitive; timing risk is severe, differentiation must come from controls UX and cross-agent policy management rather than card issuance itself.",
+ "business_plan_gtm": "Consumer-first motion: iPhone app with approval flows, marketed to early adopters of shopping/booking agents; likely a developer/API motion to agent builders as a second act. PLG distribution; pricing not public — interchange share is the natural monetization, possibly plus subscription for premium controls.",
+ "revenue_model": {"type": "Transaction & take-rate", "detail": "Inferred: interchange revenue on virtual-card transactions (standard for card-issuing fintechs), potentially layered with a consumer subscription or per-credential API fees for agent developers."},
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "application layer",
+  "how_they_leverage": "Allowance does not need frontier AI itself; it monetizes the growth of other companies' agents by supplying the payment-credential and policy primitive they lack. Its exposure to model progress is positive (more capable agents = more transactions) but its fate depends on which commerce protocols agents standardize on (ACP, AP2, network tokens). If issuers and networks bake scoped agent credentials into the default checkout stack, an independent layer gets bypassed."},
+ "critical_analysis": {
+  "strengths": [
+   "Founder-market fit is exceptional: built scoped family spending controls at Cash App, plus Venmo/Uber/Petal payments experience",
+   "Real, immediate security problem with a simple, legible solution (one-time scoped virtual cards)",
+   "Rides secular growth of agentic commerce without needing to win the agent layer itself"
+  ],
+  "risks": [
+   "Direct collision course with Stripe, Visa Intelligent Commerce, Mastercard Agent Pay, and OpenAI/Stripe ACP — the incumbents own the rails and the distribution",
+   "Virtual cards are a commodity issuable via any BaaS; low technical barrier invites clones (YC peer Agentcard is nearly identical)",
+   "Solo founder, team of 1 — execution bandwidth and key-person risk",
+   "Interchange economics are thin at consumer scale; needs very large transaction volume to matter"
+  ],
+  "moat": "Weak today: the credential primitive is commoditized. A moat would have to come from becoming the default policy/approval layer embedded across many agent platforms — a network position it has not yet established.",
+  "competition": "Agentcard (YC), Payman, Skyfire, Nekuda; platform-level threats from Stripe Issuing/ACP, Visa Intelligent Commerce, Mastercard Agent Pay, and wallet providers."},
+ "outlook_2029": "Most likely squeezed or acquired: agent-payment credentials look destined to be a feature of networks and PSPs, and an acqui-hire by Stripe/Block/a network is a plausible outcome given the founder's pedigree. Winning independently requires becoming the cross-platform spend-policy standard for consumer agents before 2027 protocol consolidation. Must go right: fast multi-agent-platform distribution and a team beyond one person.",
+ "scores": {"market_size": 8, "defensibility": 3, "ai_depth": 4, "team_fit": 8, "overall_promise": 5},
+ "sources": [
+  "https://www.ycombinator.com/companies/allowance",
+  "https://www.ycombinator.com/launches/QS4-allowance-virtual-cards-for-ai-agents",
+  "https://useallowance.com/",
+  "https://www.koda.community/reviews/2026-05-19-allowance-let-ai-agents-make-purchases-without-exposing-your-card.html",
+  "https://www.linkedin.com/in/dasmer/"
+ ]
+}

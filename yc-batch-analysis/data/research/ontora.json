@@ -1,0 +1,30 @@
+{
+ "name": "Ontora",
+ "slug": "ontora",
+ "batch_confirmed": true,
+ "batch_note": "YC directory and two YC launch pages confirm participation; multiple sources ('earned a place in Y Combinator Spring 2026') confirm Spring 2026 (P26).",
+ "one_liner": "AI agents that continuously interview every employee to map how work actually gets done",
+ "website": "https://ontora.com/",
+ "location": "San Francisco, CA",
+ "team_size": "",
+ "founded": "2026",
+ "funding": "",
+ "sector": "B2B Software",
+ "subsector": "AI transformation / operational discovery & process mapping",
+ "what_they_do": "Ontora deploys AI agents that continuously conduct async interviews with every employee in an organization to extract processes, decision rules, tools used, handoffs, and tribal knowledge, turning them into structured operational maps. It positions itself as the 'discovery layer for AI transformation' — a living context layer that other AI agents can act on. Its pitch: map an entire company's operations in days versus the 4-5 months and 50-100 manual interviews a consulting firm would need.",
+ "business_strategy": "Ontora's wedge is a genuine bottleneck in enterprise AI adoption: ~80% of how a company operates is undocumented and lives in employees' heads, so nobody knows what to automate — Ontora sells the discovery/mapping step that must precede automation. This is smart sequencing because it lands upstream of every automation initiative and creates a proprietary, continuously-refreshed 'operational graph' that is exactly the context layer agents need, positioning Ontora as picks-and-shovels for the AI-transformation wave rather than a single automation. Framing it against management consultants (McKinsey/Accenture process-mapping engagements) is a compelling 10x-cheaper/faster narrative and a clear budget to displace. The strategic risks are that discovery is a one-time-feeling purchase (mitigated by the 'continuous interviews / never goes stale' framing), that the output's value depends on someone actually acting on the maps, and that the natural next move — building the automation itself — pits them against both consultants and horizontal agent platforms. If the operational map becomes the durable system of record that automation tools plug into, it is defensible; if it stays a report, it is a feature.",
+ "business_plan_gtm": "Target segment is mid-to-large enterprises undertaking AI transformation. Motion is likely sales-led/design-partner (the 800-person media agency example) selling into transformation/ops leaders. Expansion path: from discovery/mapping into an ongoing context platform that feeds automation, potentially into orchestrating the automations. Pricing likely enterprise SaaS (seats/org size) plus onboarding; not public.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: enterprise SaaS subscription for the continuous context/discovery platform, likely priced by employees/org size, possibly with implementation fees. Not stated publicly."},
+ "ai_strategy": {
+   "classification": "AI agent product",
+   "depth": "application layer",
+   "how_they_leverage": "AI interview agents autonomously and continuously elicit tacit knowledge from employees and structure it into an operational graph. The compounding asset is the proprietary, continuously-updated map of a company's real processes — a data moat rather than a model moat; the agents likely ride frontier LLMs. As base models improve, interview quality and extraction improve, but Ontora's defensibility is the accumulated per-customer operational context."},
+ "critical_analysis": {
+   "strengths": ["Addresses the real precondition to AI automation (undocumented process knowledge) — upstream of every automation budget", "Proprietary, continuously-refreshed operational graph is a compounding per-customer data asset", "Strong 10x-vs-consultants cost/speed narrative with a large budget to displace", "Continuous-interview model counters the 'one-time report' objection and creates recurring value"],
+   "risks": ["Value realization depends on customers acting on the maps; risks becoming an expensive report that sits unused", "Employee-interview fatigue and data-privacy/works-council concerns (esp. Europe) could throttle adoption", "Discovery could be commoditized or absorbed by consultants, process-mining incumbents, or horizontal agent platforms", "Natural expansion into automation puts them against well-funded competitors and consultants", "Hard to prove ROI of 'mapping' independently of downstream automation outcomes"],
+   "moat": "Moderate and prospective: the durable operational context graph and integration into automation workflows could create real switching costs; weak if the output stays a static deliverable.",
+   "competition": "Management consultancies (McKinsey/Accenture/BCG process mapping), process-mining vendors (Celonis), and horizontal AI-agent/ops platforms plus YC peers building operational-discovery or agent-orchestration tools."},
+ "outlook_2029": "Most likely either the entrenched 'discovery/context layer' that AI-transformation and agent tools plug into — a defensible data platform — or squeezed into a feature if it fails to convert maps into acted-upon automation. What must go right: prove that the operational graph drives measurable downstream automation ROI and lock in as the system of record before consultants and agent platforms converge on the same layer.",
+ "scores": {"market_size": 7, "defensibility": 5, "ai_depth": 5, "team_fit": 6, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/ontora", "https://ontora.com/", "https://www.ycombinator.com/launches/QiD-ontora-the-discovery-layer-for-ai-transformation", "https://www.ycombinator.com/launches/PyU-ontora-read-your-company-like-a-book", "https://www.neweconomies.co/p/y-combinator-spring-2026-batch"]
+}

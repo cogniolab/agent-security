@@ -1,0 +1,37 @@
+{
+ "name": "Haladir",
+ "slug": "haladir",
+ "batch_confirmed": false,
+ "batch_note": "Evidence indicates Haladir is a Winter 2026 (W26) company, not Spring 2026/P26: LinkedIn company page reads 'Haladir (YC W26)', founder profile says 'Co-Founder & CEO @ Haladir | YC W26', and yctierlist.com lists it under /w26/haladir/ (yctierlist uses /s26/ paths for Spring 2026). Filed with minimal fields per protocol.",
+ "one_liner": "Operational superintelligence for global logistics: formal solvers + LLMs for reliable constrained decision-making",
+ "website": "https://www.haladir.com/",
+ "location": "",
+ "team_size": "",
+ "founded": "",
+ "funding": "Seed round from BoxGroup and Susa Ventures; prior funding from Y Combinator and SV Angel",
+ "sector": "B2B Software",
+ "subsector": "logistics decision optimization (solver + LLM)",
+ "what_they_do": "Haladir combines formal optimization solvers with LLMs so AI can make verifiable, constraint-aware routing, scheduling, and resource-allocation decisions. It sits on top of WMS/TMS/OMS systems, unifies their data into an operational graph, and embeds solver-grade optimization into supply-chain decisions. They also build solver-based RL environments and data pipelines for frontier labs, and published ConstraintBench (arXiv, Feb 2026). Founders left Carnegie Mellon, Princeton, and UVA.",
+ "business_strategy": "Not analyzed in depth because the company is out of scope for this Spring 2026 batch research (W26 company).",
+ "business_plan_gtm": "",
+ "revenue_model": {"type": "Unknown / pre-revenue", "detail": "Likely enterprise contracts for logistics decisioning plus lab-facing RL-environment/data work; not analyzed further (out-of-batch)."},
+ "ai_strategy": {
+  "classification": "Vertical AI application",
+  "depth": "deep integration",
+  "how_they_leverage": "Pairs formal solvers with LLMs so agents operate within hard constraints rather than guessing; solver-based RL environments for frontier labs suggest genuine technical depth. Not analyzed further (out-of-batch)."
+ },
+ "critical_analysis": {
+  "strengths": ["Real technical thesis (ConstraintBench paper) on LLM failure at constrained optimization", "Named institutional backers (BoxGroup, Susa)"],
+  "risks": ["Out-of-batch for this research; not assessed"],
+  "moat": "Not assessed (W26 company, out of scope).",
+  "competition": "Not assessed."
+ },
+ "outlook_2029": "Not assessed (out-of-batch).",
+ "scores": {"market_size": 5, "defensibility": 5, "ai_depth": 6, "team_fit": 5, "overall_promise": 5},
+ "sources": [
+  "https://www.ycombinator.com/companies/haladir",
+  "https://yctierlist.com/w26/haladir/",
+  "https://www.linkedin.com/company/haladir",
+  "https://www.haladir.com/"
+ ]
+}

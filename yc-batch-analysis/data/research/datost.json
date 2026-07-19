@@ -1,0 +1,30 @@
+{
+ "name": "Datost",
+ "slug": "datost",
+ "batch_confirmed": true,
+ "batch_note": "LinkedIn company page and YC posts explicitly labeled 'Datost (YC P26)'; listed in P26 batch trackers.",
+ "one_liner": "Proactive AI data analyst that lives in Slack, backed by a semantic layer of business definitions — answers data questions with tested SQL and flags anomalies before anyone asks.",
+ "website": "https://datost.com/",
+ "location": "San Francisco, CA (inferred from YC norm; not explicitly confirmed)",
+ "team_size": "2-4 (founders Maceo Cardinale Kwik and Jason; inferred)",
+ "founded": "2025",
+ "funding": "YC standard ($500K); no other rounds disclosed publicly.",
+ "sector": "B2B Software",
+ "subsector": "AI data analyst / text-to-SQL with semantic layer",
+ "what_they_do": "Datost is an AI data analyst teams mention in any Slack channel: it searches a maintained semantic layer of the company's business definitions, explores the schema in a sandbox, writes and tests SQL, and posts the answer in-thread with its work shown. It connects to Postgres, MySQL, BigQuery, Snowflake, Databricks plus Datadog, Sentry, PostHog, Notion, GitHub and anything via MCP, and proactively surfaces anomalies and issues. They claim 75.2% on the hardest public text-to-SQL benchmark versus ~33% for the best frontier model alone.",
+ "business_strategy": "The wedge is accuracy-via-semantic-layer: raw text-to-SQL fails in production because models don't know what 'active customer' means at a given company, so Datost makes the maintained semantic layer the product and Slack the zero-friction interface. Origin story (CEO built it internally at Traba until 80% of the company used it) suggests real bottoms-up pull. Positioning is against BI incumbents' AI add-ons (Snowflake Cortex Analyst, Databricks Genie, Looker/Omni, ThoughtSpot) and YC-adjacent semantic-layer plays; the honest problem is that every warehouse vendor is building exactly this, natively, with distribution and data gravity Datost lacks. The proactive-monitoring angle ('flags issues before anyone asks') is smart differentiation that shifts it from Q&A tool toward always-on analyst. Viability hinges on being multi-source and neutral (spanning warehouses, product analytics, and ops tools via MCP) where single-vendor copilots can't go — a real but narrow gap, and the semantic layer must stay accurate or trust collapses instantly.",
+ "business_plan_gtm": "Target: data-lean startups and mid-market teams whose analysts are overloaded; bottoms-up PLG through Slack adoption (mirroring its internal-tool origin), likely self-serve trial converting to team subscription. Expansion by connecting more sources and teams; pricing not public.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: monthly per-workspace or per-seat subscription, possibly usage-tiered by queries/connections. Not publicly stated."},
+ "ai_strategy": {
+  "classification": "AI agent product",
+  "depth": "deep integration",
+  "how_they_leverage": "An agentic loop (schema exploration in a sandbox, SQL writing, self-testing, evidence-shown answers) grounded by a persistent semantic layer — engineering scaffolding that reportedly more than doubles frontier-model text-to-SQL accuracy (75.2% vs 33% claimed). Fully dependent on frontier LLMs for reasoning; as base models improve at SQL, the residual value concentrates in the semantic layer, connectors, and proactive monitoring — which is also where incumbents will attack."},
+ "critical_analysis": {
+  "strengths": ["Authentic bottoms-up origin with demonstrated internal adoption (80% of Traba using it)", "Semantic-layer grounding addresses the actual failure mode of text-to-SQL, with a strong claimed benchmark result", "Slack-native, cross-source (MCP) positioning that single-vendor copilots can't replicate"],
+  "risks": ["Direct collision with warehouse-native AI analysts (Snowflake Cortex, Databricks Genie) and BI incumbents (ThoughtSpot, Omni) with massive distribution", "Text-to-SQL accuracy is rapidly commoditizing as frontier models improve", "Semantic-layer maintenance burden may recreate the data-team bottleneck it promises to remove", "Crowded YC lineage of AI-analyst startups (Delphi, Vanna-style, Basejump et al.) — low differentiation durability"],
+  "moat": "Thin: the semantic layer creates per-customer switching costs once populated, but no structural moat versus platform vendors; benchmark leads erode.",
+  "competition": "Snowflake Cortex Analyst, Databricks Genie, ThoughtSpot Sage, Omni, Hex Magic, Zenlytic, Delphi and numerous AI-analyst startups."},
+ "outlook_2029": "Most likely acquired by a BI/warehouse vendor for team and semantic-layer tech, or squeezed as platforms bundle native AI analysts; independent-winner path requires owning the neutral cross-source analyst niche with strong proactive monitoring. Must go right: fast PLG growth and sustained accuracy lead.",
+ "scores": {"market_size": 6, "defensibility": 3, "ai_depth": 6, "team_fit": 6, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/datost", "https://datost.com/", "https://www.linkedin.com/company/datost", "https://www.linkedin.com/posts/y-combinator_datost-yc-p26-is-the-most-accurate-ai-data-activity-7450604868651732992-xNRa"]
+}

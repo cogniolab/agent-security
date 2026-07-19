@@ -1,0 +1,30 @@
+{
+ "name": "Dome",
+ "slug": "dome",
+ "batch_confirmed": false,
+ "batch_note": "Dome is a Y Combinator FALL 2025 (F25) company, not Spring 2026/P26 (YC/LinkedIn tag 'YC F25'). Notably, Dome was ACQUIRED by Polymarket (announced ~Feb 2026), its first developer-tools acquisition. Included per chunk assignment but flagged.",
+ "one_liner": "A unified API for prediction markets (Kalshi, Polymarket) — market data feeds / trading data infrastructure",
+ "website": "https://domeapi.io/",
+ "location": "San Francisco, CA (inferred)",
+ "team_size": "small (~2-5, pre-acquisition)",
+ "founded": "2025",
+ "funding": "$500K from Y Combinator + ~$4.7M seed; subsequently acquired by Polymarket",
+ "sector": "Fintech",
+ "subsector": "prediction-market data infrastructure / trading APIs",
+ "what_they_do": "Dome provides a unified API and SDKs to access live and historical prediction-market data across platforms like Polymarket and Kalshi, including granular datasets (order-book history, real-time price feeds, candlesticks, trade and position tracking) not exposed natively. Customers are developers building trading bots, embedding prediction-market data into products, running cross-platform strategies, and backtesting. Dome was acquired by Polymarket to expand its developer tooling.",
+ "business_strategy": "Dome ran the classic 'unified API aggregator' playbook (a Plaid/Twilio-for-prediction-markets) — abstracting fragmented, inconsistent venue APIs into one developer surface and enriching it with granular data the venues don't expose. Timing rode the 2025-26 explosion of prediction-market interest, positioning Dome as neutral infrastructure across competing venues. That neutrality was also the strategic tension: sitting atop platforms that could restrict access or build their own tooling. The outcome validated the wedge but also its ceiling — rather than scaling as independent infra, Dome was absorbed by Polymarket, converting the neutral aggregator into a single-platform developer arm.",
+ "business_plan_gtm": "Developer-led / PLG motion: self-serve API keys, SDKs, and usage tiers targeting quant/retail traders and product builders. Expansion path was more venues + richer datasets + higher-tier enterprise data. Pricing was usage/subscription API tiers. Path effectively ended in acquisition by Polymarket.",
+ "revenue_model": {"type": "API & platform fees", "detail": "Usage-based and subscription API access tiers for market data. Post-acquisition, likely folded into Polymarket's developer platform strategy."},
+ "ai_strategy": {
+   "classification": "Non-AI",
+   "depth": "application layer",
+   "how_they_leverage": "Dome is data-infrastructure, not an AI product — value is normalized, low-latency, granular market data via unified APIs. AI is at most incidental (customers may build ML trading models on the data). No proprietary-model dependency."},
+ "critical_analysis": {
+   "strengths": ["Clean, timely wedge on a fast-growing prediction-market category", "Provides genuinely hard-to-get granular data (order-book history, positions)", "Fast validation — acquired by the category leader (Polymarket)", "Neutral cross-venue positioning gave broad initial appeal"],
+   "risks": ["Platform-dependency: venues can throttle access or build in-house tooling (which is effectively what happened)", "Thin standalone moat — aggregation is replicable", "Category regulatory uncertainty (CFTC/prediction-market legality) is an overhang", "As part of Polymarket, cross-venue neutrality is compromised"],
+   "moat": "Weak as an independent — the durable value was speed, data granularity, and developer relationships, which is why acquisition (not scale) was the outcome.",
+   "competition": "Native Kalshi/Polymarket APIs, other prediction-market data providers, and general market-data/aggregation vendors; now effectively internalized by Polymarket."},
+ "outlook_2029": "Already resolved: acquired by Polymarket. By 2029 Dome most likely exists as Polymarket's developer-tools/data layer rather than an independent company. Its independent trajectory is over.",
+ "scores": {"market_size": 5, "defensibility": 3, "ai_depth": 1, "team_fit": 7, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/dome", "https://domeapi.io/", "https://www.ycombinator.com/launches/OiX-dome-a-unified-api-for-prediction-markets", "https://news.bitcoin.com/prediction-marketplace-giant-polymarket-acquires-yc-backed-startup-dome/", "https://www.tradingview.com/news/invezz:6b1505660094b:0-polymarket-acquires-dome-to-expand-prediction-market-developer-tools/"]
+}

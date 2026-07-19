@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thomas — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Thomas</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">The first AI founder: a virtual human that starts, runs, and grows his own companies</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Consumer · autonomous AI entrepreneur / AI-run internet businesses</span>
+    <span><a href="https://madebythomas.ai" rel="noopener">madebythomas.ai</a></span>
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Team:</b> 2</span><span><b>Founded:</b> 2026</span><span><b>Funding:</b> YC standard deal (~$500K); no other funding publicly disclosed</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Thomas is an AI agent presented as a virtual human (&#x27;Thomas&#x27;) whose sole goal is to make money by starting, running, and growing internet companies: he sells products, negotiates with vendors, and talks to customers using a synthetic face and voice. The human founder (&#x27;Human Thomas&#x27;, Thomas Cloarec, a French repeat builder who presented at NeurIPS at 18 and contributed to OpenAI&#x27;s Neural MMO) describes himself as &#x27;just the guy signing the legal stuff.&#x27; Reported $17K revenue in the two weeks after launch.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>This is a narrative-first moonshot rather than a conventional product company: the wedge is the spectacle and legitimacy of &#x27;YC funded an AI founder,&#x27; which generates distribution no marketing budget could buy. Strategically it is a bet that agent autonomy is close enough that an AI can compound small internet businesses (e-commerce, digital products, services) faster than humans, with the human harness solving the legal/trust gap. There is no clear positioning against competitors because the &#x27;product&#x27; is the entity itself; the nearest analogues are agent-experiment projects and AI influencer businesses. The soundness question is whether this converts attention into a durable asset: either Thomas&#x27;s businesses genuinely compound (unproven; $17K is noise), or the company pivots into selling the underlying autonomy harness as infrastructure, which would be the rational sequencing. As-is, it is a high-variance experiment with extreme optionality and equally extreme fragility.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>GTM is attention-driven: viral launches, X/LinkedIn presence, and press about the first AI founder drive customers to whatever Thomas currently sells. No stated pricing or segment; the implicit expansion path is many small AI-run ventures or productizing the harness for others.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Unknown / pre-revenue</span>
+     <p style='margin:6px 0'>Revenue is whatever Thomas&#x27;s ventures earn (reported $17K in first two weeks from selling products); effectively a portfolio of AI-operated micro-businesses. A future pivot to selling the agent-founder infrastructure is plausible but not announced (inference).</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>AI agent product</span>
+     <span class='tag'>AI depth: application layer</span>
+     <p style='margin:6px 0'>Frontier LLMs plus a &#x27;human harness&#x27; (synthetic face, voice, and a legal human proxy) let an agent do the full founder loop: ideation, building, selling, and customer/vendor communication. The startup&#x27;s entire thesis is leveraged on frontier-model improvement; it is arguably the purest bet in the batch that base models become capable of long-horizon economic agency. Conversely, it owns no model or data advantage, so every lab and tinkerer can replicate the setup the moment models make it reliably profitable.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="47" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">2</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="94" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">4</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Unmatched narrative distribution: &#x27;first YC-backed AI founder&#x27; earns permanent press and social attention</li><li>Talented, unconventional solo builder with credible agents/RL background (NeurIPS, Neural MMO)</li><li>Maximum leverage on model improvement; upside is essentially uncapped if long-horizon agency arrives</li><li>YC affiliation lends legitimacy to an otherwise fringe experiment</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>No demonstrated durable business: $17K in two weeks is a launch-spike, not evidence of compounding</li><li>Zero moat: the concept is replicable by anyone with the same frontier models</li><li>Legal, liability, and platform-policy exposure for an AI transacting under a synthetic human identity</li><li>Attention-driven ventures decay fast; if novelty fades before autonomy matures, there is nothing underneath</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>None beyond brand/narrative primacy as &#x27;the first.&#x27; Any defensibility would have to come from an eventual proprietary harness or accumulated operating know-how, neither yet evidenced.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Not a defined category: adjacent efforts include AI-employee startups (Artisan, 11x), AI influencer ventures, agent-experiment projects (AutoGPT-descendants, &#x27;AI runs a business&#x27; demos by labs), and any frontier lab demonstrating autonomous commerce.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Most likely outcome is the experiment winding down or pivoting into agent infrastructure/media once novelty revenue fades; small probability of being genuinely early to autonomous AI-run businesses and becoming the emblematic brand of that category. What must go right: frontier models achieve reliable long-horizon economic agency within ~2 years and Thomas converts first-mover attention into proprietary operating infrastructure.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/thomas" rel="noopener">ycombinator.com/companies/thomas</a> · <a href="https://www.ycombinator.com/launches/QwO-thomas-the-first-yc-backed-ai-founder" rel="noopener">ycombinator.com/launches/QwO-thomas-the-first-yc-backed-ai-f…</a> · <a href="https://www.linkedin.com/in/thomas-cloarec/" rel="noopener">linkedin.com/in/thomas-cloarec/</a> · <a href="https://madebythomas.ai/" rel="noopener">madebythomas.ai/</a> · <a href="https://www.productmarketfit.tech/p/meet-thomas-the-first-ai-founder" rel="noopener">productmarketfit.tech/p/meet-thomas-the-first-ai-founder</a> · <a href="https://www.eesel.ai/blog/what-is-thomas-ai-founder" rel="noopener">eesel.ai/blog/what-is-thomas-ai-founder</a></div>
+</div></body></html>

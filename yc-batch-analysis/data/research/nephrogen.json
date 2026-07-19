@@ -1,0 +1,30 @@
+{
+ "name": "Nephrogen",
+ "slug": "nephrogen",
+ "batch_confirmed": "uncertain",
+ "batch_note": "Conflicting batch evidence: Nephrogen is listed in the YC company directory but no source explicitly confirms Spring 2026 (P26); a scraper site claims S20 (implausible, since the company was founded 2022), and it appeared at TechCrunch Disrupt 2025 while raising seed. Timing (founded 2022, seed round late 2025/2026) is consistent with a recent batch, but P26 membership is not verified.",
+ "one_liner": "Stanford spin-out developing curative genetic medicines for kidney and pancreatic diseases using AI-engineered gene delivery",
+ "website": "https://www.nephrogenbiotech.com/",
+ "location": "New York, NY",
+ "team_size": "5",
+ "founded": "2022",
+ "funding": "Raising ~$4M seed; non-dilutive funding from pharma partners incl. Merck KGaA, Novartis, Bristol Myers Squibb",
+ "sector": "Biotech",
+ "subsector": "Gene therapy / AAV delivery for kidney & pancreatic disease",
+ "what_they_do": "Nephrogen is a Stanford biotech spin-out developing curative genetic medicines for kidney and pancreatic diseases, initially targeting polycystic kidney disease (PKD), which affects ~600,000 Americans with no cure. Its NeFIND platform combines AI and high-throughput in vivo screening to engineer novel AAV delivery vehicles reported to be 10-100x more efficient, cheaper, and less immunogenic than existing FDA-approved methods for reaching the kidney and pancreas. Clinical trials are targeted to begin around 2027.",
+ "business_strategy": "Nephrogen's wedge is the single hardest unsolved problem in genetic medicine for the kidney: delivery. Rather than chase a disease indication first, they built a delivery platform (NeFIND) and are validating it on PKD, a large underserved indication with no approved gene therapy, which is the right sequencing because a differentiated delivery vector is reusable across many kidney/pancreatic targets and is exactly what large pharma cannot easily build in-house. The seven-pharma non-dilutive funding is a strong strategic signal: it de-risks capital and effectively pre-qualifies the platform as a licensing/partnership asset, positioning Nephrogen as an enabling-technology company as much as a drug developer. The core question is scientific and clinical, not commercial: whether the 100x preclinical delivery advantage translates to safe, durable human efficacy. As a preclinical biotech, everything hinges on the first in vivo human data and a long, capital-intensive regulatory path.",
+ "business_plan_gtm": "Not a conventional GTM: path is preclinical-to-clinical drug development plus platform licensing/partnerships with pharma. Revenue near-term is non-dilutive research funding and potential milestone/licensing deals on the delivery platform; long-term is a proprietary therapeutic pipeline (PKD first). Buyers/partners are large pharma and, ultimately, payers/health systems for approved therapies.",
+ "revenue_model": {"type": "Services & outcome-based", "detail": "Inferred: pre-revenue biotech. Near-term non-dilutive grants and pharma-partnership/licensing milestones on the NeFIND delivery platform; long-term therapeutic sales or out-licensing on approved gene therapies. No product revenue yet."},
+ "ai_strategy": {
+   "classification": "Vertical AI application",
+   "depth": "proprietary models/hardware",
+   "how_they_leverage": "AI is used in the NeFIND platform to design and screen novel AAV capsid/delivery vehicles, coupled with high-throughput in vivo screening to close the loop with real biological data. The proprietary asset is the engineered vectors and the screening data, not a general AI model, so the moat is wet-lab plus data rather than software. Improvements in foundation models do not commoditize them; their edge is the biological validation and IP on the vectors."},
+ "critical_analysis": {
+   "strengths": ["Attacks the true bottleneck (delivery) in kidney gene therapy with a claimed 10-100x preclinical advantage", "Strong external validation via non-dilutive funding from seven major pharma companies", "Large, underserved indication (PKD) with no approved gene-based therapy", "Reusable platform applicable across multiple kidney/pancreatic targets; founder has deep personal and research ties to the disease"],
+   "risks": ["Preclinical: enormous scientific and clinical risk; preclinical delivery gains often fail to translate to durable human efficacy/safety", "Very long, capital-intensive path to approval; $4M seed is tiny relative to gene-therapy development costs", "Gene therapy manufacturing, immunogenicity, and dosing to the kidney remain unsolved industry-wide", "Competition from well-funded AAV/delivery platforms and big-pharma internal programs", "Regulatory and reimbursement uncertainty for high-cost curative therapies"],
+   "moat": "Potentially strong if the vectors prove out: proprietary AI-engineered delivery IP plus in vivo validation data are hard to replicate and pharma-attractive. Unproven until human data.",
+   "competition": "AAV/delivery-focused biotechs (e.g., Dyno Therapeutics, Regeneron/other capsid engineering programs), Otsuka/incumbent PKD drug developers, and internal big-pharma delivery programs."},
+ "outlook_2029": "Most likely still preclinical-to-early-clinical, sustained by pharma partnerships, with value tied to platform licensing deals or first-in-human delivery data; a credible acquisition/partnership target for pharma seeking kidney delivery. What must go right: reproducible, safe, durable delivery in humans and enough capital to reach a value-inflecting clinical readout.",
+ "scores": {"market_size": 8, "defensibility": 7, "ai_depth": 6, "team_fit": 7, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/nephrogen", "https://techcrunch.com/2025/10/27/biotech-nephrogen-combines-ai-and-gene-therapy-to-reverse-kidney-disease-check-it-out-at-techcrunch-disrupt-2025/", "https://www.nephrogenbiotech.com/", "https://theorg.com/org/nephrogen/org-chart/demetri-m"]
+}

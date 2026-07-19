@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>shotwell.ai — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>shotwell.ai</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Automated Scale AI for robotics data — dense annotation and quality checks for robot training data</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>AI Infrastructure · robotics training data annotation and quality control</span>
+    <span><a href="https://shotwell.ai/" rel="noopener">shotwell.ai</a></span>
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Team:</b> 4</span><span><b>Founded:</b> 2026</span><span><b>Funding:</b> YC standard deal; no additional round publicly disclosed</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Shotwell provides automated dense annotation and quality checking for robotics training data. Robotics companies send video data from teleoperation and deployments; Shotwell&#x27;s models automatically produce annotations and detect failures at a fraction of the cost and turnaround time of human labeling shops. Customers are robot foundation-model and robotics product companies whose model performance is gated on data quality.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The wedge is the QA/annotation layer of the robot-data supply chain — a &#x27;Scale AI for robotics&#x27; positioning at the moment robot foundation models are scaling data collection and quality has become the biggest performance lever. Automating what Scale/Surge do with human labelers is a classic cost-and-latency disruption, and starting with failure detection (both in training data and live deployments) gives them a recurring, operational hook rather than a one-off labeling contract. The risk in the sequencing is that they sit between two consolidating layers: data-collection companies (teleop farms, world-model startups) above and the robotics labs themselves below, both of whom may internalize annotation as it becomes model-automatable — the very trend Shotwell rides also commoditizes their core task. Founder pedigree (Gradio co-founder acquired by Hugging Face, Tesla/MIT backgrounds) is well matched to selling dev-facing ML tooling. Sound wedge, but they must convert annotation into a durable data/evaluation platform before the labs do it in-house.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Target segment is well-funded robotics and robot foundation-model companies (a concentrated, reachable buyer pool). Motion is founder-led sales/design partnerships typical of YC infra companies, expanding from training-data QA into deployment monitoring, which turns episodic labeling spend into continuous per-robot recurring revenue. Pricing not public.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Usage-based</span>
+     <p style='margin:6px 0'>Inferred: priced per hour/volume of video data annotated or QA&#x27;d, undercutting human-labeling rates, with potential recurring per-deployment monitoring fees. Not publicly stated.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>Agent infrastructure (picks &amp; shovels)</span>
+     <span class='tag'>AI depth: proprietary models/hardware</span>
+     <p style='margin:6px 0'>They train their own annotation and failure-detection models for robot video, replacing human labelers — the product IS the model, so cost and accuracy advantages compound with every customer dataset processed. A cross-customer data loop (seeing failure modes across many robot fleets) is the potential flywheel. As general video/world models from frontier labs improve, generic annotation may commoditize; their defense is robotics-specific failure taxonomies and deployment-monitoring integration.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="94" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">4</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Exceptional founder-market fit: Gradio co-founder (acquired by Hugging Face) plus Tesla/MIT backgrounds selling ML tooling to ML teams</li><li>Rides the strongest data tailwind in AI right now — robot foundation models are data-quality constrained</li><li>Automated approach structurally undercuts human-labeling incumbents on cost and latency</li><li>Deployment failure-detection creates recurring revenue beyond one-off labeling</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Robotics labs (Physical Intelligence, Figure, Tesla) tend to build data tooling in-house at scale</li><li>Scale AI, Encord, Labelbox and teleop/data-collection startups can move into automated robot-video QA</li><li>Improving general VLMs/world models may commoditize automated annotation itself</li><li>Customer pool is concentrated and venture-dependent; a robotics funding winter hits them directly</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Thin today; potential moat is a cross-customer corpus of robot failure modes and evaluation benchmarks, which takes time to accumulate and is vulnerable to in-housing by large labs.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Scale AI, Surge, Encord, Labelbox on annotation; robot-data plays in the same batch (teleop/world-model data companies like Hub.xyz-style startups, Intelligence Factory); in-house data teams at major robotics labs.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Most likely acquired by a robot foundation-model company or a larger data platform as the annotation layer consolidates; category-winner outcome requires becoming the default evaluation/QA standard across multiple labs before the top labs internalize it. What must go right: land 2-3 flagship robotics labs quickly and convert to deployment monitoring.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/shotwellai" rel="noopener">ycombinator.com/companies/shotwellai</a> · <a href="https://shotwell.ai/" rel="noopener">shotwell.ai/</a> · <a href="https://startground.com/y-combinator-spring-2026-startups/" rel="noopener">startground.com/y-combinator-spring-2026-startups/</a> · <a href="https://www.linkedin.com/in/aliabd/" rel="noopener">linkedin.com/in/aliabd/</a> · <a href="https://www.ycombinator.com/companies/industry/manufacturing-and-robotics" rel="noopener">ycombinator.com/companies/industry/manufacturing-and-robotic…</a></div>
+</div></body></html>

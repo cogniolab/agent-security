@@ -1,0 +1,52 @@
+{
+ "name": "GETASAP",
+ "slug": "getasap",
+ "batch_confirmed": false,
+ "batch_note": "Evidence points to YC Summer 2025 (S25), not Spring 2026: YC's own X post and investor Taro Fukuyama announced 'GETASAP ASIA in YC S25', and founder Raghav Arora's LinkedIn reads 'Founder & CEO @ GETASAP (YC S25)'. The current YC profile ('AI-Native Fresh Produce Logistics', founded 2023, San Francisco) appears to be the same company after expanding/pivoting from Southeast Asia retail distribution to US fresh-produce distribution and freight. No source ties GETASAP to P26/Spring 2026.",
+ "one_liner": "Same-day fresh produce distribution and AI-native freight carrier/brokerage sourcing direct from farms",
+ "website": "https://www.getasap.us/ (also getasap.asia)",
+ "location": "San Francisco, CA (US operations; also Southeast Asia)",
+ "team_size": "",
+ "founded": "2023",
+ "funding": "YC-backed (S25); other funding not disclosed",
+ "sector": "B2B Software",
+ "subsector": "fresh produce distribution and reefer freight logistics",
+ "what_they_do": "GETASAP is a tech-enabled distributor of wholesale fresh produce offering 8-hour same-day delivery to restaurants and retail locations, sourcing directly from farms and using micro-fulfillment centers placed close to demand. It uses live retail sales, purchasing, and waste data to decide what to source, where to place inventory, and when to replenish, reducing spoilage. It also runs GETASAP Logistics, an AI-native reefer LTL/FTL freight carrier and brokerage using VoiceAI dispatch and optimized scheduling. Originally launched as GETASAP ASIA serving ~40,000 outlets including 18 supermarket chains in Southeast Asia.",
+ "business_strategy": "Classic asset-heavy disruption of a fragmented, analog industry: fresh produce distribution runs on guesswork and multi-hop middlemen, so compressing the chain (farm-direct sourcing + demand-signal-driven buying + micro-fulfillment) captures margin and cuts spoilage, the industry's biggest cost leak. Extending into an owned AI-native freight arm (VoiceAI dispatch, reefer LTL/FTL) is aggressive vertical integration — it internalizes the least reliable link and creates a second revenue line, but stacks two operationally brutal, thin-margin businesses on one young company. The demonstrated SEA traction suggests real operating chops, and US expansion targets a much larger market. The strategic risk is focus: produce distribution and freight brokerage each have deep-pocketed incumbents, and doing both across two continents simultaneously is a lot of surface area for a seed-stage company.",
+ "business_plan_gtm": "Target customers: restaurants, corner stores, and supermarket chains (retail distribution) plus shippers needing reefer freight (logistics arm). GTM is direct ops-led sales city by city, with density economics via micro-fulfillment centers. Expansion path: more US metros, more SKUs, and growing the freight brokerage; pricing is embedded in distribution margin and freight rates.",
+ "revenue_model": {
+  "type": "Transaction & take-rate",
+  "detail": "Margin on produce bought from farms and sold to retailers/restaurants, plus freight revenue (carrier rates and brokerage spread) from the logistics arm. Inherently thin-margin, volume-driven economics."
+ },
+ "ai_strategy": {
+  "classification": "AI-enabled service",
+  "depth": "application layer",
+  "how_they_leverage": "AI is operational leverage rather than the product: demand forecasting from live sales/waste data drives sourcing and inventory placement, and VoiceAI agents handle freight dispatch/carrier calls that brokerages staff with humans. The data loop (outlet-level demand signals) genuinely improves buying over time. Frontier-model improvement helps them (cheaper voice agents, better forecasting) but also lowers the barrier for competing distributors to bolt on the same tooling."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Demonstrated operating traction in Southeast Asia (reportedly 40,000 outlets, 18 supermarket chains)",
+   "Attacks real economics: spoilage and multi-hop markups in produce are large, quantifiable inefficiencies",
+   "Vertical integration of reefer freight differentiates on reliability, the industry's chief pain point",
+   "Very young, evidently aggressive founding team with fast execution cadence"
+  ],
+  "risks": [
+   "Asset- and working-capital-heavy model with thin margins; scaling requires significant capital in a sector VCs have been burned by (e.g., produce/food-distribution startups with failed unit economics)",
+   "Two hard businesses at once (distribution + freight brokerage) across two geographies invites focus failure",
+   "Incumbents (Sysco, US Foods, C&S, regional produce houses) have scale purchasing power and route density",
+   "Perishability punishes forecasting errors immediately; a few bad quarters of shrink can erase margins"
+  ],
+  "moat": "Operational density and farm-direct relationships are the only durable moats, and both must be rebuilt metro by metro; the software layer alone is replicable. Early days — moat currently thin.",
+  "competition": "Sysco, US Foods, regional produce distributors, FreshDirect-style players, Choco and Pepper (restaurant supply-chain software), freight side: Convoy-successors, Arrive/Echo brokerages; YC peers in food supply chain (e.g., Vori, Silo)."
+ },
+ "outlook_2029": "Binary outcome typical of ops-heavy startups: either it achieves density in a handful of US metros with proven unit economics and raises large growth rounds, or it retrenches to its Southeast Asia core / gets acquired by a distributor wanting its tech stack. Capital access and shrink control are the deciding variables. Note: analysis relevance to a Spring 2026 batch ranking is limited since the company appears to be S25.",
+ "scores": {"market_size": 8, "defensibility": 4, "ai_depth": 3, "team_fit": 6, "overall_promise": 5},
+ "sources": [
+  "https://www.ycombinator.com/companies/getasap",
+  "https://www.getasap.us/",
+  "https://www.getasap.asia/",
+  "https://www.ycombinator.com/launches/OG9-getasap-asia-8-hour-distribution-for-retailers-in-southeast-asia",
+  "https://x.com/taro_f/status/1960381401053684080",
+  "https://www.linkedin.com/in/raghav-arora-516b1826b/"
+ ]
+}

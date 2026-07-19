@@ -1,0 +1,30 @@
+{
+ "name": "Memory Store",
+ "slug": "memory-store",
+ "batch_confirmed": true,
+ "batch_note": "Confirmed P26: LinkedIn company page 'Memory Store (YC P26)', YC's own LinkedIn post 'Memory Store (YC P26) is building your company's brain', yctierlist.com /s26/ (Spring 2026) page, and Spring 2026 batch roundups.",
+ "one_liner": "Shared memory store ('company brain') for teams and their AI agents",
+ "website": "https://memory.store",
+ "location": "San Francisco, CA",
+ "team_size": "4",
+ "founded": "2025 (inferred; founders previously built Julep)",
+ "funding": "Y Combinator standard deal; no other rounds disclosed",
+ "sector": "AI Infrastructure",
+ "subsector": "agent memory / company knowledge layer",
+ "what_they_do": "Memory Store ingests a company's scattered knowledge -- Slack, Gmail, Granola meeting notes, Claude sessions -- and synthesizes it into a living, continuously updated 'company brain' that both human teammates and AI agents can query. Any MCP-compatible agent (ChatGPT Agents, Claude Cowork/Code, Codex, OpenClaw, etc.) can connect and read/write the shared memory. Founded by Diwank Tomer (Thiel Fellow, building AI products since 2012) and Ishita Jindal (ex-Jar, Lenskart), who previously built Julep, a 7K-star open-source agent orchestrator where memory kept surfacing as the bottleneck.",
+ "business_strategy": "The strategic bet is that memory, not models, is the durable layer of the agent stack: as every team runs heterogeneous agents across vendors, a neutral cross-agent memory becomes the system of record for organizational context. The founders arrived at the wedge honestly (memory was the recurring bottleneck in their Julep orchestrator), and standardizing on MCP is smart -- it makes them the default memory backend for any agent rather than betting on one ecosystem. This addresses YC's own 'company brain' RFS, which cuts both ways: validated demand, but a visibly crowded race (Hyper, GBrain, and others chase the same RFS, Mem0 owns developer mindshare for agent memory, and Glean/Notion own enterprise knowledge search). The deeper strategic problem is squeeze from both ends -- labs are building native cross-session memory into ChatGPT/Claude, and knowledge incumbents are adding agent APIs -- so Memory Store must convert neutrality plus write-back (agents updating the brain, not just reading) into switching costs before either side closes the gap. Credible team, precarious position.",
+ "business_plan_gtm": "Bottom-up PLG aimed at AI-forward startups and small teams already running multiple agents; land via lightweight integrations (Slack, Gmail, Granola) and MCP connection, expand as more teammates and agents attach to the shared brain. Pricing not public; likely per-seat SaaS with usage tiers. Enterprise motion would require serious security/permissions work given the sensitivity of ingesting all company communications.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: per-seat/per-workspace subscription with tiers by connected sources and agent queries. No public pricing found; pre-revenue or very early revenue."},
+ "ai_strategy": {
+   "classification": "Agent infrastructure (picks & shovels)",
+   "depth": "deep integration",
+   "how_they_leverage": "Uses LLMs to continuously synthesize raw communication streams into structured, queryable organizational memory, then exposes it over MCP so third-party agents gain persistent shared context -- turning stateless agents into ones that know the company. The value compounds through a data loop: every meeting, thread, and agent session enriches the brain, raising switching costs. Heavy dependence on frontier labs is the core exposure -- they rely on labs' models to build memory while those same labs (OpenAI/Anthropic native memory, team knowledge features) are the most likely commoditizers of it."},
+ "critical_analysis": {
+   "strengths": ["Strong founder-problem fit: second product in the agent-infra space, wedge discovered from real Julep user pain", "MCP-native, vendor-neutral positioning matches how teams actually run heterogeneous agent fleets", "Compounding data-gravity dynamics: an accreting company brain is naturally sticky if adoption sticks"],
+   "risks": ["Direct commoditization risk from labs shipping native memory (ChatGPT/Claude team memory) and from Glean/Notion/Slack AI on the enterprise side", "Extremely crowded: Mem0 ($24M raised), Zep, Letta, Supermemory, plus multiple YC 'company brain' RFS companies in adjacent batches", "Ingesting all Slack/email is a severe trust and security hurdle for exactly the buyers who would pay most", "Synthesis quality is hard: a wiki that is subtly wrong or stale destroys trust faster than no wiki"],
+   "moat": "Thin today; the intended moat is accumulated organizational memory plus cross-agent integrations, which only materializes with retention. Nothing technical prevents a fast follow.",
+   "competition": "Mem0 (YC S24) and Zep/Letta/Supermemory on agent memory; Glean, Notion AI, Slack AI, Guru on company knowledge; fellow YC company-brain startups (e.g., Hyper, GBrain); and the labs' own native memory features."},
+ "outlook_2029": "Most likely squeezed or acquired: the company-brain category will exist at scale by 2029, but odds favor either a lab/incumbent bundling it or a better-capitalized player (Mem0, Glean) owning it; Memory Store's path to winning requires becoming the de facto MCP memory standard for multi-agent teams within 12-18 months and converting that into enterprise-grade deployments. A strong acqui-hire/acquisition outcome is plausible given the team's agent-infra pedigree.",
+ "scores": {"market_size": 7, "defensibility": 3, "ai_depth": 6, "team_fit": 7, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/memory-store", "https://memory.store/", "https://www.ycombinator.com/launches/QPs-memory-store-your-company-s-brain", "https://www.linkedin.com/company/memorystore", "https://yctierlist.com/s26/memory-store/", "https://x.com/ycombinator/status/2056797036490752082"]
+}

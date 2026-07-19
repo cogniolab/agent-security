@@ -1,0 +1,30 @@
+{
+ "name": "Tasklet",
+ "slug": "tasklet",
+ "batch_confirmed": true,
+ "batch_note": "Confirmed Spring 2026: yctierlist.com/s26/tasklet-2 page and multiple sources stating Tasklet joined YC's Spring 2026 batch (YC company slug tasklet-2).",
+ "one_liner": "Cloud AI agents that own entire business workflows, instructed in plain English",
+ "website": "https://tasklet.ai",
+ "location": "San Francisco, CA",
+ "team_size": "8-9",
+ "founded": "2025",
+ "funding": "$20M round (April 2026) at $175M post-money, led by Union Square Ventures and Lightspeed, with YC, Jeff Dean, and the Collison brothers participating",
+ "sector": "B2B Software",
+ "subsector": "horizontal AI agent platform / knowledge-work automation",
+ "what_they_do": "Tasklet is a cloud agent platform where users describe a business task in plain English and an AI agent plans it, connects to the needed tools (thousands of built-in integrations, any HTTP API, or MCP servers), and executes it continuously: pulling reports, updating CRMs, triaging email, processing data. Agents run 24/7 in the cloud and take ongoing ownership of workflows rather than one-off tasks. Reported at $5M ARR by April 2026, up >1,200% since January.",
+ "business_strategy": "This is a 'bet on the models' strategy, stated explicitly by CEO Andrew Lee (Firebase YC S11 co-founder, sold to Google; then Shortwave): build the thinnest durable harness around frontier models and let capability improvements accrue to the product rather than be threatened by them. The wedge is horizontal automation for SMB/prosumer knowledge work, competing against Zapier's deterministic workflows and against vertical agent startups by offering generality plus persistent cloud execution. Positioning directly overlaps OpenAI/Anthropic first-party agent ambitions and Zapier/Make's AI pivots, so the strategy depends on out-executing on integrations breadth, reliability, and trust primitives (permissions, review, memory). The repeat-founder pedigree and USV/Lightspeed backing give it unusual credibility for a P26 company, and $5M ARR suggests real pull; the open question is whether horizontal agents retain customers as platforms bundle equivalent capability.",
+ "business_plan_gtm": "PLG self-serve motion: individual operators and small teams adopt via plain-English task creation, then expand to team-wide automations; distribution boosted by Shortwave's existing user base and the founders' audience. Expansion is seat- and workload-based growth into mid-market ops teams. Pricing is subscription tiers with usage/credit components.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Subscription with usage-based credit components for agent runs (standard for agent platforms; tier details partly inferred). $5M ARR reported April 2026."},
+ "ai_strategy": {
+   "classification": "AI agent product",
+   "depth": "application layer",
+   "how_they_leverage": "Thin-by-design orchestration over frontier models (model-agnostic, leaning on the best available LLMs), with the company's value in the harness: persistent cloud runtime, integration/MCP fabric, credentials, memory, and human-in-the-loop controls. They explicitly benefit as base models improve since agent reliability is their main constraint. The corresponding risk is that the same improvement lets model providers and workflow incumbents offer comparable agents natively."},
+ "critical_analysis": {
+   "strengths": ["Elite repeat founding team (Firebase co-founder Andrew Lee, Jonny Dimond) with agent experience from Shortwave", "Fast real traction: $5M ARR and >1,200% growth in four months", "Strong signal investors (USV, Lightspeed, Jeff Dean, Collisons) and $20M war chest, rare at this stage", "Persistent cloud execution + broad integrations is a genuinely better UX than chat-based agents for recurring work"],
+   "risks": ["Directly in the blast radius of OpenAI/Anthropic first-party agents and ChatGPT/Claude task automation", "Zapier, Make, Lindy, Relay.app, Gumloop and dozens of funded competitors converge on the same horizontal automation buyer", "Horizontal breadth means shallow workflow ownership; verticalized agents may win the high-value use cases", "Reliability/security failures of autonomous agents acting in customer systems could stall enterprise expansion"],
+   "moat": "Moat is prospective: integration breadth, accumulated task/workflow memory, and switching costs of agents embedded in operations. Today it is mostly execution speed and brand; the harness itself is replicable.",
+   "competition": "Zapier (AI agents), Lindy, Relay.app, Gumloop, Dust, OpenAI's agent products, Anthropic's Claude agents; YC peers building horizontal agent platforms in W26/P26."},
+ "outlook_2029": "Better-than-even odds of being a significant independent company or a premium acquisition (by a Zapier-class incumbent or a model lab wanting distribution), given team, capital, and traction. To be a category winner it must convert horizontal adoption into deep, hard-to-rip-out workflow ownership before first-party lab agents commoditize the harness.",
+ "scores": {"market_size": 9, "defensibility": 4, "ai_depth": 6, "team_fit": 10, "overall_promise": 8},
+ "sources": ["https://www.ycombinator.com/companies/tasklet-2", "https://sacra.com/c/tasklet/", "https://yctierlist.com/s26/tasklet-2/", "https://tasklet.ai/", "https://blog.usv.com/tasklet", "https://www.cognitiverevolution.ai/always-bet-on-the-models-how-tasklet-puts-the-agency-in-agents-with-ceo-andrew-lee/"]
+}

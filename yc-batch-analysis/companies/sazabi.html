@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sazabi — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Sazabi</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">AI-native observability platform (&#x27;Datadog for the AI era&#x27;) for fast-moving engineering teams</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Developer Tools · AI-native observability / autonomous incident investigation</span>
+    
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Founded:</b> 2025</span><span><b>Funding:</b> $8M seed (June 2026) led by J2 Ventures, with Village Global, Y Combinator, Orange Collective, and 60+ angels from Vercel, Cursor, LangChain, OpenAI, Anthropic, GitHub, Replit, Browserbase</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Sazabi is an observability platform rebuilt around chat, autonomous agents, and a logs-only architecture (&#x27;logs are all you need&#x27;) — no metrics or traces required. An agent memorizes the customer&#x27;s codebase, architecture, traffic patterns, and incident history, runs background investigations, detects issues, and opens PRs against customer repos; a CLI exposes observability data to the customer&#x27;s own coding agents. Integrates with 35+ cloud services (Vercel, AWS, GCP, Cloudflare, Neon, Supabase, Temporal). Founded by Sherwood Callaway (ex-Brex infra/observability, sold Opkit YC W23 to 11x, led AI infra for 11x&#x27;s Alice).</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The strategy is a classic disruption play against Datadog: attack from below with a radically cheaper ingestion posture (logs only, no per-metric/per-trace pricing) and from the side with an agent-first UX, targeting AI-native startups Datadog over-serves and over-charges. The &#x27;logs are all you need&#x27; bet is bold — it trades observability orthodoxy for simplicity and margin, and works only if LLM reasoning over logs genuinely reconstructs what traces/metrics provide. Closing the loop from detection to opened PR positions Sazabi against AI-SRE point tools, not just dashboards. Timing is good (agent-written code increases production surface no human understands), and the $8M seed with strategic angels across the AI toolchain gives real distribution help. Main strategic vulnerability: Datadog, Grafana, and the AI-SRE cohort (Resolve, Cleric, Traversal) are all racing to the same agentic endpoint with more data and installed base.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Target: fast-moving AI-native engineering teams (seed-to-Series-B startups on Vercel/Supabase-style stacks); bottom-up PLG with quick log-forwarding onboarding — 50 teams onboarded in a two-week closed alpha. Expansion follows customers upmarket; pricing not public but a logs-volume-based subscription undercutting Datadog is the evident posture (inferred).</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Usage-based</span>
+     <p style='margin:6px 0'>Not fully public; inferred usage-based pricing on log volume plus platform subscription, explicitly positioned against Datadog&#x27;s notoriously expensive per-signal pricing.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>AI agent product</span>
+     <span class='tag'>AI depth: deep integration</span>
+     <p style='margin:6px 0'>Agents do the work dashboards used to visualize: autonomous background investigations (8,000 run in alpha), issue detection (2,000), and remediation PRs (200), grounded in a persistent memory of each customer&#x27;s codebase and incident history. The architecture assumes strong frontier models for log reasoning — improving base models directly improve the product, while the accumulated per-customer operational memory is the intended defensibility layer against both labs and Datadog.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="212" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">9</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Strong repeat-founder fit: Brex infra/observability, prior YC exit, production agentic-systems experience at 11x</li><li>$8M seed with angels embedded across the AI dev-tool ecosystem (distribution and credibility)</li><li>Logs-only architecture is a genuine cost/simplicity wedge against Datadog&#x27;s pricing model</li><li>Closed-loop detect-to-PR product, with measurable alpha traction</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Datadog/Grafana are shipping AI agents on top of vastly more data and enterprise lock-in; the UX wedge may not survive incumbent bundling</li><li>&#x27;Logs are all you need&#x27; may break down at scale or in complex distributed systems, capping the addressable segment</li><li>Crowded AI-SRE/observability field (Cleric, Resolve AI, Traversal, Honeycomb AI, plus lab-native tooling)</li><li>Auto-generated PRs against prod code require deep trust; one bad incident could stall adoption</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Moderate potential: per-customer operational memory (codebase, incidents, traffic patterns) compounds with tenure and is genuinely hard to port; the chat UX and logs pipeline themselves are replicable.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Datadog, Grafana/Loki, New Relic on the incumbent side; Resolve AI, Cleric, Traversal, and other AI-SRE startups; observability features inside Vercel/Supabase platforms.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Well-positioned to be a leader of the AI-native observability cohort or a premium acquisition for Datadog/Grafana/a major cloud. What must go right: logs-only reasoning holds up as customers scale, the memory moat compounds before incumbents&#x27; agents reach parity, and the AI-native startup segment itself keeps growing into mid-market.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/sazabi" rel="noopener">ycombinator.com/companies/sazabi</a> · <a href="https://www.ycombinator.com/launches/QdT-sazabi-datadog-for-the-ai-era" rel="noopener">ycombinator.com/launches/QdT-sazabi-datadog-for-the-ai-era</a> · <a href="https://pulse2.com/sazabi-raises-8-million-seed-round-to-build-ai-native-observability-platform/" rel="noopener">pulse2.com/sazabi-raises-8-million-seed-round-to-build-ai-na…</a> · <a href="https://www.prnewswire.com/news-releases/sazabi-raises-8-million-seed-round-to-build-the-ai-native-observability-platform-for-fast-moving-engineering-teams-302810085.html" rel="noopener">prnewswire.com/news-releases/sazabi-raises-8-million-seed-ro…</a> · <a href="https://yctierlist.com/s26/sazabi/" rel="noopener">yctierlist.com/s26/sazabi/</a> · <a href="https://dnyuz.com/2026/06/25/see-the-pitch-deck-ai-observability-startup-sazabi-used-to-raise-8-million-seed-round-from-yc-and-j2-ventures/" rel="noopener">dnyuz.com/2026/06/25/see-the-pitch-deck-ai-observability-sta…</a></div>
+</div></body></html>

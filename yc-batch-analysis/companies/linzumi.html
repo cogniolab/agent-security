@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Linzumi — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Linzumi</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Team chat to command all your company&#x27;s coding agents</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Developer Tools · multiplayer orchestration of AI coding agents</span>
+    <span><a href="https://linzumi.com" rel="noopener">linzumi.com</a></span>
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Founded:</b> 2026</span><span><b>Funding:</b> Backed by Y Combinator, Matrix, SV Angel, Decibel, Pioneer Fund, and Axiom Partners (amounts undisclosed)</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Linzumi is a Slack-like team chat where every channel can direct and coordinate fleets of AI coding agents: engineers kick off work, review it, and ship code from chat threads shared by humans and dozens of agents. Team decisions compile into a living spec/source of truth that both generates new agent work and verifies completed work. It launched supporting OpenAI Codex with Claude Code support planned, plus a Wafer partnership serving open-weights models (GLM 5.2) at high speed.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The wedge is the coordination layer above coding agents rather than the agents themselves: as teams run 10-50 concurrent agents, the bottleneck shifts from generation to orchestration, review, and shared context, and Linzumi bets the chat thread (not the IDE or the ticket) becomes the unit of engineering work. Founder credibility is unusually strong -- Sean Grove (OneGraph founder acquired by Netlify, ex-OpenAI alignment/spec-following work) is effectively productizing his &#x27;specs are the new code&#x27; thesis, which differentiates it from thin agent-dashboard competitors. Positioning is deliberately model-agnostic (Codex today, Claude Code next, open-weights via Wafer), a hedge against any one lab owning the agent. The core strategic risk is that this sits directly in the blast radius of OpenAI, Anthropic, Cursor, and GitHub, all of whom are building multiplayer/fleet features into their own agent products, so Linzumi must win on neutrality and team UX before the labs bundle it.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Targets engineering teams already running multiple coding agents; bottom-up PLG motion with a downloadable desktop app (Mac beta first) and free high-speed open-weights inference as an acquisition hook. Likely lands with AI-forward startups and expands seat-by-seat like Slack; pricing not yet public, plausibly per-seat SaaS plus inference pass-through.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>SaaS subscription</span>
+     <p style='margin:6px 0'>Not publicly stated; inferred to be per-seat team subscription (Slack-style) with usage-based or pass-through pricing on model inference, given the free GLM 5.2 promotion frames inference as a metered input.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>AI agent product</span>
+     <span class='tag'>AI depth: application layer</span>
+     <p style='margin:6px 0'>Linzumi does not train coding models; it routes work to third-party agents (Codex, Claude Code, open-weights via Wafer) and adds the orchestration, spec-compilation, and verification layer on top. Its bet is that value accrues to whoever owns team context and the decision log that steers agents -- decisions compile into specs that generate and check agent work, a defensible data loop if it sticks. As base models improve, raw agent quality is commoditized in its favor, but the labs&#x27; own multiplayer offerings become more dangerous; Linzumi&#x27;s survival depends on being the neutral cross-model layer.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="94" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">4</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="212" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">9</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Exceptional founder-market fit: Sean Grove sold OneGraph to Netlify and worked on OpenAI post-training/spec-alignment, precisely the expertise this product operationalizes</li><li>Rides the strongest current in the batch (fleet-scale coding agents) and attacks the emerging orchestration bottleneck rather than the crowded generation layer</li><li>Model-agnostic positioning with named top-tier backers (Matrix, SV Angel, Decibel) beyond YC</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Frontier labs and incumbents (OpenAI Codex cloud, Anthropic/Claude Code teams, GitHub, Cursor, Slack itself) are all converging on multiplayer agent orchestration and can bundle it for free</li><li>Chat-as-UI is easy to imitate; the spec/verification loop must become sticky fast or the product is a feature</li><li>Early product maturity (Mac-only beta at launch; a security researcher publicly flagged unminified/desktop-app hygiene issues)</li><li>Revenue model unproven; inference margins are thin and seat expansion depends on agents actually being adopted fleet-wide</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Today the moat is thin -- founder brand and UX speed. The potential moat is the accumulated spec/decision graph per team, which would make switching costly, but that data loop is not yet demonstrated.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>OpenAI Codex (cloud/multiplayer), Claude Code teams, Cursor, GitHub Copilot Workspace, Factory, Cognition/Devin, and agent-fleet managers like Terragon and Conductor; several YC W26/P26 startups also build coding-agent orchestration.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Most likely outcome is acquisition by a lab, dev-tools incumbent, or Slack-adjacent platform that wants the team-orchestration layer; independent category-winner status requires the spec-compilation loop to become the system of record for engineering decisions before labs bundle equivalent features. What must go right: rapid cross-model adoption, Claude Code support shipping quickly, and proof that teams (not individuals) standardize on it.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/linzumi" rel="noopener">ycombinator.com/companies/linzumi</a> · <a href="https://linzumi.com/" rel="noopener">linzumi.com/</a> · <a href="https://digg.com/tech/bnuy2maq" rel="noopener">digg.com/tech/bnuy2maq</a> · <a href="https://x.com/ycombinator/status/2069465556433211583" rel="noopener">x.com/ycombinator/status/2069465556433211583</a> · <a href="https://scouts.yutori.com/4c2d00c1-99a7-45f1-a839-b5930f60f763" rel="noopener">scouts.yutori.com/4c2d00c1-99a7-45f1-a839-b5930f60f763</a> · <a href="https://www.linkedin.com/in/segrove/" rel="noopener">linkedin.com/in/segrove/</a></div>
+</div></body></html>

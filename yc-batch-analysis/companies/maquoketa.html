@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maquoketa (Maquoketa Research) — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Maquoketa (Maquoketa Research)</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">The intelligence layer for one-way attack drones</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Industrials &amp; Defense · autonomous terminal guidance modules for FPV/one-way attack drones</span>
+    <span><a href="https://www.maquoketa.net" rel="noopener">www.maquoketa.net</a></span>
+    <span><b>HQ:</b> Elk Grove Village, Illinois</span><span><b>Team:</b> 5</span><span><b>Founded:</b> 2025</span><span><b>Funding:</b> Y Combinator standard deal; no other rounds disclosed</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Maquoketa Research builds platform-agnostic terminal guidance modules for one-way attack (kamikaze/FPV) drones, sold to drone manufacturers and the US military. The bolt-on module carries its own camera, compute, and radio stack, connects to any flight controller with a single connection, and delivers autonomous expert-level terminal accuracy against moving targets even under jamming -- the company claims roughly 3x hit rate at one-fifth the vehicle cost. Founded 2025 by Alejandro Hernandez, David Muchow, Aidan Williams, and Evan Yeager.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The wedge is deliberately narrow and correct: not another drone airframe (a brutally crowded, capital-heavy market) but the guidance brain that any cheap FPV airframe can host -- picks-and-shovels for the attritable-munition boom validated by Ukraine and now Pentagon doctrine. Platform-agnosticism is the key positioning choice: primes and FPV makers (Neros, etc.) can adopt it without ceding the vehicle, and the module&#x27;s independence from native avionics makes it retrofit-friendly for the existing installed base. Economics are the pitch&#x27;s core -- autonomy cheap enough for disposable drones -- which directly answers the DoD&#x27;s cost-per-effect problem. Risks to the strategy: Auterion, Anduril, and several defense startups are building the same &#x27;strike autonomy&#x27; layer with far more capital and existing program relationships, and terminal guidance may be exactly the piece manufacturers choose to own in-house; a components supplier can be designed out. Sound wedge, but the window to lock in design wins is short.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Sell modules to drone OEMs and integrate into US military programs (likely via DIU/Replicator-style attritable-drone initiatives and SBIR/OTA contracts); Illinois location suggests proximity to manufacturing rather than the Valley. Expansion path runs from FPV terminal guidance to a broader autonomy stack (&#x27;intelligence layer for drones&#x27;). Revenue likely per-module hardware pricing plus development contracts.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Hardware + contracts</span>
+     <p style='margin:6px 0'>Inferred: per-unit sales of guidance modules to OEMs plus US government development/procurement contracts. Nothing published on pricing; defense revenue will be lumpy and program-driven.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>Robotics / embodied AI</span>
+     <span class='tag'>AI depth: proprietary models/hardware</span>
+     <p style='margin:6px 0'>Onboard computer vision and guidance models run at the edge on the module&#x27;s own compute, enabling autonomous target lock and terminal maneuvering when jamming severs the operator link -- the AI is the product, not a wrapper. Value depends on proprietary perception models tuned for small, cheap sensors and real engagement data, not on frontier LLMs, so improving base models neither threaten nor help them much; flight-test and (eventual) combat telemetry form the compounding data loop.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Rides the strongest validated demand signal in defense: attritable one-way munitions and the Pentagon&#x27;s cost-per-kill problem</li><li>Platform-agnostic bolt-on design lets it monetize the entire FPV ecosystem instead of betting on one airframe</li><li>Edge autonomy under jamming addresses the single most operationally proven failure mode from Ukraine</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Anduril, Auterion (Skynode), and multiple well-funded startups are converging on strike autonomy; Maquoketa is late-seed against program-of-record incumbents</li><li>Component suppliers in defense get designed out -- OEMs may internalize guidance once the approach is proven</li><li>DoD procurement cycles are slow and lumpy; five people with YC-scale funding may not survive the valley to a program win</li><li>Lethal autonomy invites export controls (ITAR), policy volatility, and potential autonomous-weapons regulation</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Modest today: guidance IP and integration simplicity. A durable moat requires either qualification into US programs of record (switching costs) or a proprietary corpus of terminal-engagement data competitors lack.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Auterion (strike autonomy/Skynode), Anduril, Neros and other FPV makers building in-house guidance, Theseus (YC, GPS-denied navigation), ZeroMark, and primes&#x27; seeker programs; Ukrainian autonomy stacks (e.g., The Fourth Law) prove the tech is replicable.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Most likely 2029 outcome is acquisition by a drone OEM or defense prime that wants the guidance stack, or a niche supplier position inside one or two US attritable-munitions programs; independent scale requires winning a Replicator-class design slot before larger autonomy players lock the market. Must go right: fast design wins with FPV manufacturers, demonstrable jam-proof hit-rate data, and successful navigation of ITAR/procurement.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/maquoketa-research" rel="noopener">ycombinator.com/companies/maquoketa-research</a> · <a href="https://www.maquoketa.net/" rel="noopener">maquoketa.net/</a> · <a href="https://www.neweconomies.co/p/y-combinator-spring-2026-batch" rel="noopener">neweconomies.co/p/y-combinator-spring-2026-batch</a> · <a href="https://www.startuphub.ai/startups/maquoketa-research" rel="noopener">startuphub.ai/startups/maquoketa-research</a> · <a href="https://launcharchive.ai/companies/maquoketa-research" rel="noopener">launcharchive.ai/companies/maquoketa-research</a></div>
+</div></body></html>

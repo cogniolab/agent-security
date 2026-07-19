@@ -1,0 +1,30 @@
+{
+ "name": "Keyframe Labs",
+ "slug": "keyframe-labs",
+ "batch_confirmed": true,
+ "batch_note": "Founder LinkedIn reads 'Keyframe Labs (YC P26)'; listed in Ignite's YC Spring 2026 post and yctierlist.com/s26/; YC company + Launch YC pages live.",
+ "one_liner": "Turn AI agents into lifelike video calls with real-time AI avatars",
+ "website": "https://docs.keyframelabs.com/",
+ "location": "San Francisco, CA",
+ "team_size": "2",
+ "founded": "2025",
+ "funding": "YC standard deal; no other funding disclosed",
+ "sector": "AI Infrastructure",
+ "subsector": "real-time AI avatar / multimodal agent rendering API",
+ "what_they_do": "Keyframe Labs provides an API that turns AI agents into lifelike video-call participants: photoreal avatars at 720-1080p effective facial resolution with strong lip-sync, micro-expressions, and ~500ms rendering latency enabling ~1s end-to-end response times. Developers use it to build video tutors, telehealth intake agents, and interactive sales demos; it ships as a LiveKit avatar plugin, slotting into the standard voice-agent stack.",
+ "business_strategy": "The wedge is latency plus realism as an API primitive: rather than selling an avatar app (Synthesia's async video) or a closed conversational platform, they sell the rendering layer to developers already building voice agents, distributed through the LiveKit ecosystem where voice-AI builders live. That positioning targets the gap between HeyGen/Tavus-style interactive avatars (their direct competitors) and open-source lip-sync models that aren't production-real-time. The bet that 'human presence drives outcomes' in sales, tutoring, and telehealth is plausible but unproven at scale — video avatars may prove a niche modality if users are content with voice. Deep technical pedigree (CEO Parth Radia led a 30-person foundation-model team for voice/video synthesis at Ericsson and did photoreal 3D telepresence research at AT&T Labs; CTO Kaahan Radia did perception ML at Zipline) supports a proprietary-model strategy rather than wrapping others' models. Main strategic hazard: frontier labs and video-model players (OpenAI, Google Veo-class models, ByteDance) moving into real-time avatar rendering would compress this into a feature; Keyframe must win on latency engineering and integration depth before that happens.",
+ "business_plan_gtm": "Developer-first PLG: public docs, API keys, and a LiveKit plugin put them directly into the voice-agent build path; design-partner motion with telehealth, edtech, and sales-tech startups. Expansion path is per-minute usage growth as customers scale call volume, plus enterprise tiers for custom avatars/brand personas. Pricing not public; category norm is per-minute streaming rates.",
+ "revenue_model": {"type": "Usage-based", "detail": "Per-minute (or per-session) API pricing for real-time avatar rendering is the near-certain model, consistent with Tavus/HeyGen interactive-avatar pricing. Inferred; no public price sheet found."},
+ "ai_strategy": {
+   "classification": "Agent infrastructure (picks & shovels)",
+   "depth": "proprietary models/hardware",
+   "how_they_leverage": "Core value is proprietary real-time audio-to-video synthesis: generative face rendering with sub-second latency, which is a systems+model co-design problem (streaming inference, codec integration) that generic video models don't solve. They sit downstream of the customer's LLM/voice stack, so better base models increase demand for their rendering layer rather than replacing it; the threat vector is video-generation labs productizing real-time streaming avatars. Durability depends on staying ahead on the latency/realism frontier and on distribution inside agent frameworks (LiveKit, Pipecat)."},
+ "critical_analysis": {
+   "strengths": ["Rare team-problem fit: founders with petascale voice/video synthesis and real-time perception backgrounds (Ericsson, AT&T Labs, Zipline)", "~500ms render latency at 720-1080p is at or beyond the current competitive frontier", "LiveKit plugin distribution puts them in the default voice-agent toolchain", "API positioning rides every customer vertical (telehealth, edtech, sales) without owning any"],
+   "risks": ["Tavus, HeyGen Interactive Avatars, D-ID, Soul Machines and Simli already sell real-time avatar APIs — crowded and price-competitive", "Frontier video models (Google, OpenAI, ByteDance) could commoditize real-time avatars within the outlook window", "Avatar video calls may remain a niche modality; many agent use cases are satisfied by voice alone — demand risk", "2-person team competing on a compute-heavy, fast-moving model frontier; capital requirements for training/serving are significant"],
+   "moat": "Moderate-thin: real-time synthesis engineering is genuinely hard and the team is credible, but the category has multiple funded incumbents and no data lock-in; moat must come from sustained latency/quality leadership and ecosystem integrations.",
+   "competition": "Tavus (closest), HeyGen, D-ID, Simli, Soul Machines, Anam; upstream threat from Google/OpenAI/ByteDance real-time video generation."},
+ "outlook_2029": "Most likely acquired by a video-infra or avatar incumbent (LiveKit, Agora, HeyGen, Zoom) for team and latency tech, or established as a solid niche API business; category winning requires the interactive-avatar market to grow much faster than expected and Keyframe to stay top-2 on quality/latency. What must go right: land lighthouse customers in telehealth/edtech at scale, keep a visible benchmark lead, and raise enough to fund model training against better-capitalized rivals.",
+ "scores": {"market_size": 6, "defensibility": 5, "ai_depth": 8, "team_fit": 8, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/keyframe-labs", "https://www.ycombinator.com/launches/Pwg-keyframe-labs-turn-ai-into-lifelike-video-calls", "https://docs.keyframelabs.com/", "https://docs.livekit.io/agents/models/avatar/plugins/keyframe/", "https://www.linkedin.com/in/parthradia/", "https://insights.teamignite.ventures/p/yc-spring-2026-companies-we-backed"]
+}

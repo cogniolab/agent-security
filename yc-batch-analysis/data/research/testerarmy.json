@@ -1,0 +1,30 @@
+{
+ "name": "TesterArmy",
+ "slug": "testerarmy",
+ "batch_confirmed": true,
+ "batch_note": "Confirmed: 'Launch HN: TesterArmy (YC P26)' on Hacker News and the company's X handle reads 'TesterArmy (YC P26)'.",
+ "one_liner": "AI agents that test web and mobile apps from natural-language scenarios",
+ "website": "https://tester.army",
+ "location": "San Francisco, CA (founders with Polish engineering background)",
+ "team_size": "2-3",
+ "founded": "2026",
+ "funding": "YC standard deal (~$500K); no other funding publicly disclosed",
+ "sector": "Developer Tools",
+ "subsector": "agentic QA / end-to-end app testing",
+ "what_they_do": "TesterArmy provides AI agents that test websites and native iOS/Android apps: users describe scenarios in plain English and vision-based browser/device agents click, type, and navigate like a human, handling logins, OAuth, and OTPs without scripts. Tests run on every GitHub pull request and on production schedules, returning screenshots, recordings, and actionable bug reports. Customers from seed to Series C reportedly save ~150 hours/month.",
+ "business_strategy": "The wedge is the maintenance pain of script-based E2E testing (Selenium/Playwright suites that break on every UI change) combined with the new failure mode of AI-generated code shipping faster than humans can QA it. Covering native mobile alongside web is the smart differentiator: browser-agent QA startups are numerous, but reliable iOS/Android agent testing is much harder (the CTO is a well-known React Native core contributor, ex-Callstack, which is genuine edge here). Positioning is 'replace both your QA scripts and your manual QA contractors' against incumbents (BrowserStack, Applitools) and agent-native rivals (QA Wolf, Momentic, Spur, Ranger). The strategy is sound as a wedge but the category is brutally contested and the underlying capability (computer-use agents) is being commoditized by frontier labs, so long-term the value must migrate to workflow ownership: CI integration, flake management, and being the QA system of record.",
+ "business_plan_gtm": "PLG bottoms-up to startup engineering teams via GitHub PR integration and self-serve onboarding, with Launch HN/dev-community distribution; expansion into mid-market teams replacing outsourced QA. Pricing likely subscription tiers by test runs/parallelism (standard for the category; not publicly detailed).",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: tiered subscription priced on test volume/concurrency, potentially with usage-based overages for agent runtime; positioned to substitute manual-QA spend rather than compete on tool pricing."},
+ "ai_strategy": {
+   "classification": "AI agent product",
+   "depth": "application layer",
+   "how_they_leverage": "Vision-language computer-use agents execute natural-language test plans on real browsers and devices, removing script authoring and maintenance. Their edge is harness engineering: device farms, auth/OTP handling, determinism and flake suppression, and PR-native reporting, layered on frontier models. Better base models directly improve their product but also let competitors and labs (OpenAI Operator/Anthropic computer-use) replicate the core action loop, pushing defensibility to mobile-device infrastructure and CI workflow depth."},
+ "critical_analysis": {
+   "strengths": ["Native mobile (iOS/Android) agent testing is a real technical differentiator; CTO Oskar Kwasniewski is a React Native core contributor", "Rides a durable tailwind: AI-generated code volume makes autonomous QA a necessity, not a nice-to-have", "No-script value prop eliminates the biggest cost of E2E testing (maintenance)", "Clean PLG entry via GitHub PR checks"],
+   "risks": ["Extremely crowded: QA Wolf, Momentic (YC), Ranger, Spur (YC), Meticulous, and incumbent BrowserStack/Sauce Labs adding AI agents", "Core capability commoditized by frontier computer-use models; thin technical moat beyond mobile harness", "Agent flakiness/false positives can destroy trust quickly in CI, where determinism is sacred", "Small team must build device-cloud infrastructure that capital-rich incumbents already own"],
+   "moat": "Thin-to-moderate: mobile testing harness and accumulated app-specific test memory create some stickiness, but the browser-testing half is near-commodity. Being embedded as a required PR check is the realistic switching-cost play.",
+   "competition": "QA Wolf, Momentic (YC W24), Spur (YC), Ranger, Meticulous, Autify, testRigor; incumbents BrowserStack, Applitools, Sauce Labs adding agentic features."},
+ "outlook_2029": "Most likely a solid niche player or acquisition target for BrowserStack/Sauce-class incumbents wanting agentic mobile QA; category-winner odds are modest given competitor density. Must go right: mobile reliability lead holds, PR-check adoption compounds into system-of-record status, and they outlast the commoditization of browser agents.",
+ "scores": {"market_size": 7, "defensibility": 4, "ai_depth": 5, "team_fit": 7, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/testerarmy", "https://news.ycombinator.com/item?id=48586299", "https://tester.army/", "https://www.linkedin.com/in/okwasniewski/", "https://x.com/TesterArmy"]
+}

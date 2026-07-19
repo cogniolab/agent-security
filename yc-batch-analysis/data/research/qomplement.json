@@ -1,0 +1,58 @@
+{
+ "name": "qomplement",
+ "slug": "qomplement",
+ "batch_confirmed": true,
+ "batch_note": "YC directory page, YC LinkedIn post 'qomplement (YC P26)', YC X post, yctierlist.com/s26/qomplement/, and startground Spring 2026 batch overview.",
+ "one_liner": "The agentic ERP for supply chain operations — AI-native replacement for NetSuite/SAP",
+ "website": "https://www.qomplement.com/",
+ "location": "San Francisco, CA",
+ "team_size": "7",
+ "founded": "2025",
+ "funding": "YC-backed; no other funding publicly disclosed",
+ "sector": "B2B Software",
+ "subsector": "AI-native ERP / supply chain operations automation",
+ "what_they_do": "qomplement builds an agentic ERP for retail, logistics, and supply-chain companies, where AI agents execute workflows end to end: purchase order intake, vendor onboarding, item master updates, freight order processing, carrier invoicing, three-way matching, AP reconciliation, and inventory reconciliation. It positions as a replacement for NetSuite and SAP, claiming to cut 95% of manual data-entry work; it reports 1,000+ workflows running across 20+ companies in retail, logistics, and energy, processing 10,000+ documents/day. Founded by Andres Garza and Kerim Taray.",
+ "business_strategy": "Smart sequencing: rather than pitching a rip-and-replace ERP (historically fatal for startups), they land with one high-pain module (e.g., PO intake or AP matching), prove value in weeks, and expand module by module until they constitute the system of record — claiming full migrations in 2 months vs 12. The wedge exploits the fact that incumbent ERPs are systems of record with humans doing the work around them; qomplement inverts this by selling the work itself (agents) and backing into the record. The physical-economy focus (retail/logistics) is a deliberate pick of a segment underserved by both SAP's cost structure and Silicon Valley's attention, with McKinsey's $2.9T manual-work figure as the narrative. The main strategic question is whether 'replace the ERP' is credible at mid-market scale — migration risk aversion is extreme — or whether they plateau as an automation layer on top of incumbent ERPs, which is a good but much smaller business contested by many AP/procurement automation vendors.",
+ "business_plan_gtm": "Sales-led, design-partner-style motion targeting mid-market retail, logistics, and energy operators; land with a single painful workflow module, expand to adjacent modules, and eventually displace the incumbent ERP. Traction claimed: 20+ companies, 1,000+ workflows, 10k+ documents/day. Pricing not public; likely per-module/per-transaction contracts.",
+ "revenue_model": {
+  "type": "SaaS subscription",
+  "detail": "Inferred: module-based enterprise subscriptions, likely with volume/transaction-based components for document processing. Not publicly stated."
+ },
+ "ai_strategy": {
+  "classification": "Vertical AI application",
+  "depth": "deep integration",
+  "how_they_leverage": "Agents perform the ERP's surrounding human labor — document extraction, cross-system data entry, vendor portal logins, three-way matching — end to end without human input, with the ERP data model underneath making agent actions auditable. Value scales with model improvement (better extraction/reasoning lowers their COGS and error rates), but the durable asset is workflow coverage, integration surface, and operational trust, not the models. The risk is that incumbents (SAP, NetSuite/Oracle, Microsoft) bolt equivalent agents onto systems that already own the data."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Correct wedge sequencing: land-with-one-module avoids the classic ERP rip-and-replace death trap",
+   "Real early traction for a P26 company: 20+ customers, 1,000+ workflows, 10k+ docs/day",
+   "Targets the physical economy (retail/logistics), a huge segment poorly served by incumbent ERP UX and pricing",
+   "Full-workflow execution (not copilot suggestions) creates hard switching costs once operations depend on it"
+  ],
+  "risks": [
+   "Incumbent response: SAP, Oracle/NetSuite, and Microsoft are all shipping agentic features on top of the data they already own",
+   "Crowded adjacency: dozens of AP automation, procurement, and freight-doc startups (incl. YC peers like Stockline, ERPNow) attack the same wedge workflows",
+   "Becoming a system of record for mid-market operators demands reliability and compliance maturity that takes years; one bad automated reconciliation can kill trust",
+   "If they stall as a layer on top of ERPs rather than replacing them, ACVs and defensibility drop sharply"
+  ],
+  "moat": "Moderate and growing: switching costs of being the operational system of record are real once achieved, but today's moat is execution speed and workflow breadth rather than technology or data exclusivity.",
+  "competition": "Incumbents SAP, Oracle NetSuite, Microsoft Dynamics; AI-native ERP/ops peers Stockline (YC), ERPNow (YC), Doss, Campfire; workflow-level rivals in AP/procurement automation (Ramp, Tipalti, Zip, and AI document-processing vendors)."
+ },
+ "outlook_2029": "Plausible category contender: if module-by-module displacement keeps converting, they could be the default AI-native ERP for mid-market physical-economy operators and a strong Series B+ company by 2029; the more likely median case is a valuable automation layer that gets acquired by an ERP or fintech platform. Must go right: reliability at system-of-record grade and out-executing incumbent agent roadmaps.",
+ "scores": {
+  "market_size": 9,
+  "defensibility": 6,
+  "ai_depth": 6,
+  "team_fit": 6,
+  "overall_promise": 7
+ },
+ "sources": [
+  "https://www.ycombinator.com/companies/qomplement",
+  "https://www.qomplement.com/",
+  "https://yctierlist.com/s26/qomplement/",
+  "https://x.com/ycombinator/status/2057144326489063935",
+  "https://www.linkedin.com/posts/y-combinator_qomplement-yc-p26-automates-manual-data-entry-activity-7462910018737283073-skCY",
+  "https://startground.com/y-combinator-spring-2026-startups/"
+ ]
+}

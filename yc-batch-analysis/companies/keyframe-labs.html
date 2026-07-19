@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keyframe Labs — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Keyframe Labs</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Turn AI agents into lifelike video calls with real-time AI avatars</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>AI Infrastructure · real-time AI avatar / multimodal agent rendering API</span>
+    <span><a href="https://docs.keyframelabs.com/" rel="noopener">docs.keyframelabs.com</a></span>
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Team:</b> 2</span><span><b>Founded:</b> 2025</span><span><b>Funding:</b> YC standard deal; no other funding disclosed</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Keyframe Labs provides an API that turns AI agents into lifelike video-call participants: photoreal avatars at 720-1080p effective facial resolution with strong lip-sync, micro-expressions, and ~500ms rendering latency enabling ~1s end-to-end response times. Developers use it to build video tutors, telehealth intake agents, and interactive sales demos; it ships as a LiveKit avatar plugin, slotting into the standard voice-agent stack.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The wedge is latency plus realism as an API primitive: rather than selling an avatar app (Synthesia&#x27;s async video) or a closed conversational platform, they sell the rendering layer to developers already building voice agents, distributed through the LiveKit ecosystem where voice-AI builders live. That positioning targets the gap between HeyGen/Tavus-style interactive avatars (their direct competitors) and open-source lip-sync models that aren&#x27;t production-real-time. The bet that &#x27;human presence drives outcomes&#x27; in sales, tutoring, and telehealth is plausible but unproven at scale — video avatars may prove a niche modality if users are content with voice. Deep technical pedigree (CEO Parth Radia led a 30-person foundation-model team for voice/video synthesis at Ericsson and did photoreal 3D telepresence research at AT&amp;T Labs; CTO Kaahan Radia did perception ML at Zipline) supports a proprietary-model strategy rather than wrapping others&#x27; models. Main strategic hazard: frontier labs and video-model players (OpenAI, Google Veo-class models, ByteDance) moving into real-time avatar rendering would compress this into a feature; Keyframe must win on latency engineering and integration depth before that happens.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Developer-first PLG: public docs, API keys, and a LiveKit plugin put them directly into the voice-agent build path; design-partner motion with telehealth, edtech, and sales-tech startups. Expansion path is per-minute usage growth as customers scale call volume, plus enterprise tiers for custom avatars/brand personas. Pricing not public; category norm is per-minute streaming rates.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Usage-based</span>
+     <p style='margin:6px 0'>Per-minute (or per-session) API pricing for real-time avatar rendering is the near-certain model, consistent with Tavus/HeyGen interactive-avatar pricing. Inferred; no public price sheet found.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>Agent infrastructure (picks &amp; shovels)</span>
+     <span class='tag'>AI depth: proprietary models/hardware</span>
+     <p style='margin:6px 0'>Core value is proprietary real-time audio-to-video synthesis: generative face rendering with sub-second latency, which is a systems+model co-design problem (streaming inference, codec integration) that generic video models don&#x27;t solve. They sit downstream of the customer&#x27;s LLM/voice stack, so better base models increase demand for their rendering layer rather than replacing it; the threat vector is video-generation labs productizing real-time streaming avatars. Durability depends on staying ahead on the latency/realism frontier and on distribution inside agent frameworks (LiveKit, Pipecat).</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Rare team-problem fit: founders with petascale voice/video synthesis and real-time perception backgrounds (Ericsson, AT&amp;T Labs, Zipline)</li><li>~500ms render latency at 720-1080p is at or beyond the current competitive frontier</li><li>LiveKit plugin distribution puts them in the default voice-agent toolchain</li><li>API positioning rides every customer vertical (telehealth, edtech, sales) without owning any</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Tavus, HeyGen Interactive Avatars, D-ID, Soul Machines and Simli already sell real-time avatar APIs — crowded and price-competitive</li><li>Frontier video models (Google, OpenAI, ByteDance) could commoditize real-time avatars within the outlook window</li><li>Avatar video calls may remain a niche modality; many agent use cases are satisfied by voice alone — demand risk</li><li>2-person team competing on a compute-heavy, fast-moving model frontier; capital requirements for training/serving are significant</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Moderate-thin: real-time synthesis engineering is genuinely hard and the team is credible, but the category has multiple funded incumbents and no data lock-in; moat must come from sustained latency/quality leadership and ecosystem integrations.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Tavus (closest), HeyGen, D-ID, Simli, Soul Machines, Anam; upstream threat from Google/OpenAI/ByteDance real-time video generation.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Most likely acquired by a video-infra or avatar incumbent (LiveKit, Agora, HeyGen, Zoom) for team and latency tech, or established as a solid niche API business; category winning requires the interactive-avatar market to grow much faster than expected and Keyframe to stay top-2 on quality/latency. What must go right: land lighthouse customers in telehealth/edtech at scale, keep a visible benchmark lead, and raise enough to fund model training against better-capitalized rivals.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/keyframe-labs" rel="noopener">ycombinator.com/companies/keyframe-labs</a> · <a href="https://www.ycombinator.com/launches/Pwg-keyframe-labs-turn-ai-into-lifelike-video-calls" rel="noopener">ycombinator.com/launches/Pwg-keyframe-labs-turn-ai-into-life…</a> · <a href="https://docs.keyframelabs.com/" rel="noopener">docs.keyframelabs.com/</a> · <a href="https://docs.livekit.io/agents/models/avatar/plugins/keyframe/" rel="noopener">docs.livekit.io/agents/models/avatar/plugins/keyframe/</a> · <a href="https://www.linkedin.com/in/parthradia/" rel="noopener">linkedin.com/in/parthradia/</a> · <a href="https://insights.teamignite.ventures/p/yc-spring-2026-companies-we-backed" rel="noopener">insights.teamignite.ventures/p/yc-spring-2026-companies-we-b…</a></div>
+</div></body></html>

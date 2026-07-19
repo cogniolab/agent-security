@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenProse — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>OpenProse</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">A natural language agent framework: write the future into existence</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Developer Tools · Declarative language / runtime for long-running agents</span>
+    <span><a href="https://prose.md/" rel="noopener">prose.md</a></span>
+    <span><b>HQ:</b> San Francisco Bay Area, CA</span><span><b>Founded:</b> 2025</span><span><b>Funding:</b> $1.25M from Jonathan Abrams&#x27; 8-Bit Capital, Otis Chandler, and angels</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>OpenProse is open-source infrastructure for reliable, long-running AI work: a declarative Markdown-based language (*.prose.md contracts) plus a &#x27;Reactor&#x27; harness/runtime. Instead of scripting agent steps, developers declare a desired end-state (&#x27;the world as it should be&#x27;) and invariants that must stay true; a coding agent &#x27;compiles&#x27; the contract and does as much model work as needed to satisfy it. It runs on any agent with filesystem access and sub-agent spawning, positioning as a layer above (not a replacement for) Claude Code/Codex.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>OpenProse bets that as agents move from single prompts to long-running, multi-step work, the missing primitive is a reliable specification-and-verification contract — declaring intended outcomes and success criteria rather than brittle imperative scripts. The wedge is open-source developer adoption (7k+ installs) that seeds bottom-up usage, then converts into paid runtime/enterprise contracts (already a $10k pilot rolling to $10k/month at a medical research lab). Positioning as a complement to coding agents rather than a competitor is shrewd — it avoids head-on collision with Anthropic/OpenAI harnesses while inserting a control layer. The central strategic risk is durability: a declarative spec format is conceptually close to what the model labs themselves are building into their agent frameworks, so OpenProse must establish a standard and community fast, or be absorbed as base agents get better at self-verifying long-horizon work.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Open-source, developer-led PLG: free language + Reactor runtime drives installs, converting into paid runtime/enterprise pilots (design-partner-style, e.g. medical research lab). Expansion from individual developers to teams/enterprises needing reliable long-running agent workflows; monetization via hosted runtime/enterprise features (inferred).</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>API &amp; platform fees</span>
+     <p style='margin:6px 0'>Inferred: open-core — free language/OSS with paid hosted Reactor runtime and enterprise contracts (early $10k pilot to $10k/month). Monetization model still forming.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>Agent infrastructure (picks &amp; shovels)</span>
+     <span class='tag'>AI depth: application layer</span>
+     <p style='margin:6px 0'>OpenProse is model-agnostic orchestration: it does not train models but provides a declarative contract layer that any capable coding agent &#x27;compiles&#x27; and verifies against, adding reliability and success-checking to long-horizon runs. Value comes from the language, verification harness, and community/standard rather than proprietary models; it rides frontier-model improvement (better agents make the runtime more capable) but is exposed to those same labs building equivalent spec/verification into their own harnesses.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="94" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">4</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Real OSS traction (7k+ installs) already converting to paid pilot revenue</li><li>Addresses a genuine pain — reliability and verification of long-running agent work</li><li>Complement-not-compete positioning with major coding agents; funded ($1.25M) with two-time-founder team</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Model labs (Anthropic, OpenAI) could bundle declarative spec/verification into their agent frameworks, commoditizing the layer</li><li>Declarative-language adoption faces a learning-curve and standards-war risk; unclear it becomes THE standard</li><li>Monetizing open-source infrastructure is hard; runtime lock-in is thin</li><li>Category is crowded with agent-orchestration/reliability tooling (LangGraph, DSPy, agent frameworks)</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Weak-to-moderate today — rests on becoming a de facto standard with community and network effects around the .prose.md format; the technical layer is replicable by well-resourced labs.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>LangChain/LangGraph, DSPy, agent-orchestration frameworks; the model labs&#x27; own agent harnesses (Claude Code, Codex). Competes on reliability abstraction and developer mindshare.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Either an established open standard/runtime for reliable long-running agents with an enterprise business, or squeezed as frontier agent frameworks absorb declarative verification natively. Must go right: rapid community standardization around .prose.md and durable enterprise runtime monetization before labs bundle the capability.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/openprose" rel="noopener">ycombinator.com/companies/openprose</a> · <a href="https://prose.md/learn" rel="noopener">prose.md/learn</a> · <a href="https://github.com/openprose/prose" rel="noopener">github.com/openprose/prose</a> · <a href="https://www.turingpost.com/p/openprose-a-language-for-reliable-agents" rel="noopener">turingpost.com/p/openprose-a-language-for-reliable-agents</a> · <a href="https://www.neweconomies.co/p/y-combinator-spring-2026-batch" rel="noopener">neweconomies.co/p/y-combinator-spring-2026-batch</a> · <a href="https://www.linkedin.com/company/openprose" rel="noopener">linkedin.com/company/openprose</a></div>
+</div></body></html>

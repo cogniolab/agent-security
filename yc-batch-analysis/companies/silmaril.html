@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Silmaril — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Silmaril</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Self-healing prompt injection defense — runtime security for AI apps and agents that retrains itself</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Security · AI agent runtime security / prompt injection defense</span>
+    <span><a href="https://www.silmaril.dev/" rel="noopener">www.silmaril.dev</a></span>
+    <span><b>HQ:</b> San Francisco (inferred, not confirmed)</span><span><b>Team:</b> 2 (co-founders Aum Upadhyay and Eduardo Velasco)</span><span><b>Founded:</b> 2026 (inferred from batch timing)</span><span><b>Funding:</b> YC standard deal; no additional round publicly disclosed</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Silmaril sells a low-latency runtime firewall for AI-native applications and agents that classifies and blocks risky user intent, tool calls, context, and accumulated state in real time. Every discovered attack is turned into synthetic training data that updates the defense in under an hour, with anonymized protections shared across deployments. It integrates with agent frameworks like LangGraph in ~5 lines of code and protects stacks including Claude Code and OpenClaw; claimed 2x detection at 10x lower latency vs leading defenses, with $28M of customer damages stopped.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The wedge is runtime (not pre-deployment) defense for agentic systems, differentiated on a self-healing data loop: attacks seen at any customer become training data for all customers within an hour. That network-defense flywheel is the right strategic idea — static guardrails decay fast against adaptive attackers, so continuous retraining is a genuine architectural edge, and the founders&#x27; AWS fraud/abuse pedigree ($B-scale damage prevention at Amazon) is credible for exactly this. The strategic problem is squeeze from both sides: model providers (Anthropic, OpenAI) are internalizing injection resistance into the models and agent harnesses themselves, while incumbent security vendors (Palo Alto/Protect AI, Cisco/Robust Intelligence) bundle AI firewalls into existing enterprise contracts. Silmaril must win on speed and detection quality long enough to accumulate an attack corpus incumbents can&#x27;t match. Timing is good — enterprise agent deployments are stalling on precisely this risk — but the category will be brutally contested and possibly absorbed into platforms.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Target: teams deploying agents on mission-critical data/workflows — mid-market AI-native companies first, enterprises later. Motion is developer-led (5-line framework integration) with security-sales overlay; Garry Tan&#x27;s public endorsement suggests positioning as the default add-on for enterprise agent deployments. Expansion path: per-agent/per-traffic pricing scaling with customer agent volume. Pricing not public.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Usage-based</span>
+     <p style='margin:6px 0'>Inferred: platform fee plus per-request/per-agent-traffic pricing typical of runtime security proxies; possibly annual SaaS contracts for enterprises. Not publicly stated.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>Agent infrastructure (picks &amp; shovels)</span>
+     <span class='tag'>AI depth: proprietary models/hardware</span>
+     <p style='margin:6px 0'>The core asset is a proprietary low-latency firewall classifier trained on application traces, continuously retrained from real attacks converted into synthetic data — a defense data flywheel that improves with every customer and every attack. This is AI defending AI: they are not wrapping a frontier model but training their own detection models, so base-model improvements help attackers and defenders symmetrically. Main existential dependency: if frontier labs make models intrinsically injection-robust, the standalone firewall layer shrinks to a compliance checkbox.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Strong founder-problem fit: team credited with stopping billions in damages at Amazon/AWS</li><li>Self-healing retraining loop is architecturally right for an adversarial, fast-moving threat</li><li>Prompt injection is the #1 blocker for enterprise agent adoption — urgent, budgeted pain</li><li>Cross-deployment shared protections create network effects rare in security startups</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Frontier labs are building injection resistance into models and agent runtimes, potentially absorbing the category</li><li>Big security incumbents (Palo Alto/Protect AI, Cisco, HiddenLayer, Lakera) bundle AI firewalls into existing contracts</li><li>Detection claims (2x, 10x) are self-reported; adversarial benchmarks in this space are immature</li><li>Two-person team selling security to enterprises faces long trust/compliance sales cycles</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Moderate potential: the cross-customer attack corpus and hourly retraining pipeline compound with scale, but the underlying classifier approach is replicable by well-funded incumbents; moat depends on becoming the default before bundling wins.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Lakera, Prompt Security, PromptArmor, HiddenLayer, Protect AI (Palo Alto), Robust Intelligence (Cisco), plus native guardrails from Anthropic/OpenAI and open-source (NeMo Guardrails, Llama Guard).</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Most likely acquired by a major security vendor or cloud/AI platform as AI-runtime security consolidates; independent category winner requires the shared-defense network effect to kick in before model-level robustness and incumbent bundling commoditize standalone firewalls. What must go right: land lighthouse enterprises in 2026-27 and keep a measurable detection lead.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/silmaril" rel="noopener">ycombinator.com/companies/silmaril</a> · <a href="https://www.silmaril.dev/" rel="noopener">silmaril.dev/</a> · <a href="https://x.com/garrytan/status/2044182160207425857" rel="noopener">x.com/garrytan/status/2044182160207425857</a> · <a href="https://x.com/ycombinator/status/2044170078942605395" rel="noopener">x.com/ycombinator/status/2044170078942605395</a> · <a href="https://yctierlist.com/s26/silmaril/" rel="noopener">yctierlist.com/s26/silmaril/</a> · <a href="https://altss.com/companies/yc/silmaril" rel="noopener">altss.com/companies/yc/silmaril</a></div>
+</div></body></html>

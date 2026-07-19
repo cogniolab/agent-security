@@ -1,0 +1,51 @@
+{
+ "name": "Greypoint Industries",
+ "slug": "greypoint-industries",
+ "batch_confirmed": false,
+ "batch_note": "Evidence indicates YC Summer 2026 (S26, in progress, Demo Day Sept 2026), not Spring 2026: the company's own LinkedIn is branded 'Greypoint Industries (YC S26)' (whereas genuine Spring companies brand 'YC P26'), rankyc.com lists it under an S26 power ranking, and search summaries of its YC profile state Summer 2026. It does not appear in the Spring 2026 roundups on neweconomies.co, startground.com, or teamignite.ventures.",
+ "one_liner": "Mass-produced, soldier-deployable fire-and-forget autonomous interceptors to defeat drone saturation attacks cheaply",
+ "website": "https://greypointindustries.ca/",
+ "location": "San Francisco / Canada (manufactures in Canada per company site; YC listing SF)",
+ "team_size": "4",
+ "founded": "2026",
+ "funding": "YC standard deal; no other funding disclosed",
+ "sector": "Industrials & Defense",
+ "subsector": "counter-drone autonomous interceptors / attritable munitions manufacturing",
+ "what_they_do": "Greypoint Industries designs and manufactures mass-produced autonomous interceptors intended to defeat drone saturation attacks at a fraction of the cost of the targets they destroy. The product is a soldier-deployable, fire-and-forget interceptor aimed at giving Western and allied forces affordable ammunition against mass drone swarm attacks. The company positions itself around industrial-scale manufacturing of autonomous defense hardware, with a reshoring narrative and production based in Canada.",
+ "business_strategy": "The thesis matches the defining lesson of Ukraine: air defense economics are inverted, with $1K-$50K drones absorbing $150K+ missiles, so the winner of the counter-UAS category is whoever fields the cheapest effective interceptor at munition-scale volumes. Choosing soldier-deployable fire-and-forget interceptors (vs. jammers, lasers, or gun systems) targets the layer where demand is most acute and procurement is moving fastest. Positioning as a manufacturer-first company ('reshoring, industrial scale') rather than a software-first defense startup is differentiated but capital-brutal: they compete against Anduril (Anvil/Roadrunner), Raytheon (Coyote), and a wave of well-funded interceptor startups, all chasing the same programs of record. A four-person 2026-founded team is extremely early for hardware of this class; realistic sequencing is prototype, then allied (Canadian/NATO) trial programs, then production contracts — each stage a multi-year, capital-intensive gate. Sound problem selection, but survival depends on raising far beyond YC-scale capital quickly.",
+ "business_plan_gtm": "Government-contract GTM: demos and trials with Canadian DND, US DoD (via SBIR/DIU-style vehicles), and NATO allies, aiming to become a program of record or subcontracted effector supplier. Canadian manufacturing base may be a wedge into Canada's rising defense budget and NATO procurement diversification. Revenue will be lumpy milestone/LRIP contracts; no pricing public beyond the 'fraction of target cost' design goal.",
+ "revenue_model": {
+  "type": "Government contracts",
+  "detail": "Development/trial contracts followed by production procurement of interceptor units (hardware + contracts model). Currently pre-revenue (inferred); unit economics premised on interceptors costing far less than the drones/munitions they defeat."
+ },
+ "ai_strategy": {
+  "classification": "Robotics / embodied AI",
+  "depth": "proprietary models/hardware",
+  "how_they_leverage": "Autonomy is the product: onboard perception, target discrimination, and terminal guidance must run on cheap embedded compute without operator input after launch (fire-and-forget) and under EW conditions where communications are jammed. This is edge autonomy with proprietary integration of sensing, guidance, and low-cost hardware rather than frontier-LLM dependence; improvements in vision models and edge inference directly raise interceptor capability while their cost discipline is the differentiator."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Counter-drone saturation defense is arguably the most validated, urgent demand signal in defense procurement today",
+   "Cost-exchange-ratio framing (cheap mass vs. exquisite missiles) aligns with where Western doctrine is moving",
+   "Canadian manufacturing angle taps rising Canadian/NATO defense spending and supply-chain sovereignty pushes",
+   "Manufacturing-first identity, if realized, addresses the true bottleneck (volume production, not prototypes)"
+  ],
+  "risks": [
+   "Ferociously competitive field: Anduril Anvil/Roadrunner, Raytheon Coyote, MARSS, Fortem, Epirus, and multiple W26/S26 YC peers chasing identical requirements",
+   "Kinetic autonomous weapons face long safety/ITAR/export and rules-of-engagement qualification cycles a 4-person team may not survive without major capital",
+   "Hardware + munitions manufacturing requires tens of millions before first production contract; YC-scale funding is a rounding error",
+   "Procurement favors primes and proven vendors; demo-to-program-of-record conversion is slow and political"
+  ],
+  "moat": "None yet; prospective moat is manufacturing cost curve plus qualification/certification barriers once on contract — defense qualification is itself a moat, but only after they get through it.",
+  "competition": "Anduril (Anvil, Roadrunner), Raytheon (Coyote Block 2), Fortem Technologies, Epirus, MARSS, Allen Control Systems, and YC defense peers such as Seeing Systems (W26) and other 2026-batch interceptor/C-UAS startups."
+ },
+ "outlook_2029": "Most likely: either acquired/aqui-hired by a prime or neoprime wanting a low-cost interceptor line, or still fighting through trials with survival dependent on venture defense capital; outright category winning against Anduril-class competitors is a low-probability tail. Must go right: a successful allied trial converting to a production contract, and a Series A/B from defense-focused funds within 12-18 months.",
+ "scores": {"market_size": 8, "defensibility": 4, "ai_depth": 6, "team_fit": 5, "overall_promise": 5},
+ "sources": [
+  "https://www.ycombinator.com/companies/greypoint-industries",
+  "https://greypointindustries.ca/",
+  "https://ca.linkedin.com/company/greypoint-industries",
+  "https://www.rankyc.com/s26/greypoint-industries",
+  "https://www.neweconomies.co/p/y-combinator-spring-2026-batch"
+ ]
+}

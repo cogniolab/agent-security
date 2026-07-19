@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumius — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Lumius</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Fast, smart, accessible 3D ultrasound for everyone</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Healthcare · 3D ultrasound imaging hardware + AI guidance</span>
+    <span><a href="https://www.lumius-imaging.com" rel="noopener">www.lumius-imaging.com</a></span>
+    <span><b>HQ:</b> San Francisco Bay Area (per YC medical-device listings)</span><span><b>Founded:</b> 2025 (inferred from batch timing)</span><span><b>Funding:</b> Y Combinator standard deal; no other rounds disclosed</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Lumius is building an affordable, compact, portable 3D ultrasound system -- a &#x27;3D camera for the body&#x27; -- that renders a live volumetric view with AI assistance instead of the thin 2D slices clinicians must mentally reconstruct today. Existing 3D ultrasound is confined to cardiac/fetal niches at roughly 10x the cost of 2D machines. Initial use case is vascular access (central line placement), with blood clot detection, tumor diagnosis, and biopsy guidance as follow-ons.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The strategy attacks ultrasound&#x27;s real adoption bottleneck: skill. 2D ultrasound is cheap but operator-dependent; Lumius bets that live 3D plus AI guidance de-skills the exam enough to expand who can scan, echoing Butterfly&#x27;s access thesis but with a volumetric differentiator. Starting with vascular access is a sound sequencing choice -- high-frequency, protocolized, clear ROI (fewer complications), and a plausibly lighter regulatory path than diagnostic oncology claims -- before expanding into clot detection and biopsy guidance where reimbursement is richer. The hard question is whether a seed-stage team can hit a price/performance point that GE, Philips, Butterfly, and Exo (which already ships silicon-based portable probes and has 3D ambitions) cannot quickly match; hardware imaging is capital-intensive and incumbents own distribution into hospitals. The plan is coherent but execution risk is among the highest in the batch.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Likely lands with emergency departments, ICUs, and vascular access teams via clinical champions and pilot sites; medical-device sales-led motion gated by FDA 510(k) clearance. Expansion path is procedure-by-procedure (central lines, then DVT/clot, biopsy). Pricing not disclosed; the &#x27;affordable&#x27; positioning implies undercutting cart-based 3D systems, possibly with a device-plus-software-subscription model.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Hardware + contracts</span>
+     <p style='margin:6px 0'>Inferred: sale or lease of the ultrasound device, most plausibly paired with recurring software/AI-guidance subscription per probe (the Butterfly/Exo playbook). Pre-revenue; no pricing published.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>Vertical AI application</span>
+     <span class='tag'>AI depth: proprietary models/hardware</span>
+     <p style='margin:6px 0'>AI is embedded in the imaging pipeline: real-time volumetric reconstruction and on-the-fly guidance that tells minimally trained users what they are seeing and where to go, which is the de-skilling wedge. This is proprietary hardware plus in-house imaging/perception models trained on their own probe data, so improving frontier LLMs neither commoditize nor directly threaten it; the data loop (scans captured per procedure) compounds into better guidance models that new entrants cannot replicate without fleet deployment.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Attacks the genuine bottleneck (operator skill) rather than just price, with a differentiated live-3D approach</li><li>Proprietary hardware + imaging models create real technical depth and a compounding scan-data loop</li><li>Smart beachhead: vascular access is protocolized, high-volume, and complication reduction is an easy economic sell</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Capital intensity and long timelines of imaging hardware are a poor fit for seed-stage cash; will need large follow-on rounds before revenue</li><li>FDA clearance and clinical validation gate every expansion claim (guidance and diagnostic claims are harder than imaging claims)</li><li>Well-funded incumbents and near-incumbents -- Butterfly Network, Exo, Clarius, GE, Philips -- own hospital distribution and can add 3D/AI features</li><li>Cheap 2D plus AI-interpretation software (no new hardware) could deliver 80% of the benefit and undercut the value proposition</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Potentially strong if the 3D probe hardware works at low cost: device IP plus a proprietary volumetric training dataset. Today it is a thesis, not yet a moat -- nothing is cleared or deployed at scale.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Butterfly Network and Exo Imaging (portable, chip-based ultrasound with AI), Clarius, and the incumbent 3D systems from GE (Voluson) and Philips; AI-guidance software players like Caption Health (acquired by GE) attack the same de-skilling problem without new hardware.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>By 2029 Lumius is most likely either an acquisition target for a strategics (GE, Philips, Butterfly) on the strength of its 3D tech, or still mid-slog through clearance and early hospital deployments; independent category leadership requires both a cleared device at a disruptive price and demonstrated outcome data in vascular access. Must go right: hardware cost targets, 510(k) timing, and raising substantial follow-on capital in a hardware-skeptical market.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/lumius" rel="noopener">ycombinator.com/companies/lumius</a> · <a href="https://www.ycombinator.com/launches/QI0-lumius-the-3d-camera-for-the-body" rel="noopener">ycombinator.com/launches/QI0-lumius-the-3d-camera-for-the-bo…</a> · <a href="https://www.lumius-imaging.com/" rel="noopener">lumius-imaging.com/</a> · <a href="https://www.linkedin.com/company/lumius-imaging" rel="noopener">linkedin.com/company/lumius-imaging</a> · <a href="https://www.linkedin.com/posts/y-combinator_lumius-yc-p26-is-building-fast-smart-activity-7460056220280717312-rb7k" rel="noopener">linkedin.com/posts/y-combinator_lumius-yc-p26-is-building-fa…</a></div>
+</div></body></html>

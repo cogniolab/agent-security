@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wealor — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Wealor</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">AI-native platform for wealth managers: a centralized source of truth across wealth, tax, and legal with agents that automate operational work</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Fintech · wealth management operations / RIA back-office AI</span>
+    <span><a href="https://wealor.ai" rel="noopener">wealor.ai</a></span>
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Team:</b> 2 (founders)</span><span><b>Founded:</b> 2026</span><span><b>Funding:</b> $500K raised (YC standard deal)</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Wealor builds a centralized, queryable source of truth for every client at a wealth-management firm, ingesting conversations, financial documents, tax returns, legal documents, custodial systems, and internal workflows. On top of it sit specialized agents — a Tax Planning Agent (reads returns, K-1s, tax lots to prepare conversion and gain-planning analysis), an Estate &amp; Insurance Agent (reviews trusts, beneficiaries, coverage for gaps), and operational agents that execute account opening, subscriptions, and rebalancing across partner portals and legacy systems via APIs and browser automation. Founded by Karim Bouri (ML/software engineer, ex-private-investment structuring; Berkeley/Polytechnique/HEC/ENSAE) and Pierre Depuydt (ex-BCG, Tiffany &amp; Co. finance; Polytechnique/X-HEC/Berkeley).</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The wedge is the operational drudgery of RIAs and multi-family offices — a fragmented, document-heavy workflow spread across custodians, tax, and legal that legacy wealth-tech (Addepar, Orion, Envestnet, Salesforce FSC) records but does not execute. Positioning as the cross-domain data layer plus execution agents (including browser automation against portals that lack APIs) is a sound response to the industry&#x27;s integration mess, and tax/estate analysis is a high-value, fee-justifying deliverable advisors currently outsource or skip. The strategy&#x27;s soundness hinges on two things: whether firms will trust agents with regulated, high-stakes client operations (errors in tax or trading are costly and E&amp;O-liable), and whether Wealor can win distribution before incumbents bolt agents onto their entrenched systems of record — Addepar and Orion own the data relationships Wealor must ingest. Competing against well-funded peers attacking the same RIA-ops problem (e.g., Powder, Farther&#x27;s internal stack, Jump, Zocks on the meeting side) means the differentiator must be execution depth across legacy systems, which is operationally hard to scale firm-by-firm.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Target segment is independent RIAs and multi-family offices with lean ops teams and fragmented tooling. GTM is sales-led with design-partner deployments (typical for regulated, integration-heavy products at this stage), landing with one high-pain workflow (tax planning or account opening) and expanding to the full ops layer. Pricing not public; likely per-advisor or per-firm SaaS with implementation, potentially priced against ops headcount saved (inferred).</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>SaaS subscription</span>
+     <p style='margin:6px 0'>Likely annual per-firm/per-advisor subscription tiered by AUM or seats, possibly with onboarding fees. Inferred — no public pricing; company is very early ($500K raised, pre-scale).</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>Vertical AI application</span>
+     <span class='tag'>AI depth: deep integration</span>
+     <p style='margin:6px 0'>LLMs extract and normalize unstructured financial/tax/legal documents into a structured client graph, and agents act on it — analysis (Roth conversions, gain planning, estate gaps) plus execution via APIs and browser automation across legacy custodial portals. The defensible layer is not the model but the normalized cross-domain client data and the workflow/portal integrations; frontier-model improvement is a tailwind that raises extraction and reasoning quality. Dependence on general-purpose computer-use agents maturing is a double-edge: it enables their execution story but also lowers the barrier for competitors to replicate it.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>High-pain, high-willingness-to-pay vertical: RIA ops are manual, fragmented, and compliance-burdened</li><li>Cross-domain scope (wealth + tax + legal) targets work advisors currently can&#x27;t deliver profitably</li><li>Execution agents (not just chat/copilot) aim at labor replacement, a stronger value claim</li><li>Credible founder pairing of ML engineering and wealth/strategy domain exposure</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Trust and liability barrier: firms are slow to let agents touch client accounts, tax positions, and trades; one error can kill a logo</li><li>Incumbent systems of record (Addepar, Orion, Envestnet, Salesforce FSC) control the data and can ship agent features to their installed base</li><li>Crowded emerging field (Powder, Jump, Zocks, Farther-style AI-native RIAs) with limited visible differentiation yet</li><li>Browser-automation integrations are brittle and scale poorly across heterogeneous custodian/portal stacks</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Potential moat is the accumulated, normalized client data graph and firm-specific workflow integrations — real switching costs if achieved, but nothing proprietary today; the concept is replicable and the moat must be earned deployment by deployment.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Powder (YC-adjacent, doc extraction for advisors), Jump and Zocks (advisor AI meeting/ops), Addepar/Orion/Envestnet adding AI, Salesforce FSC; more broadly AI-native RIAs like Farther building this in-house.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Base case is a solid niche vendor or acquisition target for a wealth-tech platform (Addepar/Orion class) seeking an agent layer; category-winner odds depend on landing enough mid-size RIAs to make its client-data graph the operating layer before incumbents ship credible agents. Must go right: early lighthouse RIA deployments with provable ops-cost reduction, spotless compliance record, and integration coverage across the top custodians.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/wealor" rel="noopener">ycombinator.com/companies/wealor</a> · <a href="https://wealor.ai/" rel="noopener">wealor.ai/</a> · <a href="https://altss.com/companies/yc/wealor" rel="noopener">altss.com/companies/yc/wealor</a> · <a href="https://x.com/ycombinator/status/2060372248201232401" rel="noopener">x.com/ycombinator/status/2060372248201232401</a> · <a href="https://www.neweconomies.co/p/y-combinator-spring-2026-batch" rel="noopener">neweconomies.co/p/y-combinator-spring-2026-batch</a> · <a href="https://pitchbook.com/profiles/company/1366158-07" rel="noopener">pitchbook.com/profiles/company/1366158-07</a></div>
+</div></body></html>

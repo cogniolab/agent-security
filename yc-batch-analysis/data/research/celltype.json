@@ -1,0 +1,30 @@
+{
+ "name": "CellType",
+ "slug": "celltype",
+ "batch_confirmed": false,
+ "batch_note": "CellType is a Winter 2026 (W26) company, not Spring 2026/P26: YC's own LinkedIn post says 'CellType (YC W26)', Silicon Valley Post covers 'celltype-yc-w26-launch', and StartupHub.ai tags it 'YC W2026'. Filed with minimal fields per protocol.",
+ "one_liner": "The agentic drug company — AI agents run the drug discovery pipeline on biological foundation models that simulate human biology",
+ "website": "",
+ "location": "",
+ "team_size": "",
+ "founded": "",
+ "funding": "YC W26; other funding not researched",
+ "sector": "Biotech",
+ "subsector": "AI drug discovery / biological foundation models",
+ "what_they_do": "CellType builds AI agents that run the full drug discovery pipeline on top of biological foundation models (a 27B-parameter model using Cell2Sentence, which translates single-cell gene expression into LLM-learnable sequences, developed with Google DeepMind), aiming to replace animal models and cell lines with computational simulation of human cellular responses. A validated discovery (silmitasertib + low-dose interferon, ~50% antigen presentation increase in unseen neuroendocrine models) is cited. Co-founded by Yale professor David van Dijk (11,000+ citations) and Ivan Vrkic.",
+ "business_strategy": "Not analyzed in depth — company is out of scope for this Spring 2026 batch study (W26 company).",
+ "business_plan_gtm": "",
+ "revenue_model": {"type": "Unknown / pre-revenue", "detail": "Not researched further; AI-biotech norm is pipeline partnerships/milestones or internal asset development (inferred, unverified)."},
+ "ai_strategy": {
+   "classification": "Vertical AI application",
+   "depth": "proprietary models/hardware",
+   "how_they_leverage": "Proprietary 27B biological foundation model (Cell2Sentence) plus agentic pipeline orchestration. Not analyzed further due to batch mismatch."},
+ "critical_analysis": {
+   "strengths": ["Deep academic pedigree (Yale, DeepMind collaboration, published methods)", "Already has a wet-lab-validated discovery signal"],
+   "risks": ["Out-of-scope W26 company; not analyzed"],
+   "moat": "Not assessed.",
+   "competition": "Recursion, Insilico Medicine, Isomorphic Labs, EvolutionaryScale, Noetik and other virtual-cell/AI-discovery players; not assessed in depth."},
+ "outlook_2029": "Not assessed — wrong batch for this study.",
+ "scores": {"market_size": 5, "defensibility": 5, "ai_depth": 5, "team_fit": 5, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/celltype", "https://svpost.com/articles/celltype-yc-w26-launch/", "https://www.linkedin.com/posts/y-combinator_celltype-yc-w26-is-the-agentic-drug-company-activity-7429917670533214208-p-vd", "https://x.com/celltypeinc"]
+}

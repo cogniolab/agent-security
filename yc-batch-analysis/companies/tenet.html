@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tenet (Tenet Industries) — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Tenet (Tenet Industries)</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Low-cost, mass-producible defense systems, starting with strike drones, via design-for-manufacturing</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Industrials &amp; Defense · attritable strike drones / mass-manufacturable munitions</span>
+    <span><a href="https://tenetindustries.com (inferred from YC profile naming; not directly verified)" rel="noopener">tenetindustries.com (inferred from YC profile naming; not directly verified)</a></span>
+    <span><b>HQ:</b> Stockholm, Sweden (founders from KTH Royal Institute of Technology / Stockholm School of Economics)</span><span><b>Team:</b> 4</span><span><b>Founded:</b> 2026</span><span><b>Funding:</b> $500K from Y Combinator (standard deal); no other disclosed funding</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Tenet Industries designs defense systems for mass production from first principles, starting the design process with manufacturability rather than performance specs. Its first product is a kamikaze quadcopter (loitering strike drone) that assembles in two minutes and has half the parts of comparable systems. The plan is to hyperscale the same DFM approach across categories: strike drones, loitering munitions, jammers, radars. YC&#x27;s framing: &#x27;primes build Bugattis; Tenet builds the F-150 for defense.&#x27;</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The wedge is cost-per-effect: Ukraine demonstrated that attritable, mass-produced systems beat exquisite ones on economics, and European rearmament (NATO 2%+ commitments, EU defense funds) creates urgent demand for sovereign, high-volume suppliers. Positioning as the low-cost manufacturer differentiates from both primes (Saab, Rheinmetall) and premium defense-tech (Anduril, Helsing) that still build relatively expensive systems; being Swedish gives EU/NATO procurement access US startups lack. The strategy is sound in thesis but brutal in execution: defense procurement cycles are long, certification is heavy, and a 4-person student-founded team must win against Ukrainian battle-proven drone makers whose costs are already near floor. Sequencing from a simple quadcopter (fast to demo, low certification bar for training/eval sales) toward jammers/radars is logical but capital-intensity rises sharply with each step.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Target buyers are European defense ministries, NATO procurement programs, and primes seeking attritable-systems suppliers; realistic near-term motion is pilot/trial contracts and framework agreements, likely via Sweden&#x27;s defense innovation channels (FMV) and EU programs. Expansion path is category-by-category productization on a shared manufacturing platform. Revenue will be lumpy contract-based.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Hardware + contracts</span>
+     <p style='margin:6px 0'>Unit sales of drones/munitions under government and prime contracts, likely framework agreements with volume pricing; inferred, as no contracts are publicly disclosed yet.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>Robotics / embodied AI</span>
+     <span class='tag'>AI depth: deep integration</span>
+     <p style='margin:6px 0'>Autonomy (navigation, targeting under jamming/GPS-denial) is table stakes for modern strike drones, and their stated approach of solving firmware/software after manufacturability implies in-house embedded autonomy rather than frontier-model dependence. AI is an enabler, not the thesis; the core innovation is design-for-manufacturing. They are largely insulated from frontier-lab dynamics but must keep pace with rapidly evolving electronic-warfare countermeasures.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="94" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">4</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="94" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">4</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Correct macro thesis: attritable mass beats exquisite systems, and Europe is structurally short on drone manufacturing capacity</li><li>DFM-first design (2-minute assembly, half the parts) is a real cost and scale advantage if validated</li><li>European domicile is an asset for EU/NATO sovereign procurement</li><li>Cheap to iterate on quadcopters relative to other defense hardware</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Student founding team with no defense procurement experience selling into the most relationship-driven market that exists</li><li>Ukrainian and Baltic drone makers have battle-proven products at extreme cost floors; Anduril/Helsing/STARK are scaling attritable systems with orders of magnitude more capital</li><li>Hardware + certification + export control burn vastly exceeds a YC-scale balance sheet; dependent on raising large rounds quickly</li><li>Munitions regulation and end-user restrictions constrain who they can sell to and slow everything down</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Prospective moat is manufacturing process IP and cost leadership at volume; today there is no moat, as the design philosophy is copyable and incumbents can price-dump.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Anduril (Bolt/Barracuda), Helsing, STARK Defence, Terminal Autonomy and Ukrainian FPV manufacturers, Destinus, plus other YC defense companies (e.g., Ares Industries S24 for low-cost cruise missiles).</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Binary: either lands early European framework contracts and Series A/B capital to become a mid-tier attritable-munitions supplier, or fails to convert pilots before cash runs out and gets acqui-hired by a European defense-tech scale-up. Must go right: a first government contract within ~18 months, a large defense-focused round, and demonstrated unit costs meaningfully below competitors.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/tenet-industries" rel="noopener">ycombinator.com/companies/tenet-industries</a> · <a href="https://yctierlist.com/s26/tenet-industries/" rel="noopener">yctierlist.com/s26/tenet-industries/</a> · <a href="https://nordicdefencesector.com/en/article/y-combinator-backs-swedish-drone-startup" rel="noopener">nordicdefencesector.com/en/article/y-combinator-backs-swedis…</a> · <a href="https://x.com/ycombinator/status/2060843835123736907" rel="noopener">x.com/ycombinator/status/2060843835123736907</a> · <a href="https://www.neweconomies.co/p/y-combinator-spring-2026-batch" rel="noopener">neweconomies.co/p/y-combinator-spring-2026-batch</a></div>
+</div></body></html>

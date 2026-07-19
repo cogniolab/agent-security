@@ -1,0 +1,30 @@
+{
+ "name": "Payna",
+ "slug": "payna",
+ "batch_confirmed": false,
+ "batch_note": "Evidence consistently places Payna in YC Winter 2026 (W26): YC LinkedIn posts label it 'Payna (YC W26)', workatastartup.com lists it as (W26), and yctierlist.com hosts it under /w26/. Not a Spring 2026/P26 company.",
+ "one_liner": "AI licensing and compliance agent for regulated industries (crypto, fintech, lending, insurance)",
+ "website": "",
+ "location": "San Francisco, CA",
+ "team_size": "2",
+ "founded": "2025",
+ "funding": "~$500K (YC standard deal)",
+ "sector": "Legal & Compliance",
+ "subsector": "Regulatory licensing automation / AML-KYC for fintech and crypto",
+ "what_they_do": "Payna automates the filings, renewals, amendments, and regulator follow-ups needed to get and stay licensed across all 50 US states for companies in lending, insurance, mortgage, debt collection, money transmission, and digital assets. It also builds AML/KYC and transaction-monitoring tooling with crypto-native depth (wallet risk scoring, smart-contract-aware monitoring). Founded by Aaron Chen and He Song.",
+ "business_strategy": "Wedge is the painful, spreadsheet-and-law-firm-driven multi-state licensing process — a concrete, budgeted pain with clear willingness to pay. Competes against compliance consultancies and legacy platforms (NMLS workflows, Harbor Compliance-type services) with an agentic automation angle.",
+ "business_plan_gtm": "Sales-led motion targeting Chief Compliance Officers, GCs, and founders at regulated startups; land with licensing, expand into ongoing monitoring/renewals.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: subscription per jurisdiction/license plus ongoing compliance monitoring fees; pricing not public."},
+ "ai_strategy": {
+   "classification": "AI agent product",
+   "depth": "application layer",
+   "how_they_leverage": "LLM agents read regulatory requirements, prepare filings, and chase regulator follow-ups — replacing outside counsel hours. Value rests on encoding 50-state regulatory workflows; base-model improvements help but the regulatory knowledge graph and filing integrations are the real asset."},
+ "critical_analysis": {
+   "strengths": ["Clear, expensive pain point with existing spend to displace", "Recurring, mandatory (non-discretionary) compliance spend"],
+   "risks": ["Errors in filings carry real legal consequences — trust barrier for a 2-person startup", "Crowded compliance-AI field (Greenlite, Norm Ai, Hadrius, Comply-style vendors) and services incumbents"],
+   "moat": "Workflow depth and jurisdiction-specific know-how; modest defensibility until they own systems of record.",
+   "competition": "Harbor Compliance, InnReg, Norm Ai, Greenlite AI, and multiple YC compliance-agent startups."},
+ "outlook_2029": "Plausible steady B2B compliance business or acquisition by a compliance/RegTech platform; winner outcome requires becoming the licensing system of record before incumbents add AI.",
+ "scores": {"market_size": 5, "defensibility": 4, "ai_depth": 4, "team_fit": 5, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/payna", "https://www.workatastartup.com/companies/payna", "https://www.yctierlist.com/w26/payna/", "https://www.zeitgeist.bot/company/payna", "https://pitchbook.com/profiles/company/1366632-46"]
+}

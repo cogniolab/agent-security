@@ -1,0 +1,30 @@
+{
+ "name": "The Hog",
+ "slug": "the-hog",
+ "batch_confirmed": false,
+ "batch_note": "Evidence indicates Fall 2025 (F25), not Spring 2026: LinkedIn company page is 'The Hog (YC F25)', Work at a Startup lists it as F25, founded 2025, and its Launch YC post dates to November 2025 (pre-Spring-2026 batch). Appears to be misassigned to the P26 chunk.",
+ "one_liner": "AI-native go-to-market command center unifying sales, marketing, and growth",
+ "website": "https://thehog.ai (inferred from LinkedIn handle thehogai; not directly verified)",
+ "location": "San Francisco, CA",
+ "team_size": "",
+ "founded": "2025",
+ "funding": "YC-backed (F25); no other funding publicly disclosed",
+ "sector": "B2B Software",
+ "subsector": "AI GTM orchestration / revenue operations",
+ "what_they_do": "The Hog is a command center where sales, marketing, and growth teams work from the same platform and data. It continuously maps a company's ICP, channels, and opportunities, detects market shifts, and stack-ranks next actions against goals; a related YC profile describes a real-time web intelligence API feeding AI agents and GTM teams. Founded by Hudson Liao (15 years GTM, five-time first growth hire) and Paulo Nascimento (first GenAI hire at Auth0); reportedly 100+ paying customers.",
+ "business_strategy": "Not analyzed in depth because the company is out of scope for the Spring 2026 batch (F25 company). Directionally: it attacks GTM tool sprawl (CRM + outbound + enrichment + analytics) with an AI-native consolidated layer, competing with Clay, 11x, Unify, and HubSpot's AI roadmap; strong operator founder-market fit, but consolidation plays against entrenched CRMs are historically hard.",
+ "business_plan_gtm": "Sales-led/founder-led motion into startup and mid-market GTM teams; 100+ paying customers claimed at launch (Nov 2025).",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred seat/platform subscription typical of GTM software; not publicly detailed."},
+ "ai_strategy": {
+   "classification": "AI agent product",
+   "depth": "application layer",
+   "how_they_leverage": "LLM agents over unified GTM data and real-time web intelligence to recommend and execute pipeline actions; value depends on data integration breadth rather than proprietary models."},
+ "critical_analysis": {
+   "strengths": ["Experienced GTM operator founder with repeat 0-to-1 growth history", "Claimed 100+ paying customers early"],
+   "risks": ["Out-of-scope batch (F25) — not scored against P26 cohort", "Hyper-crowded AI GTM category (Clay, 11x, Unify, Regie, HubSpot/Salesforce AI)"],
+   "moat": "Not assessed in depth; likely thin at this stage, resting on workflow consolidation and data unification.",
+   "competition": "Clay, Unify, 11x, Common Room, MadKudu, HubSpot and Salesforce AI features."},
+ "outlook_2029": "Not assessed (outside the Spring 2026 batch scope).",
+ "scores": {"market_size": 7, "defensibility": 3, "ai_depth": 4, "team_fit": 7, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/launches/OnL-the-hog-ai-native-go-to-market-command-center", "https://www.ycombinator.com/companies/the-hog", "https://www.linkedin.com/company/thehogai", "https://www.workatastartup.com/companies/the-hog", "https://fondo.com/blog/the-hog-launches"]
+}

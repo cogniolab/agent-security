@@ -1,0 +1,30 @@
+{
+ "name": "AgentPhone",
+ "slug": "agentphone",
+ "batch_confirmed": true,
+ "batch_note": "YC company page and multiple sources label AgentPhone as YC P26 (Spring 2026).",
+ "one_liner": "One API to give any AI agent its own phone number with voice and messaging",
+ "website": "https://agentphone.ai/",
+ "location": "",
+ "team_size": "",
+ "founded": "",
+ "funding": "",
+ "sector": "AI Infrastructure",
+ "subsector": "agent telephony / communications infrastructure",
+ "what_they_do": "AgentPhone is the telephony infrastructure layer for AI agents, giving every agent its own phone number to reach people and businesses via calls and messages through a single API. It provisions US and Canadian numbers instantly with voice and messaging built in and handles the compliance overhead. Teams at Google's Agent Development Kit, Replit, Y Combinator, Sim AI, LangChain, and Alchemy are cited as early builders on it.",
+ "business_strategy": "AgentPhone's wedge is a narrow but universal primitive — every agent that needs to call or text people needs a compliant phone number — and it abstracts the notoriously painful telecom stack (number provisioning, voice/SMS, carrier compliance, A2P/10DLC registration) behind one developer API. Positioning as 'the Twilio for agents' is defensible in the near term because compliance and carrier relationships are real, unglamorous barriers that most agent builders won't want to own, and shipping developer-loved primitives with logos like Google ADK, LangChain, and Replit builds credible distribution. The founders' background building AI agent infra on WhatsApp for 280M+ businesses at Meta is a strong signal of domain fit. The central strategic risk is that AgentPhone sits atop Twilio/telnyx-style carriers and competes with those same incumbents moving 'up the stack' toward agents; the moat must come from developer experience, compliance handling, and agent-specific features (identity, call routing, voice integration) rather than the commoditizable underlying connectivity.",
+ "business_plan_gtm": "Target segment is developers and companies building AI agents that need to communicate by phone/SMS; go-to-market is product-led / developer-led adoption via a single self-serve API, seeded by high-signal early adopters (Google ADK, LangChain, Replit, Alchemy). Expansion path runs from number provisioning into a fuller agent-communications platform (voice, messaging, compliance, routing) and international numbers. Pricing posture is most plausibly usage-based (per number + per minute/message), the standard CPaaS model (inferred).",
+ "revenue_model": {"type": "Usage-based", "detail": "Inferred CPaaS-style usage pricing: recurring per-phone-number fees plus per-minute voice and per-message charges, likely with platform/API access fees; exact pricing not disclosed."},
+ "ai_strategy": {
+   "classification": "Agent infrastructure (picks & shovels)",
+   "depth": "application layer",
+   "how_they_leverage": "AgentPhone is not an AI product itself but the communications rail that AI agents ride on; its demand scales directly with agent proliferation and with better base models producing more capable voice/phone agents. It is a beneficiary of frontier-model progress rather than exposed to commoditization, since improving models increase the number of agents needing phone reach. Value is in developer experience, instant provisioning, and abstracted carrier compliance rather than in any proprietary model."},
+ "critical_analysis": {
+   "strengths": ["Universal, clearly-needed primitive (phone/SMS for agents) with a clean single-API developer experience", "Strong early distribution and social proof (Google ADK, LangChain, Replit, Sim AI, Alchemy, YC)", "Founders bring direct, relevant experience building agent messaging infra for 280M+ businesses at Meta", "Compliance and carrier-relationship handling is a real, unglamorous barrier that adds stickiness"],
+   "risks": ["Sits on top of and competes with CPaaS incumbents (Twilio, Telnyx, Vonage, Bandwidth) that can move down-market to agents", "Underlying connectivity is commoditizable; differentiation must come from DX and agent-specific features", "Telecom/A2P compliance and fraud/spam risk from autonomous agents dialing at scale is a regulatory overhang", "Other YC and infra startups are chasing agent-voice/telephony, risking a crowded, price-competitive layer"],
+   "moat": "Moat is early developer mindshare, integrations, and abstracted compliance/carrier relationships; meaningful but not yet deep, since the underlying telephony is commoditized.",
+   "competition": "Competes with Twilio/Telnyx/Vonage/Bandwidth (CPaaS incumbents) and agent-voice platforms (e.g. Vapi, Bland, Retell) plus other YC telephony-for-agents entrants."},
+ "outlook_2029": "Most likely the default agent-telephony API for a meaningful slice of developers, or an acquisition target for a CPaaS incumbent wanting the agent-native layer, with squeeze risk if Twilio/Telnyx ship comparable agent products. What must go right: sustained developer adoption and lock-in, a widening agent-specific feature and compliance moat, and disciplined margins atop commoditized carrier connectivity.",
+ "scores": {"market_size": 7, "defensibility": 5, "ai_depth": 4, "team_fit": 8, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/agentphone", "https://www.ycombinator.com/launches/QNE-agentphone-phone-numbers-for-ai-agents", "https://agentphone.ai/", "https://neuronfeed.com/startups/agentphone"]
+}

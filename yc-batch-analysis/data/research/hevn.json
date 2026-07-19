@@ -1,0 +1,46 @@
+{
+ "name": "HEVN",
+ "slug": "hevn",
+ "batch_confirmed": true,
+ "batch_note": "Search results describe HEVN as founded in 2026 and 'part of Y Combinator's P26 batch'; YC directory page exists (companies/hevn-inc, 'Global bank account for exporters').",
+ "one_liner": "Global USD/multi-jurisdiction business banking and cross-border payments over sponsor banks and stablecoin rails, with API/agent access",
+ "website": "https://gethevn.com/",
+ "location": "",
+ "team_size": "",
+ "founded": "2026",
+ "funding": "Y Combinator (Spring 2026); no other disclosed rounds",
+ "sector": "Fintech",
+ "subsector": "cross-border business banking / stablecoin settlement / agent payments",
+ "what_they_do": "HEVN lets companies — especially exporters, crypto-native, and international businesses — open business accounts with sponsor banks across the US, Europe, the UAE, Latin America, and Puerto Rico, and move money between them in minutes using stablecoin rails as the settlement layer. It supports ACH, wire, SEPA, stablecoin on/off-ramp, and card/balance/statement control via API, and lets users connect Codex or Claude so AI agents can operate accounts and automate payment flows, paperwork, and RFIs.",
+ "business_strategy": "The wedge is the underserved cross-border SMB/exporter segment for whom SWIFT is slow, opaque, and loss-prone — HEVN arbitrages the gap by fronting sponsor-bank accounts in multiple jurisdictions and settling between them on stablecoins. Positioning is 'Mercury for global trade': incumbents (Mercury, Brex) are US-centric, while stablecoin infra players (Bridge/Stripe, Conduit) sell APIs rather than a banking surface. The agent-access angle (connect Claude/Codex to your bank account) is a differentiated but early bet that agentic finance ops becomes real demand. The structural weakness is that HEVN owns no licenses or rails of its own — it is a UX and orchestration layer over sponsor banks and stablecoin issuers, which is exactly the layer Stripe/Bridge, Airwallex, and the sponsor banks themselves can compress. Sound as a fast-revenue wedge; durability depends on either licensing depth or network lock-in neither of which is yet evident.",
+ "business_plan_gtm": "Target: exporters, crypto-native startups, and international companies needing US/UAE/Swiss accounts (marketing promises accounts in ~2 days). Self-serve onboarding plus API-led adoption for programmatic users; agent integrations (Claude/Codex) court the AI-startup crowd. Expansion path: more corridors/jurisdictions, then treasury, FX, and cards. Pricing not public; likely per-transfer/FX spread.",
+ "revenue_model": {"type": "Transaction & take-rate", "detail": "Inferred: FX spread and per-payment fees on cross-border transfers plus on/off-ramp conversion fees, possibly a monthly account/platform fee. Not stated publicly in the sources found."},
+ "ai_strategy": {
+  "classification": "AI-enabled service",
+  "depth": "application layer",
+  "how_they_leverage": "AI is a feature, not the core: agents automate routine payments, compliance paperwork, and RFI responses, and MCP-style connections let Claude/Codex control accounts programmatically. The core value is banking/rail orchestration; better base models make their agent features cheaper to build but also make them trivially replicable by any fintech, so AI confers little standalone advantage here."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Real pain: cross-border SMB payments remain slow and lossy, and stablecoin settlement is a genuine 10x on speed for many corridors",
+   "Multi-jurisdiction account footprint (US, EU, UAE, LatAm, Puerto Rico) is operationally hard to assemble and valuable to exporters",
+   "Early positioning for agent-operated finance, aligned with where B2B fintech demand is heading"
+  ],
+  "risks": [
+   "No proprietary licenses or rails — sponsor-bank dependence means margin squeeze and existential de-platforming risk (see Synapse collapse precedent)",
+   "Crowded space: Stripe/Bridge, Airwallex, Conduit, and YC peers (Infinite, Sponge) attack overlapping corridors; stablecoin settlement is rapidly commoditizing",
+   "Compliance/AML burden across five-plus jurisdictions is very heavy for a seed-stage team; one bad cohort of customers can kill banking relationships",
+   "Agent-controlled bank accounts raise security and liability questions regulators have not resolved"
+  ],
+  "moat": "Thin today: the moat would have to come from corridor breadth, compliance track record, and becoming the default agent-banking integration; none of these are defensible yet against better-capitalized players.",
+  "competition": "Airwallex, Mercury, Brex (business banking); Stripe/Bridge, Conduit, Fern (stablecoin cross-border infra); YC peers Infinite (B2B stablecoin processing) and Sponge (agent money accounts, S26)."
+ },
+ "outlook_2029": "Most likely squeezed into a niche (specific corridors like UAE/LatAm exporters) or acquired by a larger cross-border player for its jurisdictional footprint and book of SMB customers. To beat that, they must convert the agent-banking bet into real distribution before Stripe-scale players standardize it, and survive the compliance grind that kills most sponsor-bank fintechs.",
+ "scores": {"market_size": 8, "defensibility": 4, "ai_depth": 3, "team_fit": 5, "overall_promise": 5},
+ "sources": [
+  "https://www.ycombinator.com/companies/hevn-inc",
+  "https://gethevn.com/",
+  "https://gethevn.com/crypto-fiat",
+  "https://hevn.finance/"
+ ]
+}

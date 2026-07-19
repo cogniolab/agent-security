@@ -1,0 +1,23 @@
+{
+ "name": "Mango Medical",
+ "slug": "mango-medical",
+ "batch_confirmed": false,
+ "batch_note": "Winter 2026 (W26), not Spring 2026/P26. Confirmed by LinkedIn company branding 'Mango Medical (YC W26)', a 'Mango Medical YC Launch Video W26' on YouTube, and third-party profiles. Note the chunk one-liner ('surgeons plan and rehearse complex procedures digitally') loosely paraphrases this company's actual product: agentic AI planning for orthopedic surgery.",
+ "one_liner": "Foundation models / AI agents for planning orthopedic surgery",
+ "website": "",
+ "location": "",
+ "team_size": "3 founders (per YC materials)",
+ "founded": "2025 (inferred from W26 batch timing)",
+ "funding": "Y Combinator (W26); ~$600K ARR reported and an 8-figure letter of intent from a top orthopedic company",
+ "sector": "Healthcare",
+ "subsector": "agentic surgical planning (orthopedics)",
+ "what_they_do": "Mango Medical builds AI agents that ingest CT scans and X-rays and return a full surgical plan -- implant sizing and approach -- via API in seconds to minutes instead of the multi-day turnaround of specialized planning-engineering teams, starting with shoulder replacements. Customers are orthopedic implant companies; the company is pursuing FDA 510(k) clearance. CEO Adrian Kilian (dentistry/maxillofacial surgery research) and CTO Jorge Padilla Perez (contributor to the original U-Net paper).",
+ "business_strategy": "",
+ "business_plan_gtm": "",
+ "revenue_model": {"type": "API & platform fees", "detail": "Implant companies submit scans through Mango's API and pay for returned plans; consistent with the reported ~$600K ARR. Not analyzed further; out of assigned batch scope (W26)."},
+ "ai_strategy": {"classification": "Vertical AI application", "depth": "deep integration", "how_they_leverage": "Proprietary imaging/segmentation models plus agentic planning over CT/X-ray data. Not analyzed further; out of assigned batch scope."},
+ "critical_analysis": {"strengths": [], "risks": [], "moat": "", "competition": ""},
+ "outlook_2029": "",
+ "scores": {"market_size": 6, "defensibility": 6, "ai_depth": 7, "team_fit": 7, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/mango-medical-inc", "https://www.ycombinator.com/launches/PgQ-mango-medical-taking-the-guesswork-out-of-orthopedic-surgeries-with-agentic-planning", "https://www.linkedin.com/company/mangomedical", "https://www.youtube.com/watch?v=mjmshBnjOBk"]
+}

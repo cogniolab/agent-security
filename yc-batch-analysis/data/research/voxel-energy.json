@@ -1,0 +1,41 @@
+{
+ "name": "Voxel Energy",
+ "slug": "voxel-energy",
+ "batch_confirmed": false,
+ "batch_note": "Not a Spring 2026 (P26) company. Multiple sources place Voxel Energy in YC Winter 2026 (W26): yctierlist.com lists it under /w26/ (that site uses /s26/ paths for Spring 2026), W26 batch databases include it, and coverage describes it within the W26 energy-infrastructure cohort. Included per chunk assignment but batch evidence points clearly to W26.",
+ "one_liner": "Energy-independent data centers: on-site solar plus second-life EV batteries with a novel DC microgrid architecture",
+ "website": "",
+ "location": "",
+ "team_size": "3",
+ "founded": "2025",
+ "funding": "YC W26; no separate round publicly disclosed",
+ "sector": "Energy & Climate",
+ "subsector": "off-grid DC-native data center power (solar + second-life EV batteries)",
+ "what_they_do": "Voxel Energy builds vertically integrated, DC-native generation and storage systems that power data centers off-grid with on-site solar and repurposed second-life EV batteries, bypassing multi-year utility interconnection queues. Their DC microgrid architecture claims ~4% conversion losses vs up to ~30% in legacy AC-based approaches; a prototype is live running off-grid compute, with thousands of acres reportedly under contract. Founders: Casey Spencer (CEO, ex-Tesla Autopilot PM), Max Pfeiffer (CTO, ex-Tesla, founded EV maker Maxwell Vehicles), Evan Schmidt (COO, commercial/data center projects).",
+ "business_strategy": "Wrong-batch company; analysis kept minimal per protocol. In brief: strong thesis (AI power demand vs 5-year grid queues) and differentiated cost angle via second-life EV battery supply, competing with gas-turbine behind-the-meter players (Crusoe, ProEnergy-based builds) and modular data center power startups; execution risk is classic energy-infra capital intensity for a 3-person team.",
+ "business_plan_gtm": "Likely land-plus-power development contracts with compute buyers/neoclouds needing fast time-to-power; hardware plus long-term power/colocation contracts. (Minimal analysis — out of assigned batch.)",
+ "revenue_model": {
+  "type": "Hardware + contracts",
+  "detail": "Inferred: build-own-operate or build-transfer of powered data center capacity, monetized via long-term power/colocation contracts."
+ },
+ "ai_strategy": {
+  "classification": "AI compute & energy infrastructure",
+  "depth": "proprietary models/hardware",
+  "how_they_leverage": "Not an AI software company; it supplies power infrastructure for AI compute demand. Proprietary DC microgrid hardware architecture is the core technology."
+ },
+ "critical_analysis": {
+  "strengths": ["Rides the strongest infrastructure tailwind of the decade (AI power demand vs interconnection delays)", "Second-life EV batteries give a structural cost edge; ex-Tesla hardware team fits"],
+  "risks": ["Extreme capital intensity vs team size and YC-scale funding", "Solar+storage 24/7 economics for dense AI loads are unproven vs on-site gas; second-life battery reliability/warranty risk"],
+  "moat": "Not assessed in depth — out of assigned batch. DC-native architecture and battery supply relationships are the claimed edge.",
+  "competition": "Crusoe, Sesame/gas behind-the-meter developers, Verrus, modular DC power startups, and utilities' own fast-track programs."
+ },
+ "outlook_2029": "Not assessed in depth — W26 company, outside this research scope.",
+ "scores": {"market_size": 8, "defensibility": 5, "ai_depth": 3, "team_fit": 7, "overall_promise": 6},
+ "sources": [
+  "https://www.ycombinator.com/companies/voxel-energy",
+  "https://www.ycombinator.com/launches/PIb-voxel-energy-rapidly-deployed-data-centers-power-included",
+  "https://yctierlist.com/w26/voxel-energy/",
+  "https://www.founderland.ai/articles/voxel-energy-launches-off-grid-solar-data-centers-with-repur-mmlz7xrd",
+  "https://www.linkedin.com/posts/y-combinator_voxel-energy-builds-data-centers-coupled-activity-7422322571683000320-zlvW"
+ ]
+}

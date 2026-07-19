@@ -1,0 +1,57 @@
+{
+ "name": "ProjectX",
+ "slug": "projectx",
+ "batch_confirmed": true,
+ "batch_note": "YC directory page, lemstudio 'YC Spring 2026' listing, founder LinkedIn 'ProjectX (YC P26)', yctierlist.com/s26/projectx/, and YC's own X posts about InfinityOS.",
+ "one_liner": "InfinityOS: an agent-native cloud operating system for heavy parallel workflows on the web",
+ "website": "https://projectx.cloud/",
+ "location": "Not clearly stated publicly (team of 6; founding team of Indian origin, product launched from YC/SF context)",
+ "team_size": "6",
+ "founded": "2022 (company origins); YC P26 in 2026",
+ "funding": "YC-backed; no other funding publicly disclosed",
+ "sector": "AI Infrastructure",
+ "subsector": "agent-native cloud OS / GPU-backed virtual workspaces",
+ "what_they_do": "ProjectX built InfinityOS, a web-based cloud operating system where every app runs on its own isolated compute — including MIG-sliced A100/H100 GPU partitions per app — inside one shared workspace and filesystem. Users can run Windows and Linux desktop apps (Isaac Sim, Blender, parallel agents) from any thin device (Chromebook, iPad, phone), and AI agents are first-class citizens that work alongside humans in the same environment. Founders: Rounak Adhikary (CEO), Bishal Karmakar (CTO), Sourya Majumder (COO), building since 2022.",
+ "business_strategy": "The bet is that agentic computing breaks the local-device paradigm: agents need many parallel, isolated, GPU-backed environments, and humans need to supervise them from anywhere — so the OS should live in the cloud. The wedge (run any desktop app with dedicated GPU on any device) attacks VDI/cloud-PC incumbents (Windows 365, AWS WorkSpaces, Shadow) with a more radical per-app-isolation architecture, while the agent-native framing differentiates from agent-sandbox infra (E2B, Modal, Daytona) that offers headless containers rather than a human-usable OS. Strategically ambitious but diffuse: they are simultaneously competing in cloud gaming/VDI, GPU workstations, and agent infrastructure, three markets with different buyers. The capital intensity of GPU-backed sessions and dependence on NVIDIA supply make unit economics the central question; the strategy is sound only if they focus on one beachhead (likely agent-heavy dev teams or GPU workstation users) instead of a general OS-for-everyone narrative.",
+ "business_plan_gtm": "Live product (infinity.projectx.cloud) with self-serve signup for individuals plus an enterprise track — a PLG-with-enterprise-overlay motion. Likely initial segments: developers/robotics and 3D users needing on-demand GPU desktops, and teams running fleets of parallel agents. Pricing not publicly detailed; compute-based pricing is the natural posture.",
+ "revenue_model": {
+  "type": "Usage-based",
+  "detail": "Inferred: subscription plus metered compute/GPU-hours per workspace (standard for cloud-PC/GPU-desktop products); enterprise contracts for teams. Not publicly stated."
+ },
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "deep integration",
+  "how_they_leverage": "The AI value is architectural rather than model-based: an execution substrate where agents get real desktops, GPUs, and a shared filesystem — solving isolation, parallelism, and human-agent co-presence rather than intelligence. They are model-agnostic and benefit as frontier agents get more capable and demand more compute environments; the risk is that OS-layer players (Microsoft) or agent-sandbox infra add the same capabilities. Proprietary systems work (MIG GPU slicing per app, unified workspace/filesystem across Windows and Linux) is genuinely hard infrastructure, not a wrapper."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Deep, hard-to-replicate systems engineering (per-app hardware-isolated GPU slicing, cross-OS unified workspace) built since 2022",
+   "Positioned on a secular trend: parallel agent workloads need isolated cloud environments, and thin-client demos (iPad running Blender 4K) are viscerally compelling",
+   "Model-agnostic infrastructure that gains value as agents proliferate rather than being squeezed by frontier labs"
+  ],
+  "risks": [
+   "Brutal capital intensity: dedicated A100/H100 slices per app session make margins and pricing hard against hyperscaler-subsidized VDI",
+   "Competes on multiple fronts at once — Microsoft Windows 365/Azure, AWS WorkSpaces, cloud-gaming PCs, and agent-sandbox startups (E2B, Modal, Daytona, Morph) — with an unclear first buyer",
+   "'New OS' adoption asks users to change fundamental habits; distribution is historically the graveyard of OS challengers",
+   "If agent workloads standardize on headless containers, the human-usable desktop layer may prove unnecessary for the biggest workloads"
+  ],
+  "moat": "Moderate: real systems-engineering depth and a head start on agent-native UX, but no data or network moat yet; hyperscalers could replicate the architecture if the market proves out.",
+  "competition": "Microsoft Windows 365/Azure Virtual Desktop, AWS WorkSpaces, Shadow/Paperspace-style cloud PCs; on the agent side E2B, Modal, Daytona, Browserbase/Morph and other YC agent-sandbox companies."
+ },
+ "outlook_2029": "Most likely: a niche but valuable GPU-workspace/agent-environment platform for technical teams, or acquisition by a hyperscaler/GPU cloud wanting an agent-native desktop layer; low-probability, high-magnitude path to being the default 'computer for agents.' Must nail one beachhead segment and prove unit economics on shared GPU infrastructure before hyperscalers move.",
+ "scores": {
+  "market_size": 8,
+  "defensibility": 6,
+  "ai_depth": 7,
+  "team_fit": 6,
+  "overall_promise": 6
+ },
+ "sources": [
+  "https://www.ycombinator.com/companies/projectx",
+  "https://projectx.cloud/",
+  "https://yctierlist.com/s26/projectx/",
+  "https://www.founderland.ai/articles/yc-backed-projectx-launches-infinity-the-multi-agent-operati-mosfsfvf",
+  "https://x.com/ycombinator/status/2059741438502396315",
+  "https://lemstudio.co/yc-companies/projectx-31507"
+ ]
+}

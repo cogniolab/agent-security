@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apollo Atomics — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Apollo Atomics</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Small modular nuclear reactors to power AI data centers; $24M seed, 20+ GW of LOIs</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Energy &amp; Climate · compact nuclear (SMR) for data centers</span>
+    <span><a href="https://www.apolloatomics.com/" rel="noopener">www.apolloatomics.com</a></span>
+    <span><b>HQ:</b> Cambridge, MA</span><span><b>Founded:</b> 2026</span><span><b>Funding:</b> $24M seed backed by Sam Altman, with Genesis Fund, Intuition, New Era Ventures, Paperjet Ventures, and US NSF support</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Apollo Atomics builds the most compact pressurized water reactors, targeting the highest uptime and sub-24-month deployment for data centers, industrial heat, and electricity. By redesigning one component of standard PWR technology — the steam generator — the plant becomes roughly 40x / an order of magnitude smaller, turning a decade-long construction project into a factory-built machine that fits on a truck. Customers are data center operators and hyperscalers sourcing 24/7 firm power for 2028–2035; the company claims 20+ GW of signed LOIs and plans a 1 MW demonstrator in 2027.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The strategic insight is regulatory and supply-chain conservatism as a feature: instead of novel coolants (Oklo&#x27;s fast reactor, Aalo&#x27;s sodium-cooled XMR), Apollo keeps the PWR architecture regulators have licensed for 60 years and miniaturizes one component, which should compress NRC licensing risk while still achieving factory-built economics. The wedge — AI data center firm power — is currently the strongest demand signal in energy, and 20 GW of LOIs (however soft LOIs are) plus a Sam Altman-backed $24M seed buys credibility with hyperscalers. Sequencing is sensible: MIT research collaboration and a 1 MW demonstrator in 2027 before commercial units in 2028–2035. The honest caveat: they are years behind Oklo, Aalo (achieved criticality July 2026), X-energy and Kairos, capital requirements are in the billions, and LOIs convert to revenue only after licensing — the single hardest gate in the industry. As a venture bet it is well-constructed; as a business it is a decade-long execution gauntlet.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Direct enterprise/infrastructure sales to hyperscalers and data center developers signing long-horizon power agreements (LOIs now, PPAs/deployment contracts later); DOE/NSF and university partnerships de-risk the technical path. Expansion into industrial heat markets after the data-center beachhead. Effectively a milestone-driven capital-markets motion as much as a sales motion.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Hardware + contracts</span>
+     <p style='margin:6px 0'>Inferred: long-term power purchase agreements and/or reactor sales plus fuel and O&amp;M contracts; pre-revenue until a licensed unit operates, with LOIs as pipeline evidence.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>AI compute &amp; energy infrastructure</span>
+     <span class='tag'>AI depth: proprietary models/hardware</span>
+     <p style='margin:6px 0'>Apollo does not apply AI so much as sell the scarcest input of the AI buildout: firm 24/7 power. Its thesis is levered to continued frontier-model scaling and data center demand — if AI compute demand plateaus or grid/gas alternatives win, the premium for behind-the-meter nuclear shrinks. Proprietary value is in reactor engineering (compact steam generator design), not software.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="212" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">9</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="71" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">3</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="212" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">9</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Deep technical founders: MIT nuclear PhD (Assil Halimi) paired with Tesla manufacturing experience (Drew Walker) — exactly the design+production combination SMRs need</li><li>Conservative technology choice (PWR) lowers licensing and fuel-supply risk versus exotic-coolant competitors</li><li>$24M seed with Sam Altman and NSF backing, MIT collaboration, and 20+ GW of LOIs signal unusual early validation</li><li>Rides the strongest structural demand curve in energy (AI data center power)</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>NRC licensing timelines routinely slip years; the sub-24-month deployment claim is unproven and the 2027 demonstrator is only 1 MW</li><li>Requires orders of magnitude more capital than raised; financing risk across market cycles</li><li>Later than well-funded competitors (Oklo public, Aalo at criticality with $100M+, X-energy, Kairos, Last Energy) chasing the same hyperscaler contracts</li><li>LOIs are non-binding; hyperscalers hedge across many power vendors and may default to gas turbines and grid deals this decade</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Real if the compact steam generator design works and gets licensed — nuclear licensing itself becomes the moat (multi-year barrier to entry); until then the moat is team and design IP.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Oklo, Aalo Atomics, X-energy, Kairos Power, Last Energy, NuScale, Radiant; indirectly gas turbines, geothermal (Fervo), and grid PPAs for data centers.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>By 2029 Apollo most likely has a licensed or near-licensed demonstrator and large contracted pipeline but little revenue — a well-funded pre-commercial company, with acquisition by or partnership with a hyperscaler/energy major plausible. Category-winner potential exists given design conservatism and team, but only if licensing stays on schedule and it raises hundreds of millions more. Must go right: 2027 demonstrator on time, NRC pathway progress, and LOI-to-contract conversion.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/apollo-atomics-inc" rel="noopener">ycombinator.com/companies/apollo-atomics-inc</a> · <a href="https://www.ycombinator.com/launches/QXj-apollo-atomics-the-modern-nuclear-company" rel="noopener">ycombinator.com/launches/QXj-apollo-atomics-the-modern-nucle…</a> · <a href="https://www.apolloatomics.com/" rel="noopener">apolloatomics.com/</a> · <a href="https://finance.yahoo.com/sectors/energy/articles/apollo-atomics-announces-research-collaboration-150000203.html" rel="noopener">finance.yahoo.com/sectors/energy/articles/apollo-atomics-ann…</a> · <a href="https://glitchwire.com/news/apollo-atomics-is-building-nuclear-reactors-an-order-of-magnitude-smaller-than-e/" rel="noopener">glitchwire.com/news/apollo-atomics-is-building-nuclear-react…</a> · <a href="https://www.inc.com/lisa-bonos/5-companies-to-watch-from-y-combinators-spring-batch/91365219" rel="noopener">inc.com/lisa-bonos/5-companies-to-watch-from-y-combinators-s…</a></div>
+</div></body></html>

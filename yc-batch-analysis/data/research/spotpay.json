@@ -1,0 +1,23 @@
+{
+ "name": "SpotPay",
+ "slug": "spotpay",
+ "batch_confirmed": false,
+ "batch_note": "SpotPay is YC WINTER 2026 (W26), not Spring 2026: it appears in startground.com's 'YC W26 Batch Overview' and W26 batch databases; its YC launch predates the Spring batch window. Minimal fields per protocol.",
+ "one_liner": "Stablecoin global bank account: one account to receive money from abroad, pay locally, and spend on card",
+ "website": "https://www.ycombinator.com/companies/spotpay",
+ "location": "San Francisco, CA",
+ "team_size": "2 (Thomas Cesare-Herriau, Zsika Phillip)",
+ "founded": "2025",
+ "funding": "YC W26; no additional round publicly disclosed",
+ "sector": "Fintech",
+ "subsector": "stablecoin neobank / cross-border consumer payments",
+ "what_they_do": "SpotPay is a global borderless neobank built on stablecoin rails: one identity-verified wallet per user enabling receiving money from abroad, local payments, a credit card with Apple Pay/Google Pay (even for the unbanked), merchant QR payments with instant on-chain settlement, and yield on balances. Live in 40+ countries within ~2 months of launch, with TPV reportedly growing 43% week-over-week.",
+ "business_strategy": "",
+ "business_plan_gtm": "",
+ "revenue_model": {"type": "Transaction & take-rate", "detail": "Inferred: FX/transfer spread, card interchange, and float/yield on stablecoin balances — not analyzed further as the company is out of scope (W26 batch)."},
+ "ai_strategy": {"classification": "Non-AI", "depth": "thin wrapper", "how_they_leverage": ""},
+ "critical_analysis": {"strengths": [], "risks": [], "moat": "", "competition": "Wise, Revolut, Nubank, Dolarapp, Ualá, stablecoin neobanks (e.g., Bridge/Stripe-powered wallets); not analyzed in depth — out of batch scope."},
+ "outlook_2029": "",
+ "scores": {"market_size": 7, "defensibility": 4, "ai_depth": 1, "team_fit": 6, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/spotpay", "https://www.ycombinator.com/launches/PcV-spotpay-your-global-bank-account", "https://x.com/ycombinator/status/2029995429383831670", "https://startground.com/yc-w26-startups/"]
+}

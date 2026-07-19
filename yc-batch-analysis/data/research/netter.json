@@ -1,0 +1,30 @@
+{
+ "name": "Netter",
+ "slug": "netter",
+ "batch_confirmed": true,
+ "batch_note": "YC directory lists Netter; Extruct P26 batch database and YC page ('AI native Palantir for mid market') confirm Spring 2026 (P26).",
+ "one_liner": "AI-native Palantir for mid-market: helps companies regain control over their data operations",
+ "website": "",
+ "location": "San Francisco, CA",
+ "team_size": "4",
+ "founded": "2026",
+ "funding": "",
+ "sector": "B2B Software",
+ "subsector": "Data platform / operational data intelligence (AI data-scientist agents)",
+ "what_they_do": "Netter is a full-stack data platform powered by 'data scientist' AI agents that help mid-market companies unify and act on data spread across disconnected formats and tools. It brings data-engineering capability to companies without in-house data teams: e.g., centralizing a nursing-home group's invoice-collection workflows (reminders, routing, real-time visibility) and cross-referencing a retail chain's loyalty data with public demographics to build customer segments and trigger targeted promotions. Positioned as 'AI-native Palantir for the mid-market.'",
+ "business_strategy": "Netter's wedge is bringing Palantir-style data integration and operational intelligence downmarket to companies that can never afford Palantir's price, services model, or a data-engineering team, using AI agents to replace the expensive forward-deployed-engineer labor that makes Palantir work. That labor-arbitrage-via-agents thesis is the crux: if agents can do the integration and analysis that previously required human data scientists, the addressable market expands enormously into the mid-market. The horizontal 'any data problem' positioning is both the appeal and the danger: it risks diffuse, project-shaped engagements that look like consulting rather than a repeatable product, so the strategic imperative is to productize a narrow, recurring workflow (e.g., collections or customer segmentation) and expand from there. Against incumbents, they sidestep Palantir/Snowflake/Databricks by targeting a segment those players ignore or over-serve, but they compete with a crowded field of AI-analytics and 'text-to-data' startups. Sound wedge, unproven focus.",
+ "business_plan_gtm": "Target segment is mid-market firms lacking data teams. Motion appears design-partner/services-inflected land (solving a concrete data problem) expanding into a platform subscription. Expansion path: land on one workflow, become the horizontal data layer across the company. Pricing likely platform SaaS plus possible usage; not public.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: platform SaaS subscription, likely with services-heavy onboarding and possible usage-based compute pricing given the agentic data-processing workloads. Not stated publicly."},
+ "ai_strategy": {
+   "classification": "Vertical AI application",
+   "depth": "application layer",
+   "how_they_leverage": "AI 'data scientist' agents automate data integration, cleaning, analysis, and workflow automation that traditionally required human data engineers/analysts. Value comes from orchestrating agents over messy customer data rather than proprietary models, so they ride frontier LLMs. As base models improve, the agents get more capable and cheaper, expanding the mid-market TAM but also lowering barriers for competitors."},
+ "critical_analysis": {
+   "strengths": ["Clear labor-arbitrage thesis: agents replace the expensive forward-deployed engineers that gate Palantir-style value", "Large underserved mid-market that can't afford Palantir or a data team", "Concrete, revenue-relevant use cases already demonstrated (collections, segmentation)", "Small, technical founding team"],
+   "risks": ["Horizontal 'any data problem' scope risks becoming bespoke consulting, not a scalable product", "Crowded space: many AI-analytics / text-to-data / agentic-BI startups plus incumbents moving down-market", "Thin moat if the product is orchestration over frontier LLMs on customer data", "Mid-market data is messy and integrations are long-tail; onboarding cost can crush margins", "Data security/governance expectations rise fast as they touch sensitive operational data"],
+   "moat": "Weak today: value rests on agent orchestration and integrations that competitors can replicate. Durable moat would require proprietary connectors, workflow templates, and accumulated customer data/operational knowledge.",
+   "competition": "Palantir Foundry (upmarket), Snowflake/Databricks + AI layers, and a crowded field of AI-analytics/agentic-data YC and non-YC startups; text-to-SQL and BI-copilot tools."},
+ "outlook_2029": "Most likely either a focused mid-market data-automation product that found one repeatable wedge and scaled, or a services-shaped business that struggled to productize and got squeezed by commoditizing agent tooling. Category-winner odds require narrowing to a defensible recurring workflow and building integration/data moats before competitors and incumbents converge.",
+ "scores": {"market_size": 7, "defensibility": 3, "ai_depth": 4, "team_fit": 5, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/netter", "https://www.extruct.ai/data-room/ycombinator-companies-p26/", "https://startground.com/y-combinator-spring-2026-startups/"]
+}

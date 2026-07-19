@@ -1,0 +1,30 @@
+{
+ "name": "Armature",
+ "slug": "armature",
+ "batch_confirmed": true,
+ "batch_note": "Founder and company LinkedIn pages tagged 'Armature (YC P26)'; listed in Spring 2026 batch roundups (startground.com, extruct.ai P26 data room).",
+ "one_liner": "Observability and testing for 'Agent Experience' (AX): monitor, benchmark and auto-fix how AI agents use your product via MCP and CLI",
+ "website": "https://armature.tech",
+ "location": "San Francisco, CA",
+ "team_size": "3",
+ "founded": "2026",
+ "funding": "YC standard deal; no additional round disclosed publicly",
+ "sector": "Developer Tools",
+ "subsector": "agent-experience observability / MCP & CLI testing",
+ "what_they_do": "Armature helps software companies see and improve how AI agents (Claude Code, Codex, ChatGPT, Cursor, Gemini CLI, etc.) use their products. It runs automated agent sessions against a company's MCP servers and CLIs across major harnesses and models to catch broken workflows, traces sessions to show what the model 'thought' and why it failed, benchmarks a product's AX against competitors, and exposes an MCP so the customer's own coding agents can auto-remediate issues. Customers are B2B software companies whose products are increasingly operated by agents rather than humans.",
+ "business_strategy": "The thesis: as agents become the primary users of software, companies need the AX equivalent of 30 years of UX tooling — analytics, session replay, testing — and nobody owns that category yet. It is a classic 'new interface, new observability layer' wedge (as Datadog was to cloud, FullStory to web). Positioning is early-mover in a category that barely exists, which cuts both ways: no incumbent, but also unproven budget. The sequencing — testing first (concrete, buyable), then analytics/benchmarking, then auto-remediation — is sensible because testing produces immediate, demonstrable failures that create urgency. Key strategic vulnerabilities: MCP itself is young and could be reshaped or absorbed by Anthropic/OpenAI platform tooling; observability incumbents (Datadog, Braintrust, LangSmith) can extend into AX from adjacent budgets; and if agent traffic to a product is small, the pain is speculative. The bet is essentially levered beta on agent-mediated software consumption — right if that trend compounds, stranded if agents converge on browsing UIs instead of MCP surfaces.",
+ "business_plan_gtm": "Sales to product/platform teams at API-first and SaaS companies shipping MCP servers; land with automated AX testing and competitive benchmarking reports (a natural outbound hook), expand into continuous monitoring subscriptions. Likely PLG-ish onboarding (wrap your MCP with their SDK or let them generate a hosted code-mode MCP) plus founder-led sales. Pricing not public.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Not publicly stated; inferred SaaS subscription per monitored MCP/CLI surface with usage-based test-run pricing, mirroring observability-market norms."},
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "application layer",
+  "how_they_leverage": "They orchestrate frontier models as synthetic users — running real agent harnesses through customer workflows — and use trace analysis to explain failures, so their value scales with the diversity of models/harnesses they cover. Cross-customer run data (which tool descriptions, schemas and flows agents succeed on) is the intended compounding loop. They are heavily dependent on frontier labs' interface choices (MCP, code-mode) — improvement in base models helps them (more agent traffic) but labs shipping first-party AX dashboards or self-optimizing MCP tooling could squeeze them."},
+ "critical_analysis": {
+  "strengths": ["Early in a plausibly large new category (AX) with a clear analogy playbook from UX/observability history", "Multi-harness, multi-model test coverage is annoying to build in-house, giving a genuine buy-vs-build case", "Competitive AX benchmarking is a sharp GTM hook that creates fear-driven urgency for buyers", "Founders have relevant depth: Palantir FDE + petabyte-scale observability (Tsuga/Datadog spin-off) and consumer-scale agent deployment (Joko)"],
+  "risks": ["Category timing risk: agent traffic to most products is still tiny, so budget may be 2-3 years behind the pitch", "Anthropic/OpenAI could ship native MCP analytics/testing, commoditizing the core; MCP spec churn is a constant tax", "Adjacent incumbents (Datadog, LangSmith/LangChain, Braintrust, Arize) can bundle AX into existing observability contracts", "Thin technical moat at the application layer — running harnesses and tracing sessions is replicable by a competent team"],
+  "moat": "Weak today; the plausible moat is a cross-customer dataset of agent-failure patterns and AX benchmarks that becomes the industry reference — a data/brand moat that must be raced to before incumbents arrive.",
+  "competition": "LangSmith, Braintrust, Arize/Phoenix, Langfuse (agent observability from the builder side), The Context Company (YC, agent monitoring), MCP-testing OSS tools, and ultimately Datadog's LLM observability suite."},
+ "outlook_2029": "Most likely acquired by an observability or eval platform as AX tooling consolidates into broader suites; standalone category leadership requires agent-mediated usage to become a top-3 traffic channel for mainstream SaaS by 2028 and Armature's benchmark to become the de facto standard. Squeeze risk from first-party lab tooling is the biggest overhang.",
+ "scores": {"market_size": 6, "defensibility": 4, "ai_depth": 5, "team_fit": 7, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/armature", "https://armature.tech/", "https://www.linkedin.com/company/armature-tech", "https://www.zeitgeist.bot/company/armature", "https://startground.com/y-combinator-spring-2026-startups/"]
+}

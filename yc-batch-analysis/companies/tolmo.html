@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tolmo — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Tolmo</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Fleets of AI security agents on a live production knowledge graph that triage, verify, and remediate autonomously</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Security · agentic cloud/application security operations (AI-native CNAPP/ASPM)</span>
+    <span><a href="https://tolmo.com" rel="noopener">tolmo.com</a></span>
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Team:</b> 12</span><span><b>Founded:</b> 2026</span><span><b>Funding:</b> $22M seed led by Accel with Y Combinator participation (out of stealth 2026)</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Tolmo builds a Production Knowledge Graph linking code, infrastructure, deployments, containers, databases, third-party services, and telemetry into one model of a customer&#x27;s production environment. Fleets of AI security agents run on that graph to triage alerts, verify real impact and reachability, and remediate issues autonomously, escalating to humans only when necessary. Pitch: security that keeps up with software &#x27;shipped at Claude Code pace.&#x27; Founded by Pierre Betouin, previously CEO of Sqreen (YC W18, acquired by Datadog) and then head of security products at Datadog.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The wedge is the context problem: security tools drown teams in alerts because they lack production reality (is this vulnerability actually reachable, exploited, or business-critical?). Building the knowledge graph first and putting agents on top inverts the Wiz/CNAPP playbook, positioning remediation, not detection, as the product, which directly matches the 2026 pain of AI-generated code outpacing human security review. A second-time security founder who built and sold Sqreen and ran Datadog security products has rare credibility and buyer access, which explains the outsized $22M Accel seed. The strategic risk is frontal collision with massively resourced incumbents (Wiz-under-Google, Datadog itself, Snyk, plus agentic-SOC startups); Tolmo must prove autonomous remediation is trustworthy enough for production before incumbents bolt agents onto their existing graphs, since they own the data Tolmo must integrate to.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Sales-led motion into cloud-native mid-market and enterprise engineering/security teams, seeded via design partners from the founder&#x27;s Datadog/Sqreen network; CLI and docs suggest a developer-friendly deployment. Expansion from triage/verification into full autonomous remediation across layers. Pricing not public; likely platform subscription scaled by cloud footprint.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>SaaS subscription</span>
+     <p style='margin:6px 0'>Inferred: annual platform subscription priced on environment size (workloads/cloud accounts) with possible usage tiers for agent actions, standard for cloud security platforms; not publicly disclosed.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>AI agent product</span>
+     <span class='tag'>AI depth: deep integration</span>
+     <p style='margin:6px 0'>The differentiation is not the LLM but the substrate: a live production knowledge graph gives agents the context to reason about whole systems instead of isolated events, enabling verified-impact triage and safe automated fixes. Frontier-model improvement raises agent reliability and thus expands how much remediation can be delegated, benefiting Tolmo, while the graph and integration fabric remain proprietary. Dependence on frontier labs for reasoning is real, but the moat is designed to live in data and context, not model weights.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="212" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">9</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="212" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">9</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Elite founder-market fit: Sqreen (YC W18) founder and Datadog security products lead, second-time in exactly this domain</li><li>$22M Accel-led seed provides capital to build a heavy platform most seed startups cannot</li><li>Knowledge-graph-plus-agents architecture targets the real bottleneck (alert fatigue, unverified findings, slow remediation)</li><li>Strong tailwind: AI-generated code volume is exploding the security backlog</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Direct competition with Wiz (Google), Datadog, Snyk, Orca and agentic-SOC players (Dropzone, Prophet, Crogl) who can add agents to existing deployments and data</li><li>Autonomous remediation in production is trust-gated; one bad automated change can end an enterprise relationship</li><li>Building and maintaining a live graph across heterogeneous stacks is heavy integration work with long enterprise sales cycles</li><li>Datadog conflict: the founder&#x27;s ex-employer owns much of the telemetry Tolmo needs and can build the same product</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Moderate and improvable: the production knowledge graph creates data gravity and switching costs once deployed, and remediation trust compounds; but incumbents possess comparable graphs, so the moat depends on agent quality and being first to trusted autonomy.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Wiz/Google Cloud Security, Datadog Security, Snyk, Orca, Upwind; agentic security startups Dropzone AI, Prophet Security, Crogl, Pixee (auto-remediation), and several YC W26/P26 agentic-security companies.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Credible shot at being a category leader in agentic security operations or a premium acquisition by a platform (Datadog, Google/Wiz, CrowdStrike) given founder pedigree and capital; least likely outcome is quiet failure. Must go right: earn production-remediation trust with lighthouse enterprises, outpace incumbent agent features, and keep graph coverage ahead of stack fragmentation.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/tolmo" rel="noopener">ycombinator.com/companies/tolmo</a> · <a href="https://tolmo.com/" rel="noopener">tolmo.com/</a> · <a href="https://www.accel.com/news/our-investment-in-tolmo" rel="noopener">accel.com/news/our-investment-in-tolmo</a> · <a href="https://www.ycombinator.com/launches/R1o-tolmo-secure-your-software-shipped-at-claude-code-pace" rel="noopener">ycombinator.com/launches/R1o-tolmo-secure-your-software-ship…</a> · <a href="https://app.dealroom.co/news/feed/tolmo-raises-22m-from-accel-and-y-combinator-for-ai-security-agents" rel="noopener">app.dealroom.co/news/feed/tolmo-raises-22m-from-accel-and-y-…</a> · <a href="https://docs.tolmo.com/" rel="noopener">docs.tolmo.com/</a></div>
+</div></body></html>

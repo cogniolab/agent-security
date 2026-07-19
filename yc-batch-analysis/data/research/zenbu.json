@@ -1,0 +1,46 @@
+{
+ "name": "Zenbu",
+ "slug": "zenbu",
+ "batch_confirmed": true,
+ "batch_note": "Founder Rob Pruzan's LinkedIn reads 'Founder at Zenbu Labs (YC P26)'; YC directory profile (ycombinator.com/companies/zenbu-2) and startground.com Spring 2026 batch coverage corroborate.",
+ "one_liner": "The extensible IDE for orchestrating coding agents, built for the agent era",
+ "website": "https://zenbu.dev",
+ "location": "San Francisco, CA",
+ "team_size": "1 (solo founder)",
+ "founded": "2026",
+ "funding": "YC standard deal ($500K, inferred); no other rounds disclosed",
+ "sector": "Developer Tools",
+ "subsector": "agent-orchestration IDE / coding-agent GUI",
+ "what_they_do": "Zenbu is an IDE for managing the new complexity coding agents create: running several agents in parallel, reviewing changes nobody wrote by hand, verifying agent work, switching contexts, and tracking the codebase. It is built on Pi, a minimal customizable coding agent, and everything in the IDE — including the agent-management tools — is a plugin, so developers and teams can shape their own workflows rather than adopt a fixed one. Solo founder Rob Pruzan was a Vercel engineer on the Next.js core team and co-authored React Scan (22k GitHub stars, 800k weekly installs); a companion framework, Zenbu.js, enables desktop apps users can modify post-install with their coding agents.",
+ "business_strategy": "The wedge is the orchestration/review surface above coding agents — betting that as agents write most code, the scarce surface shifts from text editing to supervising parallel agents, and that no incumbent IDE is architected for that. The 'everything is a plugin' extensibility bet is a classic VS Code/Emacs playbook: let the ecosystem build the workflows you can't predict, and win on platform gravity. The problem is brutal competitive density: Cursor and Windsurf have massive distribution, Anthropic and OpenAI ship their own agent-native surfaces (Claude Code and its ecosystem, Codex), and the same YC batch contains direct clones of the thesis (Superset — 'open source IDE for the AI agents era' — and Ara). Being built on Pi rather than a proprietary agent is strategically honest (the agent is commoditizing; the harness is the product) but means differentiation rests entirely on extensibility and developer taste — strong open-source credibility helps, yet a solo founder against Cursor's war chest makes distribution, not product, the binding constraint. The most credible path is open-source-led adoption among power users who find Cursor's fixed workflow limiting, then team monetization.",
+ "business_plan_gtm": "Classic dev-tools PLG: free/open distribution to individual developers (leveraging the founder's React Scan audience), community plugin ecosystem as the growth loop, then paid team/enterprise features (shared configs, orchestration at scale) — the standard editor monetization arc (inferred; no public pricing). Target early segment is agent power users running multiple parallel coding agents.",
+ "revenue_model": {"type": "Unknown / pre-revenue", "detail": "No public pricing; almost certainly pre-revenue. Most likely eventual model is freemium per-seat subscription for pro/team tiers plus metered agent compute, following the Cursor pattern (inferred)."},
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "application layer",
+  "how_they_leverage": "Zenbu treats models and agents as commodities (it ships on Pi, a minimal open agent) and invests in the human-supervision layer: parallel-run management, diff review, verification, and context tracking. Improving base models increase agent throughput per developer, which increases the need for exactly this supervisory surface — a structural tailwind. The corresponding risk is that labs and Cursor-class incumbents consider this surface core product and build it natively, leaving extensibility as the only wedge."},
+ "critical_analysis": {
+  "strengths": [
+   "Strong founder open-source distribution: React Scan's 22k stars / 800k weekly installs is a real audience to launch from",
+   "Correct secular thesis: agent supervision/review is becoming the developer's actual job",
+   "Plugin-first architecture can compound via ecosystem contributions a small team couldn't build alone",
+   "Building on a minimal open agent (Pi) avoids wasted effort on the commoditizing layer"
+  ],
+  "risks": [
+   "Hyper-crowded category: Cursor, Windsurf, Claude Code ecosystem, OpenAI Codex, plus same-batch rivals Superset and Ara pursuing the identical 'IDE for the agent era' thesis",
+   "Solo founder versus multi-hundred-million-dollar incumbents; hiring and velocity risk",
+   "IDE switching costs cut against adoption — developers rarely leave their editor for incremental gains",
+   "Monetization in dev tools requires enormous free-user bases before revenue; long capital road"
+  ],
+  "moat": "Thin today; the only plausible moat is a thriving plugin ecosystem and community (platform gravity), which takes years and is winner-take-most against competitors chasing the same ecosystem.",
+  "competition": "Cursor, Windsurf, Anthropic's Claude Code (and its GUI ecosystem), OpenAI Codex, Zed; within YC P26: Superset and Ara — near-identical agent-era IDE positioning in the same batch."},
+ "outlook_2029": "Most likely outcome is acqui-hire by a larger dev-tools/AI player or a beloved-but-niche open tool; the winner scenario requires the plugin ecosystem to hit escape velocity among agent power users before Cursor/labs absorb the orchestration surface. What must go right: rapid open-source adoption converting the founder's audience, early team formation beyond a solo founder, and a monetizable team tier within 18 months.",
+ "scores": {"market_size": 8, "defensibility": 3, "ai_depth": 5, "team_fit": 7, "overall_promise": 5},
+ "sources": [
+  "https://www.ycombinator.com/companies/zenbu-2",
+  "https://www.linkedin.com/in/robert-pruzan/",
+  "https://startground.com/y-combinator-spring-2026-startups/",
+  "https://x.com/RobKnight__/status/2053867901028110592",
+  "https://www.youtube.com/watch?v=Mq8slQnRxYU"
+ ]
+}

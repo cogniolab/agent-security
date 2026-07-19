@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aseon Labs — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Aseon Labs</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Robotic pit-stops (&#x27;Aseon Pods&#x27;) for self-driving cars — a depot-in-a-box that charges, cleans and inspects robotaxis inside their operating zones</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Robotics · autonomous-fleet servicing infrastructure</span>
+    <span><a href="https://aseonlabs.com (inferred from @aseonlabs handle; YC page: ycombinator.com/companies/aseon-labs)" rel="noopener">aseonlabs.com (inferred from @aseonlabs handle; YC page: ycombinator.com/companies/aseon-labs)</a></span>
+    <span><b>HQ:</b> Redwood City, CA</span><span><b>Team:</b> small team (exact size not disclosed; founders incl. Kalligeros and Keene)</span><span><b>Founded:</b> 2025-2026 (P26 timing; not explicitly stated)</span><span><b>Funding:</b> $10M seed led by Crane Venture Partners and others (announced June 2026), plus YC</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Aseon Labs builds parking-space-sized robotic micro-depots (Aseon Pods) that charge, clean and inspect robotaxis directly inside their operating zones, using cameras for inspection and robotic arms to retrieve lost items and clean interiors. Robotaxis today deadhead miles to centralized human-staffed depots several times a day; Aseon claims fleet operations are ~70% of service cost and that its pods cut reset cost by ~50% and deploy in 1-2 days versus 1-2 years to permit and build a depot. Customers are autonomous fleet operators, with pilot deployments in progress.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>This is a classic picks-and-shovels play on robotaxi scaling: rather than compete on autonomy, attack the unautomated operational layer (charging, cleaning, inspection) that dominates unit economics and constrains geographic expansion. The wedge is strong because deadhead miles and depot real-estate are the binding constraints as Waymo/Zoox/Tesla expand to new cities — a 1-2 day deployable pod converts depot capex and permitting time into an opex service. Positioning: no direct incumbent does in-zone automated servicing; the alternatives are operators&#x27; own depots (Waymo self-builds) or charging networks (EVgo partnerships) that don&#x27;t clean/inspect. The founders&#x27; prior company Pushme deployed 5,000 micromobility infrastructure sites across 40 cities before acquisition by TIER-Dott — near-perfect pattern match for distributed urban hardware ops. The strategic risk is customer concentration and bargaining power: there are perhaps 5 robotaxi operators that matter, Waymo prefers vertical integration, and if pods prove valuable operators can copy the concept or squeeze pricing. Site acquisition/permitting for curbside robotic units is also less trivial than pitched.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Direct enterprise sales/pilots with major AV operators (design-partner motion), starting in US robotaxi launch cities; expansion path follows operators into every new metro, then to autonomous trucking/delivery fleets. Likely infrastructure-as-a-service pricing (per-service or per-vehicle-month contracts) rather than hardware sales; pricing not public.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Hardware + contracts</span>
+     <p style='margin:6px 0'>Inferred: recurring per-vehicle or per-service fleet contracts on deployed pods (servicing-as-a-service), possibly with deployment fees — analogous to charging-network economics but with a robotics service layer.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>Robotics / embodied AI</span>
+     <span class='tag'>AI depth: proprietary models/hardware</span>
+     <p style='margin:6px 0'>Value comes from robotic automation — camera-based vehicle inspection (computer vision for damage/cleanliness detection) and manipulator arms for interior cleaning and lost-item retrieval — packaged into deployable hardware. Their data loop is fleet-condition data across thousands of vehicle resets, which could become a maintenance-intelligence asset. They benefit from, rather than compete with, improvements in foundation and VLA models, which make unstructured manipulation (interior cleaning) more tractable; the AV boom is their demand driver.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>$10M seed at batch time signals strong investor conviction; capital matches the hardware ambition</li><li>Founders have directly relevant experience deploying 5,000 urban infrastructure sites (Pushme, acquired by TIER-Dott)</li><li>Attacks the acknowledged bottleneck of robotaxi economics (ops ~70% of cost) with quantified value (50% reset-cost reduction, days-not-years deployment)</li><li>Timing aligns with robotaxi expansion inflection (Waymo multi-city, Zoox, Tesla)</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Extreme customer concentration: a handful of AV operators, several of which (Waymo) prefer vertically integrated depots and could build in-house</li><li>Interior cleaning via robotic arms in unstructured conditions is genuinely hard; failure modes (vomit, damage claims) could gate adoption</li><li>Curbside/parking-space siting still requires city permits, power interconnection and landlord deals — the 1-2 day claim understates site-acquisition friction</li><li>Capital-intensive scaling with utilization risk if robotaxi city expansion is slower than projected</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Moderate potential: dense deployed pod networks in operating zones create location and integration lock-in (hard to displace once fleets route around them), but the concept itself is copyable by well-capitalized entrants or the operators themselves.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Operators&#x27; in-house depots (Waymo), EV charging networks adding fleet services (EVgo, Revel), fleet-servicing startups (e.g., Spiffy&#x27;s fleet ops, Carvana ADESA infrastructure); no identical in-zone robotic pit-stop competitor identified yet.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>If robotaxi fleets scale as projected, Aseon is plausibly a category-defining infrastructure layer or a strategic acquisition by an AV operator or charging network; the bear case is a squeeze between slow fleet growth and operators internalizing servicing. Must go right: convert current pilots into a multi-city contract with at least one top-3 operator and prove interior-cleaning reliability at scale.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/aseon-labs" rel="noopener">ycombinator.com/companies/aseon-labs</a> · <a href="https://techcrunch.com/2026/06/26/this-silicon-valley-startup-has-raised-10m-to-build-pitstops-to-clean-and-charge-robotaxis/" rel="noopener">techcrunch.com/2026/06/26/this-silicon-valley-startup-has-ra…</a> · <a href="https://finance.yahoo.com/technology/articles/aseon-labs-raises-10-million-141538270.html" rel="noopener">finance.yahoo.com/technology/articles/aseon-labs-raises-10-m…</a> · <a href="https://x.com/ycombinator/status/2054245222591373367" rel="noopener">x.com/ycombinator/status/2054245222591373367</a> · <a href="https://thenextweb.com/news/aseon-labs-10m-robotaxi-pit-stop-pods-deadhead-miles" rel="noopener">thenextweb.com/news/aseon-labs-10m-robotaxi-pit-stop-pods-de…</a></div>
+</div></body></html>

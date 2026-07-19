@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pavoot — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Pavoot</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">AI agent for events</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>B2B Software · Event marketing automation / AI agent</span>
+    <span><a href="https://pavoot.com/" rel="noopener">pavoot.com</a></span>
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Team:</b> 2</span><span><b>Founded:</b> 2026</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Pavoot is an AI event manager/agent for in-person events that helps marketing and sales teams turn events into pipeline. Before the event it identifies the attendee profiles most likely to convert and sends personalized invitations; during the event it creates relevant introductions and captures conversations; after the event it surfaces top leads, generates personalized follow-ups, and syncs engagement back into the CRM.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>Pavoot targets the persistent gap between event spend and measurable pipeline — companies pour millions into events because relationships drive revenue, yet attendee conversion is still manual and poorly attributed. The wedge is an end-to-end agent spanning the full event lifecycle (pre/during/post), which is broader than point tools for registration or badge scanning and aims to own the conversion-and-attribution layer that marketers actually care about. Positioning as &#x27;events into pipeline&#x27; aligns with revenue buyers rather than logistics buyers, a smart budget choice. The strategic risk is that this sits adjacent to entrenched event platforms (Cvent, Bizzabo, Luma) and marketing-automation/CRM incumbents (HubSpot, Salesforce) that could add agentic follow-up, and that &#x27;AI agent for events&#x27; is a broad claim requiring proof of real conversion lift and CRM-grade integration to be sticky.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Sales/marketing-led into B2B marketing and sales teams that run field/in-person events; land on lead sourcing and personalized follow-up with CRM sync, expand across the event lifecycle. Early founder-led GTM (used its own platform to run a YC-batch chess tournament as a demo). Pricing undisclosed (inferred SaaS or per-event/seat).</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>SaaS subscription</span>
+     <p style='margin:6px 0'>Inferred: B2B SaaS to marketing/sales teams, likely seat- or per-event/usage-based tied to events run and leads processed. Not explicitly disclosed.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>AI agent product</span>
+     <span class='tag'>AI depth: application layer</span>
+     <p style='margin:6px 0'>Uses AI agents on top of frontier LLMs to source high-fit attendees, personalize invitations/introductions/follow-ups, capture conversations, and sync to CRM. Value comes from workflow orchestration across the event lifecycle plus data enrichment and CRM integration, not proprietary models. As base models improve, personalization quality rises but the capability is broadly replicable — defensibility must come from proprietary attendee/conversion data loops and integrations, not the model itself.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="71" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">3</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="94" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">4</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Revenue-aligned wedge (events-to-pipeline) targeting real, large event budgets</li><li>Full-lifecycle agent is broader and more strategic than point tools</li><li>Technically strong two-founder team (ETH Zurich CS; prior enterprise AI at major banks)</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Broad &#x27;AI agent for events&#x27; scope with thin moat — event platforms (Cvent, Bizzabo, Luma) and CRM/marketing incumbents (HubSpot, Salesforce) can bundle agentic follow-up</li><li>Very early (2 founders, ~0 employees, no disclosed funding) with unproven conversion-lift claims</li><li>Depends on deep CRM and data integrations to be sticky; attribution is hard to prove</li><li>Commoditization risk as generic LLM personalization becomes table stakes</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Thin today — potential moat is proprietary attendee-conversion data loops and deep CRM/event integrations, but none established yet; core capability is replicable.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Cvent, Bizzabo, Luma (event platforms); HubSpot/Salesforce marketing automation; AI SDR/lead-gen agents. Competes on measurable event-to-pipeline conversion and integration depth.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Likely a niche event-marketing AI player — plausible acquisition target for an event platform or CRM/marketing suite if it proves conversion lift and stickiness; risk of being squeezed by incumbents adding agentic features. Must go right: demonstrable pipeline attribution, deep CRM integration, and a proprietary data advantage.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/pavoot" rel="noopener">ycombinator.com/companies/pavoot</a> · <a href="https://www.ycombinator.com/launches/QFK-pavoot-create-event-experiences-that-convert" rel="noopener">ycombinator.com/launches/QFK-pavoot-create-event-experiences…</a> · <a href="https://pavoot.com/" rel="noopener">pavoot.com/</a> · <a href="https://www.linkedin.com/posts/y-combinator_pavoot-yc-p26-is-an-ai-agent-for-events-activity-7457844185166012416-Cysf" rel="noopener">linkedin.com/posts/y-combinator_pavoot-yc-p26-is-an-ai-agent…</a> · <a href="https://yctierlist.com/s26/pavoot/" rel="noopener">yctierlist.com/s26/pavoot/</a></div>
+</div></body></html>

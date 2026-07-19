@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smartbase — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Smartbase</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">AI-native ERP for manufacturers</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>B2B Software · AI-native ERP / manufacturing back-office automation</span>
+    <span><a href="https://smartbase.so/" rel="noopener">smartbase.so</a></span>
+    <span><b>HQ:</b> San Francisco, CA</span><span><b>Team:</b> 2 (co-founders Sam Goldman, CEO, and Taira, CTO)</span><span><b>Founded:</b> 2025</span><span><b>Funding:</b> YC standard deal; no additional round publicly disclosed</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Smartbase builds an AI-native ERP for manufacturers that does the office work rather than just recording it: automating quoting, order entry, purchase-order drafting, supplier data reconciliation, and follow-ups without manual data entry. Customers are small-to-mid manufacturers; the first customer signed a ~$100k annual contract plus a $150k implementation fee, and the company went from $0 to $171k contracted ARR in six weeks.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The wedge is &#x27;the ERP that does the work&#x27; — attacking legacy manufacturing ERPs (Epicor, JobBOSS, Global Shop, Plex) whose users hate them but rarely switch, by leading with labor automation (quoting, order entry) that pays for itself in headcount rather than with a better system of record. This is the right insertion point: quoting/order-entry automation can be sold before a full ERP rip-and-replace, then expand into becoming the system of record — the classic wedge-then-platform sequencing. The $150k implementation fee on the first deal signals a services-heavy, sales-led motion, which is realistic for manufacturing but caps velocity and looks more like vertical-SaaS-plus-services than product-led hypergrowth. Key strategic question is whether incumbents (or well-funded quoting tools like Paperless Parts) bolt on AI agents faster than Smartbase can become trusted enough to own the ledger of record — history says ERP displacement is brutally slow, but AI-doing-the-work is the first genuinely new displacement vector in decades. They cite a $6B vertical with real switching appetite.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Target: SMB/mid-market manufacturers (job shops, custom manufacturers) drowning in manual quoting and order administration. Sales-led with paid implementations; land with quote/order automation, expand toward full ERP replacement. Pricing posture: high-ACV annual contracts (~$100k) plus large implementation fees, per first signed deal.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>SaaS subscription</span>
+     <p style='margin:6px 0'>Annual SaaS contracts (~$100k first deal) plus one-time implementation fees ($150k first deal); over time likely per-site/per-module pricing. Based on publicly reported first-customer economics.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>Vertical AI application</span>
+     <span class='tag'>AI depth: deep integration</span>
+     <p style='margin:6px 0'>AI agents perform the ERP workflows themselves — reading RFQs and drawings to draft quotes, entering orders, drafting POs, reconciling supplier data, chasing terms — rather than offering a copilot beside a legacy ERP. Value scales directly with frontier model improvement (better document understanding and agentic reliability lowers their delivery cost), so they benefit from base-model progress but hold customer-specific process data and the system-of-record position as their own asset. CTO&#x27;s AWS SageMaker inference background supports the enterprise AI infrastructure claim.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Exceptional early monetization: $0 to $171k contracted ARR in six weeks with a ~$250k first deal</li><li>Wedge (quoting/order entry) monetizes labor savings, a budget line far larger than software budgets</li><li>Manufacturing ERP incumbents are old, hated, and slow — genuine displacement appetite</li><li>Complementary founders: repeat CEO plus ex-AWS SageMaker inference engineer</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>ERP replacement cycles are notoriously long; services-heavy implementations limit scaling velocity</li><li>Incumbents (Epicor, ECI, Plex/Rockwell) and quoting specialists (Paperless Parts) are adding AI to entrenched installed bases</li><li>N=1 revenue proof; $171k contracted ARR may rest on one or two customers</li><li>Trust bar for an AI system that autonomously touches orders, POs, and money is very high; one bad error can kill a reference market</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Weak now, potentially strong later: becoming the system of record plus accumulated shop-specific process automation creates classic ERP lock-in, but only after surviving a long, service-intensive land phase.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Legacy manufacturing ERPs (Epicor, JobBOSS/ECI, Global Shop, Plex, NetSuite), modern manufacturing SaaS (Fulcrum), AI quoting tools (Paperless Parts), and multiple YC &#x27;AI ERP/back-office for manufacturing&#x27; peers across recent batches.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Most likely a solid vertical SaaS company in the low tens of millions ARR if implementation can be productized; category-winner upside exists because ERP lock-in is winner-take-most within a niche. What must go right: repeatable sub-90-day implementations, error rates low enough for autonomy, and 20+ reference customers before incumbents&#x27; AI catches up.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/smartbase" rel="noopener">ycombinator.com/companies/smartbase</a> · <a href="https://smartbase.so/" rel="noopener">smartbase.so/</a> · <a href="https://yctierlist.com/s26/smartbase/" rel="noopener">yctierlist.com/s26/smartbase/</a> · <a href="https://startground.com/y-combinator-spring-2026-startups/" rel="noopener">startground.com/y-combinator-spring-2026-startups/</a> · <a href="https://altss.com/companies/yc/smartbase" rel="noopener">altss.com/companies/yc/smartbase</a></div>
+</div></body></html>

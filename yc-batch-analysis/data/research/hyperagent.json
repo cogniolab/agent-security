@@ -1,0 +1,40 @@
+{
+ "name": "Hyperagent",
+ "slug": "hyperagent",
+ "batch_confirmed": "uncertain",
+ "batch_note": "Could not verify a YC Spring 2026/P26 company named Hyperagent via search. Public 'Hyperagent' references resolve to two OTHER entities: (1) hyperagent.com, an agent-building product launched ~April 2026 'by the makers of Airtable' (HN thread 'Hyperagent, Made by the Team at Airtable'), and (2) HyperAgent, Hyperbrowser's (YC-backed, earlier batch) open-source browser-automation framework. No ycombinator.com/companies/hyperagent page, no yctierlist s26 entry, and no P26 batch-list mention surfaced. The chunk's ycarchive-sourced one-liner ('Build AI agents super easily') matches the Airtable-team product, which is not evidently a YC P26 company. Treat with caution.",
+ "one_liner": "Build AI agents super easily (per chunk/ycarchive; identity unverified)",
+ "website": "",
+ "location": "",
+ "team_size": "",
+ "founded": "",
+ "funding": "",
+ "sector": "Developer Tools",
+ "subsector": "no-code / easy AI agent building (unverified)",
+ "what_they_do": "Unverified. If the entity is the hyperagent.com product: a platform where users hand repetitive, clearly defined tasks to autonomous AI agents that learn — each session generates new skills and memories (reviewable or auto-accepted) so agents improve at the user's specific way of working; early-adopter pricing offered 2.5x payment back in credits. However, that product is attributed to the Airtable team and its YC P26 membership could not be confirmed.",
+ "business_strategy": "Not analyzed: company identity and batch membership could not be established with confidence, and analysis of the wrong entity would be misleading.",
+ "business_plan_gtm": "Unknown. The hyperagent.com product uses self-serve subscription with aggressive credit incentives (2.5x credits), suggesting PLG — but attribution to the P26 company is unverified.",
+ "revenue_model": {"type": "Unknown / pre-revenue", "detail": "If hyperagent.com is the right entity, it is a credit-based consumer/prosumer subscription; this attribution is uncertain, so recorded as unknown."},
+ "ai_strategy": {
+  "classification": "AI agent product",
+  "depth": "application layer",
+  "how_they_leverage": "Presumed agent-builder leveraging frontier models with a skills/memory learning loop (per hyperagent.com description); unverified for the P26 entity."
+ },
+ "critical_analysis": {
+  "strengths": ["'Easy agent building' is a large, fast-growing demand pool (if identity holds)"],
+  "risks": [
+   "Identity/batch unverified — all analysis provisional",
+   "Generic agent-builders are the most crowded, commoditized segment of the 2026 landscape (Zapier Agents, Lindy, Relay, OpenAI/Anthropic native agent builders)",
+   "Name collision with Hyperbrowser's open-source HyperAgent framework and an Airtable-team product creates discoverability problems"
+  ],
+  "moat": "Cannot assess; generic agent-building platforms typically have very thin moats.",
+  "competition": "Zapier Agents, Lindy, Relay.app, Gumloop, OpenAI AgentKit-class builders, plus dozens of YC agent-builder startups."
+ },
+ "outlook_2029": "Cannot responsibly project without confirmed identity; category base rate for horizontal 'build agents easily' tools is consolidation or absorption into platform vendors.",
+ "scores": {"market_size": 6, "defensibility": 2, "ai_depth": 3, "team_fit": 3, "overall_promise": 3},
+ "sources": [
+  "https://news.ycombinator.com/item?id=47090865",
+  "https://www.aitoolssme.com/review/hyperagent",
+  "https://www.productmarketfit.tech/p/yc-p26-batch-the-full-breakdown"
+ ]
+}

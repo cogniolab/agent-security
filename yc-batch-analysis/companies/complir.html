@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Complir — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>Complir</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Vanta for physical products — AI compliance infrastructure for global retail</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>Legal &amp; Compliance · product/regulatory compliance automation for physical-goods retailers</span>
+    
+    <span><b>HQ:</b> Copenhagen, Denmark</span><span><b>Team:</b> 13</span><span><b>Founded:</b> 2024</span><span><b>Funding:</b> €1.7M pre-seed (Dec 2025, led by Vendep Capital, with Likeminded, Plug and Play, F-LOG Ventures and retail operators) + YC</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>Complir is an AI-powered compliance platform that lets retailers launch physical products globally without regulation becoming a bottleneck: it unifies product data, matches products against local market-access requirements, and automates labelling, testing requirements, risk scoring, documentation, and regulatory monitoring as products and legislation change. Customers include several leading Scandinavian retailers across textiles, toys, cosmetics, electronics and home goods, including 1,000+-store chain Flying Tiger Copenhagen. Founded 2024 by Gustav Bang, Marc Kaa Brejner, and Tine Kühnel; ~45% monthly growth reported over six months pre-YC.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The &#x27;Vanta for physical products&#x27; framing is apt: like SOC 2 before Vanta, physical-product compliance (CE marking, EU GPSR, ESPR/digital product passports, chemical and toy regulations) is a fragmented, consultant-driven cost center that regulation itself is making dramatically bigger — the EU&#x27;s wave of product rules is a structural tailwind that forces adoption. Complir&#x27;s wedge — forward-deploying with a large anchor retailer (Flying Tiger) and generalizing from its multi-category assortment — gave them breadth (toys, cosmetics, electronics) that category-specific tools lack. Positioning against incumbents is favorable: existing solutions are PLM suites (Centric, Bamboo Rose) where compliance is an afterthought, testing giants (SGS, Bureau Veritas, UL) whose model is per-test services not software, and consultants. Risks in the strategy: retailer software sales are slow and budget-constrained, data integration with messy ERP/PIM systems is heavy per-account work, and the regulatory-content layer must be maintained across dozens of jurisdictions — a services trap if not automated. Sequencing from Nordics to broader Europe before the US is sensible given EU regulatory intensity.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Sales-led, land-and-expand with large multi-category retailers (anchor: Flying Tiger Copenhagen), initially Nordic, expanding across Europe; forward-deployed onboarding suggests high-touch enterprise motion evolving toward productized SaaS. Expansion paths: more categories, more markets per customer, supplier-side network effects, and eventually brands/manufacturers beyond retailers. Pricing not public; likely annual platform fee scaled by SKU/market count (inferred).</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>SaaS subscription</span>
+     <p style='margin:6px 0'>Inferred: annual enterprise subscriptions priced on product catalog size and markets covered, possibly with modules per category/regulation; Vanta-style compliance SaaS economics. Not publicly detailed.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>Vertical AI application</span>
+     <span class='tag'>AI depth: application layer</span>
+     <p style='margin:6px 0'>LLMs parse regulations across jurisdictions, extract requirements, and map them to unified product data — automating what compliance consultants and manual checklists did; continuous regulatory monitoring keeps obligations current. The defensible asset is the structured requirements graph (regulation x category x market) plus per-customer product-data integrations, not the models. Improving base models make regulation parsing easier for everyone, so value accrues to the curated rule base, integrations, and audit-grade workflow — Complir benefits from cheaper extraction while needing to stay ahead on trustworthiness (compliance errors are costly).</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="142" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">6</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Structural regulatory tailwind: EU GPSR, ESPR/digital product passports, and expanding product rules force retailer spend</li><li>Anchor customer (Flying Tiger, 1,000+ stores) and multiple Scandinavian retailers with ~45% monthly growth reported</li><li>Multi-category breadth from day one differentiates vs. niche category tools</li><li>European origin is an advantage in an EU-regulation-driven market; €1.7M + YC provides runway</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>Regulatory-content maintenance across jurisdictions risks a consulting-heavy cost structure; accuracy liability is high</li><li>Incumbent response: SGS/Bureau Veritas/UL and PLM vendors (Centric) could bundle compliance software with existing retailer relationships</li><li>Retail IT budgets are thin and sales cycles slow; ERP/PIM integration burden per account</li><li>&#x27;Vanta for X&#x27; space is crowding (Fuchsia for hardware, category-specific compliance startups); US expansion needs a different regulatory corpus</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Moderate potential: a maintained, audit-trusted regulation-to-requirement knowledge base plus deep product-data integrations create switching costs; no strong network effects yet unless the supplier side is activated.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>Testing/certification incumbents (SGS, Bureau Veritas, UL Solutions, Intertek digital arms), PLM suites (Centric Software, Bamboo Rose), compliance startups like Certivo, Clever Compliance, and YC peer Fuchsia (&#x27;Vanta for hardware&#x27;); Vanta itself if it ever extends beyond infosec.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>Well positioned to be the European leader in retail product-compliance software as digital product passport mandates hit 2027-2030; realistic outcomes are a strong standalone Series B+ company or acquisition by a TIC giant (SGS/UL/Intertek) or PLM vendor. Must go right: productizing onboarding (avoiding the services trap), maintaining regulatory accuracy at scale, and winning 5-10 flagship European retailers before incumbents react.</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://www.ycombinator.com/companies/complir" rel="noopener">ycombinator.com/companies/complir</a> · <a href="https://arcticstartup.com/complir-raises-e1-7m-pre-seed/" rel="noopener">arcticstartup.com/complir-raises-e1-7m-pre-seed/</a> · <a href="https://www.vestbee.com/insights/articles/complir-raises-1-7-m" rel="noopener">vestbee.com/insights/articles/complir-raises-1-7-m</a> · <a href="https://www.vendep.com/post/complir-is-heading-to-y-combinator" rel="noopener">vendep.com/post/complir-is-heading-to-y-combinator</a> · <a href="https://techsavvy.media/en/danish-compliance-scaleup-admitted-to-y-combinator/" rel="noopener">techsavvy.media/en/danish-compliance-scaleup-admitted-to-y-c…</a> · <a href="https://startground.com/y-combinator-spring-2026-startups/" rel="noopener">startground.com/y-combinator-spring-2026-startups/</a></div>
+</div></body></html>

@@ -1,0 +1,57 @@
+{
+ "name": "Korso",
+ "slug": "korso",
+ "batch_confirmed": true,
+ "batch_note": "Listed as YC Spring 2026/P26 on startground.com Spring 2026 roundup and YC directory/launch pages; founded 2026.",
+ "one_liner": "AI agents that execute manufacturing back-office workflows (RFQs, quotes, supplier follow-up) across existing ERP/CRM systems",
+ "website": "https://www.korsoai.com",
+ "location": "Los Angeles, CA",
+ "team_size": "3 (founders Daichi Hiraoka, Alex Liu, Martin Pan)",
+ "founded": "2026",
+ "funding": "YC standard deal; PitchBook/Crunchbase profiles exist but no priced round publicly disclosed",
+ "sector": "Industrials & Defense",
+ "subsector": "Manufacturing back-office agent automation",
+ "what_they_do": "Korso deploys autonomous AI agents that run the coordination work manufacturers still do manually: processing RFQs, generating and following up on quotes, tracking purchase orders, chasing delayed suppliers, and updating customers when production slips. Its 'Atlas' agent executes these workflows while 'Hermes' maps the customer's ERP, CRM, finance, warehouse, and communication systems so agents act with business context. Users describe workflows in plain English; actions pass through verification layers, dry-run validation, and full audit trails.",
+ "business_strategy": "The wedge is well-defined, high-volume clerical coordination (quote-to-order and supplier chasing) in SMB/mid-market manufacturing — work that ERPs record but do not do, and that incumbents like SAP/Epicor/Plex are slow to agentify. Selling execution on top of existing systems rather than replacing the ERP is the right sequencing: it avoids rip-and-replace sales cycles and lets Korso accumulate integration surface (Hermes) that later supports broader workflows. The trust architecture (scoped tools, dry-runs, audit trails) is correctly aimed at a conservative buyer. The strategy is sound but the space is getting crowded fast — multiple YC-adjacent startups target RFQ/quoting automation, and the deep integration work per customer risks a services-heavy motion. Differentiation will depend on which vertical niches within manufacturing they own first; 'intelligence layer for manufacturing' is currently broader than a 3-person team can defend.",
+ "business_plan_gtm": "Sales-led / design-partner motion with SMB and mid-market manufacturers (job shops, contract manufacturers), likely starting with quote/RFQ automation as the entry point and expanding to order tracking and supplier coordination. Pricing not public; likely per-workflow or per-seat subscription with implementation-assisted onboarding (inferred).",
+ "revenue_model": {
+  "type": "SaaS subscription",
+  "detail": "Most likely annual subscription tied to agent workflows or order volume, possibly usage-based per document/transaction processed. Inferred — no public pricing."
+ },
+ "ai_strategy": {
+  "classification": "AI agent product",
+  "depth": "deep integration",
+  "how_they_leverage": "LLM agents on frontier models orchestrated over ERP/CRM/email integrations, with a context-mapping layer (Hermes) and verification/audit scaffolding as the differentiating engineering. Value accrues from integration depth and workflow reliability rather than model IP. Improving base models raise agent reliability (tailwind) but also lower the barrier for competitors and for ERP vendors to build the same; Korso's defense is accumulated system-of-record context per customer."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Large, genuinely underserved market: manufacturing back-offices are manual, email/PDF-driven, and poorly served by software",
+   "Non-disruptive deployment on top of existing ERP/CRM shortens sales cycles vs. system replacement",
+   "Safety/audit architecture matches the risk tolerance of manufacturing buyers",
+   "Integration mapping layer (Hermes) can compound into a durable data asset"
+  ],
+  "risks": [
+   "Crowded emerging category: numerous startups target RFQ/quoting automation and 'AI for manufacturing ops' with near-identical pitches",
+   "ERP incumbents (SAP, Epicor, ECI, Plex) adding agent features could bundle Korso's value away",
+   "Per-customer integration heterogeneity risks a slow, services-heavy scale-up",
+   "Tiny team attacking a broad 'intelligence layer' vision — focus risk"
+  ],
+  "moat": "Weak today; potential moat is per-customer workflow/system context and switching costs once agents run daily operations, but nothing structural yet.",
+  "competition": "YC and adjacent startups in manufacturing quoting/back-office AI (e.g., Quoteflow/Paraform-style RFQ tools, Factory AI plays, Cofactr in procurement), plus ERP incumbents adding AI agents; also horizontal agent platforms deployed into manufacturers."
+ },
+ "outlook_2029": "Base case: a niche vertical-agent vendor with solid mid-market traction in one or two manufacturing segments, or an acqui-hire/acquisition target for an ERP vendor. To be a category winner they must pick a beachhead vertical, prove reliability at scale, and out-execute a crowded field before incumbents bundle agents natively.",
+ "scores": {
+  "market_size": 7,
+  "defensibility": 4,
+  "ai_depth": 5,
+  "team_fit": 5,
+  "overall_promise": 5
+ },
+ "sources": [
+  "https://www.ycombinator.com/companies/korso",
+  "https://www.ycombinator.com/launches/QKn-korso-ai-agents-for-manufacturing",
+  "https://www.korsoai.com/media",
+  "https://startground.com/y-combinator-spring-2026-startups/",
+  "https://www.okreporter.com/how-daichi-hiraoka-took-korso-from-manufacturing-pain-points-to-y-combinator-backing/"
+ ]
+}

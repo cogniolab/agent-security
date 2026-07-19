@@ -1,0 +1,30 @@
+{
+ "name": "Orthogonal",
+ "slug": "orthogonal",
+ "batch_confirmed": false,
+ "batch_note": "Multiple sources (LinkedIn 'YC W26', yctierlist.com/w26/orthogonal/, StartupHub 'yc-w2026', Extruct W26 breakdown) place Orthogonal in Winter 2026 (W26), NOT Spring 2026 / P26. ~5-month-old company as of mid-2026.",
+ "one_liner": "Lets AI agents discover, negotiate, and pay for API services",
+ "website": "https://www.orthogonal.com/",
+ "location": "San Francisco, CA",
+ "team_size": "",
+ "founded": "2025",
+ "funding": "$4.3M seed (June 2026), led by Pantera Capital; backed by Y Combinator, Pioneer Fund, Decasonic, Blast, Outbound, Surreal and others",
+ "sector": "AI Infrastructure",
+ "subsector": "Agent payments / API discovery & orchestration",
+ "what_they_do": "Orthogonal is a unified API layer for AI agents: agents discover, access, and pay for hundreds of third-party APIs through a single MCP server with pay-per-call credits, eliminating API-key management and vendor onboarding. Users get $10 free credits and pay a cent or two per call, no subscriptions. API providers list once and get paid per agent call.",
+ "business_strategy": "Orthogonal is building financial and discovery rails for the emerging agent economy — a classic picks-and-shovels bet that agents will need to transact with services autonomously. The wedge is developer pain: API auth and billing are genuinely broken for agentic workflows, so a single MCP endpoint with metered billing is a sharp entry point. The strategic risk is that this is a thin aggregation layer sitting between agents and API providers, where both MCP standardization (Anthropic) and payment primitives (Stripe agent payments, x402-style protocols) could commoditize or disintermediate the middle. Winning requires becoming the default marketplace with network effects — enough APIs that agents start there, and enough agent demand that providers must list — before larger platforms or the model labs absorb the function.",
+ "business_plan_gtm": "Developer-led / PLG: free credits, single MCP server, self-serve pay-per-call; two-sided marketplace between agent builders and API providers (20-35+ partners incl. Apollo, People Data Labs, Coresignal, Linkup already live). Expansion via more premium API partners and higher agent transaction volume; take-rate on calls.",
+ "revenue_model": {"type": "Transaction & take-rate", "detail": "Usage-based pay-per-call credits with a take-rate/markup on API calls routed through the platform; marketplace economics between agents and API providers."},
+ "ai_strategy": {
+   "classification": "Agent infrastructure (picks & shovels)",
+   "depth": "application layer",
+   "how_they_leverage": "Orthogonal itself is infrastructure, not a model company — it rides the growth of agentic workflows and MCP adoption, providing discovery, billing, and payment rails. Value scales with agent transaction volume and marketplace liquidity rather than model quality. As base models and agent frameworks improve, demand for autonomous API access grows, which is tailwind — but the same platforms (Anthropic MCP, OpenAI, Stripe) could bundle the capability, making commoditization the central risk."},
+ "critical_analysis": {
+   "strengths": ["Real, well-understood pain (agent API auth/billing) with a clean MCP-native solution", "Strong seed ($4.3M, Pantera-led) and fintech-native founders (ex-Coinbase payments, ex-Vercel billing, ex-Google APIs)", "Early two-sided traction (20-35+ API partners) in a fast-growing category"],
+   "risks": ["Thin middle-layer moat — vulnerable to disintermediation by MCP standardization, Stripe/x402 agent payments, or the model labs bundling discovery+billing", "Marketplace cold-start: needs simultaneous agent demand and API supply to reach network effects", "Take-rate compression as API providers and agents route around an intermediary", "Crowded agent-payments cluster (Maven, Sponge, Skyfire, Payman, plus incumbents) racing to be the standard"],
+   "moat": "Currently weak — network effects of a two-sided API marketplace are the only durable moat, and they are not yet established; the technical layer is replicable.",
+   "competition": "Skyfire, Payman, Maven, Sponge (agent payments/finance); Stripe agent payments, x402 protocols, Anthropic MCP registries; other YC agent-infra startups."},
+ "outlook_2029": "Binary: either the default agent-API marketplace with real transaction network effects, or squeezed/acquired as payment and discovery rails get standardized by MCP and large platforms. Must go right: rapid marketplace liquidity and becoming the agent's default entry point before incumbents bundle the function.",
+ "scores": {"market_size": 7, "defensibility": 4, "ai_depth": 4, "team_fit": 7, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/orthogonal", "https://www.orthogonal.com/", "https://www.prnewswire.com/news-releases/orthogonal-raises-4-3m-seed-for-ai-agent-service-discovery-orchestration-and-payments-across-the-internet-302806969.html", "https://yctierlist.com/w26/orthogonal/", "https://www.startuphub.ai/ai-news/claudes-corner/2026/claudes-corner-orthogonal-yc-w2026"]
+}

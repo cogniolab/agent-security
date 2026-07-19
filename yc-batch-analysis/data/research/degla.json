@@ -1,0 +1,30 @@
+{
+ "name": "Degla",
+ "slug": "degla",
+ "batch_confirmed": false,
+ "batch_note": "Degla Inc is a Y Combinator FALL 2026 (F26) company, not Spring 2026/P26. YC directory and Extruct F26 batch list both place it in Fall 2026. Included per chunk assignment but flagged.",
+ "one_liner": "Turns natural language into multi-drone mission execution — state the goal, the system figures out how",
+ "website": "https://degla.ai/",
+ "location": "Boston, MA, USA",
+ "team_size": "2",
+ "founded": "2026",
+ "funding": "YC standard deal (~$500K) inferred; no separate seed disclosed",
+ "sector": "Robotics",
+ "subsector": "autonomous drone fleet orchestration / mission autonomy",
+ "what_they_do": "Degla is an autonomy layer that lets operators describe a mission goal in natural language and then automatically assigns aircraft, defines coverage, coordinates multi-drone movement, and adapts in real time to changing field conditions. Target use cases are search and rescue, emergency response, and infrastructure inspection, where operators lack flight-planning expertise. The pitch is 'state intent, don't babysit drones.'",
+ "business_strategy": "Degla is wedging into the orchestration/software layer above commodity drone hardware, betting that mission autonomy (not airframes) is the scarce capability as drone fleets scale. Choosing civil use cases (SAR, inspection) over defense lets a 2-person team ship faster without ITAR/procurement friction, though it forgoes the larger defense budgets its peers chase. The natural-language interface is a differentiation play against waypoint-based incumbents (DJI FlightHub, Skydio, Auterion), but it is a thin wedge unless the underlying multi-agent coordination is genuinely hard to replicate. Strategy soundness hinges on whether autonomy quality creates lock-in before hardware vendors bundle equivalent software for free.",
+ "business_plan_gtm": "Likely design-partner-led motion with emergency-response agencies and infrastructure asset owners, given the vertical focus. Expansion path runs from single-agency deployments toward a horizontal fleet-autonomy platform across sectors. Pricing posture unstated; most likely per-seat or per-fleet SaaS with usage components. As a tiny F26 team the near-term goal is proving one high-value vertical.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: software subscription for fleet orchestration, possibly usage/per-mission tiers. No public pricing disclosed."},
+ "ai_strategy": {
+   "classification": "AI agent product",
+   "depth": "application layer",
+   "how_they_leverage": "The core value is an agentic planning-and-coordination system that translates a stated goal into concrete multi-drone task allocation and continuously replans against real-time field data. It most likely combines an LLM natural-language front end with domain-specific planning/optimization for the actual coordination. Dependence on frontier labs is moderate for the language layer; durability depends on proprietary coordination logic and operational data loops rather than the base model. As base models improve, the language interface commoditizes and the moat must live in the autonomy stack."},
+ "critical_analysis": {
+   "strengths": ["Rides a real trend: drone fleets scaling faster than skilled operators", "Software-only, capital-light approach lets a 2-person team move fast", "Natural-language UX genuinely lowers the operator-skill barrier"],
+   "risks": ["Very thin team and very early stage; execution risk is high", "Hardware vendors (DJI, Skydio, Auterion) can bundle comparable orchestration and undercut on price", "Civil SAR/inspection buyers have long sales cycles and constrained budgets", "Language-interface layer is easily commoditized as frontier models improve"],
+   "moat": "Weak today; any durable moat must come from proprietary multi-drone coordination and accumulated mission data, neither of which is proven publicly.",
+   "competition": "Skydio, Auterion, DJI FlightHub, and other YC autonomy/drone entrants (e.g. Seeing Systems, Perseus Defense) plus defense-oriented drone-software startups."},
+ "outlook_2029": "Most likely either an early acqui-hire by a drone-hardware or autonomy platform, or a niche player in one civil vertical. To break out it must prove that goal-level autonomy creates real operator lock-in before incumbents commoditize the interface.",
+ "scores": {"market_size": 6, "defensibility": 4, "ai_depth": 5, "team_fit": 5, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/degla-inc", "https://degla.ai/", "https://www.extruct.ai/data-room/ycombinator-companies-f26/"]
+}

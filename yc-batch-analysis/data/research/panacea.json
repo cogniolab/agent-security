@@ -1,0 +1,30 @@
+{
+ "name": "Panacea",
+ "slug": "panacea",
+ "batch_confirmed": true,
+ "batch_note": "YC directory and press explicitly place Panacea in the Spring 2026 batch; YC launch page live; yctierlist /s26/ (Spring 2026) listing.",
+ "one_liner": "AI-native FDA regulatory services: veteran ex-FDA consultants paired with an AI platform to deliver the fastest, lowest-cost path to FDA approval for biotech and medtech.",
+ "website": "https://withpanacea.com/",
+ "location": "San Francisco, CA",
+ "team_size": "",
+ "founded": "2025",
+ "funding": "YC standard ($500K); no other rounds disclosed publicly.",
+ "sector": "Healthcare",
+ "subsector": "FDA regulatory affairs / AI-enabled consulting for biotech & medical devices",
+ "what_they_do": "Panacea sells FDA regulatory services to biotech and medtech companies: experienced FDA consultants (ex-FDA staff with hundreds of filings) work with an internal AI platform that accelerates drafting and managing submissions across all major pathways — IND, NDA, BLA, 510(k), De Novo, PMA, IDE, orphan and breakthrough designations. Pricing is fixed and outcome-based, with payment due on milestone completion, versus the hourly-billing norm of regulatory consultancies.",
+ "business_strategy": "This is the 'AI-enabled services rollup of a consulting category' playbook applied to FDA regulatory affairs: rather than selling software to slow-moving regulatory teams, Panacea sells the outcome (an approved filing) and keeps the AI margin expansion for itself. The wedge is smart because regulatory consulting is high-priced, artisanal, capacity-constrained, and document-heavy — ideal for LLM leverage — and because buyers (resource-strapped biotechs) care about outcome and cost, not tooling. Fixed, milestone-based pricing directly attacks incumbents' (Parexel, ICON, NAMSA, boutique consultancies) hourly model. Key strategic questions: services businesses scale with recruiting scarce ex-FDA talent, not code; quality risk on filings is existential (one botched submission destroys reputation); and the FDA's own AI modernization (May 2026 internal AI expansion) plus pure-software rivals could compress the value of human-in-the-loop review over time. Sound wedge with strong pricing innovation, but the moat must be built via consultant bench and filing-outcome track record.",
+ "business_plan_gtm": "Target: seed-to-mid-stage biotechs and medical-device companies that can't afford big-CRO regulatory retainers. Sales-led motion with fixed-price, milestone-based proposals as the conversion hook; expansion across the client's lifecycle from pre-sub through approval and post-market. Land via founder networks and YC ecosystem.",
+ "revenue_model": {"type": "Services & outcome-based", "detail": "Fixed-price, milestone-gated regulatory service engagements (payment only when milestones complete), with AI driving gross-margin expansion versus hourly consultancies."},
+ "ai_strategy": {
+  "classification": "AI-enabled service",
+  "depth": "application layer",
+  "how_they_leverage": "AI (LLMs over regulatory precedent, guidance documents, and prior filings) drafts and checks submission content while ex-FDA humans own judgment and sign-off — a copilot-inside-a-service model. Improving frontier models raise their margins rather than displacing them near-term, since distribution is trust in the humans; long-term risk is that base models plus public FDA data make pure-software competitors credible."},
+ "critical_analysis": {
+  "strengths": ["Outcome/fixed pricing is a genuine commercial wedge against hourly incumbents", "Regulatory documents are near-ideal LLM substrate: structured, precedent-driven, high-value", "Founder combines MD/MBA with GTM experience at Anterior (healthcare AI)"],
+  "risks": ["Services scaling ceiling: growth requires hiring scarce senior ex-FDA consultants, capping margin and velocity", "Errors in filings carry catastrophic reputational and client-cost consequences", "Competition from both boutique consultancies and regulatory-AI software (e.g., Certara/Cortellis tools, Artos, Weave-style startups) attacking the same documents", "FDA process modernization could shrink billable complexity over time"],
+  "moat": "Modest: proprietary submission templates/precedent corpus and an outcome track record compound slowly; the AI layer itself is replicable. Brand and consultant bench are the real assets.",
+  "competition": "Parexel, ICON, NAMSA and boutique regulatory consultancies; AI-regulatory startups like Artos AI, BioSero-adjacent tools, and YC peers in clinical/regulatory ops automation."},
+ "outlook_2029": "Most likely a profitable, mid-scale AI-enabled regulatory firm or an acquisition target for a CRO seeking AI-native capability; category-winner outcome requires converting the service into productized, repeatable submission software with the consulting as wrapper. Must go right: flawless early filings and consultant recruiting.",
+ "scores": {"market_size": 6, "defensibility": 4, "ai_depth": 5, "team_fit": 6, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/panacea", "https://www.ycombinator.com/launches/QPN-panacea-ai-native-fda-regulatory-services", "https://withpanacea.com/", "https://x.com/ycombinator/status/2056827232098599092", "https://www.founderland.ai/articles/panacea-launches-ai-native-platform-to-accelerate-fda-approv-mpr3h5xm"]
+}

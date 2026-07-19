@@ -1,0 +1,30 @@
+{
+ "name": "Regbase",
+ "slug": "regbase",
+ "batch_confirmed": true,
+ "batch_note": "Co-founder Natalie Aresta-Katz publicly announced joining the Y Combinator Spring 2026 batch on LinkedIn; YC directory profile 'Automating Corporate Compliance, Worldwide' exists.",
+ "one_liner": "AI-native platform that monitors regulatory change worldwide — draft bills, consultations, compliance requirements, even grants — across countries, languages, and hard-to-find government sources.",
+ "website": "",
+ "location": "San Francisco, CA",
+ "team_size": "3",
+ "founded": "2026",
+ "funding": "YC standard ($500K); no other rounds disclosed publicly.",
+ "sector": "Legal & Compliance",
+ "subsector": "global regulatory-change monitoring / horizon scanning",
+ "what_they_do": "Regbase is an AI research platform for legal teams, policy researchers, and government vendors that automatically finds and tracks regulatory developments — enacted laws, draft bills, consultations, compliance requirements, and related sales opportunities like grants — across many countries, languages, and obscure government sources. It automates the multi-jurisdiction tracking work that law-firm research teams do manually today.",
+ "business_strategy": "The wedge digitizes a job the founder personally ran — Natalie Aresta-Katz led a practice research team at Paul, Weiss tracking laws across dozens of countries — which is a credible founder-market-fit story for a genuinely painful, low-glamour workflow. Multi-jurisdiction horizon scanning is a strong LLM use case (multilingual retrieval, summarization, change detection over messy government websites), and incumbents (Thomson Reuters Regulatory Intelligence, LexisNexis, Compliance.ai, smaller regtechs) are expensive, English/US-EU-centric, and slow-moving. The strategic question is wedge-to-platform: monitoring alone is a feature with modest per-seat value and churn risk; durable value requires becoming the system of record for compliance obligations mapped to the customer's business, and possibly the workflow (impact assessment, task routing). The 'sales opportunities/grants' angle hints at a second buyer (gov vendors), which broadens TAM but risks focus. Sound, unflashy wedge; upside depends on depth of the obligation graph they build.",
+ "business_plan_gtm": "Target: in-house legal/compliance teams at multinationals, law-firm research groups, policy consultancies, and government contractors. Sales-led with pilot deployments around specific jurisdictions/topics; expansion by adding jurisdictions, topics, and seats. Pricing not public; likely annual SaaS per team.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Inferred: annual subscription tiered by jurisdictions/topics monitored and seats — the standard regulatory-intelligence model. Not publicly stated."},
+ "ai_strategy": {
+  "classification": "Vertical AI application",
+  "depth": "application layer",
+  "how_they_leverage": "Agentic pipelines (co-founder Ethan Shea, ex-Vercel staff engineer, built agentic infrastructure) crawl and parse multilingual, poorly-structured government sources, then LLMs classify, summarize, and route regulatory changes. Value is in source coverage, extraction reliability, and jurisdiction-specific structuring rather than the models; better base models raise extraction quality and simultaneously lower the barrier for competitors, so coverage breadth and the accumulated regulatory graph are the assets."},
+ "critical_analysis": {
+  "strengths": ["Direct founder-market fit: CEO ran exactly this workflow at Paul, Weiss", "Multilingual, obscure-source coverage attacks incumbents' weakest flank", "Compliance budgets are non-discretionary and growing with regulatory fragmentation"],
+  "risks": ["Crowded regtech field: Thomson Reuters, LexisNexis, Compliance.ai, Plural/FiscalNote, and multiple AI-native startups do regulatory tracking", "Monitoring/alerts alone are churn-prone and hard to price high; may be a feature of GRC suites", "Accuracy stakes are high — a missed regulation is precisely what customers pay to avoid, and LLM extraction errors are hard to eliminate", "Very early (founded 2026, team of 3, little public traction evidence)"],
+  "moat": "Thin now; potential moat is compounding source coverage and a structured, versioned global obligation dataset that would take competitors years to replicate.",
+  "competition": "Thomson Reuters Regulatory Intelligence, FiscalNote/Plural, Compliance.ai, RegAlytics, Datasite-adjacent GRC tools; YC regtech peers across recent batches (e.g., Hadrius, Greenlite in adjacent compliance niches)."},
+ "outlook_2029": "Most likely a niche but sticky regulatory-intelligence vendor or an acquisition for a GRC/legal-information incumbent seeking AI-native coverage; category-winner path requires becoming the obligation system-of-record, not just an alert feed. Must go right: provable coverage/accuracy advantage and early multinational logos.",
+ "scores": {"market_size": 6, "defensibility": 4, "ai_depth": 5, "team_fit": 7, "overall_promise": 5},
+ "sources": ["https://www.ycombinator.com/companies/regbase", "https://www.linkedin.com/posts/natalie-aresta-katz-a60a0416a_super-excited-to-finally-announce-that-activity-7450605867072217089-9k4G", "https://hiretop.com/news-list/regbase-track-global-laws-ai/"]
+}

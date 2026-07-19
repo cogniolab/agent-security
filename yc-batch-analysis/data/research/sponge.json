@@ -1,0 +1,23 @@
+{
+ "name": "Sponge",
+ "slug": "sponge",
+ "batch_confirmed": false,
+ "batch_note": "Sponge is YC WINTER 2026 (W26), not Spring 2026: yctierlist.com hosts it under /w26/, YC's LinkedIn post says 'Sponge (YC W26)', and StartupHub coverage is tagged 'YC W2026'. Minimal fields per protocol.",
+ "one_liner": "Financial infrastructure for the agent economy — the easiest way for AI agents to hold and spend money",
+ "website": "https://paysponge.com/",
+ "location": "San Francisco (inferred)",
+ "team_size": "3 (ex-Stripe Crypto engineers, incl. a Staff Engineer who shipped stablecoin payments)",
+ "founded": "2025",
+ "funding": "YC W26; no additional round publicly disclosed",
+ "sector": "Fintech",
+ "subsector": "agent payments / stablecoin wallets for AI agents",
+ "what_they_do": "Sponge gives AI agents financial identity: wallets, a payment gateway, agent skills, TypeScript SDK, and MCP integration so agents can hold funds and transact autonomously with businesses and other agents across bank accounts, cards, and crypto (Base, Solana, Tempo). Its gateway catalog doubles as a marketplace where API providers compete for agent traffic.",
+ "business_strategy": "",
+ "business_plan_gtm": "",
+ "revenue_model": {"type": "Transaction & take-rate", "detail": "Inferred: take-rate on agent transactions/gateway volume plus platform fees — not analyzed further as the company is out of scope (W26 batch)."},
+ "ai_strategy": {"classification": "Agent infrastructure (picks & shovels)", "depth": "application layer", "how_they_leverage": ""},
+ "critical_analysis": {"strengths": [], "risks": [], "moat": "", "competition": "Skyfire, Payman, Rain's agent control layer, Stripe/Coinbase agent-payment tooling (x402), Nekuda; not analyzed in depth — out of batch scope."},
+ "outlook_2029": "",
+ "scores": {"market_size": 7, "defensibility": 4, "ai_depth": 4, "team_fit": 7, "overall_promise": 5},
+ "sources": ["https://yctierlist.com/w26/sponge/", "https://www.linkedin.com/posts/y-combinator_sponge-yc-w26-is-the-easiest-way-for-agents-activity-7429962929153912832-rBp8", "https://www.ycombinator.com/companies/sponge", "https://paysponge.com/", "https://www.startuphub.ai/ai-news/claude's-corner/2026/claudes-corner-sponge-yc-w2026"]
+}

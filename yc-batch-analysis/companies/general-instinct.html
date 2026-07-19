@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>General Instinct — YC Spring 2026 analysis</title><style>
+:root{color-scheme:light;
+ --surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--baseline:#c3c2b7;--ring:rgba(11,11,11,.10);
+ --s1:#2a78d6;--s2:#008300;--s3:#e87ba4;--s4:#eda100;--s5:#1baf7a;--s6:#eb6834;--s7:#4a3aa7;--s8:#e34948;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#1c5cab;--seq700:#0d366b;
+ --good:#0ca30c;--warn:#fab219;--serious:#ec835a;--crit:#d03b3b;--navy:#0d366b;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}}
+:root[data-theme="dark"]{color-scheme:dark;
+ --surface-1:#1a1a19;--page:#0d0d0d;--ink:#ffffff;--ink-2:#c3c2b7;--muted:#898781;
+ --grid:#2c2c2a;--baseline:#383835;--ring:rgba(255,255,255,.10);
+ --s1:#3987e5;--s3:#d55181;--s4:#c98500;--s5:#199e70;--s6:#d95926;--s7:#9085e9;--s8:#e66767;
+ --seq250:#86b6ef;--seq400:#3987e5;--seq550:#5598e7;--seq700:#9ec5f4;--navy:#9ec5f4;}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);
+ font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;}
+a{color:var(--s1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px;
+ border-bottom:2px solid var(--navy);padding-bottom:6px;display:inline-block}
+h3{font-size:14px;margin:14px 0 6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--ring);
+ color:var(--ink-2);margin-right:6px;background:transparent}
+.tag.acc{border-color:var(--s1);color:var(--s1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.stat{background:var(--surface-1);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.stat .v{font-size:30px;font-weight:650;line-height:1.1}
+.stat .l{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--baseline);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.hdr{background:var(--navy);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+:root[data-theme="dark"] .hdr,{}
+.hdr h1{color:#fff}.hdr .kicker{color:#9ec5f4}
+.hdr a{color:#cde2fb}
+.chart-note{font-size:12px;color:var(--muted);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-2);margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.footer{margin-top:26px;font-size:12px;color:var(--muted)}
+.pill-good{color:var(--good)} .pill-risk{color:var(--crit)}
+</style></head><body>
+<div class="wrap">
+ <div class="small" style="margin-bottom:10px"><a href="../index.html">← Batch overview</a> · YC Spring 2026 one-pager series</div>
+ <div class="hdr">
+  <div class="kicker">Y Combinator · Spring 2026</div>
+  <h1>General Instinct</h1>
+  <div style="font-size:15.5px;margin-top:4px;opacity:.94">Frontier models on edge devices</div>
+  <div style="margin-top:12px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap;opacity:.92">
+    <span>AI Infrastructure · edge AI deployment: model compression, quantization, and offline runtimes</span>
+    <span><a href="https://general-instinct.com/" rel="noopener">general-instinct.com</a></span>
+    <span><b>Team:</b> 2 (founders Bill Jiao and Guanming Wang; inferred from launch posts)</span><span><b>Founded:</b> 2026 (inferred; formed around the P26 batch)</span><span><b>Funding:</b> YC standard deal; no other funding disclosed</span>
+  </div>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="card"><h2>What they do</h2><p style='margin:6px 0'>General Instinct distills, quantizes, and deploys frontier AI models onto constrained edge hardware — Jetsons, mobile NPUs, ARM CPUs, Apple Neural Engine, Snapdragons — for robotics and physical-AI teams that need low-latency, fully offline inference. First product, Instinct Edge, takes a model, a target device, and a latency budget and returns an offline runtime that hits the budget, combining compression recipes, custom CUDA/Metal/ARM NEON kernels, and a continuous data-to-serving pipeline. A cited production deployment runs a multimodal classifier on Jetson Orin NX with 111 ms cold start and 100% of decisions within a 150 ms budget with zero cloud calls.</p></div>
+   <div class="card"><h2>Core business strategy</h2><p style='margin:6px 0'>The wedge targets a real, widening gap: frontier models are designed around datacenter assumptions while robotics/defense/industrial deployments need offline, deterministic-latency inference on whatever hardware fits the power budget. Founders come from robotics and felt the pain firsthand — good founder-problem fit. Positioning is as a neutral deployment layer across heterogeneous chips, versus vendor-specific stacks (NVIDIA TensorRT, Qualcomm AI Hub, Apple CoreML) that only serve their own silicon; the cross-hardware promise is the differentiation. Sequencing via bespoke deployments (services-like) toward a self-serve compiler/runtime platform is the standard playbook (cf. OctoML, which struggled to escape exactly this). Risks to the strategy: chip vendors continually improve free first-party toolchains, open-source (llama.cpp, MLC, ExecuTorch) commoditizes quantization, and small models keep getting better — shrinking the gap they monetize. The counterargument: physical AI demand is exploding and integration/latency-guarantee work is genuinely hard, so a strong team can build a compounding recipes-and-kernels asset.</p></div>
+   <div class="card"><h2>Business plan &amp; go-to-market</h2><p style='margin:6px 0'>Target segment: robotics and physical-AI teams (drones, industrial robots, defense-adjacent), plus mobile/embedded product teams. GTM is founder-led design-partner deployments now, aiming for a repeatable &#x27;model + device + latency budget in, runtime out&#x27; product. Expansion path: per-deployment engagements to platform subscription plus per-device runtime licensing. Pricing not public.</p></div>
+   <div class="card"><h2>Revenue model</h2>
+     <span class='tag acc'>Usage-based</span>
+     <p style='margin:6px 0'>Inferred: likely per-deployment engineering engagements today, evolving toward platform subscription and/or per-device runtime royalties — the standard edge-AI tooling model. Not publicly stated; early revenue likely services-weighted.</p></div>
+  </div>
+  <div>
+   <div class="card"><h2>AI strategy</h2>
+     <span class='tag acc'>Agent infrastructure (picks &amp; shovels)</span>
+     <span class='tag'>AI depth: deep integration</span>
+     <p style='margin:6px 0'>Core IP is model compression (distillation, quantization) plus hand-written CUDA/Metal/NEON kernels and a pipeline that keeps distilled edge models updated from data — genuine systems-level ML engineering, not prompt-layer work. They benefit from frontier progress: every better teacher model increases what can be distilled to the edge, and they sit downstream of all labs rather than depending on one. The threat from model improvement is the opposite one — increasingly capable small open models plus vendor toolchains could make &#x27;good enough&#x27; edge deployment a solved problem without them.</p></div>
+   <div class="card"><h2>Analyst scorecard</h2><svg viewBox="0 0 440 139" role="img" style="width:100%;max-width:440px;height:auto"><rect x="170" y="2" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="2" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="10.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Market size</text><text x="412" y="10.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><rect x="170" y="27" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="27" width="118" height="16" rx="4" fill="var(--s1)"/><text x="162" y="35.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Defensibility / moat</text><text x="412" y="35.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">5</text><rect x="170" y="52" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="52" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="60.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">AI depth</text><text x="412" y="60.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><rect x="170" y="77" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="77" width="189" height="16" rx="4" fill="var(--s1)"/><text x="162" y="85.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Execution readiness</text><text x="412" y="85.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">8</text><rect x="170" y="102" width="236" height="16" rx="4" fill="var(--grid)"/><rect x="170" y="102" width="165" height="16" rx="4" fill="var(--s1)"/><text x="162" y="110.0" text-anchor="end" dominant-baseline="central" fill="var(--ink-2)" font-size="12">Overall promise</text><text x="412" y="110.0" dominant-baseline="central" fill="var(--ink)" font-size="12" font-weight="600">7</text><text x="170" y="137" fill="var(--muted)" font-size="10.5">scale 1–10, analyst estimate</text></svg></div>
+   <div class="card"><h2>Critical assessment</h2>
+     <h3 class="pill-good">Strengths</h3><ul><li>Rides two compounding waves: physical AI/robotics growth and the datacenter-to-edge capability gap</li><li>Deep technical work (custom kernels, latency-budget guarantees) that thin wrapper competitors cannot fake</li><li>Hardware-neutral position across Jetson, NPUs, ARM, Apple silicon — a real gap between vendor-specific stacks</li><li>Founder-problem fit from robotics deployment experience; demonstrated production metrics</li></ul>
+     <h3 class="pill-risk">Risks &amp; open questions</h3><ul><li>OctoML precedent: edge/model-optimization tooling has repeatedly failed to escape services economics</li><li>Chip vendors (NVIDIA TensorRT, Qualcomm, Apple) give away increasingly good first-party toolchains</li><li>Open-source commoditization (llama.cpp, MLC-LLM, ExecuTorch, ONNX Runtime) erodes willingness to pay</li><li>Small team versus a problem surface spanning dozens of hardware targets — breadth could dilute quality</li></ul>
+     <h3>Moat</h3><p style='margin:6px 0'>Moderate potential: accumulated compression recipes, kernel library, and latency-guarantee benchmarks across devices compound, but nothing structurally blocks a well-funded imitator or vendor bundle. Moat must be earned through coverage breadth and reliability reputation.</p>
+     <h3>Competitive context</h3><p style='margin:6px 0'>NVIDIA TensorRT/Jetson stack, Qualcomm AI Hub, Apple CoreML, ExecuTorch (Meta), MLC/llama.cpp OSS, Edge Impulse, Latent AI, Nota AI; historically OctoML/Modular in the compiler-optimization lane.</p></div>
+  </div>
+ </div>
+ <div class="card"><h2>Outlook to 2029</h2><p style='margin:6px 0'>If physical AI scales as expected, a credible outcome is becoming the default third-party edge deployment layer for robotics — or, more likely, acquisition by a robotics platform, defense prime, or chip vendor wanting the team and kernel IP. Must go right: escape bespoke-services gravity into a self-serve product, and stay ahead of free vendor toolchains on the metrics customers actually buy (latency guarantees, offline reliability).</p></div>
+ <div class="footer">Independent analyst research compiled July 2026 from public sources (YC directory, company site, launch posts, press).
+ Estimates and scores are qualitative judgments, not company-reported figures.<br>Sources: <a href="https://news.ycombinator.com/item?id=48414869" rel="noopener">news.ycombinator.com/item?id=48414869</a> · <a href="https://www.ycombinator.com/companies/general-instinct" rel="noopener">ycombinator.com/companies/general-instinct</a> · <a href="https://general-instinct.com/" rel="noopener">general-instinct.com/</a> · <a href="https://x.com/ycombinator/status/2056736633966465080" rel="noopener">x.com/ycombinator/status/2056736633966465080</a> · <a href="https://www.linkedin.com/company/general-instinct" rel="noopener">linkedin.com/company/general-instinct</a></div>
+</div></body></html>

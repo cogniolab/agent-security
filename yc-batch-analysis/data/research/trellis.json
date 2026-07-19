@@ -1,0 +1,51 @@
+{
+ "name": "Trellis",
+ "slug": "trellis",
+ "batch_confirmed": true,
+ "batch_note": "Explicit 'Trellis (YC P26)' references from YC LinkedIn and productmarketfit.tech pitch-deck piece. Note: distinct from Trellis AI (YC W24, unstructured data) and Trellis AI (medication access) — same name, different companies.",
+ "one_liner": "Agents that run short-term rental operations end to end: guest messaging, dispatching cleaners and maintenance, back office",
+ "website": "https://www.trellistech.com/",
+ "location": "San Francisco, CA",
+ "team_size": "5",
+ "founded": "2026",
+ "funding": "YC standard deal (Spring 2026); no seed round publicly disclosed",
+ "sector": "Real Estate & Proptech",
+ "subsector": "AI agents for short-term rental / vacation rental operations",
+ "what_they_do": "Trellis sells autonomous AI agents to short-term rental property managers that run operations end to end: answering guest messages, dispatching and coordinating cleaners and maintenance vendors, filing claims and costs, and sending owner updates, with full context on guests, properties, and issue history. Reported traction of roughly $500-614K ARR within about two months of launch, across ~35 customers and ~3,000 listings, growing ~15% week over week, with at least one customer running day-to-day operations with no human involvement.",
+ "business_strategy": "The wedge is labor replacement rather than software replacement: STR property management is a thin-margin, ops-heavy business where the biggest line item is coordination labor, so an agent that closes the loop (message -> dispatch -> verify -> bill) attacks spend an order of magnitude larger than PMS software budgets. Positioning against incumbents (Guesty, Hostaway, Breezeway, Turno) is 'we do the work, they give you dashboards' — a credible framing while incumbents bolt on copilots. Founder-market fit is unusually strong: one founder built AI guest-service agents at Conduit (YC W24) and ran a ~$2M-revenue STR management company, so the playbooks the agents execute are lived, not imagined. The main strategic question is category ceiling and durability: STR is a fragmented, cyclical niche, and the end-to-end claim depends on maintaining reliability across messy vendor networks; the sensible sequencing is to own STR ops fully, then expand into adjacent hospitality/property ops where the same agent loop applies.",
+ "business_plan_gtm": "Sales-led to professional STR property managers (portfolio operators with dozens-to-hundreds of listings), where ROI is a direct headcount offset. Per-listing pricing is the industry norm and likely their posture (inferred). Expansion path: more listings per customer, upsell of additional agent 'roles' (maintenance, accounting, owner relations), and eventually adjacent property-management verticals.",
+ "revenue_model": {
+  "type": "SaaS subscription",
+  "detail": "Inferred per-listing monthly subscription (standard in STR software), priced against the cost of ops staff rather than against PMS tools; ~$500K ARR on ~3,000 listings implies roughly $14-17/listing/month blended."
+ },
+ "ai_strategy": {
+  "classification": "AI agent product",
+  "depth": "application layer",
+  "how_they_leverage": "LLM agents built on frontier models handle multi-turn guest communication and orchestrate real-world workflows (dispatch, follow-up, billing) with an operational context layer (guest, property, vendor, issue history) as the differentiator. The moat attempt is the closed-loop execution and accumulated operational data, not the models; better base models mostly help them (higher reliability, lower cost) but also lower the barrier for incumbents to replicate the messaging layer."
+ },
+ "critical_analysis": {
+  "strengths": [
+   "Exceptional early traction: ~$500-614K ARR in ~2 months with 15% w/w growth is top-decile for the batch",
+   "Deep founder-market fit (ex-Conduit YC W24 STR agents; ran a 150+ listing management company)",
+   "Attacks labor spend, not software spend — much larger per-customer TAM and clear ROI story",
+   "Full-loop execution (dispatch, claims, billing) is harder to replicate than guest-messaging AI alone"
+  ],
+  "risks": [
+   "Incumbent PMS platforms (Guesty, Hostaway) own the system of record and are adding AI; they can bundle 'good enough' agents for free",
+   "Crowded niche: Besty, HostAI, and Conduit itself do AI guest messaging; differentiation rests on the harder ops loop",
+   "STR demand is cyclical and regulation-exposed (city STR bans directly shrink customer inventory)",
+   "Agent failure modes with real guests and real vendors (missed cleanings, wrong refunds) create churn risk; early ARR from a hot launch may not retain"
+  ],
+  "moat": "Modest today — the operational context graph and vendor-coordination workflows compound with usage, but the underlying capability is replicable by well-funded PMS incumbents. Speed and depth of the execution loop are the defense.",
+  "competition": "Guesty and Hostaway (PMS incumbents adding AI), Breezeway/Turno (ops tooling), Besty AI and HostAI (AI guest comms), Conduit (YC W24). Longer term, Airbnb itself absorbing host tooling."
+ },
+ "outlook_2029": "Plausible category leader in AI-run STR operations if reliability holds and per-listing economics support moving upmarket to large managers; acquisition by a PMS incumbent (Guesty/Hostaway) or hospitality platform is the most likely exit path. Must go right: retention of the early cohort, expansion beyond guest messaging into the full back office, and surviving incumbent bundling.",
+ "scores": {"market_size": 6, "defensibility": 4, "ai_depth": 5, "team_fit": 9, "overall_promise": 7},
+ "sources": [
+  "https://www.ycombinator.com/companies/trellistech",
+  "https://www.ycombinator.com/launches/Q15-trellis-autonomous-agents-for-short-term-rentals",
+  "https://www.productmarketfit.tech/p/trellis-yc-p26-pitch-deck-and-how",
+  "https://www.trellistech.com/",
+  "https://www.linkedin.com/posts/y-combinator_trellis-yc-p26-builds-ai-agents-that-run-activity-7452732959024996352-WVWe"
+ ]
+}

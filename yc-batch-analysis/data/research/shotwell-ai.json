@@ -1,0 +1,30 @@
+{
+ "name": "shotwell.ai",
+ "slug": "shotwell-ai",
+ "batch_confirmed": true,
+ "batch_note": "Listed in startground.com YC Spring 2026 batch overview and YC 2026 robotics directory; founded 2026 as part of the Spring 2026 batch.",
+ "one_liner": "Automated Scale AI for robotics data — dense annotation and quality checks for robot training data",
+ "website": "https://shotwell.ai/",
+ "location": "San Francisco, CA",
+ "team_size": "4",
+ "founded": "2026",
+ "funding": "YC standard deal; no additional round publicly disclosed",
+ "sector": "AI Infrastructure",
+ "subsector": "robotics training data annotation and quality control",
+ "what_they_do": "Shotwell provides automated dense annotation and quality checking for robotics training data. Robotics companies send video data from teleoperation and deployments; Shotwell's models automatically produce annotations and detect failures at a fraction of the cost and turnaround time of human labeling shops. Customers are robot foundation-model and robotics product companies whose model performance is gated on data quality.",
+ "business_strategy": "The wedge is the QA/annotation layer of the robot-data supply chain — a 'Scale AI for robotics' positioning at the moment robot foundation models are scaling data collection and quality has become the biggest performance lever. Automating what Scale/Surge do with human labelers is a classic cost-and-latency disruption, and starting with failure detection (both in training data and live deployments) gives them a recurring, operational hook rather than a one-off labeling contract. The risk in the sequencing is that they sit between two consolidating layers: data-collection companies (teleop farms, world-model startups) above and the robotics labs themselves below, both of whom may internalize annotation as it becomes model-automatable — the very trend Shotwell rides also commoditizes their core task. Founder pedigree (Gradio co-founder acquired by Hugging Face, Tesla/MIT backgrounds) is well matched to selling dev-facing ML tooling. Sound wedge, but they must convert annotation into a durable data/evaluation platform before the labs do it in-house.",
+ "business_plan_gtm": "Target segment is well-funded robotics and robot foundation-model companies (a concentrated, reachable buyer pool). Motion is founder-led sales/design partnerships typical of YC infra companies, expanding from training-data QA into deployment monitoring, which turns episodic labeling spend into continuous per-robot recurring revenue. Pricing not public.",
+ "revenue_model": {"type": "Usage-based", "detail": "Inferred: priced per hour/volume of video data annotated or QA'd, undercutting human-labeling rates, with potential recurring per-deployment monitoring fees. Not publicly stated."},
+ "ai_strategy": {
+  "classification": "Agent infrastructure (picks & shovels)",
+  "depth": "proprietary models/hardware",
+  "how_they_leverage": "They train their own annotation and failure-detection models for robot video, replacing human labelers — the product IS the model, so cost and accuracy advantages compound with every customer dataset processed. A cross-customer data loop (seeing failure modes across many robot fleets) is the potential flywheel. As general video/world models from frontier labs improve, generic annotation may commoditize; their defense is robotics-specific failure taxonomies and deployment-monitoring integration."},
+ "critical_analysis": {
+  "strengths": ["Exceptional founder-market fit: Gradio co-founder (acquired by Hugging Face) plus Tesla/MIT backgrounds selling ML tooling to ML teams", "Rides the strongest data tailwind in AI right now — robot foundation models are data-quality constrained", "Automated approach structurally undercuts human-labeling incumbents on cost and latency", "Deployment failure-detection creates recurring revenue beyond one-off labeling"],
+  "risks": ["Robotics labs (Physical Intelligence, Figure, Tesla) tend to build data tooling in-house at scale", "Scale AI, Encord, Labelbox and teleop/data-collection startups can move into automated robot-video QA", "Improving general VLMs/world models may commoditize automated annotation itself", "Customer pool is concentrated and venture-dependent; a robotics funding winter hits them directly"],
+  "moat": "Thin today; potential moat is a cross-customer corpus of robot failure modes and evaluation benchmarks, which takes time to accumulate and is vulnerable to in-housing by large labs.",
+  "competition": "Scale AI, Surge, Encord, Labelbox on annotation; robot-data plays in the same batch (teleop/world-model data companies like Hub.xyz-style startups, Intelligence Factory); in-house data teams at major robotics labs."},
+ "outlook_2029": "Most likely acquired by a robot foundation-model company or a larger data platform as the annotation layer consolidates; category-winner outcome requires becoming the default evaluation/QA standard across multiple labs before the top labs internalize it. What must go right: land 2-3 flagship robotics labs quickly and convert to deployment monitoring.",
+ "scores": {"market_size": 6, "defensibility": 4, "ai_depth": 7, "team_fit": 8, "overall_promise": 6},
+ "sources": ["https://www.ycombinator.com/companies/shotwellai", "https://shotwell.ai/", "https://startground.com/y-combinator-spring-2026-startups/", "https://www.linkedin.com/in/aliabd/", "https://www.ycombinator.com/companies/industry/manufacturing-and-robotics"]
+}

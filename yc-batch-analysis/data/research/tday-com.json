@@ -1,0 +1,30 @@
+{
+ "name": "tday.com",
+ "slug": "tday-com",
+ "batch_confirmed": true,
+ "batch_note": "Confirmed Spring 2026: appears in YC's Spring 2026 batch directory (ycombinator.com/companies?batch=Spring+2026); YC company page (slug tdaycom) says founded 2026.",
+ "one_liner": "AI that turns what you ship into on-brand marketing content, published and measured",
+ "website": "https://tday.com",
+ "location": "San Francisco, CA",
+ "team_size": "3",
+ "founded": "2026",
+ "funding": "YC standard deal (~$500K); no other funding publicly disclosed",
+ "sector": "B2B Software",
+ "subsector": "AI marketing content generation from product/shipping activity",
+ "what_they_do": "tday connects to a company's product and git repo, detects what features shipped, and automatically generates polished launch videos, social graphics, and ads that would otherwise take hours in a design tool or a freelancer. It then publishes the creative across social and ad channels and measures performance, closing the loop from what you ship to what you post. Target customer is fast-shipping software startups whose marketing lags their release cadence.",
+ "business_strategy": "The wedge is clever: use the git repo/changelog as a structured, always-fresh content source, so the product markets itself as it ships. This differentiates from generic AI content tools (Jasper, Copy.ai) by anchoring generation in real product truth and from design tools (Canva) by removing the human from creation-to-publish. The strategic problem is that this sits at the intersection of several fast-commoditizing capabilities: video generation, changelog tools, and social schedulers, and every layer (GitHub, Vercel, Canva, HubSpot) could bundle it. Sequencing from indie/startup teams toward a full closed-loop 'ship-to-demand' system is sound but requires the analytics/attribution leg to actually work, which is the hard part. A 3-person team led by a 20-year-old founder means this is a pure speed-of-execution bet in a category with near-zero structural barriers.",
+ "business_plan_gtm": "PLG self-serve to startup founders and lean marketing teams: connect repo, get content, publish. Natural distribution via the generated content itself (watermarked launch videos) and dev-tool ecosystems. Expansion path is from content generation to managing the full paid/social distribution loop. Pricing not public; likely tiered subscription.",
+ "revenue_model": {"type": "SaaS subscription", "detail": "Not publicly stated; inferred to be a monthly subscription tiered on content volume/channels, possibly with usage pricing for video generation and later a share of ad-spend management."},
+ "ai_strategy": {
+   "classification": "Vertical AI application",
+   "depth": "thin wrapper",
+   "how_they_leverage": "Uses frontier multimodal/video models to transform repo diffs and product data into brand-styled marketing assets, plus agents to publish and read performance data. Value-add is the pipeline (product signal extraction, brand consistency, channel publishing, measurement loop), not model capability. Heavily exposed to base-model improvement: as video/creative generation gets native in ChatGPT/Canva-class tools, the standalone generation value erodes and only the closed measurement loop would remain defensible."},
+ "critical_analysis": {
+   "strengths": ["Distinct, concrete wedge: git-repo-as-content-source is fresher than generic AI copy tools", "Closes the loop to publishing and performance measurement rather than stopping at asset generation", "Rides a real behavioral shift: AI-accelerated shipping has outpaced teams' ability to market what they build"],
+   "risks": ["Severe commoditization: creative generation is racing to zero cost across Canva, Adobe, OpenAI Sora-class tools", "Thin team (3 people) versus incumbents (HubSpot, Canva, GitHub) that can bundle the same feature", "SMB/startup customer base is churn-heavy and budget-fragile", "Quality bar for on-brand marketing is high; mediocre auto-content actively damages brands, limiting willingness to fully automate"],
+   "moat": "Essentially none today; potential moat is the proprietary loop linking shipped features to content performance data per brand, which compounds only with scale they do not yet have.",
+   "competition": "Canva Magic Studio, Jasper, Copy.ai, AdCreative.ai, Icon, changelog tools (LaunchNotes), and social AI marketers (Ocoya, Predis.ai); multiple YC AI-marketing companies each batch."},
+ "outlook_2029": "Most likely acquired small (talent/feature buy by a design or devtool platform) or pivoted; a standalone winner requires nailing attribution and becoming the default 'marketing OS' for AI-native startups. Conservative outlook given team size and category commoditization pressure.",
+ "scores": {"market_size": 6, "defensibility": 2, "ai_depth": 3, "team_fit": 4, "overall_promise": 3},
+ "sources": ["https://www.ycombinator.com/companies/tdaycom", "https://www.ycombinator.com/companies?batch=Spring+2026", "https://startground.com/y-combinator-spring-2026-startups/"]
+}
