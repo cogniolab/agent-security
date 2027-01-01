@@ -78,6 +78,12 @@ Lines that must **not** appear anywhere: paroled or released on compassionate gr
 | June's visit to Caleb | June drove to Duluth alone when Caleb was about 10 (around 1994) and never spoke of it (Ch 7). To pay off in Ch 9. |
 | Caleb in 2026 | Red beard; about 20 years with Duluth Fire. A 2023 *Duluth Harbor Tribune* (fictional) article shows him carrying a girl from a fire: "You just go." |
 | IRB status (Ch 7) | The IRB chair will convene a full board with a prisoner representative. Corrections research committee meets monthly after IRB approval. Capacity assessment requested from a corrections psychologist. |
+| Capacity assessment (Ch 8) | Early March 2026, Dr. Karen Osei (corrections psychologist): lacks capacity, unlikely to regain it. Tommy said "The doctor in Ann Arbor. Yes." |
+| Dr. Lindgren | Neurologist for the Lakeshore natural history study (Ch 8) |
+| Ivy's showcase (Ch 8) | Second Saturday of March, Ishpeming arena. Ivy (8) skates to the Clementi sonatina in a robin's-egg dress sewn on June's Singer. Leah laughs at a fallen child, eats a whole box of Milk Duds, insults the coach's sister, misses Ivy's program, and tells Ivy "it's not like you're going to the Olympics." Leah promises to call the study "when this is done." |
+| Caleb's family | Wife (unnamed so far; she urged him to call back). Children **Harper, 12** and **Owen, 9**. |
+| The 1994 birdhouse | June came to Caleb's Little League game in West Duluth and gave him a red-roofed birdhouse Tommy made in prison: "Your dad's a better man than people think." Sherry threw it in a dumpster; Caleb rescued it. It's in his garage and has never been put up. |
+| Tommy's letters to Caleb | Birthdays and Christmas until Caleb was 18 (2002). Caleb never answered. Repeated line: "I'm covering for someone." |
 
 Fictional places: Kettle Point Correctional Facility (about 2 hours from Marquette); Birch Harbor Lodge (burned, on Lake Superior shoreline); Lakeshore University.
 
@@ -134,7 +140,9 @@ Fictional places: Kettle Point Correctional Facility (about 2 hours from Marquet
 | "Tell June I am keeping my promise" (4) | The promise is revealed in Tommy's letter (24) |
 | Tommy's letter: "give my head to science" (4) | Priya explains living cells matter more (5); biopsy (19) |
 | Dana's visits to Tommy (6) | Dana's "two people" (14); hearing (18); the truth (25) |
-| June's secret trip to see Caleb around 1994 (7) | Caleb remembers the aunt who came (9) |
+| June's secret trip to see Caleb around 1994 (7) | Paid off: the birdhouse at the ballfield (9) |
+| Caleb's birdhouse in his garage (9) | He puts it up, or gives it to Nora's girls (26 or Epilogue) |
+| Caleb learns his 50% risk (9) | Testing decision (17) and negative result (26) |
 | Caleb is a firefighter (7) | His negative result and "a life I didn't think I'd have" (26) |
 | Leah scrapes frosting off cookies (3); early symptoms (8) | Lodge ruins (20), diagnosis (20), trial ineligibility (29) |
 | A backup vial is mentioned (19) | The first line fails and the backup is used (23, 27) |
