@@ -62,6 +62,14 @@ Lines that must **not** appear anywhere: paroled or released on compassionate gr
 | Nora's finger-tapping self-test | Maddie has noticed it (Ch 2) |
 | Leah eating frosting | First symptom seed (Ch 3) |
 | June's 1999 version | Tommy stole guest deposits from the office safe to pay debts, then set a fire in the office to burn the records, not knowing Kessler slept off the kitchen. |
+| Luis | Inmate hospice volunteer on the Comfort Care unit; writes Tommy's letters from Oct 2025 (Ch 4) |
+| Tommy's letters | 26 letters, Feb 2025 to Jan 2026, numbered by Leah. Always opens "Dear Miss Leah Whitfield Baptiste"; signs "T. R. Hale #184327". Letter #19: handwriting shrinks. Letter #20 (Oct 27, 2025): the body-donation letter. |
+| Birdhouses | Tommy built 221 of them, sold at the Munising craft fair for the victims' fund (Ch 4) |
+| The swimming memory | At Teal Lake, June (7) taught Tommy (9) to swim: "I've got you. I won't let go." (Ch 4) |
+| Mrs. Carlson incident | Feb 2025: Leah told a patient her gums looked like raw hamburger (symptom seed, Ch 4) |
+| Existing cell lines | Nora's (from a 2022 biopsy) and Leah's (2025) are in Priya's lab (Ch 5) |
+| Why Tommy's cells matter | A **matched pair**: living end-stage cells plus his brain at autopsy, from the same genome. This validates the dish model against a real brain (Ch 5). |
+| Obstacles stated in Ch 5 | The state donation form defaults to medical-school anatomy programs; a death in custody means the medical examiner is notified; the prisoner-research rules; Tommy lacks capacity to consent |
 
 Fictional places: Kettle Point Correctional Facility (about 2 hours from Marquette); Birch Harbor Lodge (burned, on Lake Superior shoreline); Lakeshore University.
 
@@ -114,6 +122,8 @@ Fictional places: Kettle Point Correctional Facility (about 2 hours from Marquet
 | "June knows about the fire" (1) | June drove (16); Tommy's letter (24) |
 | Walt's toolbox of clippings (2) | Walt burned the coat (11) |
 | June's words at the braid scene: "Some people carry blame so others can keep living" (3) | Meaning revealed (24) |
+| The swimming memory, "I've got you" (4) | Nora says it at Tommy's bedside when he dies (22) |
+| "Tell June I am keeping my promise" (4) | The promise is revealed in Tommy's letter (24) |
 | Tommy's letter: "give my head to science" (4) | Priya explains living cells matter more (5); biopsy (19) |
 | Dana's visits to Tommy (6) | Dana's "two people" (14); hearing (18); the truth (25) |
 | Caleb is a firefighter (7) | His negative result and "a life I didn't think I'd have" (26) |
