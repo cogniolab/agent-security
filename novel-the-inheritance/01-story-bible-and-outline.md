@@ -213,3 +213,26 @@ Fictional places: Kettle Point Correctional Facility (about 2 hours from Marquet
 - **Continuity:** check ages and dates against Section 3, and medical facts against Section 4.
 - **Theme:** inheritance of genes, guilt and silence. Is telling the truth a form of care?
 - **Genre promise:** a literary family drama with a mystery engine (who else was there?) and a medical-hope engine (will the cells work?).
+
+---
+
+## 8. Changes made during drafting (Chapters 10–30 and Epilogue)
+
+The finished manuscript takes precedence over the outline above where they differ:
+
+- **Ch 10:** The manila envelope holds defense lawyer Arnold Brandt's 1988 letter to June and the discovery copies of the sheriff's file. Detective Carl Ruona's note records witness A. Heikkinen seeing a brown Escort with one taillight out at the gate around 11:40 p.m.
+- **Ch 11:** The cassette tapes are June's two sheriff's interviews (Oct 16 and Oct 23, 1987). She lies that Walt worked until 4 a.m.
+- **Ch 12:** Ends on a text from Caleb ("Is he still alive?"), not on waiting. The NfL result (11.8, against a baseline of 7.9–9.4) arrives May 16 and is revealed in Ch 17. Nora hides it from Ben until Ch 21. The recheck is 8.9 in Ch 28.
+- **Ch 13:** Corrections notifies Dana through its victim-notification policy. The hook is Dana's email inviting Nora to the North Star diner.
+- **Ch 14:** Dana's mother Lorraine's deathbed note: "2 people… one's a woman I think."
+- **Ch 15:** Nora tells Dana "I don't know." Leah confronts Dana at the prosecutor's office (May 11). The committee is postponed.
+- **Ch 16–17:** Tommy identifies the birdhouse hole size ("An inch and an eighth. Chickadee"). "June drove." Caleb becomes temporary limited guardian (June 1). The committee meets in special session (June 18).
+- **Ch 19:** Biopsy on June 25; the sample is split and half is frozen as a backup.
+- **Ch 22:** Tommy dies Aug 1 at 11:01 a.m. The envelope is dated March 3, 2019, with "OR THE NURSE" added in Nov 2025.
+- **Ch 23:** The first culture is lost to mycoplasma (Aug 21). Tommy is buried Aug 14 at Park Cemetery, Section F. Luis's birdhouse, #222, goes to Ivy.
+- **Ch 24:** The letter: the key book motive; June ran up to the kitchen door (which explains the soot); the two promises.
+- **Ch 25:** Dana meets Nora at Gerald's grave (Section C, four minutes' walk from Tommy's).
+- **Ch 27–28:** iPSC line KP-01; the 4R tau pattern matches his brain; LKS-417 (Arden Therapeutics) cuts mutant tau by 71% in Tommy's line, 68% in Nora's and 70% in Leah's.
+- **Ch 29–30, Epilogue:** A presymptomatic cohort is added to the existing Arden trial. Nora is participant LKS-417-MAPT-001 (first dose Jan 12, 2027); Leah is ineligible. Nora tells Maddie everything at the point. Final line: "Okay."
+- **Source of the gene:** Tommy's letter suggests it came from their father, Arvid T. Hale (1934–1979).
+- **Length:** the finished manuscript is about 60,800 words, under the original 90,000-word target.
