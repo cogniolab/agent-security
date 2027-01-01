@@ -169,6 +169,48 @@ Nora looked out the supply-room window at the hospital parking lot, where a nurs
 
 ---
 
+At noon, between visits, she drove out to the Lindahl farm again, though she wasn't scheduled until Thursday.
+
+She told herself she was checking on Edwin. She knew she was checking on something else.
+
+There was a rental car in the driveway, a silver sedan with Arizona plates, parked crooked behind Dale's pickup. Nora sat in her own car and looked at it for a moment before she went in.
+
+The kitchen was empty. The house was very quiet. She went down the hall to the front bedroom and stopped in the doorway.
+
+Edwin Lindahl was in the hospital bed by the window, where she'd left him the day before, unconscious, his breathing slow and wet. His children were there, all four of them. Dale stood at the foot of the bed with his arms crossed. Karen and Paul sat on the couch under the window. And in the chair beside the bed, close, was a man Nora had never seen before. He was in his fifties, tanned, with thinning sandy hair and a short gray beard and a denim shirt, and he was holding the old man's hand.
+
+Gary.
+
+Nobody said anything when she came in. Karen looked up at her with red eyes and shook her head slightly, and Nora understood: *not yet.* She went quietly to the other side of the bed and checked Edwin's pulse and his breathing and his skin, and folded back the blanket to look at his feet, and covered them again. The mottling had spread. It was close now. She caught Dale's eye and nodded, and he looked away.
+
+Gary didn't look up. He was leaning forward, with his elbows on his knees and his father's big, spotted farmer's hand in both of his, and he was talking, very quietly, just under his breath. Nora didn't try to hear. But she couldn't help hearing some of it.
+
+"...remember the time the heifer got out on the highway," Gary was saying, "and you chased her clear to the church in your pajamas. Mom laughed about that for a year. Remember that, Dad? The whole congregation coming out of the eight o'clock Mass, and you in your pajamas with a rope..."
+
+He talked for a long time. About the farm. About the barn that burned in 1974 and the new one they built. About the 4-H fair, and a steer named Buster who won second place, and a fishing trip to Lake Gogebic when Gary was twelve and fell out of the boat. He didn't say anything else. He didn't say anything about his mother, or about Arizona, or about the twelve years, or about what his mother had told him. He just held the hand and talked about the farm, and the old man breathed, and paused, and breathed.
+
+Nora stood at the foot of the bed next to Dale for a while. Then Dale, without looking at her, said in a low voice:
+
+"He got in at six this morning. Drove straight from the airport in Green Bay. He walked in here and looked at Dad, and looked at us, and he said, 'I'm not going to say anything. I just want to sit with him.'" Dale's jaw worked. "That's all he said."
+
+"That's a lot," Nora said.
+
+Dale nodded slowly. His eyes were wet.
+
+"Yeah," he said. "I guess it is."
+
+Edwin Lindahl died at 4:20 that afternoon, with Gary's hand in his and the other three standing around the bed. Nora wasn't there. The on-call nurse went out. But Karen called her that night, at home, to tell her, and to say thank you, and to tell her one more thing.
+
+"Gary never told him," Karen said. "He sat there for ten hours and never said a word about it. After, I asked him why. He said, 'Because I finally figured out that whatever Mom told me, he's still the one who taught me to drive a tractor.' " Her voice broke. "He said, 'The truth's not going anywhere. He was.'"
+
+Nora sat on the stairs in the dark after she hung up and thought about that for a long time.
+
+*The truth's not going anywhere. He was.*
+
+She didn't know if it was wisdom or just another way of not saying something. She didn't know if there was a difference. She had thought, all her life, that she knew. She wasn't sure anymore.
+
+---
+
 She had her blood drawn that afternoon, in the outpatient lab on the first floor of the hospital, by a young phlebotomist with green fingernails who asked if she wanted to look away and seemed surprised when Nora watched the needle go in. Two tubes. Lavender tops. The phlebotomist labeled them and put them in a biohazard bag with the requisition, and the bag went into a wire basket, and the basket went through a door into the back, and that was that.
 
 Three weeks.

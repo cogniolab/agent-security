@@ -43,6 +43,32 @@ Nora didn't say anything. Her coffee came. She held the cup in both hands.
 
 ---
 
+"Why do you do it?" Nora asked. "Your job. After what happened."
+
+She hadn't planned to ask it. It came out before she could stop it. Dana looked at her for a moment, as if deciding whether the question deserved an answer.
+
+"People ask me that," she said. "Usually they think they already know. They think I do it because of my father. Because I know what it's like. Because I want to help people the way nobody helped us."
+
+"Is that not it?"
+
+"It's part of it." Dana picked up her coffee and put it down again without drinking. "After the trial, when I was nine, there was a woman from the prosecutor's office who used to come to our house. Mrs. Pietila. She was the first victim advocate the county ever had. It wasn't even a real job then. She did it on top of being a secretary. She'd come over on Saturdays, and she'd bring me a coloring book, and she'd sit with my mother at the kitchen table and help her with the forms. Insurance. Social Security. The crime victims' fund. My mother couldn't face the forms. Mrs. Pietila did them." She turned her cup on the table. "She never once told us it would be okay. She never said it happened for a reason. She never said he was in a better place. She just came every Saturday and sat there and filled out the forms. For two years."
+
+"That's why."
+
+"That's why I went into social work. That's why I applied for the job when it opened up. I thought, I want to be the person who fills out the forms." Dana almost smiled. It didn't reach her eyes. "That's the part people like to hear."
+
+"What's the other part?"
+
+Dana was quiet for a long time. The waitress with the gray braid went by with a coffeepot and looked at their cups and kept going.
+
+"The other part," Dana said, "is that every single day, for twenty years, I've sat across a desk from people who had something taken from them. And every single day I watch them try to find out why. What happened. Who. They want the police report. They want the transcript. They want to ask the person who did it, face to face. They want to know. Even when knowing won't change anything. Even when knowing makes it worse." She looked up. "I tell them that's normal. I tell them they have a right to know. I help them file the requests. I go with them to the parole hearings. I sit next to them in the courtroom while they read their statements."
+
+"And you never got to know."
+
+"I thought I did," said Dana. "I thought I knew everything there was to know about the worst thing that ever happened to me. I thought the story was finished. One man. One fire. One life sentence." She paused. "And then my mother woke up in the middle of the night."
+
+---
+
 "I want to tell you about my mother," Dana said.
 
 Her name was Lorraine. She'd been thirty-eight in 1987, a secretary at the paper mill in Escanaba before she married, then a housewife, then, after Birch Harbor, a secretary again, at the same mill, for twenty-nine years. She had never remarried. She'd raised Dana alone in a small house on the south side of Marquette, four blocks from the lake.

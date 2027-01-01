@@ -63,6 +63,58 @@ Nora put her hand on his shoulder.
 
 ---
 
+She read it to Leah on a Tuesday afternoon, in Leah's kitchen in Ishpeming, while Leah folded laundry.
+
+That was Claire's idea. Leah did better, Claire said, with something to do with her hands. So Nora sat at the kitchen table with the six pages, and Leah stood at the counter with a basket of clean towels and Ivy's leotards and Marc's work shirts, folding, and Nora read.
+
+She didn't know how much Leah would follow. Some days Leah could read a whole magazine article and tell you about it afterward. Some days she lost the thread of a sentence halfway through. Nora read slowly, and clearly, in the voice she used for patients who were hard of hearing, and watched her sister's hands.
+
+For the first page, Leah kept folding. Towel. Towel. Leotard. She folded the leotards into tiny neat squares, the way she always had, the way their mother had taught them. She hummed a little, under her breath. She didn't look up.
+
+At the second page, the part about the money, and the Kowalski brothers, and the key book, her hands slowed.
+
+At the third page, the gate, and the brown car, and Gerald Kessler walking down the drive with his flashlight, her hands stopped.
+
+She stood at the counter with one of Marc's shirts half folded in front of her and didn't move. Nora kept reading. The orange sky. The kitchen door. *You pulled me by the back of my jacket.* The promise in the driveway.
+
+When Nora got to the end, to *DON'T CARRY IT, JUNE. IT WAS MINE*, she looked up.
+
+Leah was standing exactly where she'd been, with the shirt in her hands, looking out the window over the sink at the backyard, where Pickle was digging a hole under the fence. Her face was wet. She didn't seem to know it.
+
+"She ran up there," Leah said.
+
+"Yes."
+
+"In the dark. With the baby. With you." Leah turned around. Her eyes were clear. Completely, frighteningly clear, the way they got sometimes now, without warning, like the sun coming out for a minute on a gray day. "I went up there, Nora. I walked up that driveway. In June. In the rain. It took me forever. I kept falling down. I couldn't see anything."
+
+"I know. I found you."
+
+"She ran it," said Leah. "She ran the whole thing. With the sky on fire. She didn't stop at the gate. She didn't sit in the car." She put the shirt down on the counter, very carefully. "She ran toward it."
+
+Nora couldn't speak.
+
+"I wanted to see what she saw," Leah said. "That's why I went. I wanted to sit where she sat and see what she saw. But I got it wrong. I thought she just sat there. I thought that's who she was. The one who sat there and didn't say anything." She shook her head slowly. "But she didn't. She went. She was the one who went."
+
+She came over to the table and sat down across from Nora. She reached out and put one finger on the last line of the letter, the way Claire had.
+
+"Don't carry it," she read aloud, slowly. "It was mine."
+
+"He wrote that for her," Nora said. "She never got to read it."
+
+Leah looked at the words for a long time.
+
+"I'll carry it," she said. "For a while. Till I forget. Then you can carry it." She smiled, a little, crookedly. "And then Maddie. And then Ivy. We'll pass it around. Like a casserole dish."
+
+Nora laughed, and it turned into something else, and she put her hand over her mouth.
+
+Leah reached over and patted her arm, twice, the way you'd pat a dog, and got up, and went back to the counter, and picked up Marc's shirt, and finished folding it. And by the time she'd put it in the basket and picked up the next towel, Nora could see it was gone. The clearness. The sun had gone back behind the clouds. Leah was humming again, under her breath, and when she turned around a minute later and saw the letter on the table, she said brightly, "What's that? Is that from Tommy? Is he writing again?"
+
+"It's from Tommy," said Nora. "It's the last one."
+
+"Oh, good," said Leah. "Read it to me later. I want to hear it."
+
+---
+
 She sent a copy to Caleb, by mail, in an envelope with a note that said only: *This is what he wrote. I thought you should have it. —N.*
 
 He called her three days later, at eleven at night.
@@ -100,6 +152,44 @@ The cover letter said:
 *I'm not asking for anything. You don't need to answer.*
 
 *Nora Whitfield*
+
+---
+
+Claire read it at her own kitchen table, the barn-wood one, with the porch light on in the middle of the afternoon.
+
+Nora had brought the photocopy over on a Sunday, after church, when Pete had taken the boys to a football game in Marquette and the house was quiet. She'd put it on the table in front of her sister and then gone to stand at the sink, with her back turned, looking out the window at the maple tree in the yard, which was just beginning to go red at the very top. She didn't want to watch Claire's face. She didn't think Claire would want to be watched.
+
+It took Claire a long time. She read slowly, the way she read everything, tax returns and contracts and the fine print on the back of insurance forms, with one finger moving down the margin. Nora heard the pages turn. One. Two. A long pause on the third. Four. Five. Six.
+
+Then nothing, for so long that Nora finally turned around.
+
+Claire was sitting very straight in her chair, with the last page in front of her and both hands flat on the table on either side of it. She wasn't crying. Her face was perfectly still.
+
+"She went back," Claire said. "She ran up to the house. She tried to get him out."
+
+"Yes."
+
+"All those years." Claire looked down at the page. "All those years, I thought she was just— I thought she was a person who kept things. Who didn't feel things, or didn't let herself. I used to be so angry at her, Nora. When I was a teenager. I thought she was cold. I thought she didn't love Dad enough, because of that night in the car. I thought there was another man." She gave a short, strange laugh. "I thought she was having an *affair*. That's what I thought the big secret was. I was fifteen and I'd read too many books."
+
+Nora came and sat down across from her.
+
+"And she was carrying this," Claire said. "The whole time. She was standing at the stove making pancakes and driving us to piano and sitting in the front row at every single thing, and she was carrying this." She put one finger on the last line of the letter. *DON'T CARRY IT, JUNE. IT WAS MINE.* "He told her not to. And she did anyway. For thirty-three years."
+
+"She didn't know he'd told her," said Nora. "She never read it. It came too late."
+
+Claire looked at the page for a long time.
+
+"I'm the one who doesn't have it," she said finally. "The gene. I've spent eight years feeling like I got away with something. Like I snuck out the back door while you and Leah were stuck inside." She looked up at Nora. "But I got this. I got her. The same as you. I got the woman who ran up that driveway in the dark. That's mine too. Isn't it? That's not in a gene."
+
+"No," said Nora. "That's not in a gene."
+
+Claire folded the six pages carefully, along their creases, in thirds, the way they had been folded for seven years in a locked office at Kettle Point. She held them in her lap.
+
+"Can I keep this copy?" she asked. "I want to read it again. When I'm by myself."
+
+"It's yours."
+
+Claire nodded. Then she got up, and went to the counter, and took down two mugs, and made coffee, the way their mother always had in a crisis, the way Claire always had, and brought it to the table, and sat down, and the two of them drank it without talking while the light moved across the barn wood and the maple outside kept turning, very slowly, red.
 
 ---
 

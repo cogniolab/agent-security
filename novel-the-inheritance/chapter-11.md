@@ -43,6 +43,44 @@ She had spent fourteen years listening to families. She knew the sound of a pers
 
 ---
 
+Walt stopped the tape at the end of the first interview and sat for a while without saying anything.
+
+Then he said, "She was so young."
+
+"She was twenty-four."
+
+"She was a kid." He shook his head. "We both were. I was twenty-seven. I thought I was a grown man. I had a wife and a kid and a mortgage and a job at the dock. I thought I knew everything." He almost laughed. "I didn't know anything."
+
+"How did you meet her?" Nora asked. "You never told me. Not really."
+
+He looked at her, surprised.
+
+"Sure I did."
+
+"You said you met at a dance. That's all you ever said. 'We met at a dance.'"
+
+Walt was quiet for a moment. He looked at the boombox, at the little window where the tape sat still on its spools.
+
+"It was at the armory on Baraga Avenue," he said. "New Year's Eve, 1981. They used to have a big dance there every New Year's. A band from Green Bay. I went with a bunch of guys from the dock. I didn't dance. I never danced. I stood by the wall with a beer and watched. And there was this girl out on the floor. Little thing. Dark hair. Dancing with her brother." He smiled, a little, without seeming to know he was doing it. "That was the first time I ever saw him, too. Tommy. He was nineteen or twenty. Tall, skinny kid. He couldn't dance to save his life. He was just sort of flapping around. And she was laughing at him, laughing so hard she had to hold on to him to stay standing up. And then the song ended and she looked over, and she saw me standing by the wall with my beer, and she said something to Tommy, and walked right over."
+
+"What did she say?"
+
+"She said, 'You look like you need somebody to teach you how to do this.' And she took my beer out of my hand and put it on a windowsill and pulled me out on the floor." He shook his head slowly. "I stepped on her feet about a hundred times. She didn't care. At midnight she kissed me. Just like that. A girl I'd known for forty minutes. And I went home that night and told my mother I was going to marry her."
+
+Nora had never heard any of this. Not one word of it. She sat very still, afraid that if she moved, he'd stop.
+
+"She was the brightest thing in any room," her father said. "You never saw her like that. Not really. By the time you were old enough to remember, she'd—" He stopped. "After Birch Harbor, she was different. Quieter. She was still your mom. She was still funny, and she still played, and she still danced with me in the kitchen sometimes, when the radio was on. But there was something she kept back. Some part of her she never brought out again. I always thought it was because of Tommy. Because of what he did. Because she was ashamed of him." He looked at the tape. "I never once thought it might be because of her."
+
+He reached over and ejected the first tape and held it in his hand for a moment, looking at the label. *10/16/87.*
+
+"She took my beer out of my hand," he said softly. "That's who she was. She walked across a room full of people and took my beer out of my hand."
+
+He put the tape down on the workbench.
+
+"Okay," he said. "Put in the other one."
+
+---
+
 The second interview was twelve minutes long.
 
 "I want to change my statement," her mother said, almost immediately. Her voice was different now. Flat. Exhausted. As if she hadn't slept in a week. "I wasn't at my mother's. I made that up. I was home."

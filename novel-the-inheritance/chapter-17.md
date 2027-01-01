@@ -47,7 +47,7 @@ Nora looked at him.
 
 It took twelve days.
 
-Priya found a lawyer, a woman at the university's law clinic in Ann Arbor who handled guardianship cases and who, Priya said, "thought this was the most interesting thing that had ever happened to her." The lawyer explained that Michigan's probate courts could appoint a temporary guardian on an emergency basis when someone couldn't make decisions for himself and a decision was urgently needed. The petition had to be filed in the county where Tommy lived. Tommy lived, legally, in a state prison, in a county Nora had never set foot in except to visit him. The lawyer filed the petition on a Tuesday. A hearing was set for the following Monday.
+Priya found a lawyer, Elena Marsh, at the university's law clinic in Ann Arbor who handled guardianship cases and who, Priya said, "thought this was the most interesting thing that had ever happened to her." The lawyer explained that Michigan's probate courts could appoint a temporary guardian on an emergency basis when someone couldn't make decisions for himself and a decision was urgently needed. The petition had to be filed in the county where Tommy lived. Tommy lived, legally, in a state prison, in a county Nora had never set foot in except to visit him. The lawyer filed the petition on a Tuesday. A hearing was set for the following Monday.
 
 Priya, meanwhile, called the Department's research office every day.
 
@@ -58,6 +58,58 @@ On Thursday, the committee secretary called her back. The committee would conven
 "She's going," Priya said. "She's going to be in the room."
 
 "I know," said Nora.
+
+---
+
+The lawyer's name was Elena Marsh. She appeared on Nora's laptop screen on a Thursday evening from a cluttered office in Ann Arbor, with a wall of law books behind her and a cat asleep on top of a filing cabinet. She was younger than Nora had expected, maybe thirty-five, with short dark curls and red glasses and a way of talking very fast and then stopping completely to listen.
+
+Caleb joined from his kitchen in Duluth. Nora could see Jess moving around behind him, and hear the kids somewhere, arguing about a video game.
+
+"Here's how this works," said Elena Marsh. "I'm going to walk you through it step by step, because it's confusing, and because nobody ever explains it to families, which drives me nuts."
+
+She held up one finger.
+
+"Step one. We file a petition in probate court. In the county where your father is living, which, legally, is the prison. The petition says he's incapacitated, meaning he can't make or communicate responsible decisions about himself, and it asks the court to appoint Caleb as his guardian. We're asking for what's called a temporary limited guardianship. Temporary because it's an emergency. Limited because we're only asking for authority over medical and research decisions. Not his money, not where he lives, nothing else."
+
+"He doesn't have any money," said Caleb.
+
+"Everybody says that. You'd be amazed." She held up a second finger. "Step two. The court appoints what's called a guardian ad litem. That's a lawyer whose job is to represent your father's interests. Not yours. Not the study's. His. The guardian ad litem will go up to Kettle Point and visit him, in person, and try to talk to him, and then write a report to the judge."
+
+"He can't really talk," Nora said.
+
+"I know. It doesn't matter. The guardian ad litem will try anyway, and she'll tell the judge what she saw. That's the point. Somebody who isn't family and isn't a scientist looks at him with her own eyes." A third finger. "Step three. The hearing. Caleb testifies. The judge asks questions. If the judge is satisfied, he signs an order."
+
+"How long?" Caleb asked.
+
+"Normally? Months. On an emergency basis, with a dying man?" Elena Marsh shrugged. "I've seen it done in a week. I've also seen it take a month because the court clerk was on vacation. I'm going to file first thing Tuesday, after the holiday. I'm going to call the clerk every day until she hates me."
+
+"Priya said you'd say that," said Nora.
+
+"Priya and I have a lot in common." The lawyer smiled briefly. Then she looked at Caleb, directly, through the screen. "Mr. Hale. I need to ask you something, and I need you to think about it before you answer. Once you're appointed, you're not acting for yourself. You're acting for him. The judge is going to ask you what he would want. Not what you want. Not what Nora wants. Not what the science wants. Him. Can you do that? For a man you haven't seen since you were three years old?"
+
+Caleb was quiet for a long time. Behind him, Jess had stopped moving.
+
+"I think so," he said finally. "I think I'm the only one who can. Everybody else wants something from this. I don't want anything from it. I'm the only one who doesn't."
+
+Elena Marsh looked at him for a moment longer. Then she nodded and wrote something down.
+
+"That's a good answer," she said. "Say it exactly like that to the judge."
+
+---
+
+The guardian ad litem went up to Kettle Point on the Friday after the petition was filed.
+
+Her name was Barbara Kangas, and she was a sixty-year-old lawyer from Munising who had been doing guardianship cases for thirty years, and she called Nora afterward from her car in the visitors' lot, which she said she wasn't strictly supposed to do, but she thought Nora ought to know.
+
+"I sat with him for forty-five minutes," she said. "I asked him his name. He didn't answer. I asked him where he was. He didn't answer. I asked him if he knew what a guardian was, and he looked out the window." She paused. "Then I asked him if he wanted to help the doctor in Ann Arbor. And he turned his head and looked right at me, and he said, 'Yes.' Just like that. Clear as a bell. And then he said it again. 'Yes. The doctor in Ann Arbor. Yes.'"
+
+Nora didn't say anything.
+
+"It doesn't count," said Barbara Kangas. "Legally. He can't consent. I'm going to write in my report that he lacks capacity, because he does. But I'm also going to write down exactly what he said, word for word. And I'm going to write that in thirty years of doing this, I've visited a lot of people who couldn't tell me anything. And I've never had one tell me something so clearly that they wanted."
+
+She was quiet for a moment.
+
+"I've done a lot of these," she said. "Usually it's kids fighting over their mother's house. Usually I walk out of the room feeling like I need a shower." Another pause. "I didn't feel like that today."
 
 ---
 

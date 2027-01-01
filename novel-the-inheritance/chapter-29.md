@@ -27,6 +27,60 @@ She told her father in the garage. He was rewiring a lamp, an ugly brass floor l
 
 ---
 
+She called Caleb from the car, in the driveway, after she left her father.
+
+He picked up on the second ring. There was noise behind him, men's voices and a television and the clank of dishes. The station.
+
+"Hang on," he said. "Let me go outside."
+
+She heard a door, and then the noise cut off and there was wind, and traffic, and a gull somewhere.
+
+"Okay. What's up?"
+
+She told him. The bar chart. Seventy-one percent. His father's cells, in a dish in Ann Arbor, glowing green, doing what the disease did, and then, when the drug went in, doing less of it. Sixty-eight in hers. Seventy in Leah's. No toxicity.
+
+Caleb didn't say anything for a long time. She could hear him breathing, and the wind.
+
+"Say it again," he said.
+
+"Seventy-one percent. In his cells. His were the first ones. His were the ones that proved it."
+
+"His were the first ones," Caleb repeated.
+
+"Priya says it's the first time anybody's had a matched pair for this mutation. His brain and his living cells, side by side. She says without him, nobody would believe the dish results. With him, they have to."
+
+More silence. A siren started up somewhere in the background, far away, and faded.
+
+"I'm standing in the parking lot behind the station," Caleb said finally. "In my uniform. There's a guy from B shift looking at me through the window right now like I'm nuts." His voice was thick. "I don't know what to do, Nora. I don't know what you do with something like this. He spent thirty-eight years in a cell. He burned a man to death. He never did one good thing that anybody ever wrote down. And now this."
+
+"He made two hundred and twenty-one birdhouses," Nora said.
+
+Caleb laughed, a cracked sound.
+
+"Yeah," he said. "Yeah. He did." A pause. "Does Dana know?"
+
+"Not yet."
+
+"Are you going to tell her?"
+
+"She asked me to. I saw her in the grocery store. She asked me to let her know."
+
+"Then tell her," said Caleb. "She should know. She should be one of the first." He was quiet again. "She's the one who paid for it. More than anybody. She and her mom. If something good came out of it, she should know."
+
+"I know," said Nora. "I'm going to. I just don't know how yet."
+
+"You'll figure it out," Caleb said. "You always do."
+
+She heard the door again, and the noise of the station, and a voice calling his name.
+
+"I gotta go," he said. "We got a call. Nora— thank you. For telling me first."
+
+"You weren't first," she said. "Dad was first. You were second."
+
+"Second's good," said Caleb. "Second's good enough." And he was gone.
+
+---
+
 She couldn't call Dana.
 
 So she wrote a short letter, and took it to the third floor of the courthouse, and gave it to the same receptionist, who looked at her and took it without a word, the way she had the first time.
@@ -44,6 +98,65 @@ So she wrote a short letter, and took it to the third floor of the courthouse, a
 *Nora*
 
 She didn't expect an answer, and didn't get one.
+
+---
+
+She wrote to Kettle Point too. To Alice Dunmore, at the chaplain's office, a short letter telling her about the screen, the bar chart, the seventy-one percent. She asked Alice to tell Deb Halvorsen. And Luis, if it was allowed.
+
+The answer came eight days later, in a large brown envelope with the Department of Corrections return address stamped in the corner and a white sticker across the back: *INSPECTED.*
+
+Inside was a card from Alice, with a picture of a lighthouse on the front. *Nora — I read your letter aloud at our Tuesday chapel service, with the names left out. I hope that's all right. There were eleven men there. When I finished, nobody said anything for a long time. Then one of them, a man who has not spoken in chapel in four years, said, "Good. Somebody in here did something good." Deb cried in the nurses' station. I did too. Luis asked me to send this. I told him I'd make sure it got to you. — Alice*
+
+And folded inside the card, a single sheet of lined paper, in a loose, slanting blue hand that Nora knew from the back half of the letters in Leah's shoebox.
+
+*Dear Miss Nora Whitfield,*
+
+*Reverend Alice told me about the cells. About the medicine working on them. I wanted to write you myself. I hope that is ok.*
+
+*I sat with your uncle for ten months. I wrote his letters when his hands stopped working. I was there a lot of nights when he was scared and did not know where he was. He used to ask me, is it time yet, is June coming. I would tell him, not yet Tommy, go to sleep. I did not know what it meant. Now I do.*
+
+*When I told the guys in the shop about the cells, we stopped the saws. All of us. For one minute. Nobody told us to. We just did it. The officer came in to see what was wrong and then he did not say anything and he stood there with us.*
+
+*Then we went back to work. Because that is what Tommy would have done. He always said, you make one, then you make another one.*
+
+*I have started making birdhouses now. I am not as good as him. My roofs are crooked. But I am up to four. I am going to keep going. I do not know how many I will get to. I have a lot of time.*
+
+*I am in here for something I did when I was nineteen. I will be here the rest of my life. I used to think nothing I did from now on would matter to anybody outside. Tommy used to say that too. I guess we were both wrong.*
+
+*Please tell your sister Leah I said hello. I liked writing to her. She always asked about the birds.*
+
+*Sincerely,*
+*Luis Ortega*
+
+*P.S. The hole is one and one eighth inch. For chickadees. He made me promise to always remember that.*
+
+Nora read it at the kitchen table. Then she read it again. Then she got up and went to the refrigerator and put it under a magnet, beside Maddie's spelling test and Rose's drawing of a horse with six legs and the calendar from the hardware store, where everyone in the house would see it every day.
+
+Maddie read it that night, standing in front of the refrigerator in her pajamas. She read it twice, the way Nora had. Then she turned around.
+
+"Who's Luis?"
+
+"He's a man who sat with Tommy at the end. He's in prison too."
+
+"Forever?"
+
+"Forever."
+
+Maddie turned back and looked at the letter for a long time.
+
+"He stopped the saws," she said.
+
+"Yes."
+
+"For one minute."
+
+"Yes."
+
+Maddie nodded slowly. She didn't ask anything else. But the next morning, when Nora came down to make breakfast, there was a second sheet of paper under the magnet beside Luis's letter, in Maddie's neat, round, sixth-grade handwriting.
+
+*Dear Luis, thank you for stopping the saws. My name is Maddie. I am Nora's daughter. I am eleven. I am going to learn about the whole story soon. My mom promised. When I do, I will write you back. Sincerely, Madeline Lindqvist.*
+
+Nora stood in the kitchen in her bathrobe and read it three times, and then she sat down at the kitchen table and put her face in her hands, and stayed that way until the coffee maker beeped.
 
 ---
 
@@ -92,6 +205,38 @@ Nora went very still.
 "I think so."
 
 "Good," Leah said, and smiled, and closed her eyes.
+
+---
+
+Thanksgiving was at Claire's.
+
+It was the first one since June had died that the whole family was together. Every year since 2020 something had happened. Covid, and then Pete's mother's hip, and then a blizzard that closed the highway, and then a year when Leah and Nora weren't speaking over something that neither of them, afterward, could remember. This year Claire had sent out an email in October, with the subject line THANKSGIVING — NOT OPTIONAL, and everyone had come.
+
+Walt carved. He always had, and he did it badly, sawing at the turkey with an electric knife that June had given him in 1991, and everyone stood around him in the kitchen and made fun of him, and he pretended to be offended. Pete watched football in the living room with the boys. Ben and Marc did the dishes as fast as they were dirtied, in a kind of silent competition. The children, all seven of them, played a game in the basement that involved a great deal of shrieking and that no adult was allowed to know the rules of.
+
+And Leah sat at the barn-wood table in the middle of it all, in a soft blue sweater that Marc had helped her into, with Pickle at her feet hoping for dropped turkey, and was happy.
+
+She didn't say very much anymore. She smiled at people. She laughed at things that were funny and things that weren't. She ate three helpings of mashed potatoes and no turkey at all, and nobody said anything. Once, in the middle of dinner, she stood up abruptly and went to the window and stood looking out at the bare maple tree in the yard for a long time, and Marc got up and stood beside her, and after a while she came back and sat down as if nothing had happened.
+
+Before they ate, Claire asked if anyone wanted to say grace.
+
+There was a pause. Nobody in the family had said grace since June. Then, to everyone's surprise, Leah put down her fork.
+
+"I will," she said.
+
+Everyone went quiet. Marc looked at Nora across the table. Nora looked at Claire.
+
+Leah folded her hands on the table in front of her. She closed her eyes. For a long moment she didn't say anything, and Nora thought she'd forgotten what she was doing, and was about to reach over and gently take her hand.
+
+Then Leah said, in a clear voice:
+
+"Thank you for the food. Thank you for Tommy. Thank you for the birdhouses. Thank you for Mom, even though she didn't tell us. Thank you for Nora, who's going to find out." She paused. "And thank you for Pickle. Amen."
+
+"Amen," said Ivy, fiercely, from the children's end of the table.
+
+"Amen," said Walt, and his voice broke on it.
+
+And then Rose said, "Can we eat now?" exactly as she had at Walt's table in April, and everyone laughed, and the plates went around, and Leah picked up her fork and began, happily, on her mashed potatoes.
 
 ---
 

@@ -13,6 +13,68 @@ No cell phones. No cameras. No food or beverages may be brought into the facilit
 
 ---
 
+The night before, she couldn't sleep.
+
+She lay in bed next to Ben, who could sleep through anything, listening to the wind push at the windows and the furnace come on and go off. At one in the morning she gave up and went downstairs, and made herself a cup of tea she didn't want, and sat at the kitchen table in the dark with the visitor approval form in front of her, reading the rules again. *No underwire. No khaki. No hugging except briefly.*
+
+She was still sitting there twenty minutes later when she heard a creak on the stairs.
+
+Maddie came into the kitchen in her flannel pajamas, with her hair sticking up on one side and her eyes half closed against the light from the stove. She stopped when she saw Nora.
+
+"What are you doing?"
+
+"Couldn't sleep. What are you doing?"
+
+"I had a dream." Maddie came and sat down across from her at the table, the way she used to when she was little and had nightmares, before she decided she was too old for that. "A bad one."
+
+"Do you want to tell me?"
+
+Maddie shook her head. Then, after a moment, she said, "It was about Grandma June. She was at the piano. And she was playing, and then she stopped, and she turned around and she didn't have a face. Just, like, smooth. Like an egg." She shivered. "It was so creepy."
+
+Nora reached across the table and took her hand.
+
+"That sounds awful."
+
+"Why did she forget everybody?" Maddie asked. "Grandma June. At the end. Dad said she was sick in her brain. But what kind of sick?"
+
+It was one in the morning. Nora was going to a prison in six hours to meet a man she'd never seen, who had killed someone, who had her mother's hands. She had not prepared for this. She didn't have the words ready. She had the pamphlets in the back of her car, and the careful sentences she used with other people's children, and none of them were any good to her now.
+
+"It's called frontotemporal dementia," she said. "It's a kind of disease that makes the front part of your brain stop working right. Slowly. Over a long time. The part that helps you be yourself. Remember things. Know people."
+
+"Can you catch it?"
+
+"No. It's not like a cold. You can't catch it."
+
+"Then how do you get it?"
+
+Nora looked at her daughter. At the serious dark eyes. At the widow's peak. At the small, thin hand in hers.
+
+*Tell her.*
+
+And she heard herself say, "That's a really big question for one in the morning, Mads. How about we talk about it another time? When we're both awake?"
+
+Maddie looked at her for a long moment. Then she nodded and took her hand back.
+
+"Okay," she said. She got up. At the door to the hall, she stopped and turned around.
+
+"Where are you going tomorrow? Dad said you and Aunt Leah are going somewhere far."
+
+"Just a drive," said Nora. "To visit somebody who's sick."
+
+"Who?"
+
+"Somebody Grandma June used to know."
+
+Maddie stood there in the doorway for a moment, as if she were going to ask something else. Then she went back upstairs, and Nora heard her bedroom door close, softly, and the bed creak.
+
+She sat alone in the dark kitchen for another hour. She didn't drink the tea.
+
+*Somebody Grandma June used to know.*
+
+It wasn't a lie. That was the worst part. It was exactly the kind of thing her mother would have said. True, and empty, and closed like a door.
+
+---
+
 They drove out on Saturday, in Nora's car, at seven in the morning. It was two hours east along M-28, then south on a county road through miles of jack pine and swamp and snow, past hunting camps and a shuttered bar with a hand-painted sign that said EAT HERE GET GAS. The sky was a flat, bright white. Leah had brought a thermos of coffee and a bag of peanut M&M's and talked for the first forty minutes without stopping: about Ivy's skating, about Marc's mother, about a patient who had brought his own floss to his cleaning and asked her to use it. Then, somewhere past Munising, she stopped talking and looked out the window.
 
 Nora didn't mind. She was doing her own version of the same thing. She had spent the previous night reading everything she could find on the later stages of the behavioral variant, as if she hadn't already lived through them once. She knew what she would see. She had no idea how she would feel.

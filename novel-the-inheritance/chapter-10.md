@@ -74,6 +74,36 @@ She handed it to him. He read it with his glasses on the end of his nose, slowly
 
 ---
 
+"I knew him," Walt said.
+
+Nora looked up.
+
+"Brandt. Arnold Brandt." Her father had his coffee mug in both hands and was looking down into it. "He came to the house. Spring of '88. April, I think. You were about two months old. It was a Saturday morning and I was out front trying to get the Escort started, and this old guy in a tweed coat pulls up in a big green Oldsmobile and asks if Mrs. Whitfield is home."
+
+"What did he want?"
+
+"He didn't say. He just said he was your uncle's attorney, and he'd like to speak with June, if she was available." Walt turned the mug slowly. "He was polite. Very polite. Old-fashioned. He took his hat off when he talked to me. I went inside and told your mother. She was in the kitchen with you. She was feeding you. And she looked at me, and then she got up and handed you to me, and went upstairs and shut the bedroom door."
+
+Nora waited.
+
+"So I went back out. And I told him she wasn't feeling well. And he looked at me for a long time, standing there in the driveway with his hat in his hand. And then he said, 'Mr. Whitfield, your wife knows where to find me.' And he gave me a card. And then he said something else." Walt stopped. "I didn't think about it for years. I'd forgotten it, almost. He said, 'Tell her I'm not asking her to say anything she doesn't want to say. I'm asking her to think about whether she can live with not saying it.'"
+
+The kitchen was very quiet. The refrigerator hummed.
+
+"What did you do?"
+
+"I went inside and gave her the card. She was sitting on the edge of the bed. She took it and looked at it and put it in her dresser drawer, and I never saw it again." He put his mug down. "And she never called him. And he never came back. And in September Tommy got life, and she didn't go to the sentencing, and that was it."
+
+He looked at the letter lying on the table between them. *I believe you are the only person alive who can put him somewhere other than that lodge.*
+
+"I should have asked her," he said. "That day. With the card. I should have sat down on the bed next to her and said, June, what's going on. I think she might have told me. That day, I think she might have." He shook his head. "But I had you in my arms. You were spitting up on my shirt. And I thought, whatever it is, I don't want to know. I've got a baby and a three-year-old and a wife, and whatever it is, I don't want it in this house."
+
+"Dad."
+
+"I'm just telling you," Walt said. "I'm just telling you how it was."
+
+---
+
 She went through the photocopies one by one. Most of them were what she'd expected, and she read them the way she read a chart: looking for the facts, then for what didn't fit.
 
 An incident report. *Fire reported 0004 hrs 10/15/87 by passing motorist at Harbor Point Rd & CR 480.* A fire marshal's report, with a hand-drawn diagram of the lodge: the office, the kitchen, the dining room, the guest wing, and a small box labeled *watchman's rm* beside the kitchen, with an X inside it. *Point of origin: NE corner of office. Accelerant (gasoline) detected. Pour pattern consistent with intentional ignition.* An autopsy summary, two pages, that she read once and then turned over. *Cause of death: smoke inhalation. Manner: homicide.*
@@ -101,6 +131,46 @@ And then, one week later, another page, much shorter.
 *Home alone*, Nora thought. *All night.*
 
 Her father had come home at ten-thirty. The Nygaard girl had been on the couch. Her mother had not been there.
+
+---
+
+At the bottom of the stack, in a separate manila folder, were the photographs.
+
+They were photocopies too, black and white, grainy, the blacks gone muddy and the whites burned out. But they were enough.
+
+The first was an aerial view, taken from a small plane or a helicopter the morning after. The point, a long finger of rock and trees stretching out into the lake. The drive, a pale line through the woods. And at the end of it, where the lodge had been, a black rectangle, still smoking, with a single stone chimney rising out of the middle of it like a finger pointing at the sky.
+
+Then the ground views. The chimney, close up, blackened to the top. The fieldstone foundation, with the charred stubs of the log walls standing up from it like the burnt ends of matches. A great tangle of twisted metal that had been the roof. An iron bedstead, lying on its side in the ashes, with its springs sprung. A row of blackened shapes along what had been a wall that Nora realized, after a while, were the remains of a dozen wooden rocking chairs that had once stood on a porch facing the lake.
+
+She knew the lodge only from the old postcards. Everybody in Marquette had seen those. They sold reprints at the gift shop downtown. The Birch Harbor Lodge, built in 1924 by a lumber baron from Chicago as a summer retreat for his friends, all peeled logs and green shutters and a great stone fireplace you could stand up inside. A long porch with rocking chairs facing the lake. A dock. Canoes. Women in white dresses playing croquet on the lawn. It had been sold and resold over the years, and by 1987 it belonged to Harold Drexel, who ran it as a rustic resort for fishermen and families from downstate who wanted the north woods without the inconvenience of the north woods. It was open from Memorial Day to the first week of October. Then it closed, and the owner went back to Illinois, and one man stayed on to watch the place through the winter.
+
+The last photograph was of the kitchen.
+
+Or what was left of it. The back corner of the foundation, where the fire had burned hottest. An iron cookstove, standing alone, warped by the heat. A sink. A set of concrete steps going up to a doorway that wasn't there anymore, just two blackened posts and the sky between them.
+
+And, a few feet from the steps, on the ground, a small dark shape that someone had circled in grease pencil on the original photograph, so that the circle showed up faintly, even in the photocopy. Beside the circle, in the same grease pencil, a number. *14.*
+
+Nora didn't know what it was. It was too blurry to tell. A shoe, maybe. A piece of fallen timber. A flashlight.
+
+She looked at it for a long time. Then she turned the photograph face down on the table and sat with her hand flat on the back of it, as if it might get up and leave.
+
+Across the table, her father had stopped pretending to read the paper. He was watching her.
+
+"That's the kitchen, isn't it," he said.
+
+"Yes."
+
+"That's where he was."
+
+"Yes."
+
+Walt nodded slowly. He looked at the back of the photograph, under her hand.
+
+"I drove out there once," he said. "In '88. The spring after. I don't know why. I just got in the car one day and drove out there. The gate was chained. I walked up. It was all still there, the way it is in those pictures. Nobody'd cleaned it up yet. And I stood there by the chimney for an hour and I thought, my brother-in-law did this. And I didn't feel anything. I kept waiting to feel something. Anger, or sad, or something. And I didn't feel anything at all." He looked down at his coffee. "I know why now. I think I knew then. I just wouldn't let myself."
+
+"Know what, Dad?"
+
+"That it wasn't just him," said Walt. "That it was in my house too. I didn't feel anything because I'd already decided not to."
 
 ---
 

@@ -13,6 +13,52 @@ It was only when she got back in the car that it all came back.
 
 ---
 
+On the way home she drove past Pine Ridge.
+
+She didn't mean to. It was on the way, more or less, if you took the long way around by the hospital, and she took the long way around by the hospital without deciding to, and then she was slowing down in front of the long, low building with its brown siding and its white columns that didn't hold anything up, and the sign out front with the lettering in a cheerful green script. *Pine Ridge Senior Living. Assisted Living · Memory Care · Rehabilitation.*
+
+She pulled into the lot and parked facing the building, and didn't turn off the engine.
+
+The memory care wing was on the left. She could see the windows from here, the row of them, each with its own little shelf of personal things on the inside sill. A plastic flower. A framed photograph. A stuffed cat. The third window from the end had been her mother's. For two years, from the fall of 2018 until she died, June Whitfield had looked out of that window at this parking lot.
+
+There had been a piano in the common room. An old upright, a Baldwin, out of tune, with a few keys that stuck. In the first months, June had played it every afternoon. The staff loved it. The other residents gathered around in their wheelchairs and walkers, and some of them sang, and some of them cried, and one old man who hadn't said a word in a year used to tap his foot. June played hymns, mostly, and old show tunes, and "Für Elise," over and over, the way she'd taught it to half the children in Marquette.
+
+Then, in the spring of 2019, she started to lose the ends of things.
+
+Nora had been there the first time it happened. It was a Sunday afternoon in April. Her mother was playing "Amazing Grace," slowly, with her eyes half closed, and the residents were singing along in their thin, wavering voices, and she got to the end of the eighth bar and stopped.
+
+She sat there with her hands on the keys.
+
+She started again from the beginning. Played eight bars. Stopped.
+
+Again. Eight bars. Stopped.
+
+The residents waited. One of them kept singing, alone, for a line or two, and then trailed off. Nora stood in the doorway and watched her mother's hands hover over the keys, searching, searching, for something that wasn't there anymore. The ninth bar. The rest of the song. The hands knew it had been there. They could feel the shape of the gap.
+
+June started again from the beginning. Eight bars. Stopped.
+
+She did it eleven times. Nora counted. Then her mother took her hands off the keys and put them in her lap and looked down at them with an expression of such bewilderment, such lostness, that Nora had to step out into the hallway and stand against the wall with her hand over her mouth.
+
+When she came back, June had closed the piano lid and was sitting on the bench looking out the window at the parking lot, humming something. Not "Amazing Grace." Something else. Something Nora didn't recognize, a little tune that went up and came down and went up again and stopped. It wasn't a hymn. It wasn't anything Nora had ever heard her play.
+
+"What is that, Mom?" she asked. "What are you humming?"
+
+June looked at her. For a moment, just a moment, her eyes were clear, and sharp, and frightened.
+
+"It's cold," she said. "Isn't it? In the car. It's so cold."
+
+Then it was gone, whatever it was, and she smiled at Nora with the polite, empty smile she gave the aides and the mailman, and asked her if she'd come about the cable.
+
+Nora had written it down that night, in the notebook she kept for her mother's doctors. *April 14, 2019. Perseveration at piano, 11 attempts. Confabulation re: cold, car. Did not recognize me after.* She'd thought it was the disease talking. She'd thought it was nothing. A scrap. A piece of some old memory, come loose and floating.
+
+Sitting in the Pine Ridge parking lot seven years later, with the engine running and the heater on high and a chaplain's voice still in her ear, she wasn't sure of that anymore.
+
+*It's so cold. In the car.*
+
+She put the car in reverse and backed out of the lot and drove home.
+
+---
+
 By the time she pulled into her own driveway it was dark again. In January in Marquette the sun came up after eight and went down before five, and in between it mostly hid behind a lid of cloud. The kitchen window glowed yellow. Through it she could see Ben at the stove, with a dish towel over his shoulder, and Rose sitting on the counter next to him, which wasn't allowed.
 
 She sat in the car for a minute with the engine off.

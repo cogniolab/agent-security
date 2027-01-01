@@ -121,6 +121,54 @@ Nora thought about it. She realized she had no idea.
 
 ---
 
+Before she went to her father, she went to Claire.
+
+Claire's office was on the main street in Negaunee, above a pharmacy, up a steep flight of wooden stairs that smelled of old radiators and carpet shampoo. The gold letters on the glass door said CLAIRE WHITFIELD-ROY, CPA. Inside, the waiting room had two chairs, a fern and a framed print of a lighthouse, and the inner office had a big steel desk covered in neat stacks of folders, each stack squared to the edge of the desk. It was February, tax season. Claire looked as if she hadn't slept since January.
+
+"I have eleven minutes," she said, without looking up from her screen. "Mrs. Tervo is coming at two with a shoebox of receipts and I'm going to have to be nice to her."
+
+"I'll be fast." Nora sat down in the client chair. "Did Tommy have a wife? Kids? Do you remember anything?"
+
+Claire stopped typing.
+
+She took off her glasses and set them on the desk and looked at Nora for a long moment.
+
+"You went," she said. "To see him."
+
+"Leah and I went on Saturday."
+
+"And?"
+
+So Nora told her. The wheelchair. The hands. *June. Is it time.* The car, and the cold, and the heater. Dana Kessler's name on the visitors' list. Priya and the guardian and the conflict of interest.
+
+Claire listened without interrupting, which for Claire was a sign of how upset she was. When Nora was done, she sat back in her chair and looked out her window at the snowbanks along the main street and the red neon sign of the bar across the road.
+
+"I don't remember a wife," she said finally. "I was three. I don't remember him at all. Not really. I have one memory, maybe. A man with dark hair carrying me on his shoulders at a Fourth of July parade. I always thought it was Dad. But Dad's hair was never that dark." She rubbed her forehead. "But I remember something else. I don't know if it means anything."
+
+"Tell me."
+
+"When I was ten or eleven, Mom took a trip. By herself. On a Saturday. She didn't say where she was going. She left really early, before we were up, and Dad said she'd gone to see a friend. She didn't get back until after dark." Claire frowned, remembering. "I was up. I couldn't sleep. I heard the car, and I looked out my window, and she was sitting in the car in the driveway, with the engine off. She sat there for a long time. And then she put her head down on the steering wheel and I could see her shoulders going."
+
+Nora went very still.
+
+"She was crying," Claire said. "I'd never seen her cry like that. Not before, and not after. Not even when Grandma died. I watched her for maybe ten minutes. Then she sat up and wiped her face and came inside, and the next morning she made pancakes and acted like nothing happened. I never asked her. I never told anyone." She looked at Nora. "I always thought it was something to do with Dad. Something wrong between them. I used to lie awake worrying they were getting a divorce. But they didn't. So I just forgot about it. Until right now."
+
+*She sat in the car in the driveway, with the engine off.* Nora thought of her father at the kitchen table, describing a night in 1987. *She pulled in the driveway. And then she just sat there.*
+
+"Claire," she said. "Do you think you'll ever want to go see him? Tommy?"
+
+Claire put her glasses back on. She picked up a pen and squared a stack of folders that was already square.
+
+"No," she said. "I'm sorry. I know you and Leah think I should. But I'm the one who doesn't have it, Nora. I'm the one who gets to be normal. If I go up there and look at him, I'll just be a tourist. I'll be looking at what's going to happen to my sisters, and I'll get to drive home and not have it happen to me." Her voice cracked. "I can't do that. I can't stand there and be lucky in front of him."
+
+The buzzer on the outer door sounded. Mrs. Tervo, with her shoebox.
+
+Claire stood up and smoothed down the front of her blazer and put on her professional face, all in one motion.
+
+"Ask Dad," she said. "About the wife. If anyone knows, Dad does."
+
+---
+
 Walt knew.
 
 "Sherry," he said. He was at the workbench again, the space heater ticking, holding a lamp base in one hand and a screwdriver in the other. He didn't look up. "Sherry Pakkala. They got married young. She was, oh, eighteen. He was twenty-two or twenty-three. Had a little boy."

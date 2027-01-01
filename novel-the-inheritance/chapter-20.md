@@ -79,6 +79,60 @@ She didn't remember much about the night. She remembered driving to the gate. Sh
 
 ---
 
+Ivy came to find Nora at the rink.
+
+It was the Saturday of the Fourth of July weekend, nine days after the lodge, and the summer skating program had an exhibition for the families, a string of little routines to music from movies, with costumes that the mothers had sewn and glued sequins onto at their kitchen tables. Marc had asked Nora to take Ivy. He didn't want to leave Leah alone, and he didn't want Leah to go. He didn't say why. He didn't have to.
+
+So Nora sat in the bleachers in the cold arena in July, in a sweatshirt, with Maddie and Rose on either side of her, and watched Ivy skate a routine to a song from a cartoon about a snow queen. Ivy was the smallest girl on the ice. She wore a pale blue dress with silver sequins that Leah had sewn in May, before, when her hands still did what she told them. Some of the sequins were crooked. Ivy skated beautifully. She fell once, on a jump, and got up right away and kept going, with her chin up, the way Leah had taught her, and when it was over she curtsied to the bleachers and looked up at the place where her mother always sat. Then, when she saw who was there instead, her face changed.
+
+Afterward, in the lobby, she came and found Nora. She was still in the blue dress, with her skate guards on, and her hair coming loose from its bun.
+
+"Aunt Nora," she said. "Can I ask you something?"
+
+"Of course."
+
+Ivy looked over her shoulder at Maddie and Rose, who were at the vending machine arguing about whether to get Skittles or Starburst. Then she looked back at Nora and lowered her voice.
+
+"Is Mom going to be like Grandma June?"
+
+Nora crouched down, so she was at Ivy's level. The lobby smelled of wet rubber mats and popcorn and the cold, clean smell of the ice.
+
+She had had this conversation a hundred times. With children of patients, in living rooms and kitchens and hospital hallways. *Is Grandpa going to die? Is Mom going to get better? Why does Dad talk funny now?* She knew the rules. Tell the truth. Use plain words. Don't promise what you can't promise. Let them lead. Don't say more than they're asking for.
+
+She had never had the conversation with someone who looked so much like her sister.
+
+"Why do you ask that, sweetheart?"
+
+"Because she forgets things," said Ivy. "She forgot my competition. She forgot Pickle's food. She laughs when stuff isn't funny. And Dad cries in the garage when he thinks I can't hear." Her chin trembled, but she held it steady. "And Grandma June forgot things. Dad told me. Before she died. She forgot everybody."
+
+Nora took a breath.
+
+"Your mom is sick," she said. "It's the same sickness Grandma June had. It's in her brain. It makes her forget things, and it changes how she acts sometimes. It's not her fault. She can't help it. And it's not anything you did."
+
+"Is she going to die?"
+
+"Someday," said Nora. "Not soon. Not this year. Probably not for a long time. But yes. Someday. The sickness doesn't get better. I'm sorry, Ivy. I wish I could tell you something different."
+
+Ivy looked at her. Her eyes filled, but she didn't cry. She stood there in her sequined dress with her fists clenched at her sides.
+
+"Does Dad know?"
+
+"Yes."
+
+"Does Mom know?"
+
+"She knows. Some days she knows more than others."
+
+Ivy nodded slowly. She looked down at her skates.
+
+"She made my dress," she said. "She stayed up really late. She poked her finger with the needle, like, a hundred times. She said bad words." A sound that was almost a laugh. "Some of the sparkles are crooked."
+
+"I saw," said Nora. "It's the most beautiful dress out there."
+
+Ivy put her arms around Nora's neck then, suddenly, fiercely, the way Leah used to when they were girls, with her whole body, and held on. Nora held her back. Over Ivy's shoulder, she could see Maddie standing by the vending machine with a bag of Skittles in her hand, not arguing anymore, watching them.
+
+---
+
 Dr. Lindgren saw her in Ann Arbor on July ninth.
 
 Nora drove her down. Marc came too. They left Ivy with Claire. It was the longest day Nora could remember in years. The MRI. The blood draw. The lumbar puncture, Leah on her side on the exam table in a paper gown with her knees pulled up, gripping Nora's hand, saying *ow, ow, ow* in a flat voice without seeming to feel it much. Two hours of cognitive testing in a small windowless room with a young neuropsychologist who had a kind face and a stopwatch. The animals. The words that started with F. Leah got eleven animals. Nora, sitting outside in the hall, heard her through the door. *Dog. Cat. Pickle. Dog. Horse. Pickle.*
@@ -110,6 +164,42 @@ Leah looked at the screen.
 Marc made a small sound. Leah didn't turn to look at him. She kept looking at the screen, at the gray walnut of her own brain.
 
 "Okay," she said.
+
+---
+
+In the hallway outside the clinic, while Leah was in the bathroom, Marc sat down on a bench and put his face in his hands.
+
+Nora sat down beside him. She didn't touch him. She had learned a long time ago that some people wanted to be touched at moments like this and some people didn't, and she had learned to wait and see.
+
+After a while he sat up and looked at the opposite wall, where there was a framed poster about hand-washing.
+
+"I knew," he said. "Since Christmas. Maybe before. I knew."
+
+"I know you did."
+
+"She put the turkey in the dishwasher. Christmas Eve. The whole turkey, raw, in the dishwasher. And she laughed about it. She thought it was so funny. And I laughed too, because what else are you going to do, and I took it out and washed it and put it in the oven." He rubbed his face. "And I lay in bed that night and I thought, that's it. That's the first one. And I didn't tell anybody. I didn't tell her. I didn't tell you. I didn't tell the doctors at the study. I thought, if I don't say it out loud, maybe I'm wrong."
+
+Nora looked down at her hands.
+
+"We all do that," she said. "Everybody in this family. I think it's the family business."
+
+He almost laughed.
+
+"In Quebec," he said, "my grandmother had a saying. *Ce qui ne se dit pas, ne se guérit pas.* What isn't said can't be healed. She used to say it to my grandfather when he was sulking. He'd sulk for days. She'd stand in the kitchen and say it to him, over and over, until he gave up and told her what was wrong." He shook his head. "I thought I married into a family that talked. Leah talks all the time. She never stops. I thought, finally, a family that says things."
+
+"Leah talks," Nora said. "She doesn't always say things."
+
+Marc looked at her for a long moment.
+
+"No," he said quietly. "I guess she doesn't. I guess none of you do."
+
+Down the hall, the bathroom door opened. Leah came out, drying her hands on her jeans, and looked around for them, and smiled when she saw them, a big, bright, untroubled smile, as if they were all on vacation together, as if nothing in the world had happened.
+
+Marc stood up. He held out his hand to her, and she came and took it.
+
+"Okay," Leah said. "Are we done? Can we get dinner? I want a steak."
+
+"We can get dinner," said Marc. "Whatever you want."
 
 ---
 

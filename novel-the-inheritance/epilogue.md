@@ -5,7 +5,7 @@ Caleb drove her.
 
 He'd insisted. He'd called in November, as soon as she told him about the trial, and said he'd heard the first dose was in January, and that it was a seven-hour drive each way, and that Ben had a school to run and two kids to get to bed. He'd said he had a lot of vacation days banked, because for twenty years he hadn't known what to do with them. He'd said he was going to drive her, and that was that.
 
-So on the eleventh of January he drove from Duluth to Marquette the night before, and slept on the couch, and at four in the morning they left in his truck, with a thermos of Walt's coffee and a bag of Rose's Christmas cookies and the heater turned all the way up.
+So on the eleventh of January he drove from Duluth to Marquette the night before, and slept on the couch, and at four in the morning they left in his truck, with two thermoses of Walt's coffee and a bag of Rose's Christmas cookies and the heater turned all the way up.
 
 They didn't talk much. They didn't need to. Somewhere past Seney, in the dark, on the long straight stretch through the swamp where the road runs flat to the horizon, he said, "Harper wants to be a scientist now."
 
@@ -26,6 +26,38 @@ Caleb was quiet.
 "She said, *Someday. If you want. When you're older.* And Maddie said, *Okay. I want.*"
 
 Caleb didn't say anything for a long time. The truck ran on through the dark. On the horizon ahead of them, very faint, the sky was just starting to turn gray.
+
+---
+
+Walt had been waiting in the driveway when they came out of the house at four.
+
+He'd driven over in the dark, in the Buick, and parked at the curb with the engine running and the headlights off, and when the back door opened he got out and stood there in his red plaid jacket and his fishing hat, with a thermos in each hand.
+
+"Coffee," he said. "One each. It's a long way."
+
+"Dad. It's four in the morning."
+
+"I know what time it is. I was up." He handed one thermos to Caleb and one to Nora. "I'm always up."
+
+He stood there in the cold, in the light from the kitchen window, looking at her. His breath steamed. Behind her, in the house, Ben was standing in the doorway in his bathrobe, and upstairs a light had come on in Maddie's window. Nora hadn't told Maddie they were leaving this early. Maddie had obviously figured it out.
+
+"I'm not going to say anything," Walt said. "I'm no good at saying things."
+
+"You don't have to."
+
+"I know I don't have to." He shifted his weight. His knees were bad in the cold. He looked down the dark street, toward the lake, which you couldn't see from here but which you could always feel, the great cold weight of it at the bottom of the town. "Your mother would've gone," he said. "If it was her. If they'd had this back then. She'd have been first in line. She'd have been standing at the door of that hospital at six in the morning banging on the glass." His voice roughened. "She was never scared of anything. Except telling the truth. That was the one thing."
+
+"I know, Dad."
+
+"You got both," Walt said. "You know that? You got her not being scared. And you got the other thing too. The telling. I don't know where you got that. Not from me."
+
+"I got it from you," said Nora. "Lansing. The coat. You stood up in that room."
+
+He looked at her for a long moment. Then he shook his head, as if to say that didn't count, and reached out awkwardly with one big hand and patted her shoulder, twice.
+
+"Go on," he said. "Go. You'll hit Seney by six."
+
+She got into Caleb's truck. Walt stood on the sidewalk and watched them back out of the driveway. In the rearview mirror, as they pulled away down the dark street, Nora could see him standing there under the streetlight, not waving, just standing, with his hands in the pockets of his red jacket. And behind him, in the upstairs window of the house, a small dark shape against the light, with one hand pressed flat to the glass.
 
 ---
 
@@ -64,6 +96,52 @@ Nora had gone over on New Year's Day to tell her about the trial, about January,
 "I'll come back and tell you everything," Nora had said. "Even the ugly parts."
 
 And Leah had smiled, the old Leah smile, the wild one, for just a second, before it went away again.
+
+---
+
+The waiting room on the fourth floor had a window onto the parking garage, a rack of old magazines, and six chairs, four of them filled.
+
+Nora hadn't expected that. She'd known there would be twelve of them eventually. She had known it in the abstract, the way you know the number of stars. She hadn't expected to see any of them. She'd thought it would be just her, the first one, alone.
+
+But there was a young man in the corner, maybe thirty, with a shaved head and a Cleveland Browns sweatshirt and a woman beside him holding his hand so hard her knuckles were white. There was an older woman, in her fifties, with short gray hair and reading glasses on a beaded chain, doing a crossword puzzle in pen. And there was a girl who couldn't have been more than twenty-five, with a nose ring and a backpack, sitting by herself, staring at her phone without scrolling.
+
+They all looked up when Nora came in with Caleb. They all looked at her wristband. She looked at theirs.
+
+*002. 003. 004.*
+
+Nobody said anything for a while. Caleb went to get coffee. Nora sat down in the empty chair next to the girl with the nose ring.
+
+It was the older woman who spoke first. She put down her crossword and took off her reading glasses and let them fall on their chain.
+
+"You're the one," she said. "Aren't you? The nurse. From up north. Zero zero one."
+
+Nora looked at her, startled. "How did you—"
+
+"Everybody knows." The woman smiled. "There's a family group. Online. For our mutation. Forty-one families, all over the world. Somebody's cousin knows somebody at the lab, and word gets around." She held out her hand. "Carol. Dayton, Ohio. My father. My two brothers. I'm fifty-three. Dr. Raman says I'm cutting it close."
+
+Nora shook her hand.
+
+"Marcus," said the young man in the Browns sweatshirt. "Cleveland. My mom. She was forty-four." He nodded at the woman beside him. "This is Tasha. We're getting married in June. I wanted to do this first."
+
+The girl with the nose ring didn't look up from her phone.
+
+"Kenzie," she said. "Minneapolis. My grandma and my dad. He's in a home now. He doesn't know me." She turned her phone over in her lap, face down. "I'm twenty-three. I found out last year. I wasn't supposed to test till I was older, but I did it anyway, online, one of those kits. I found out in my dorm room." She looked at Nora then, finally, with eyes that were very young and very frightened. "Is it true? What they say about you? That you sat with him? The guy in prison? At the end?"
+
+"Yes," said Nora.
+
+"Why?"
+
+Nora thought about it. About all the answers she could give. *Because he was family. Because of the cells. Because somebody had to. Because it was my job.*
+
+"Because nobody should have to do it alone," she said. "Not the dying part. Not any of it."
+
+Kenzie looked at her for a long moment. Then she looked down at her phone again. But she moved, just slightly, in her chair, so that her shoulder was touching Nora's. And she left it there.
+
+When the nurse came to the door and said, "Nora Whitfield?" Nora stood up. The others looked up at her. Carol gave her a small nod. Marcus raised one fist, a little, off his knee. Kenzie didn't look up, but Nora saw her hand tighten on her phone.
+
+"See you on the other side," said Carol.
+
+Nora went through the door.
 
 ---
 

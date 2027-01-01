@@ -17,6 +17,98 @@ Nora looked at him.
 
 ---
 
+They ate dinner that night at a family restaurant near the motel, a big, bright place off the interstate with laminated menus and a salad bar and a glass case of pies turning slowly under a light. Walt ordered the fish fry, because it was Wednesday and in his mind it was always Friday somewhere. Caleb ordered a burger and ate half of it. Nora ordered soup and didn't eat any.
+
+They didn't talk about the meeting. They'd talked about it all the way down, through St. Ignace and across the bridge and down the long pine-lined stretch of I-75, until there was nothing left to say. Nora had printed out the agenda, and the names of the committee members, and the state rules on prisoner research, and Priya's protocol, all forty-one pages of it, and the three of them had passed the pages back and forth in the car like a hymnal.
+
+So instead, halfway through the fish fry, Walt put down his fork and said to Caleb, "You look like him. You know that?"
+
+Caleb looked up.
+
+"Around the eyes," said Walt. "And the way you sit. He used to sit like that. Leaning forward, elbows on the table. Like he was about to get up and go somewhere." He picked up a french fry and looked at it and put it down. "I didn't know him long. Six years, maybe. From when I started going with your aunt till the fire. But I knew him."
+
+"What was he like?" Caleb asked. "Before?"
+
+Nora saw how much it cost him to ask. Forty-one years, and he had never once had anyone to ask.
+
+Walt thought about it for a long time.
+
+"He was good with his hands," he said finally. "Better than me, and I'm pretty good. He could fix anything. Outboard motors. Snowmobiles. Your grandma's washing machine, when it walked itself across the basement floor. He built me a set of sawhorses one time, for no reason, just because he saw I was using a couple of milk crates." He almost smiled. "I still have them. They're in the garage."
+
+"What else?"
+
+"He had a temper. Not mean. Just fast. It came up and went down again like a summer storm. He'd slam a door and then five minutes later he'd be laughing about something else." Walt turned his coffee cup on the table. "He was no good with money. Always had some plan. Always about to make it. Always a couple hundred short." He stopped. "That was the trouble, in the end. You know that now."
+
+"I know."
+
+"And he loved you," Walt said. "I want you to know that. I don't know if anybody ever told you. I saw him with you. Before. He used to carry you around the yard at your grandma's on his shoulders, and you'd grab his hair with both hands, and he'd yell like you were killing him, and you'd laugh so hard you got the hiccups." His voice roughened. "He was proud of you. He'd show you off to anybody. *That's my boy. That's Caleb.* Like nobody'd ever had a kid before."
+
+Caleb looked down at his plate. He didn't say anything for a long time.
+
+"The Fourth of July parade," Nora said quietly. "Claire remembers a man with dark hair carrying a little boy on his shoulders. She thought it was Dad."
+
+Walt shook his head. "Wasn't me. I never had dark hair in my life."
+
+Caleb pushed his plate away. He wiped his mouth with his napkin and folded it and put it on the table, very carefully, squaring the corners, and then he sat there with his hands flat on either side of it.
+
+"Thank you," he said. "Mr. Whitfield. Walt. Thank you."
+
+"For what?"
+
+"For telling me one good thing," said Caleb. "Before tomorrow. Before everybody in that room hears the rest of it."
+
+Walt nodded slowly. He picked up his fork again, and looked at the fish, and put the fork down.
+
+"There's a lot more good things," he said. "I'll tell you all of them. Whenever you want. I should have told somebody a long time ago."
+
+---
+
+Priya got to the motel at ten-thirty that night, having driven up from Ann Arbor after a full day in clinic. Nora was sitting outside on the curb in front of her room, in her coat, because she couldn't stand the smell of the motel carpet and she couldn't sleep.
+
+Priya came and sat down beside her without a word. She had a paper cup of tea from the gas station across the road. She offered it to Nora, and Nora shook her head, and Priya held it in both hands and blew on it.
+
+They sat for a while and watched the trucks go by on the interstate, their lights streaming past behind a chain-link fence.
+
+"Can I ask you something?" Nora said.
+
+"Of course."
+
+"Why this? Of all the things you could work on. Why this gene? It's so rare. There can't be more than a few hundred families in the whole world. There's no money in it. You could work on Alzheimer's. You could work on anything."
+
+Priya didn't answer right away. She turned the paper cup in her hands.
+
+"When I was a resident," she said, "my second year, in Chicago, I had a patient. Forty-one years old. A high school chemistry teacher from Flint. He came in because his wife said he'd changed. He'd started shoplifting. Candy bars, at the gas station. He had a good salary, he didn't need candy bars. He'd started telling the kids in his classes jokes that weren't appropriate. He got suspended. His wife thought he was having a breakdown."
+
+Nora didn't say anything. She knew how this story went.
+
+"I did the workup. The MRI. The family history. His father had died in a state hospital in 1979 with a diagnosis of *presenile psychosis*. His grandmother, the same, in the forties. Nobody had ever connected it." Priya took a sip of the tea. "We tested him. P301L. The same as you. I gave him the result. I sat in a little room with him and his wife and told him. I was twenty-eight. I'd never done it before."
+
+"What did he say?"
+
+"He didn't understand. That was the disease. He couldn't understand what I was telling him. He smiled and asked if he could go back to work on Monday." She looked down at the cup. "But his wife understood. And she asked me the question. *What about our kids?* They had two. A boy and a girl. Nine and twelve."
+
+A truck went by on the interstate, loud, and the wind of it pushed across the parking lot.
+
+"I didn't have anything to tell her," Priya said. "Nothing. There was nothing. No drug. No trial. Not even anyone working on it, really. I sat there with my white coat and my stethoscope and my twenty-eight years and I had nothing to give her but a pamphlet." She was quiet for a moment. "On the way out, she stopped at the door and turned around and said, *Please. Fix it. Before they're grown up.* And I said I would. I said I'd try. I was twenty-eight. I didn't know anything. I said it anyway."
+
+"How old are they now?"
+
+"The girl is twenty-nine. The boy is twenty-six." Priya turned the cup. "The girl tested two years ago. Positive. She's in the natural history study. She comes to Ann Arbor every spring. She's a veterinarian in Kalamazoo. She has a little boy of her own now." She looked at Nora. "I see her every year. She never says anything about it. She doesn't know I was the resident. I don't think she even knows there was a resident. But every year she comes in and I look at her and I think, I said I would. Before they're grown up. And they're grown up."
+
+Nora looked at her, at the small, tired profile in the orange light of the parking lot.
+
+"So that's why," Priya said. "That's the whole reason. I made a promise to a woman in a doorway seventeen years ago, and I haven't kept it yet." She finished the tea and crumpled the cup. "I'm not a saint, Nora. I'm just somebody who said something out loud and now has to live up to it."
+
+"That sounds familiar," said Nora.
+
+Priya laughed, a small, surprised sound.
+
+"Yes," she said. "I suppose it does. I suppose that's what tomorrow is. For all of us."
+
+She stood up and held out her hand, and pulled Nora up off the curb, and they went inside to try to sleep.
+
+---
+
 The Department of Corrections' headquarters was a long, low building of tan brick on the west side of Lansing, surrounded by a parking lot and a strip of lawn with a sign that said NO SMOKING ON STATE PROPERTY. The meeting was in a conference room on the second floor. It had a long table, a projector screen, a row of chairs along the wall for the public, and windows that looked out on the parking lot. It had a flag, and a portrait of the governor, and a coffee urn on a side table with a stack of paper cups beside it.
 
 There were seven people on the committee. Nora had read their names on the agenda: a deputy director, two wardens, a physician from the Bureau of Health Care Services, a psychologist, a lawyer from the attorney general's office and a retired professor of bioethics from Michigan State. They sat along one side of the table with their nameplates and their folders and their bottles of water. Priya sat at the other side, with a laptop and a binder. She had worn a suit. It didn't look like her at all.

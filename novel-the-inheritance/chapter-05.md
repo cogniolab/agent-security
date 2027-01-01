@@ -63,6 +63,58 @@ Nora had driven home from Ann Arbor that night, seven hours across the state and
 
 ---
 
+That afternoon she went back to the Makis'.
+
+Arne was still alive. Nobody had expected it, least of all Nora. The Cheyne-Stokes had come and gone and come again for three weeks. The mottling had climbed to his knees and then, inexplicably, retreated to his ankles. Kari and Tom had come up from Green Bay and gone home again and come back. It happened sometimes. Bodies had their own timetables. She had stopped, years ago, making predictions she couldn't keep.
+
+Helvi opened the door before she knocked, the way she always did. The red-and-white slippers were waiting on the mat.
+
+"He's the same," Helvi said. "I think he's the same. I don't know anymore. I can't tell."
+
+Nora checked him. He was the same. His breathing went in its long, slow cycle, rising and falling and stopping. His hands lay on top of the blanket. His face had gone smooth and calm in the way faces do near the end, as if something that had been holding it in place for eighty years had finally let go.
+
+Afterward, she sat with Helvi on the couch again, facing the bed. Helvi had made coffee. She always made coffee, and Nora always drank it, though it was strong enough to strip paint.
+
+"Fifty-four years," Helvi said, looking at him. "In June. Fifty-four years." She turned her cup in her hands. "Do you know how we met? He came to fix our furnace. At my parents' house in Negaunee. I was nineteen. He came down the basement stairs in his coveralls with his toolbox, and I was down there doing the laundry, and he looked at me and walked straight into the clothesline. Knocked himself flat." She laughed, softly. "My father had to help him up. He had a bump on his forehead for a week. He came back three days later and said he needed to check on the furnace. There was nothing wrong with the furnace."
+
+Nora smiled. "He came back for you."
+
+"He came back eleven times," Helvi said. "My father finally said, Arne, either marry her or buy the furnace."
+
+They sat for a while, watching him breathe.
+
+"Do you have children?" Helvi asked. "You never said."
+
+"Two girls. Eleven and seven."
+
+"Do they know what you do?"
+
+"They know I take care of people who are sick."
+
+"Do they know the people die?"
+
+Nora hesitated. "The older one does. I think. The little one, I'm not sure."
+
+Helvi nodded slowly.
+
+"When Kari was small," she said, "my mother died. Kari was six. We didn't tell her. Arne and I thought we were protecting her. We told her Grandma had gone on a long trip. To Finland. We thought she'd forget about it, after a while. We thought, she's six, she won't understand." She looked down at her coffee. "She didn't forget. She asked every week. When is Grandma coming back from Finland. Every week for a year. And then one day she found the funeral card in my jewelry box, with my mother's picture on it, and she understood. She was seven then." Helvi was quiet for a moment. "She didn't speak to me for three days. A seven-year-old. Three days. And when she finally did, you know what she said? She said, *You let me wait.*"
+
+Nora didn't say anything.
+
+"She's fifty now," Helvi said. "She's a grandmother herself. And she still brings it up sometimes. Not angry. Just— she brings it up. *You let me wait.*" She set her cup down on the coffee table. "I think it's the worst thing I ever did. Worse than anything. And I did it because I loved her."
+
+On the bed, Arne breathed in, and in, and in, and then stopped, and the room waited, and then he breathed out.
+
+"Tell them," Helvi said. "Whatever it is you're not telling them. Tell them before they find the card."
+
+Nora looked at her, startled. Helvi was looking at Arne, not at her. Her face was calm.
+
+"I'm an old woman," she said. "I watch people. You've got the look. My mother had it too. You've got something you're carrying around and not putting down."
+
+Nora sat very still on the couch, with the terrible coffee going cold in her hands, and didn't answer, and Helvi didn't ask her to.
+
+---
+
 She called Priya at lunch, from her car, in a Kwik Trip parking lot in Ishpeming between visits. She had the lab's number from an old email. She expected to leave a message.
 
 Priya picked up on the second ring.

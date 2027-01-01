@@ -125,6 +125,62 @@ Nora didn't answer.
 
 ---
 
+She didn't sleep that night either.
+
+Ben found her at two in the morning in the upstairs bathroom, sitting on the closed lid of the toilet with the light on, holding her phone, with the stopwatch open on the screen.
+
+"Nora."
+
+"I'm fine. Go back to bed."
+
+He didn't go back to bed. He leaned in the doorway in his T-shirt and boxers, squinting against the light, and looked at her.
+
+"What are you doing?"
+
+"Nothing."
+
+"You're timing something."
+
+She looked down at the phone. *00:58.* She'd stopped it just before he came in. Twenty-one animals. Seventeen words beginning with F. She'd done it four times. The numbers were fine. They were always fine.
+
+"I'm doing the tests," she said. "The ones from the study. The ones I do in the car. I've been doing them every morning for eight years. I'm doing them now because I watched my little sister laugh at a woman whose kid fell on the ice, and I'm three years older than she is, and I can't stop doing them."
+
+Ben came in and sat down on the edge of the bathtub, facing her. Their knees almost touched. The bathroom was small and the light was very bright and the fan was humming.
+
+"What's the score?" he said.
+
+"Twenty-one animals. Seventeen F words."
+
+"Is that good?"
+
+"It's the same as always."
+
+"Then it's good."
+
+"It doesn't mean anything, Ben. That's the thing. I know it doesn't mean anything. It's not how the disease starts in our family. It starts with the part of you that would notice. Leah doesn't know she's doing anything wrong. She thinks everybody else is being weird. If it's starting in me, I won't know either. I'll be sitting here doing my little tests and getting twenty-one animals and thinking I'm fine, and the whole time—" She stopped. "You'll know before I do. You and the girls. You'll be the ones who know."
+
+Ben was quiet for a long time.
+
+"Okay," he said finally. "Then I'll watch."
+
+She looked at him.
+
+"I'll watch," he said again. "You can't see it. So I'll watch for you. That's the deal. You stop sitting in the bathroom at two in the morning with a stopwatch, and I'll watch. And if I see something, anything, I'll tell you. I won't hide it. I won't pretend. I'll just tell you." He reached over and took the phone out of her hand and turned off the screen. "And if I don't say anything, then there's nothing to say. And you can sleep."
+
+"You'd tell me."
+
+"I'd tell you."
+
+"Even if I got mad."
+
+"*Especially* if you got mad. You'd probably get mad. You'd probably throw something at me." He almost smiled. "I've seen you throw. I'll duck."
+
+She laughed, a short, wet laugh, and put her face in her hands.
+
+He sat there with her on the edge of the tub for a while. Then he stood up and held out his hand, and she took it, and he turned off the bathroom light and walked her back down the dark hall to bed, and she lay down with her back against his chest and his arm over her, and after a long time, for the first time in three nights, she slept.
+
+---
+
 She went over the next morning, after church hours, when Marc had taken Ivy to her grandmother's. Leah was in the kitchen in her pajamas and a thick cardigan, making pancakes. There was music on, loud, an old Fleetwood Mac album their mother used to play. Pickle was lying under the table, hoping for spills.
 
 "Pancakes?" Leah asked. "I'm making the good ones. With the chocolate chips."

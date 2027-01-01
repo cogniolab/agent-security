@@ -83,6 +83,38 @@ At the time, Nora thought it was because of the sonatina.
 
 ---
 
+Nora got to Negaunee early that Sunday and sat in her car at the curb outside Claire's house for ten minutes with the engine running.
+
+It was a big white farmhouse on a corner lot, with green shutters and a wraparound porch and a wreath still on the door from Christmas. Claire and Pete had bought it twelve years ago and spent every weekend since fixing it, one room at a time. The porch light was on, though it was the middle of the day. Claire always left the porch light on. She said it was so people would know they were welcome. Nora thought it was because Claire had never in her life been able to stand the idea of anyone arriving to find the house dark.
+
+She was thinking about the last time the three of them had sat at that table together with something this big in the middle of it.
+
+It was eight years ago, in June of 2018. The genetic counselor in Ann Arbor had offered to mail the results to each of them separately, or to give them in person, and Claire had said no, she wanted them opened together, at home, at her table. *We found out about Mom together*, she'd said. *We'll find out about us together.* So the envelopes had come, three of them, thick and white, with the university's seal in the corner, and Claire had laid them out on the barn-wood table in a row. Oldest to youngest. Claire, Nora, Leah.
+
+Claire opened hers first, because she was the oldest, and because she said if she waited any longer she'd throw up. She read it. She read it again. Then she put it down on the table very carefully, as if it were made of glass, and put both hands over her face, and started to sob.
+
+For a second Nora had thought it was the worst news. Then Claire lifted her face, and it was wet and red and crumpled, and she said, in a strange high voice, "Negative. I'm negative. I don't have it."
+
+And Nora had gotten up and gone around the table and put her arms around her sister and said, "Oh, Claire. Oh, I'm so happy for you." She had meant it. She still meant it.
+
+Then Nora opened hers. She read the first line and didn't need to read the second.
+
+Then Leah opened hers, and laughed, a short, sharp laugh, and said, "Well. At least you won't be lonely, Nora," and tore the letter in half and then in half again and dropped the pieces on the table like confetti.
+
+Claire hadn't stopped crying for an hour. Not for herself. For them. She had kept saying *I'm sorry, I'm sorry,* until Leah finally lost her temper and told her that if she said *I'm sorry* one more time she'd put her through the window. Then Claire had laughed, and cried harder, and Leah had put her arms around her, and Nora had sat at the barn-wood table with her own letter folded in her lap and watched her two sisters hold on to each other. She'd felt something she didn't have a name for, and wouldn't for years.
+
+Afterward, Nora had driven home to Marquette and sat in her own driveway in the dark for an hour before she went inside to tell Ben.
+
+In the eight years since, Claire had never once let either of them pay for lunch. She came to every school play and every skating show. She sent birthday cards a week early so they wouldn't be late. When Leah's car died two winters ago, a new one appeared in Leah's driveway three days later, and Claire pretended to know nothing about it. It was as if Claire had been handed a long life she hadn't earned and had decided the only decent thing to do was spend it on them, a piece at a time.
+
+Nora loved her for it. Some days it made her want to scream.
+
+She turned off the engine. Through the front window she could see Claire moving around in the kitchen, setting out plates. Leah's car wasn't there yet. Leah was always late.
+
+Nora picked up the folder with her father's clippings in it and got out of the car.
+
+---
+
 "No," Claire said. "Absolutely not."
 
 They were in Claire's kitchen in Negaunee, on Sunday, around the big farmhouse table that Claire's husband Pete had built from barn wood and that Claire polished every week with a lemon oil that smelled like a furniture store. Out the window the snow was coming down in the slow, fat flakes that meant it would keep coming for hours. Pete had taken all the kids sledding on the hill behind the high school: his and Claire's two boys, Nora's girls, and Leah's daughter Ivy. The house was silent except for the furnace.

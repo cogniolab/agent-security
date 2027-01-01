@@ -43,6 +43,62 @@ Then, a minute after that:
 
 ---
 
+She went to tell Leah on Tuesday night.
+
+Leah was on the couch in the living room with Pickle on her lap, watching a cooking show with the sound turned all the way up. Marc was in the kitchen doing dishes. Ivy was upstairs. When Nora came in, Leah didn't get up. She turned her head and smiled, a big, bright, easy smile, as if nothing had happened, as if the courthouse had never happened, as if the letter from the prosecutor's office weren't sitting on Nora's own kitchen table at that very moment.
+
+"Nora! Look. He's making a croquembouche. It's like a tower of cream puffs. I'm going to make one for Ivy's birthday."
+
+Nora sat down on the arm of the couch and told her. The pneumonia. The fever. The chaplain's voice on the phone. *One week. Three.* Caleb.
+
+Leah listened, still holding the dog, still half watching the man on the screen stacking cream puffs into a cone. When Nora said the word *Caleb*, Leah turned and looked at her properly.
+
+"His son's going?"
+
+"Tomorrow. I'm going with him."
+
+"I'm coming too."
+
+Nora had known she would say it. She'd rehearsed the answer all the way over in the car, and it still came out wrong.
+
+"Lee. I don't think you should."
+
+Leah's face didn't change. That was the thing Nora would remember. Before, when they were girls, when they were young women, Leah's face had always changed first. You could see everything in it before she said a word. Now it just stayed smooth and pleasant, like a lake on a calm day, while something moved under it.
+
+"Why not?"
+
+"Because of the courthouse. Because of what happened. Because the prosecutor's office sent a letter, and there's a committee, and—" Nora stopped. "Because I'm worried about you, Leah. I'm worried it's going to be too much."
+
+"Too much for who?"
+
+"For you."
+
+"For me," said Leah. She turned back to the screen. The man was piping caramel around the tower in thin golden threads. "You mean you're worried I'll say something. You're worried I'll embarrass you in front of the prison people. In front of the son."
+
+"That's not—"
+
+"It's okay. You can say it. I know I do that now." Leah's voice was perfectly calm. "Marc told me. He told me everything I said at the rink. I don't remember most of it. I remember the Milk Duds. I don't remember the lady in the pink coat at all." She stroked Pickle's ears. "It's weird, not remembering. It's like somebody else was there, wearing my clothes."
+
+Nora couldn't speak.
+
+"He was my uncle first," Leah said. "You know that? I wrote to him for a year. I knew about the birdhouses. I knew about Teal Lake. I knew about Pickle." She looked at the screen. "You didn't even want to go, in January. I had to make you."
+
+"I know."
+
+"And now you get to go, and I don't."
+
+"Lee—"
+
+"It's okay," said Leah again. She was still looking at the screen. "Go. Tell him I said hi. Tell him Pickle says hi. He'll like that." She paused. "He probably won't remember me anyway."
+
+In the kitchen doorway, Marc had stopped washing dishes. He stood with a plate and a towel in his hands and looked at Nora over Leah's head, and nodded, once, very slightly. *You're right. Don't let her go.* And then he looked down, as if he were ashamed of it.
+
+On the screen, the croquembouche was finished. The man stepped back and the audience clapped.
+
+"That's beautiful," Leah said. "I'm definitely making that for Ivy."
+
+---
+
 He drove over on Wednesday. It was three hundred miles from Duluth to Kettle Point, and he left at four in the morning, and he was standing beside his pickup in the visitors' lot when Nora pulled in at nine-fifteen. He was wearing jeans and a flannel shirt and a Carhartt jacket, and he looked as if he hadn't slept. He had something in his hands, held against his chest. A small wooden object, red and brown.
 
 It was a birdhouse.

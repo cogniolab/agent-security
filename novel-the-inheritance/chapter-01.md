@@ -121,6 +121,38 @@ Nora and Leah had tested positive.
 
 ---
 
+She had told Ben on a Thursday night in June of 2018, in their driveway in Marquette, sitting in the car.
+
+She'd driven home from Claire's with the letter folded in her lap, and pulled in, and turned off the engine, and sat there. The kitchen light was on. Through the window she could see him at the counter, with Maddie on his hip, three years old and sticky with something, and he was dancing. Badly. To something on the radio she couldn't hear. Maddie had her head thrown back, laughing.
+
+She sat in the car for an hour and watched them. She watched him give Maddie her bath, through the upstairs window, and then the light in Maddie's room go on and off. She watched him come back down and look out the kitchen window at the car in the driveway and not come out, because he knew her, and knew she'd come in when she was ready.
+
+When she finally went in, he was at the kitchen table, waiting, with two beers open.
+
+She put the letter on the table in front of him. He read it. He didn't say anything for a long time. Then he folded it back up, carefully, along its creases, and put it down.
+
+"Okay," he said.
+
+"Okay?"
+
+"Okay. So now we know."
+
+"Ben. It means I'm going to get it. Probably in my fifties. Maybe sooner. I'm going to be like my mom. I'm going to throw things. I'm going to forget who you are. I'm going to forget the girls." She'd been pregnant then with Rose, three months, and hadn't told anyone yet but him. "The baby. It has a fifty percent chance. Maddie has a fifty percent chance. I gave it to them. I didn't know, but I gave it to them."
+
+He looked at her across the table for a long time.
+
+"When I married you," he said, "your mother had already started. Remember? At the wedding. She gave the toast and told the whole room about the time you peed in the baptismal font. She didn't know what she was saying. And I stood there and I looked at her, and I thought, that could be Nora someday. I thought about it. I'm not an idiot. I knew there was a chance." He reached across the table and took her hand. "I married you anyway. I'd marry you again tomorrow. I'd marry you knowing the whole thing, every single part of it, every plate you're going to throw at me."
+
+"You don't know what it's like. You didn't see her at the end."
+
+"No," he said. "I didn't. But I'll see you. I'll be there for the whole thing. That's the deal. That was always the deal."
+
+She had cried, then, for the first time since opening the envelope, with her face down on the kitchen table and his hand on the back of her neck. And when she was done, he'd gotten up and made her a grilled cheese sandwich, because it was ten at night and she hadn't eaten since breakfast, and cut it diagonally, the way she liked it, and put it in front of her, and sat down, and watched her eat it.
+
+That was Ben. Eight years later, it was still Ben. He made you a sandwich and stayed.
+
+---
+
 Her phone buzzed in the cupholder while she was pulling out onto County Road 550. A number she didn't recognize, a 906 area code, the Upper Peninsula. She let it go to voicemail and drove.
 
 It buzzed again before she reached the Presque Isle turnoff. Same number.

@@ -129,6 +129,38 @@ Nora and Leah had tested positive.
 
 ---
 
+She had told Ben on a Thursday night in June of 2018, in their driveway in Marquette, sitting in the car.
+
+She'd driven home from Claire's with the letter folded in her lap, and pulled in, and turned off the engine, and sat there. The kitchen light was on. Through the window she could see him at the counter, with Maddie on his hip, three years old and sticky with something, and he was dancing. Badly. To something on the radio she couldn't hear. Maddie had her head thrown back, laughing.
+
+She sat in the car for an hour and watched them. She watched him give Maddie her bath, through the upstairs window, and then the light in Maddie's room go on and off. She watched him come back down and look out the kitchen window at the car in the driveway and not come out, because he knew her, and knew she'd come in when she was ready.
+
+When she finally went in, he was at the kitchen table, waiting, with two beers open.
+
+She put the letter on the table in front of him. He read it. He didn't say anything for a long time. Then he folded it back up, carefully, along its creases, and put it down.
+
+"Okay," he said.
+
+"Okay?"
+
+"Okay. So now we know."
+
+"Ben. It means I'm going to get it. Probably in my fifties. Maybe sooner. I'm going to be like my mom. I'm going to throw things. I'm going to forget who you are. I'm going to forget the girls." She'd been pregnant then with Rose, three months, and hadn't told anyone yet but him. "The baby. It has a fifty percent chance. Maddie has a fifty percent chance. I gave it to them. I didn't know, but I gave it to them."
+
+He looked at her across the table for a long time.
+
+"When I married you," he said, "your mother had already started. Remember? At the wedding. She gave the toast and told the whole room about the time you peed in the baptismal font. She didn't know what she was saying. And I stood there and I looked at her, and I thought, that could be Nora someday. I thought about it. I'm not an idiot. I knew there was a chance." He reached across the table and took her hand. "I married you anyway. I'd marry you again tomorrow. I'd marry you knowing the whole thing, every single part of it, every plate you're going to throw at me."
+
+"You don't know what it's like. You didn't see her at the end."
+
+"No," he said. "I didn't. But I'll see you. I'll be there for the whole thing. That's the deal. That was always the deal."
+
+She had cried, then, for the first time since opening the envelope, with her face down on the kitchen table and his hand on the back of her neck. And when she was done, he'd gotten up and made her a grilled cheese sandwich, because it was ten at night and she hadn't eaten since breakfast, and cut it diagonally, the way she liked it, and put it in front of her, and sat down, and watched her eat it.
+
+That was Ben. Eight years later, it was still Ben. He made you a sandwich and stayed.
+
+---
+
 Her phone buzzed in the cupholder while she was pulling out onto County Road 550. A number she didn't recognize, a 906 area code, the Upper Peninsula. She let it go to voicemail and drove.
 
 It buzzed again before she reached the Presque Isle turnoff. Same number.
@@ -234,6 +266,52 @@ She was fine. She was good at her job. That was the thing about her job: it took
 It was only when she got back in the car that it all came back.
 
 *June's girl. The nurse.*
+
+---
+
+On the way home she drove past Pine Ridge.
+
+She didn't mean to. It was on the way, more or less, if you took the long way around by the hospital, and she took the long way around by the hospital without deciding to, and then she was slowing down in front of the long, low building with its brown siding and its white columns that didn't hold anything up, and the sign out front with the lettering in a cheerful green script. *Pine Ridge Senior Living. Assisted Living · Memory Care · Rehabilitation.*
+
+She pulled into the lot and parked facing the building, and didn't turn off the engine.
+
+The memory care wing was on the left. She could see the windows from here, the row of them, each with its own little shelf of personal things on the inside sill. A plastic flower. A framed photograph. A stuffed cat. The third window from the end had been her mother's. For two years, from the fall of 2018 until she died, June Whitfield had looked out of that window at this parking lot.
+
+There had been a piano in the common room. An old upright, a Baldwin, out of tune, with a few keys that stuck. In the first months, June had played it every afternoon. The staff loved it. The other residents gathered around in their wheelchairs and walkers, and some of them sang, and some of them cried, and one old man who hadn't said a word in a year used to tap his foot. June played hymns, mostly, and old show tunes, and "Für Elise," over and over, the way she'd taught it to half the children in Marquette.
+
+Then, in the spring of 2019, she started to lose the ends of things.
+
+Nora had been there the first time it happened. It was a Sunday afternoon in April. Her mother was playing "Amazing Grace," slowly, with her eyes half closed, and the residents were singing along in their thin, wavering voices, and she got to the end of the eighth bar and stopped.
+
+She sat there with her hands on the keys.
+
+She started again from the beginning. Played eight bars. Stopped.
+
+Again. Eight bars. Stopped.
+
+The residents waited. One of them kept singing, alone, for a line or two, and then trailed off. Nora stood in the doorway and watched her mother's hands hover over the keys, searching, searching, for something that wasn't there anymore. The ninth bar. The rest of the song. The hands knew it had been there. They could feel the shape of the gap.
+
+June started again from the beginning. Eight bars. Stopped.
+
+She did it eleven times. Nora counted. Then her mother took her hands off the keys and put them in her lap and looked down at them with an expression of such bewilderment, such lostness, that Nora had to step out into the hallway and stand against the wall with her hand over her mouth.
+
+When she came back, June had closed the piano lid and was sitting on the bench looking out the window at the parking lot, humming something. Not "Amazing Grace." Something else. Something Nora didn't recognize, a little tune that went up and came down and went up again and stopped. It wasn't a hymn. It wasn't anything Nora had ever heard her play.
+
+"What is that, Mom?" she asked. "What are you humming?"
+
+June looked at her. For a moment, just a moment, her eyes were clear, and sharp, and frightened.
+
+"It's cold," she said. "Isn't it? In the car. It's so cold."
+
+Then it was gone, whatever it was, and she smiled at Nora with the polite, empty smile she gave the aides and the mailman, and asked her if she'd come about the cable.
+
+Nora had written it down that night, in the notebook she kept for her mother's doctors. *April 14, 2019. Perseveration at piano, 11 attempts. Confabulation re: cold, car. Did not recognize me after.* She'd thought it was the disease talking. She'd thought it was nothing. A scrap. A piece of some old memory, come loose and floating.
+
+Sitting in the Pine Ridge parking lot seven years later, with the engine running and the heater on high and a chaplain's voice still in her ear, she wasn't sure of that anymore.
+
+*It's so cold. In the car.*
+
+She put the car in reverse and backed out of the lot and drove home.
 
 ---
 
@@ -533,6 +611,38 @@ At the time, Nora thought it was because of the sonatina.
 
 ---
 
+Nora got to Negaunee early that Sunday and sat in her car at the curb outside Claire's house for ten minutes with the engine running.
+
+It was a big white farmhouse on a corner lot, with green shutters and a wraparound porch and a wreath still on the door from Christmas. Claire and Pete had bought it twelve years ago and spent every weekend since fixing it, one room at a time. The porch light was on, though it was the middle of the day. Claire always left the porch light on. She said it was so people would know they were welcome. Nora thought it was because Claire had never in her life been able to stand the idea of anyone arriving to find the house dark.
+
+She was thinking about the last time the three of them had sat at that table together with something this big in the middle of it.
+
+It was eight years ago, in June of 2018. The genetic counselor in Ann Arbor had offered to mail the results to each of them separately, or to give them in person, and Claire had said no, she wanted them opened together, at home, at her table. *We found out about Mom together*, she'd said. *We'll find out about us together.* So the envelopes had come, three of them, thick and white, with the university's seal in the corner, and Claire had laid them out on the barn-wood table in a row. Oldest to youngest. Claire, Nora, Leah.
+
+Claire opened hers first, because she was the oldest, and because she said if she waited any longer she'd throw up. She read it. She read it again. Then she put it down on the table very carefully, as if it were made of glass, and put both hands over her face, and started to sob.
+
+For a second Nora had thought it was the worst news. Then Claire lifted her face, and it was wet and red and crumpled, and she said, in a strange high voice, "Negative. I'm negative. I don't have it."
+
+And Nora had gotten up and gone around the table and put her arms around her sister and said, "Oh, Claire. Oh, I'm so happy for you." She had meant it. She still meant it.
+
+Then Nora opened hers. She read the first line and didn't need to read the second.
+
+Then Leah opened hers, and laughed, a short, sharp laugh, and said, "Well. At least you won't be lonely, Nora," and tore the letter in half and then in half again and dropped the pieces on the table like confetti.
+
+Claire hadn't stopped crying for an hour. Not for herself. For them. She had kept saying *I'm sorry, I'm sorry,* until Leah finally lost her temper and told her that if she said *I'm sorry* one more time she'd put her through the window. Then Claire had laughed, and cried harder, and Leah had put her arms around her, and Nora had sat at the barn-wood table with her own letter folded in her lap and watched her two sisters hold on to each other. She'd felt something she didn't have a name for, and wouldn't for years.
+
+Afterward, Nora had driven home to Marquette and sat in her own driveway in the dark for an hour before she went inside to tell Ben.
+
+In the eight years since, Claire had never once let either of them pay for lunch. She came to every school play and every skating show. She sent birthday cards a week early so they wouldn't be late. When Leah's car died two winters ago, a new one appeared in Leah's driveway three days later, and Claire pretended to know nothing about it. It was as if Claire had been handed a long life she hadn't earned and had decided the only decent thing to do was spend it on them, a piece at a time.
+
+Nora loved her for it. Some days it made her want to scream.
+
+She turned off the engine. Through the front window she could see Claire moving around in the kitchen, setting out plates. Leah's car wasn't there yet. Leah was always late.
+
+Nora picked up the folder with her father's clippings in it and got out of the car.
+
+---
+
 "No," Claire said. "Absolutely not."
 
 They were in Claire's kitchen in Negaunee, on Sunday, around the big farmhouse table that Claire's husband Pete had built from barn wood and that Claire polished every week with a lemon oil that smelled like a furniture store. Out the window the snow was coming down in the slow, fat flakes that meant it would keep coming for hours. Pete had taken all the kids sledding on the hill behind the high school: his and Claire's two boys, Nora's girls, and Leah's daughter Ivy. The house was silent except for the furnace.
@@ -698,6 +808,45 @@ It didn't help at all.
 
 ---
 
+Nora kept reading. She couldn't stop.
+
+Leah had kept copies of her own letters too. She'd photocopied each one at the library in Ishpeming before she mailed it, she said, because she wanted to remember what she'd told him. They were in a second, thinner bundle, held together with a purple hair elastic. Nora didn't read those. It felt like reading her sister's diary. But she could see from Tommy's replies what Leah must have written. Leah had told him about the gene. Leah had told him about her own test, and their mother's last years, and the way June had stopped being able to play the piano.
+
+Tommy's answer to that one was the longest letter in the box. It was dated June 9, 2025, number eight, and it filled both sides of two sheets in the strong block capitals, before the handwriting had started to shrink.
+
+*Dear Miss Leah Whitfield Baptiste,*
+
+*I received your letter dated May 28, 2025. I have read it six times.*
+
+*I am very sorry that you have the gene. I am very sorry that your sister Nora has it. I am glad that your sister Claire does not have it. You should tell Claire from me that she should not feel bad about that. It is not her fault. It is nobody's fault. It is like a card you are dealt. You play the card you get.*
+
+*You told me about your mother at the end. How she could not play the piano anymore. How she would play the first part of a song and then she could not find the rest. I am very sorry to hear this. Your mother was the best piano player in Marquette. When we were kids, she played at church every Sunday. She was 11 years old and she played better than Mrs. Aho who was the real organist. Everybody said so. I used to sit in the back pew and listen. I could not play anything. I was no good at it. She tried to teach me once and I got so mad I slammed the lid. She laughed at me. She said "Tommy, you have wood hands. Go make something." So I did.*
+
+*You asked me if I am scared. Yes. I am scared. I am scared of not knowing who I am. I think it is starting already. I forget what I said to people. I say the same thing again. The guys tell me. I think it is starting.*
+
+*But I will tell you something I learned in here. You can be scared and still do the next thing. You get up. You go to the shop. You make a birdhouse. Then you make another one. That is all you can do. I have made 214 birdhouses now.*
+
+*You said your sister Nora is a nurse. A hospice nurse, you said. That means she takes care of people when they are dying. Is that right? Please tell me more about her. I would like to know about all of June's girls. But I would especially like to know about the nurse.*
+
+*Your Uncle,*
+*T. R. Hale #184327*
+
+Nora read the last paragraph three times.
+
+*I would especially like to know about the nurse.*
+
+"What did you tell him?" she asked. "About me? After this?"
+
+Leah shrugged, but she didn't quite meet Nora's eyes. "I told him you were good at it. I told him you sit down on the couch with people. I told him about the time Mom threw the plate at you at Pine Ridge and you just picked up the pieces and kept talking to her like nothing happened." She picked at the edge of the table. "He wrote back and said, *That sounds like June.*"
+
+Nora looked down at the letter again. *You have wood hands. Go make something.*
+
+"Why do you think he wanted to know about me in particular?" she said. "Out of all of us?"
+
+"I don't know," Leah said. "I asked him, once. In one of my letters. He never answered that part."
+
+---
+
 "Here," said Leah, reaching across the table. "Look at the handwriting."
 
 She had taken out four envelopes and laid them in a row. Numbers 1, 10, 19 and 24.
@@ -828,6 +977,58 @@ Nora had driven home from Ann Arbor that night, seven hours across the state and
 
 ---
 
+That afternoon she went back to the Makis'.
+
+Arne was still alive. Nobody had expected it, least of all Nora. The Cheyne-Stokes had come and gone and come again for three weeks. The mottling had climbed to his knees and then, inexplicably, retreated to his ankles. Kari and Tom had come up from Green Bay and gone home again and come back. It happened sometimes. Bodies had their own timetables. She had stopped, years ago, making predictions she couldn't keep.
+
+Helvi opened the door before she knocked, the way she always did. The red-and-white slippers were waiting on the mat.
+
+"He's the same," Helvi said. "I think he's the same. I don't know anymore. I can't tell."
+
+Nora checked him. He was the same. His breathing went in its long, slow cycle, rising and falling and stopping. His hands lay on top of the blanket. His face had gone smooth and calm in the way faces do near the end, as if something that had been holding it in place for eighty years had finally let go.
+
+Afterward, she sat with Helvi on the couch again, facing the bed. Helvi had made coffee. She always made coffee, and Nora always drank it, though it was strong enough to strip paint.
+
+"Fifty-four years," Helvi said, looking at him. "In June. Fifty-four years." She turned her cup in her hands. "Do you know how we met? He came to fix our furnace. At my parents' house in Negaunee. I was nineteen. He came down the basement stairs in his coveralls with his toolbox, and I was down there doing the laundry, and he looked at me and walked straight into the clothesline. Knocked himself flat." She laughed, softly. "My father had to help him up. He had a bump on his forehead for a week. He came back three days later and said he needed to check on the furnace. There was nothing wrong with the furnace."
+
+Nora smiled. "He came back for you."
+
+"He came back eleven times," Helvi said. "My father finally said, Arne, either marry her or buy the furnace."
+
+They sat for a while, watching him breathe.
+
+"Do you have children?" Helvi asked. "You never said."
+
+"Two girls. Eleven and seven."
+
+"Do they know what you do?"
+
+"They know I take care of people who are sick."
+
+"Do they know the people die?"
+
+Nora hesitated. "The older one does. I think. The little one, I'm not sure."
+
+Helvi nodded slowly.
+
+"When Kari was small," she said, "my mother died. Kari was six. We didn't tell her. Arne and I thought we were protecting her. We told her Grandma had gone on a long trip. To Finland. We thought she'd forget about it, after a while. We thought, she's six, she won't understand." She looked down at her coffee. "She didn't forget. She asked every week. When is Grandma coming back from Finland. Every week for a year. And then one day she found the funeral card in my jewelry box, with my mother's picture on it, and she understood. She was seven then." Helvi was quiet for a moment. "She didn't speak to me for three days. A seven-year-old. Three days. And when she finally did, you know what she said? She said, *You let me wait.*"
+
+Nora didn't say anything.
+
+"She's fifty now," Helvi said. "She's a grandmother herself. And she still brings it up sometimes. Not angry. Just— she brings it up. *You let me wait.*" She set her cup down on the coffee table. "I think it's the worst thing I ever did. Worse than anything. And I did it because I loved her."
+
+On the bed, Arne breathed in, and in, and in, and then stopped, and the room waited, and then he breathed out.
+
+"Tell them," Helvi said. "Whatever it is you're not telling them. Tell them before they find the card."
+
+Nora looked at her, startled. Helvi was looking at Arne, not at her. Her face was calm.
+
+"I'm an old woman," she said. "I watch people. You've got the look. My mother had it too. You've got something you're carrying around and not putting down."
+
+Nora sat very still on the couch, with the terrible coffee going cold in her hands, and didn't answer, and Helvi didn't ask her to.
+
+---
+
 She called Priya at lunch, from her car, in a Kwik Trip parking lot in Ishpeming between visits. She had the lab's number from an old email. She expected to leave a message.
 
 Priya picked up on the second ring.
@@ -933,6 +1134,68 @@ No cell phones. No cameras. No food or beverages may be brought into the facilit
 "I think it's standard."
 
 "I'm going to wear my sports bra and my ugliest sweater," Leah said. "I'm going to look like a Lutheran."
+
+---
+
+The night before, she couldn't sleep.
+
+She lay in bed next to Ben, who could sleep through anything, listening to the wind push at the windows and the furnace come on and go off. At one in the morning she gave up and went downstairs, and made herself a cup of tea she didn't want, and sat at the kitchen table in the dark with the visitor approval form in front of her, reading the rules again. *No underwire. No khaki. No hugging except briefly.*
+
+She was still sitting there twenty minutes later when she heard a creak on the stairs.
+
+Maddie came into the kitchen in her flannel pajamas, with her hair sticking up on one side and her eyes half closed against the light from the stove. She stopped when she saw Nora.
+
+"What are you doing?"
+
+"Couldn't sleep. What are you doing?"
+
+"I had a dream." Maddie came and sat down across from her at the table, the way she used to when she was little and had nightmares, before she decided she was too old for that. "A bad one."
+
+"Do you want to tell me?"
+
+Maddie shook her head. Then, after a moment, she said, "It was about Grandma June. She was at the piano. And she was playing, and then she stopped, and she turned around and she didn't have a face. Just, like, smooth. Like an egg." She shivered. "It was so creepy."
+
+Nora reached across the table and took her hand.
+
+"That sounds awful."
+
+"Why did she forget everybody?" Maddie asked. "Grandma June. At the end. Dad said she was sick in her brain. But what kind of sick?"
+
+It was one in the morning. Nora was going to a prison in six hours to meet a man she'd never seen, who had killed someone, who had her mother's hands. She had not prepared for this. She didn't have the words ready. She had the pamphlets in the back of her car, and the careful sentences she used with other people's children, and none of them were any good to her now.
+
+"It's called frontotemporal dementia," she said. "It's a kind of disease that makes the front part of your brain stop working right. Slowly. Over a long time. The part that helps you be yourself. Remember things. Know people."
+
+"Can you catch it?"
+
+"No. It's not like a cold. You can't catch it."
+
+"Then how do you get it?"
+
+Nora looked at her daughter. At the serious dark eyes. At the widow's peak. At the small, thin hand in hers.
+
+*Tell her.*
+
+And she heard herself say, "That's a really big question for one in the morning, Mads. How about we talk about it another time? When we're both awake?"
+
+Maddie looked at her for a long moment. Then she nodded and took her hand back.
+
+"Okay," she said. She got up. At the door to the hall, she stopped and turned around.
+
+"Where are you going tomorrow? Dad said you and Aunt Leah are going somewhere far."
+
+"Just a drive," said Nora. "To visit somebody who's sick."
+
+"Who?"
+
+"Somebody Grandma June used to know."
+
+Maddie stood there in the doorway for a moment, as if she were going to ask something else. Then she went back upstairs, and Nora heard her bedroom door close, softly, and the bed creak.
+
+She sat alone in the dark kitchen for another hour. She didn't drink the tea.
+
+*Somebody Grandma June used to know.*
+
+It wasn't a lie. That was the worst part. It was exactly the kind of thing her mother would have said. True, and empty, and closed like a door.
 
 ---
 
@@ -1228,6 +1491,54 @@ Nora thought about it. She realized she had no idea.
 
 ---
 
+Before she went to her father, she went to Claire.
+
+Claire's office was on the main street in Negaunee, above a pharmacy, up a steep flight of wooden stairs that smelled of old radiators and carpet shampoo. The gold letters on the glass door said CLAIRE WHITFIELD-ROY, CPA. Inside, the waiting room had two chairs, a fern and a framed print of a lighthouse, and the inner office had a big steel desk covered in neat stacks of folders, each stack squared to the edge of the desk. It was February, tax season. Claire looked as if she hadn't slept since January.
+
+"I have eleven minutes," she said, without looking up from her screen. "Mrs. Tervo is coming at two with a shoebox of receipts and I'm going to have to be nice to her."
+
+"I'll be fast." Nora sat down in the client chair. "Did Tommy have a wife? Kids? Do you remember anything?"
+
+Claire stopped typing.
+
+She took off her glasses and set them on the desk and looked at Nora for a long moment.
+
+"You went," she said. "To see him."
+
+"Leah and I went on Saturday."
+
+"And?"
+
+So Nora told her. The wheelchair. The hands. *June. Is it time.* The car, and the cold, and the heater. Dana Kessler's name on the visitors' list. Priya and the guardian and the conflict of interest.
+
+Claire listened without interrupting, which for Claire was a sign of how upset she was. When Nora was done, she sat back in her chair and looked out her window at the snowbanks along the main street and the red neon sign of the bar across the road.
+
+"I don't remember a wife," she said finally. "I was three. I don't remember him at all. Not really. I have one memory, maybe. A man with dark hair carrying me on his shoulders at a Fourth of July parade. I always thought it was Dad. But Dad's hair was never that dark." She rubbed her forehead. "But I remember something else. I don't know if it means anything."
+
+"Tell me."
+
+"When I was ten or eleven, Mom took a trip. By herself. On a Saturday. She didn't say where she was going. She left really early, before we were up, and Dad said she'd gone to see a friend. She didn't get back until after dark." Claire frowned, remembering. "I was up. I couldn't sleep. I heard the car, and I looked out my window, and she was sitting in the car in the driveway, with the engine off. She sat there for a long time. And then she put her head down on the steering wheel and I could see her shoulders going."
+
+Nora went very still.
+
+"She was crying," Claire said. "I'd never seen her cry like that. Not before, and not after. Not even when Grandma died. I watched her for maybe ten minutes. Then she sat up and wiped her face and came inside, and the next morning she made pancakes and acted like nothing happened. I never asked her. I never told anyone." She looked at Nora. "I always thought it was something to do with Dad. Something wrong between them. I used to lie awake worrying they were getting a divorce. But they didn't. So I just forgot about it. Until right now."
+
+*She sat in the car in the driveway, with the engine off.* Nora thought of her father at the kitchen table, describing a night in 1987. *She pulled in the driveway. And then she just sat there.*
+
+"Claire," she said. "Do you think you'll ever want to go see him? Tommy?"
+
+Claire put her glasses back on. She picked up a pen and squared a stack of folders that was already square.
+
+"No," she said. "I'm sorry. I know you and Leah think I should. But I'm the one who doesn't have it, Nora. I'm the one who gets to be normal. If I go up there and look at him, I'll just be a tourist. I'll be looking at what's going to happen to my sisters, and I'll get to drive home and not have it happen to me." Her voice cracked. "I can't do that. I can't stand there and be lucky in front of him."
+
+The buzzer on the outer door sounded. Mrs. Tervo, with her shoebox.
+
+Claire stood up and smoothed down the front of her blazer and put on her professional face, all in one motion.
+
+"Ask Dad," she said. "About the wife. If anyone knows, Dad does."
+
+---
+
 Walt knew.
 
 "Sherry," he said. He was at the workbench again, the space heater ticking, holding a lamp base in one hand and a screwdriver in the other. He didn't look up. "Sherry Pakkala. They got married young. She was, oh, eighteen. He was twenty-two or twenty-three. Had a little boy."
@@ -1419,6 +1730,62 @@ Nora didn't answer.
 "Okay," said Marc quietly. "Okay."
 
 "Let me talk to her," Nora said. "Tomorrow. I'll come over."
+
+---
+
+She didn't sleep that night either.
+
+Ben found her at two in the morning in the upstairs bathroom, sitting on the closed lid of the toilet with the light on, holding her phone, with the stopwatch open on the screen.
+
+"Nora."
+
+"I'm fine. Go back to bed."
+
+He didn't go back to bed. He leaned in the doorway in his T-shirt and boxers, squinting against the light, and looked at her.
+
+"What are you doing?"
+
+"Nothing."
+
+"You're timing something."
+
+She looked down at the phone. *00:58.* She'd stopped it just before he came in. Twenty-one animals. Seventeen words beginning with F. She'd done it four times. The numbers were fine. They were always fine.
+
+"I'm doing the tests," she said. "The ones from the study. The ones I do in the car. I've been doing them every morning for eight years. I'm doing them now because I watched my little sister laugh at a woman whose kid fell on the ice, and I'm three years older than she is, and I can't stop doing them."
+
+Ben came in and sat down on the edge of the bathtub, facing her. Their knees almost touched. The bathroom was small and the light was very bright and the fan was humming.
+
+"What's the score?" he said.
+
+"Twenty-one animals. Seventeen F words."
+
+"Is that good?"
+
+"It's the same as always."
+
+"Then it's good."
+
+"It doesn't mean anything, Ben. That's the thing. I know it doesn't mean anything. It's not how the disease starts in our family. It starts with the part of you that would notice. Leah doesn't know she's doing anything wrong. She thinks everybody else is being weird. If it's starting in me, I won't know either. I'll be sitting here doing my little tests and getting twenty-one animals and thinking I'm fine, and the whole time—" She stopped. "You'll know before I do. You and the girls. You'll be the ones who know."
+
+Ben was quiet for a long time.
+
+"Okay," he said finally. "Then I'll watch."
+
+She looked at him.
+
+"I'll watch," he said again. "You can't see it. So I'll watch for you. That's the deal. You stop sitting in the bathroom at two in the morning with a stopwatch, and I'll watch. And if I see something, anything, I'll tell you. I won't hide it. I won't pretend. I'll just tell you." He reached over and took the phone out of her hand and turned off the screen. "And if I don't say anything, then there's nothing to say. And you can sleep."
+
+"You'd tell me."
+
+"I'd tell you."
+
+"Even if I got mad."
+
+"*Especially* if you got mad. You'd probably get mad. You'd probably throw something at me." He almost smiled. "I've seen you throw. I'll duck."
+
+She laughed, a short, wet laugh, and put her face in her hands.
+
+He sat there with her on the edge of the tub for a while. Then he stood up and held out his hand, and she took it, and he turned off the bathroom light and walked her back down the dark hall to bed, and she lay down with her back against his chest and his arm over her, and after a long time, for the first time in three nights, she slept.
 
 ---
 
@@ -1621,6 +1988,36 @@ He did the math, and she watched him do it, and watched him do it for himself.
 
 ---
 
+They sat for a while without talking. The bridge had come back down. A few early tourists in parkas walked past the window on the pier, taking pictures of the ice.
+
+"What was it like?" Nora asked finally. "Growing up. After."
+
+Caleb looked at her, and for a moment she thought he wasn't going to answer.
+
+"It was okay," he said. "It was actually okay, mostly. I want to say that, because people always assume it was terrible. My mom was tough. She was twenty-two when it happened, with a three-year-old, and her husband on the front page of the paper for killing somebody. Her own parents told her she'd made her bed. She moved us to Superior, across the bridge from here, into an apartment over a bar, and she got a job cleaning rooms at a motel, and she went to night school for bookkeeping. She never missed a single one of my games. Not one."
+
+"Is she still—"
+
+"She's alive. She's sixty-one. She lives in a condo in Superior and plays pickleball three times a week and yells at the TV during Packers games." He almost smiled. "She married Rick when I was eight. Rick drove a locomotive for the Burlington Northern. Good guy. Quiet. He taught me to fish and to change oil and to keep my mouth shut when my mom was on a tear. He died four years ago. Heart attack, on a train, outside of Brainerd. They brought the whole train in with him in the cab."
+
+"I'm sorry."
+
+"Yeah." Caleb looked down at his coffee. "He was my dad, really. If you want to know the truth. He's the one who taught me everything. I called him Dad. I don't think I ever called anybody else that out loud."
+
+He turned the cup. A quarter turn.
+
+"The hard part wasn't home," he said. "The hard part was everywhere else. Superior's a small town, and Duluth isn't much bigger, and people remember. Teachers knew. I'd be the new kid in some class, and the teacher would read the roll, and get to my name, and stop, and look at me. Just for a second. You learn to see that second. Every single time. Coaches. Girlfriends' fathers. The guy at the recruitment office when I applied to the fire department. Just that one second where they put it together. *Hale. Birch Harbor. Oh.*" He shrugged. "After a while you stop noticing it. Or you tell yourself you do."
+
+Nora thought of Trevor Saari in the school cafeteria in 1999. *My uncle's a murderer.* She'd had one lunch period of that. Caleb had had thirty-eight years.
+
+"Does your mom know?" Nora asked. "That you're here? Talking to me?"
+
+"I called her last night." He almost smiled again. "She said, 'Caleb Thomas, you are forty-one years old and you can talk to whoever you want.' And then she was quiet for a long time. And then she said, 'Tell her I'm sorry I screamed at her mother.' " He looked up. "At the ballgame. In 1994. She's never once brought it up. Not in thirty-two years. Not once."
+
+Nora didn't know what to say. She looked down at the table, at the ring her cup had left on the wooden table, and thought of her mother walking back across a parking lot in Superior to her car, alone, and driving four hours home, and never telling anyone.
+
+---
+
 She told him about the rest of it after that. About Priya Raman and the lab in Ann Arbor. About skin cells that could be turned into stem cells and then into neurons. About the matched pair, the living cells and the brain, and why it mattered so much, and how it might help people, people like her, like Leah, like him, if he turned out to carry it. About the federal rules. About the capacity assessment, and the guardianship, and the conflict of interest that meant she couldn't do it herself.
 
 She watched his face close, gradually, the way a house closes up for winter. One shutter at a time.
@@ -1732,6 +2129,36 @@ She handed it to him. He read it with his glasses on the end of his nose, slowly
 
 ---
 
+"I knew him," Walt said.
+
+Nora looked up.
+
+"Brandt. Arnold Brandt." Her father had his coffee mug in both hands and was looking down into it. "He came to the house. Spring of '88. April, I think. You were about two months old. It was a Saturday morning and I was out front trying to get the Escort started, and this old guy in a tweed coat pulls up in a big green Oldsmobile and asks if Mrs. Whitfield is home."
+
+"What did he want?"
+
+"He didn't say. He just said he was your uncle's attorney, and he'd like to speak with June, if she was available." Walt turned the mug slowly. "He was polite. Very polite. Old-fashioned. He took his hat off when he talked to me. I went inside and told your mother. She was in the kitchen with you. She was feeding you. And she looked at me, and then she got up and handed you to me, and went upstairs and shut the bedroom door."
+
+Nora waited.
+
+"So I went back out. And I told him she wasn't feeling well. And he looked at me for a long time, standing there in the driveway with his hat in his hand. And then he said, 'Mr. Whitfield, your wife knows where to find me.' And he gave me a card. And then he said something else." Walt stopped. "I didn't think about it for years. I'd forgotten it, almost. He said, 'Tell her I'm not asking her to say anything she doesn't want to say. I'm asking her to think about whether she can live with not saying it.'"
+
+The kitchen was very quiet. The refrigerator hummed.
+
+"What did you do?"
+
+"I went inside and gave her the card. She was sitting on the edge of the bed. She took it and looked at it and put it in her dresser drawer, and I never saw it again." He put his mug down. "And she never called him. And he never came back. And in September Tommy got life, and she didn't go to the sentencing, and that was it."
+
+He looked at the letter lying on the table between them. *I believe you are the only person alive who can put him somewhere other than that lodge.*
+
+"I should have asked her," he said. "That day. With the card. I should have sat down on the bed next to her and said, June, what's going on. I think she might have told me. That day, I think she might have." He shook his head. "But I had you in my arms. You were spitting up on my shirt. And I thought, whatever it is, I don't want to know. I've got a baby and a three-year-old and a wife, and whatever it is, I don't want it in this house."
+
+"Dad."
+
+"I'm just telling you," Walt said. "I'm just telling you how it was."
+
+---
+
 She went through the photocopies one by one. Most of them were what she'd expected, and she read them the way she read a chart: looking for the facts, then for what didn't fit.
 
 An incident report. *Fire reported 0004 hrs 10/15/87 by passing motorist at Harbor Point Rd & CR 480.* A fire marshal's report, with a hand-drawn diagram of the lodge: the office, the kitchen, the dining room, the guest wing, and a small box labeled *watchman's rm* beside the kitchen, with an X inside it. *Point of origin: NE corner of office. Accelerant (gasoline) detected. Pour pattern consistent with intentional ignition.* An autopsy summary, two pages, that she read once and then turned over. *Cause of death: smoke inhalation. Manner: homicide.*
@@ -1759,6 +2186,46 @@ And then, one week later, another page, much shorter.
 *Home alone*, Nora thought. *All night.*
 
 Her father had come home at ten-thirty. The Nygaard girl had been on the couch. Her mother had not been there.
+
+---
+
+At the bottom of the stack, in a separate manila folder, were the photographs.
+
+They were photocopies too, black and white, grainy, the blacks gone muddy and the whites burned out. But they were enough.
+
+The first was an aerial view, taken from a small plane or a helicopter the morning after. The point, a long finger of rock and trees stretching out into the lake. The drive, a pale line through the woods. And at the end of it, where the lodge had been, a black rectangle, still smoking, with a single stone chimney rising out of the middle of it like a finger pointing at the sky.
+
+Then the ground views. The chimney, close up, blackened to the top. The fieldstone foundation, with the charred stubs of the log walls standing up from it like the burnt ends of matches. A great tangle of twisted metal that had been the roof. An iron bedstead, lying on its side in the ashes, with its springs sprung. A row of blackened shapes along what had been a wall that Nora realized, after a while, were the remains of a dozen wooden rocking chairs that had once stood on a porch facing the lake.
+
+She knew the lodge only from the old postcards. Everybody in Marquette had seen those. They sold reprints at the gift shop downtown. The Birch Harbor Lodge, built in 1924 by a lumber baron from Chicago as a summer retreat for his friends, all peeled logs and green shutters and a great stone fireplace you could stand up inside. A long porch with rocking chairs facing the lake. A dock. Canoes. Women in white dresses playing croquet on the lawn. It had been sold and resold over the years, and by 1987 it belonged to Harold Drexel, who ran it as a rustic resort for fishermen and families from downstate who wanted the north woods without the inconvenience of the north woods. It was open from Memorial Day to the first week of October. Then it closed, and the owner went back to Illinois, and one man stayed on to watch the place through the winter.
+
+The last photograph was of the kitchen.
+
+Or what was left of it. The back corner of the foundation, where the fire had burned hottest. An iron cookstove, standing alone, warped by the heat. A sink. A set of concrete steps going up to a doorway that wasn't there anymore, just two blackened posts and the sky between them.
+
+And, a few feet from the steps, on the ground, a small dark shape that someone had circled in grease pencil on the original photograph, so that the circle showed up faintly, even in the photocopy. Beside the circle, in the same grease pencil, a number. *14.*
+
+Nora didn't know what it was. It was too blurry to tell. A shoe, maybe. A piece of fallen timber. A flashlight.
+
+She looked at it for a long time. Then she turned the photograph face down on the table and sat with her hand flat on the back of it, as if it might get up and leave.
+
+Across the table, her father had stopped pretending to read the paper. He was watching her.
+
+"That's the kitchen, isn't it," he said.
+
+"Yes."
+
+"That's where he was."
+
+"Yes."
+
+Walt nodded slowly. He looked at the back of the photograph, under her hand.
+
+"I drove out there once," he said. "In '88. The spring after. I don't know why. I just got in the car one day and drove out there. The gate was chained. I walked up. It was all still there, the way it is in those pictures. Nobody'd cleaned it up yet. And I stood there by the chimney for an hour and I thought, my brother-in-law did this. And I didn't feel anything. I kept waiting to feel something. Anger, or sad, or something. And I didn't feel anything at all." He looked down at his coffee. "I know why now. I think I knew then. I just wouldn't let myself."
+
+"Know what, Dad?"
+
+"That it wasn't just him," said Walt. "That it was in my house too. I didn't feel anything because I'd already decided not to."
 
 ---
 
@@ -1829,6 +2296,44 @@ Her voice was steady, mostly. Once or twice it caught. Once, near the end, she a
 *She's lying*, Nora thought, with a certainty that surprised her. *She's lying, and she's terrified.*
 
 She had spent fourteen years listening to families. She knew the sound of a person telling a story they'd rehearsed in the car.
+
+---
+
+Walt stopped the tape at the end of the first interview and sat for a while without saying anything.
+
+Then he said, "She was so young."
+
+"She was twenty-four."
+
+"She was a kid." He shook his head. "We both were. I was twenty-seven. I thought I was a grown man. I had a wife and a kid and a mortgage and a job at the dock. I thought I knew everything." He almost laughed. "I didn't know anything."
+
+"How did you meet her?" Nora asked. "You never told me. Not really."
+
+He looked at her, surprised.
+
+"Sure I did."
+
+"You said you met at a dance. That's all you ever said. 'We met at a dance.'"
+
+Walt was quiet for a moment. He looked at the boombox, at the little window where the tape sat still on its spools.
+
+"It was at the armory on Baraga Avenue," he said. "New Year's Eve, 1981. They used to have a big dance there every New Year's. A band from Green Bay. I went with a bunch of guys from the dock. I didn't dance. I never danced. I stood by the wall with a beer and watched. And there was this girl out on the floor. Little thing. Dark hair. Dancing with her brother." He smiled, a little, without seeming to know he was doing it. "That was the first time I ever saw him, too. Tommy. He was nineteen or twenty. Tall, skinny kid. He couldn't dance to save his life. He was just sort of flapping around. And she was laughing at him, laughing so hard she had to hold on to him to stay standing up. And then the song ended and she looked over, and she saw me standing by the wall with my beer, and she said something to Tommy, and walked right over."
+
+"What did she say?"
+
+"She said, 'You look like you need somebody to teach you how to do this.' And she took my beer out of my hand and put it on a windowsill and pulled me out on the floor." He shook his head slowly. "I stepped on her feet about a hundred times. She didn't care. At midnight she kissed me. Just like that. A girl I'd known for forty minutes. And I went home that night and told my mother I was going to marry her."
+
+Nora had never heard any of this. Not one word of it. She sat very still, afraid that if she moved, he'd stop.
+
+"She was the brightest thing in any room," her father said. "You never saw her like that. Not really. By the time you were old enough to remember, she'd—" He stopped. "After Birch Harbor, she was different. Quieter. She was still your mom. She was still funny, and she still played, and she still danced with me in the kitchen sometimes, when the radio was on. But there was something she kept back. Some part of her she never brought out again. I always thought it was because of Tommy. Because of what he did. Because she was ashamed of him." He looked at the tape. "I never once thought it might be because of her."
+
+He reached over and ejected the first tape and held it in his hand for a moment, looking at the label. *10/16/87.*
+
+"She took my beer out of my hand," he said softly. "That's who she was. She walked across a room full of people and took my beer out of my hand."
+
+He put the tape down on the workbench.
+
+"Okay," he said. "Put in the other one."
 
 ---
 
@@ -2104,6 +2609,48 @@ Nora looked out the supply-room window at the hospital parking lot, where a nurs
 
 ---
 
+At noon, between visits, she drove out to the Lindahl farm again, though she wasn't scheduled until Thursday.
+
+She told herself she was checking on Edwin. She knew she was checking on something else.
+
+There was a rental car in the driveway, a silver sedan with Arizona plates, parked crooked behind Dale's pickup. Nora sat in her own car and looked at it for a moment before she went in.
+
+The kitchen was empty. The house was very quiet. She went down the hall to the front bedroom and stopped in the doorway.
+
+Edwin Lindahl was in the hospital bed by the window, where she'd left him the day before, unconscious, his breathing slow and wet. His children were there, all four of them. Dale stood at the foot of the bed with his arms crossed. Karen and Paul sat on the couch under the window. And in the chair beside the bed, close, was a man Nora had never seen before. He was in his fifties, tanned, with thinning sandy hair and a short gray beard and a denim shirt, and he was holding the old man's hand.
+
+Gary.
+
+Nobody said anything when she came in. Karen looked up at her with red eyes and shook her head slightly, and Nora understood: *not yet.* She went quietly to the other side of the bed and checked Edwin's pulse and his breathing and his skin, and folded back the blanket to look at his feet, and covered them again. The mottling had spread. It was close now. She caught Dale's eye and nodded, and he looked away.
+
+Gary didn't look up. He was leaning forward, with his elbows on his knees and his father's big, spotted farmer's hand in both of his, and he was talking, very quietly, just under his breath. Nora didn't try to hear. But she couldn't help hearing some of it.
+
+"...remember the time the heifer got out on the highway," Gary was saying, "and you chased her clear to the church in your pajamas. Mom laughed about that for a year. Remember that, Dad? The whole congregation coming out of the eight o'clock Mass, and you in your pajamas with a rope..."
+
+He talked for a long time. About the farm. About the barn that burned in 1974 and the new one they built. About the 4-H fair, and a steer named Buster who won second place, and a fishing trip to Lake Gogebic when Gary was twelve and fell out of the boat. He didn't say anything else. He didn't say anything about his mother, or about Arizona, or about the twelve years, or about what his mother had told him. He just held the hand and talked about the farm, and the old man breathed, and paused, and breathed.
+
+Nora stood at the foot of the bed next to Dale for a while. Then Dale, without looking at her, said in a low voice:
+
+"He got in at six this morning. Drove straight from the airport in Green Bay. He walked in here and looked at Dad, and looked at us, and he said, 'I'm not going to say anything. I just want to sit with him.'" Dale's jaw worked. "That's all he said."
+
+"That's a lot," Nora said.
+
+Dale nodded slowly. His eyes were wet.
+
+"Yeah," he said. "I guess it is."
+
+Edwin Lindahl died at 4:20 that afternoon, with Gary's hand in his and the other three standing around the bed. Nora wasn't there. The on-call nurse went out. But Karen called her that night, at home, to tell her, and to say thank you, and to tell her one more thing.
+
+"Gary never told him," Karen said. "He sat there for ten hours and never said a word about it. After, I asked him why. He said, 'Because I finally figured out that whatever Mom told me, he's still the one who taught me to drive a tractor.' " Her voice broke. "He said, 'The truth's not going anywhere. He was.'"
+
+Nora sat on the stairs in the dark after she hung up and thought about that for a long time.
+
+*The truth's not going anywhere. He was.*
+
+She didn't know if it was wisdom or just another way of not saying something. She didn't know if there was a difference. She had thought, all her life, that she knew. She wasn't sure anymore.
+
+---
+
 She had her blood drawn that afternoon, in the outpatient lab on the first floor of the hospital, by a young phlebotomist with green fingernails who asked if she wanted to look away and seemed surprised when Nora watched the needle go in. Two tubes. Lavender tops. The phlebotomist labeled them and put them in a biohazard bag with the requisition, and the bag went into a wire basket, and the basket went through a door into the back, and that was that.
 
 Three weeks.
@@ -2179,6 +2726,56 @@ Then, a minute later, as she was about to put the phone down:
 *Goodnight, cousin.*
 
 She lay in the dark with the phone on her chest and felt something she couldn't name, and then she could. It was the strange, tight feeling of being given something she hadn't asked for.
+
+---
+
+That Sunday, Walt had everyone to dinner.
+
+He hadn't done it in years. Not since June had gotten too sick to cook, and then too sick to sit at the table without throwing food, and Sunday dinners on Pine Street had quietly stopped happening. But on the Wednesday after they listened to the tapes, he called each of his daughters and said, in a voice that didn't leave room for argument, that he was making a roast on Sunday and he expected everyone there at five.
+
+So they all came. Nora and Ben and the girls. Claire and Pete and the boys. Leah and Marc and Ivy. Twelve people around a dining room table meant for eight, with the leaf put in and two card tables pushed against the end for the kids. Walt had made a pot roast, gray and overcooked, with carrots and potatoes, exactly the way June used to make it. Claire had brought a salad and a pie. Leah had brought a box of store-bought cupcakes with blue frosting, three of which she had already eaten in the car.
+
+Before they ate, Walt stood up at the head of the table.
+
+He never said grace. June had always said it. After June was gone, nobody did. But he stood there now, a big, stooped man in his good flannel shirt, and cleared his throat, and everyone went quiet.
+
+"I just want to say," he said. "I'm glad you're all here. It's been too long. That's my fault."
+
+He stopped, as if he'd meant to say more and lost it.
+
+"Your mother would've liked this," he said. "All of you here. The noise. She liked the noise." He looked down at his plate. "I've been thinking about her a lot. This spring. More than I have in a long time. I don't think I ever told you girls very much about her. About who she was, before. When she was young." He cleared his throat again. "I'm going to try to do better at that."
+
+He sat down. For a moment nobody said anything. Then Rose, at the card table, said loudly, "Can we eat now?" and everyone laughed, and the noise came back, and the plates went around.
+
+It was Maddie who asked.
+
+They were halfway through dinner. Leah was telling a long story about a patient who'd fallen asleep in the dental chair and snored, and laughing too hard at it, and Marc had his hand on her back, gently, the way you'd steady something on a shelf. Maddie had been quiet most of the meal, watching everyone. Then, into a pause, she said:
+
+"Grandpa, what was Grandma June like when she was my age?"
+
+Walt put down his fork.
+
+Nora saw him look down the table at her. Just for a second. A quick glance, almost nothing. She knew what it meant. *How much?*
+
+"Well," he said slowly. "I didn't know her when she was your age. But her brother told me something, once. A long time ago." He smiled a little, at Maddie. "He said when she was seven years old, she taught him how to swim. He was nine, and scared of the water, and she wasn't scared of anything. She waded out into Teal Lake with him and held him up with one hand under his stomach, and she said, 'I've got you. I won't let go.' And she didn't."
+
+Maddie looked at him with her serious dark eyes.
+
+"Her brother," she said. "Who's her brother?"
+
+The table had gone quiet again. Claire was looking at her plate. Leah had stopped laughing. Ben put his hand on Nora's knee under the table.
+
+"Her brother's name was Tommy," Walt said. "He's your great-uncle. He's very sick. He lives a long way from here."
+
+"Why haven't I ever met him?"
+
+Walt looked at Nora again.
+
+And Nora, who had spent her whole life in this family, in this house, at this table, heard herself say the words before she could stop them. Her mother's words.
+
+"That's a story for another time, Mads," she said. "Eat your carrots."
+
+Maddie looked at her for a long moment. Then she looked down and ate her carrots. And the noise came back, slowly. But Nora saw Ben looking at her across the table, and she saw her father looking at her, and she didn't look back at either of them.
 
 ---
 
@@ -2328,6 +2925,32 @@ Nora didn't say anything. Her coffee came. She held the cup in both hands.
 
 ---
 
+"Why do you do it?" Nora asked. "Your job. After what happened."
+
+She hadn't planned to ask it. It came out before she could stop it. Dana looked at her for a moment, as if deciding whether the question deserved an answer.
+
+"People ask me that," she said. "Usually they think they already know. They think I do it because of my father. Because I know what it's like. Because I want to help people the way nobody helped us."
+
+"Is that not it?"
+
+"It's part of it." Dana picked up her coffee and put it down again without drinking. "After the trial, when I was nine, there was a woman from the prosecutor's office who used to come to our house. Mrs. Pietila. She was the first victim advocate the county ever had. It wasn't even a real job then. She did it on top of being a secretary. She'd come over on Saturdays, and she'd bring me a coloring book, and she'd sit with my mother at the kitchen table and help her with the forms. Insurance. Social Security. The crime victims' fund. My mother couldn't face the forms. Mrs. Pietila did them." She turned her cup on the table. "She never once told us it would be okay. She never said it happened for a reason. She never said he was in a better place. She just came every Saturday and sat there and filled out the forms. For two years."
+
+"That's why."
+
+"That's why I went into social work. That's why I applied for the job when it opened up. I thought, I want to be the person who fills out the forms." Dana almost smiled. It didn't reach her eyes. "That's the part people like to hear."
+
+"What's the other part?"
+
+Dana was quiet for a long time. The waitress with the gray braid went by with a coffeepot and looked at their cups and kept going.
+
+"The other part," Dana said, "is that every single day, for twenty years, I've sat across a desk from people who had something taken from them. And every single day I watch them try to find out why. What happened. Who. They want the police report. They want the transcript. They want to ask the person who did it, face to face. They want to know. Even when knowing won't change anything. Even when knowing makes it worse." She looked up. "I tell them that's normal. I tell them they have a right to know. I help them file the requests. I go with them to the parole hearings. I sit next to them in the courtroom while they read their statements."
+
+"And you never got to know."
+
+"I thought I did," said Dana. "I thought I knew everything there was to know about the worst thing that ever happened to me. I thought the story was finished. One man. One fire. One life sentence." She paused. "And then my mother woke up in the middle of the night."
+
+---
+
 "I want to tell you about my mother," Dana said.
 
 Her name was Lorraine. She'd been thirty-eight in 1987, a secretary at the paper mill in Escanaba before she married, then a housewife, then, after Birch Harbor, a secretary again, at the same mill, for twenty-nine years. She had never remarried. She'd raised Dana alone in a small house on the south side of Marquette, four blocks from the lake.
@@ -2424,6 +3047,60 @@ And she'd walked out, and the bell over the door had jingled, and Nora had sat t
 
 ---
 
+She told Ben that night. She hadn't meant to, either, but he took one look at her when she came in the back door and put down the spatula.
+
+"What happened?"
+
+So she told him about the diner. About Lorraine Kessler and the phone call at a quarter to twelve. About the yellow sheet of notebook paper. *One's a woman I think.* And about the question, and her answer.
+
+"You told her you didn't know," Ben said slowly.
+
+"Yes."
+
+He didn't say anything. He turned off the burner under the pan and stood there with his back to her for a moment, looking at the stove. Then he turned around.
+
+"Why?"
+
+"I don't know." She sat down at the kitchen table, still in her coat. "I don't know, Ben. I sat there, and I had it in my mouth, and I couldn't. It was like my throat just closed. It was Mom. I kept seeing Mom, at the piano, at my recital, in the front row in her blue dress. And I thought, if I say it, then that's who she is. Forever. To this woman. To everybody. She's the woman in the car."
+
+"She is the woman in the car."
+
+"I know."
+
+"Nora." He came and sat down across from her. "That woman's father died. She's been waiting thirty-eight years. You know what it's like to wait for an answer nobody will give you. You've watched a hundred families do it."
+
+"I know."
+
+"So call her. Tomorrow. Call her and tell her you were wrong."
+
+"There's a committee. If I call her and say it was my mother, she'll take it to the committee. She'll tell them the family's been hiding it. They'll say no. Priya will lose the whole thing. Tommy will die and it'll all have been for nothing."
+
+Ben looked at her for a long time.
+
+"Is that why you didn't say it?" he asked quietly. "Because of the committee?"
+
+Nora opened her mouth to say yes.
+
+She closed it again. She looked down at her hands on the table.
+
+"No," she said. "That's not why. That's the reason I came up with in the car on the way home."
+
+He reached across the table and took one of her hands, and held it, and didn't say anything else. After a while the smoke alarm went off, because he'd left the pan on the back burner with the grease still in it, and he got up to wave a dish towel at it, and Rose came running down the stairs yelling FIRE, FIRE, and Nora sat at the table with her coat still on and laughed until she cried.
+
+---
+
+She didn't sleep that night. At three in the morning she got up and went down to the kitchen in the dark and opened her laptop and wrote an email.
+
+*Ms. Kessler,*
+
+*I lied to you today. I'm sorry. The woman in the car*
+
+She stopped. She looked at the cursor blinking after the word *car*. She sat there for twenty minutes, in the dark, with her hands on the keys, while the furnace came on and went off again, and the refrigerator hummed, and somewhere outside a car went by slowly on the wet street, its headlights sliding across the ceiling and away.
+
+Then she deleted it, one letter at a time, from the end back to the beginning, until the screen was empty again.
+
+---
+
 She told Leah on Saturday. She hadn't meant to, not yet. But Leah came over to drop off a casserole dish she'd borrowed, and stayed for coffee, and asked about the committee, and then asked about Dana, and then looked at Nora's face and said, "What happened?" And Nora, who had not slept properly in a week, told her everything.
 
 The envelope. The photocopies. The brown Escort with the taillight out. The tapes. Their mother's young voice saying *Lots of people have brown cars.* Their father on his stool in the garage. *I burned her coat.* And then Dana, and her mother Lorraine, and the yellowed sheet of notebook paper. *One's a woman I think.*
@@ -2487,6 +3164,50 @@ Nora closed her eyes.
 "Home. In bed. She slept for fourteen hours. This morning she got up and made Ivy breakfast and drove her to school like nothing happened. I asked her about it and she said, 'I told the truth. Somebody had to.' And then she asked me if we were out of maple syrup." He let out a long breath. "Nora. She's not okay. She's not. I can't do this by myself."
 
 "I know," Nora said. "I know you can't. I'm coming over tonight. I'm going to call Dr. Lindgren myself. We'll get her down there. I promise."
+
+---
+
+Walt came over on Wednesday evening with his toolbox and fixed the back step.
+
+Nobody had asked him to. The step had been loose for two years. Ben kept meaning to get to it and never did. But Walt pulled into the driveway at six, in his old Buick, and got out with his battered gray toolbox, and knocked on the back door, and when Nora opened it he said, "That step's going to break somebody's ankle," and got down on his knees on the wet grass and started pulling out nails.
+
+Nora stood in the doorway and watched him. After a while she went back inside and made him a cup of coffee and brought it out and sat down on the top step, the good one, next to where he was working.
+
+"Dad."
+
+"Hand me that pry bar."
+
+She handed it to him. He worked the old tread up, slowly, with a long groan of wet wood, and set it aside on the grass. Underneath, the stringers were soft and dark with rot.
+
+"Thought so," he said. "Have to replace the whole thing." He sat back on his heels and looked at it. "You heard. About your sister. At the courthouse."
+
+"Marc called me."
+
+"Claire called me." He picked up the coffee and drank some, still looking at the rotten wood. "What she did. Standing up in front of all those people. Telling them." He shook his head slowly. "I've been thinking about it for two days. I've been thinking, that's the bravest thing anybody in this family's done in forty years. And she's sick. She didn't even know what she was doing, half of it. And she still did it."
+
+"Dad, it wasn't brave. It was the disease. She doesn't have a filter anymore. She can't not say things."
+
+"Maybe," said Walt. "Maybe that's what it took." He put down the cup. "Maybe that's what it takes, in this family. You got to lose your filter before you can tell the truth."
+
+Nora didn't say anything.
+
+"I'm going to Lansing," Walt said. "When they have the meeting. Whenever it is. I'm going to go, and I'm going to stand up, and I'm going to tell them about the coat."
+
+Nora stared at him.
+
+"Dad. You don't have to. Nobody's asking you to. It could make everything worse. They could say no. Priya could lose everything."
+
+"I know all that."
+
+"Then why?"
+
+He picked up a new nail and held it between his fingers and looked at it.
+
+"Because your sister did it with half a brain," he said. "I've got a whole one. What's my excuse?"
+
+He set the nail on the stringer, and picked up the hammer, and drove it in, three clean strokes, the way he'd taught her when she was eight. *Let the hammer do the work.* Then he picked up another one.
+
+Nora sat on the step and watched him work until it got dark, and Ben came out with a flashlight and held it for him, and the girls came out in their pajamas to watch, and Rose asked if she could hammer a nail, and Walt let her, holding his big hand over her small one, and the three of them, Walt and Ben and Rose, got the new step down by nine o'clock, square and solid and smelling of fresh pine.
 
 ---
 
@@ -2561,6 +3282,62 @@ Then, a minute after that:
 *Will you be there?*
 
 *Yes*, she wrote.
+
+---
+
+She went to tell Leah on Tuesday night.
+
+Leah was on the couch in the living room with Pickle on her lap, watching a cooking show with the sound turned all the way up. Marc was in the kitchen doing dishes. Ivy was upstairs. When Nora came in, Leah didn't get up. She turned her head and smiled, a big, bright, easy smile, as if nothing had happened, as if the courthouse had never happened, as if the letter from the prosecutor's office weren't sitting on Nora's own kitchen table at that very moment.
+
+"Nora! Look. He's making a croquembouche. It's like a tower of cream puffs. I'm going to make one for Ivy's birthday."
+
+Nora sat down on the arm of the couch and told her. The pneumonia. The fever. The chaplain's voice on the phone. *One week. Three.* Caleb.
+
+Leah listened, still holding the dog, still half watching the man on the screen stacking cream puffs into a cone. When Nora said the word *Caleb*, Leah turned and looked at her properly.
+
+"His son's going?"
+
+"Tomorrow. I'm going with him."
+
+"I'm coming too."
+
+Nora had known she would say it. She'd rehearsed the answer all the way over in the car, and it still came out wrong.
+
+"Lee. I don't think you should."
+
+Leah's face didn't change. That was the thing Nora would remember. Before, when they were girls, when they were young women, Leah's face had always changed first. You could see everything in it before she said a word. Now it just stayed smooth and pleasant, like a lake on a calm day, while something moved under it.
+
+"Why not?"
+
+"Because of the courthouse. Because of what happened. Because the prosecutor's office sent a letter, and there's a committee, and—" Nora stopped. "Because I'm worried about you, Leah. I'm worried it's going to be too much."
+
+"Too much for who?"
+
+"For you."
+
+"For me," said Leah. She turned back to the screen. The man was piping caramel around the tower in thin golden threads. "You mean you're worried I'll say something. You're worried I'll embarrass you in front of the prison people. In front of the son."
+
+"That's not—"
+
+"It's okay. You can say it. I know I do that now." Leah's voice was perfectly calm. "Marc told me. He told me everything I said at the rink. I don't remember most of it. I remember the Milk Duds. I don't remember the lady in the pink coat at all." She stroked Pickle's ears. "It's weird, not remembering. It's like somebody else was there, wearing my clothes."
+
+Nora couldn't speak.
+
+"He was my uncle first," Leah said. "You know that? I wrote to him for a year. I knew about the birdhouses. I knew about Teal Lake. I knew about Pickle." She looked at the screen. "You didn't even want to go, in January. I had to make you."
+
+"I know."
+
+"And now you get to go, and I don't."
+
+"Lee—"
+
+"It's okay," said Leah again. She was still looking at the screen. "Go. Tell him I said hi. Tell him Pickle says hi. He'll like that." She paused. "He probably won't remember me anyway."
+
+In the kitchen doorway, Marc had stopped washing dishes. He stood with a plate and a towel in his hands and looked at Nora over Leah's head, and nodded, once, very slightly. *You're right. Don't let her go.* And then he looked down, as if he were ashamed of it.
+
+On the screen, the croquembouche was finished. The man stepped back and the audience clapped.
+
+"That's beautiful," Leah said. "I'm definitely making that for Ivy."
 
 ---
 
@@ -2717,7 +3494,7 @@ Nora looked at him.
 
 It took twelve days.
 
-Priya found a lawyer, a woman at the university's law clinic in Ann Arbor who handled guardianship cases and who, Priya said, "thought this was the most interesting thing that had ever happened to her." The lawyer explained that Michigan's probate courts could appoint a temporary guardian on an emergency basis when someone couldn't make decisions for himself and a decision was urgently needed. The petition had to be filed in the county where Tommy lived. Tommy lived, legally, in a state prison, in a county Nora had never set foot in except to visit him. The lawyer filed the petition on a Tuesday. A hearing was set for the following Monday.
+Priya found a lawyer, Elena Marsh, at the university's law clinic in Ann Arbor who handled guardianship cases and who, Priya said, "thought this was the most interesting thing that had ever happened to her." The lawyer explained that Michigan's probate courts could appoint a temporary guardian on an emergency basis when someone couldn't make decisions for himself and a decision was urgently needed. The petition had to be filed in the county where Tommy lived. Tommy lived, legally, in a state prison, in a county Nora had never set foot in except to visit him. The lawyer filed the petition on a Tuesday. A hearing was set for the following Monday.
 
 Priya, meanwhile, called the Department's research office every day.
 
@@ -2728,6 +3505,58 @@ On Thursday, the committee secretary called her back. The committee would conven
 "She's going," Priya said. "She's going to be in the room."
 
 "I know," said Nora.
+
+---
+
+The lawyer's name was Elena Marsh. She appeared on Nora's laptop screen on a Thursday evening from a cluttered office in Ann Arbor, with a wall of law books behind her and a cat asleep on top of a filing cabinet. She was younger than Nora had expected, maybe thirty-five, with short dark curls and red glasses and a way of talking very fast and then stopping completely to listen.
+
+Caleb joined from his kitchen in Duluth. Nora could see Jess moving around behind him, and hear the kids somewhere, arguing about a video game.
+
+"Here's how this works," said Elena Marsh. "I'm going to walk you through it step by step, because it's confusing, and because nobody ever explains it to families, which drives me nuts."
+
+She held up one finger.
+
+"Step one. We file a petition in probate court. In the county where your father is living, which, legally, is the prison. The petition says he's incapacitated, meaning he can't make or communicate responsible decisions about himself, and it asks the court to appoint Caleb as his guardian. We're asking for what's called a temporary limited guardianship. Temporary because it's an emergency. Limited because we're only asking for authority over medical and research decisions. Not his money, not where he lives, nothing else."
+
+"He doesn't have any money," said Caleb.
+
+"Everybody says that. You'd be amazed." She held up a second finger. "Step two. The court appoints what's called a guardian ad litem. That's a lawyer whose job is to represent your father's interests. Not yours. Not the study's. His. The guardian ad litem will go up to Kettle Point and visit him, in person, and try to talk to him, and then write a report to the judge."
+
+"He can't really talk," Nora said.
+
+"I know. It doesn't matter. The guardian ad litem will try anyway, and she'll tell the judge what she saw. That's the point. Somebody who isn't family and isn't a scientist looks at him with her own eyes." A third finger. "Step three. The hearing. Caleb testifies. The judge asks questions. If the judge is satisfied, he signs an order."
+
+"How long?" Caleb asked.
+
+"Normally? Months. On an emergency basis, with a dying man?" Elena Marsh shrugged. "I've seen it done in a week. I've also seen it take a month because the court clerk was on vacation. I'm going to file first thing Tuesday, after the holiday. I'm going to call the clerk every day until she hates me."
+
+"Priya said you'd say that," said Nora.
+
+"Priya and I have a lot in common." The lawyer smiled briefly. Then she looked at Caleb, directly, through the screen. "Mr. Hale. I need to ask you something, and I need you to think about it before you answer. Once you're appointed, you're not acting for yourself. You're acting for him. The judge is going to ask you what he would want. Not what you want. Not what Nora wants. Not what the science wants. Him. Can you do that? For a man you haven't seen since you were three years old?"
+
+Caleb was quiet for a long time. Behind him, Jess had stopped moving.
+
+"I think so," he said finally. "I think I'm the only one who can. Everybody else wants something from this. I don't want anything from it. I'm the only one who doesn't."
+
+Elena Marsh looked at him for a moment longer. Then she nodded and wrote something down.
+
+"That's a good answer," she said. "Say it exactly like that to the judge."
+
+---
+
+The guardian ad litem went up to Kettle Point on the Friday after the petition was filed.
+
+Her name was Barbara Kangas, and she was a sixty-year-old lawyer from Munising who had been doing guardianship cases for thirty years, and she called Nora afterward from her car in the visitors' lot, which she said she wasn't strictly supposed to do, but she thought Nora ought to know.
+
+"I sat with him for forty-five minutes," she said. "I asked him his name. He didn't answer. I asked him where he was. He didn't answer. I asked him if he knew what a guardian was, and he looked out the window." She paused. "Then I asked him if he wanted to help the doctor in Ann Arbor. And he turned his head and looked right at me, and he said, 'Yes.' Just like that. Clear as a bell. And then he said it again. 'Yes. The doctor in Ann Arbor. Yes.'"
+
+Nora didn't say anything.
+
+"It doesn't count," said Barbara Kangas. "Legally. He can't consent. I'm going to write in my report that he lacks capacity, because he does. But I'm also going to write down exactly what he said, word for word. And I'm going to write that in thirty years of doing this, I've visited a lot of people who couldn't tell me anything. And I've never had one tell me something so clearly that they wanted."
+
+She was quiet for a moment.
+
+"I've done a lot of these," she said. "Usually it's kids fighting over their mother's house. Usually I walk out of the room feeling like I need a shower." Another pause. "I didn't feel like that today."
 
 ---
 
@@ -2801,6 +3630,98 @@ Nora looked at him.
 "You don't have to, Dad."
 
 "I know I don't have to." His hands were steady on the wheel. "I'm going to anyway."
+
+---
+
+They ate dinner that night at a family restaurant near the motel, a big, bright place off the interstate with laminated menus and a salad bar and a glass case of pies turning slowly under a light. Walt ordered the fish fry, because it was Wednesday and in his mind it was always Friday somewhere. Caleb ordered a burger and ate half of it. Nora ordered soup and didn't eat any.
+
+They didn't talk about the meeting. They'd talked about it all the way down, through St. Ignace and across the bridge and down the long pine-lined stretch of I-75, until there was nothing left to say. Nora had printed out the agenda, and the names of the committee members, and the state rules on prisoner research, and Priya's protocol, all forty-one pages of it, and the three of them had passed the pages back and forth in the car like a hymnal.
+
+So instead, halfway through the fish fry, Walt put down his fork and said to Caleb, "You look like him. You know that?"
+
+Caleb looked up.
+
+"Around the eyes," said Walt. "And the way you sit. He used to sit like that. Leaning forward, elbows on the table. Like he was about to get up and go somewhere." He picked up a french fry and looked at it and put it down. "I didn't know him long. Six years, maybe. From when I started going with your aunt till the fire. But I knew him."
+
+"What was he like?" Caleb asked. "Before?"
+
+Nora saw how much it cost him to ask. Forty-one years, and he had never once had anyone to ask.
+
+Walt thought about it for a long time.
+
+"He was good with his hands," he said finally. "Better than me, and I'm pretty good. He could fix anything. Outboard motors. Snowmobiles. Your grandma's washing machine, when it walked itself across the basement floor. He built me a set of sawhorses one time, for no reason, just because he saw I was using a couple of milk crates." He almost smiled. "I still have them. They're in the garage."
+
+"What else?"
+
+"He had a temper. Not mean. Just fast. It came up and went down again like a summer storm. He'd slam a door and then five minutes later he'd be laughing about something else." Walt turned his coffee cup on the table. "He was no good with money. Always had some plan. Always about to make it. Always a couple hundred short." He stopped. "That was the trouble, in the end. You know that now."
+
+"I know."
+
+"And he loved you," Walt said. "I want you to know that. I don't know if anybody ever told you. I saw him with you. Before. He used to carry you around the yard at your grandma's on his shoulders, and you'd grab his hair with both hands, and he'd yell like you were killing him, and you'd laugh so hard you got the hiccups." His voice roughened. "He was proud of you. He'd show you off to anybody. *That's my boy. That's Caleb.* Like nobody'd ever had a kid before."
+
+Caleb looked down at his plate. He didn't say anything for a long time.
+
+"The Fourth of July parade," Nora said quietly. "Claire remembers a man with dark hair carrying a little boy on his shoulders. She thought it was Dad."
+
+Walt shook his head. "Wasn't me. I never had dark hair in my life."
+
+Caleb pushed his plate away. He wiped his mouth with his napkin and folded it and put it on the table, very carefully, squaring the corners, and then he sat there with his hands flat on either side of it.
+
+"Thank you," he said. "Mr. Whitfield. Walt. Thank you."
+
+"For what?"
+
+"For telling me one good thing," said Caleb. "Before tomorrow. Before everybody in that room hears the rest of it."
+
+Walt nodded slowly. He picked up his fork again, and looked at the fish, and put the fork down.
+
+"There's a lot more good things," he said. "I'll tell you all of them. Whenever you want. I should have told somebody a long time ago."
+
+---
+
+Priya got to the motel at ten-thirty that night, having driven up from Ann Arbor after a full day in clinic. Nora was sitting outside on the curb in front of her room, in her coat, because she couldn't stand the smell of the motel carpet and she couldn't sleep.
+
+Priya came and sat down beside her without a word. She had a paper cup of tea from the gas station across the road. She offered it to Nora, and Nora shook her head, and Priya held it in both hands and blew on it.
+
+They sat for a while and watched the trucks go by on the interstate, their lights streaming past behind a chain-link fence.
+
+"Can I ask you something?" Nora said.
+
+"Of course."
+
+"Why this? Of all the things you could work on. Why this gene? It's so rare. There can't be more than a few hundred families in the whole world. There's no money in it. You could work on Alzheimer's. You could work on anything."
+
+Priya didn't answer right away. She turned the paper cup in her hands.
+
+"When I was a resident," she said, "my second year, in Chicago, I had a patient. Forty-one years old. A high school chemistry teacher from Flint. He came in because his wife said he'd changed. He'd started shoplifting. Candy bars, at the gas station. He had a good salary, he didn't need candy bars. He'd started telling the kids in his classes jokes that weren't appropriate. He got suspended. His wife thought he was having a breakdown."
+
+Nora didn't say anything. She knew how this story went.
+
+"I did the workup. The MRI. The family history. His father had died in a state hospital in 1979 with a diagnosis of *presenile psychosis*. His grandmother, the same, in the forties. Nobody had ever connected it." Priya took a sip of the tea. "We tested him. P301L. The same as you. I gave him the result. I sat in a little room with him and his wife and told him. I was twenty-eight. I'd never done it before."
+
+"What did he say?"
+
+"He didn't understand. That was the disease. He couldn't understand what I was telling him. He smiled and asked if he could go back to work on Monday." She looked down at the cup. "But his wife understood. And she asked me the question. *What about our kids?* They had two. A boy and a girl. Nine and twelve."
+
+A truck went by on the interstate, loud, and the wind of it pushed across the parking lot.
+
+"I didn't have anything to tell her," Priya said. "Nothing. There was nothing. No drug. No trial. Not even anyone working on it, really. I sat there with my white coat and my stethoscope and my twenty-eight years and I had nothing to give her but a pamphlet." She was quiet for a moment. "On the way out, she stopped at the door and turned around and said, *Please. Fix it. Before they're grown up.* And I said I would. I said I'd try. I was twenty-eight. I didn't know anything. I said it anyway."
+
+"How old are they now?"
+
+"The girl is twenty-nine. The boy is twenty-six." Priya turned the cup. "The girl tested two years ago. Positive. She's in the natural history study. She comes to Ann Arbor every spring. She's a veterinarian in Kalamazoo. She has a little boy of her own now." She looked at Nora. "I see her every year. She never says anything about it. She doesn't know I was the resident. I don't think she even knows there was a resident. But every year she comes in and I look at her and I think, I said I would. Before they're grown up. And they're grown up."
+
+Nora looked at her, at the small, tired profile in the orange light of the parking lot.
+
+"So that's why," Priya said. "That's the whole reason. I made a promise to a woman in a doorway seventeen years ago, and I haven't kept it yet." She finished the tea and crumpled the cup. "I'm not a saint, Nora. I'm just somebody who said something out loud and now has to live up to it."
+
+"That sounds familiar," said Nora.
+
+Priya laughed, a small, surprised sound.
+
+"Yes," she said. "I suppose it does. I suppose that's what tomorrow is. For all of us."
+
+She stood up and held out her hand, and pulled Nora up off the curb, and they went inside to try to sleep.
 
 ---
 
@@ -3086,6 +4007,68 @@ She rolled up her window and drove away, and Nora and Caleb stood in the parking
 
 ---
 
+After Priya's car had turned out of the lot and disappeared down the highway toward Munising, Nora and Caleb stood in the parking lot for a while without saying anything.
+
+It was a beautiful day. That was the strange thing. It was the kind of June day the Upper Peninsula gets maybe ten of in a year, hot in the sun and cool in the shade, with the sky a deep, clean blue and the air smelling of pine sap and cut grass. Somewhere beyond the fence, a lawnmower droned. A pair of crows walked along the top of the razor wire, looking down at them with professional interest.
+
+"Do you want to get something to eat?" Nora asked.
+
+Caleb shook his head. "I should drive back. I've got a shift tomorrow." But he didn't move. He stood by his truck with his keys in his hand and looked at the long, low brick building, at the row of narrow windows on the second floor, one of which was his father's.
+
+"He squeezed my hand," he said. "When they did it. When the needle went in. Did you see that?"
+
+"I saw."
+
+"He hasn't known who I was since I walked in there in May. Not once. He thinks I'm a guard, or a doctor. I don't know what he thinks." Caleb turned the keys over in his fingers. "But when it hurt, he grabbed my hand. Like he knew it was there. Like he knew somebody would be there."
+
+Nora didn't say anything. She'd seen it a hundred times. The hand that reaches out at the end, when everything else is gone. The hand that remembers how to hold on long after the mind has forgotten whose hand it's holding. She'd seen it in the Makis' front room in January. She'd seen it with her mother, at Pine Ridge. She'd never found a way to explain it to families that didn't sound like a greeting card, and so, mostly, she'd stopped trying.
+
+"It's the last thing to go," she said finally. "Usually. Holding on. I don't know why. I think it's the first thing we learn, so it's the last thing we forget."
+
+Caleb nodded slowly.
+
+"When Harper was born," he said, "she grabbed my finger. The nurse put her on Jess's chest, and I reached over to touch her, and she grabbed my finger and wouldn't let go. Jess laughed at me because I started crying. Big tough firefighter." He shook his head. "I never thought I'd be on the other end of it. I mean, I knew I would. With my mom. Someday. I just never thought it would be him."
+
+He opened the door of his truck. Then he stopped and turned back.
+
+"Nora," he said. "When it's time. When he's— at the end. Will you call me? Whatever time it is. Even if it's the middle of the night. Even if you think I won't make it."
+
+"I'll call you."
+
+"I want to be there," said Caleb. "I want to be the hand."
+
+He got in the truck and pulled out of the lot, and Nora watched the truck go down the long straight road between the pines until it was just a small red shape, and then nothing.
+
+---
+
+On the way home she stopped at a roadside park on M-28, where the highway runs right along the lake, and got out of the car and walked down to the beach.
+
+It was one of those long, empty beaches the south shore of Lake Superior is full of, a mile of pale sand curving away in both directions, with driftwood bleached white as bone piled along the tide line, and the water so clear near the shore that you could see every stone on the bottom, gold and red and gray. There was no one else there. A pair of sandpipers ran along the edge of the water on their little wind-up legs, stopping, running, stopping. Far out, the lake went from green to blue to a deep slate color at the horizon, and a freighter was crawling along it, very small.
+
+She took off her shoes and walked along the edge of the water. It was June. The water was still so cold it hurt her ankles, a deep aching cold that went straight into the bone. She stood in it anyway, until her feet went numb.
+
+*It's done*, she thought. *It's in the cooler. It's on its way.*
+
+A four-millimeter circle of skin, cut in two, in two tubes of pink liquid, on the passenger seat of a Subaru, heading south across the bridge at the speed limit, exactly. Everything Priya needed. Everything Tommy had asked for. The whole year had narrowed down to that one small thing, and now it was gone, out of her hands, and there was nothing left for her to do.
+
+She didn't know what to do with her hands.
+
+She took out her phone and called Leah. She wanted to tell her. Leah would want to know. It was Leah who had started all of this, with a shoebox of letters in January. Leah had earned the right to be the first to hear.
+
+It rang six times and went to voicemail. *Hi, this is Leah, I'm probably at the rink, leave a message and I'll call you back unless you're selling something.* The old message. From before. In the old voice, quick and bright and laughing.
+
+"Lee, it's me," Nora said. "It's done. The biopsy. It went fine. He held Caleb's hand. Priya's on her way. Call me back. I want to tell you everything."
+
+She hung up. She stood in the cold water with the phone in her hand and looked at it for a while, waiting for it to ring.
+
+It didn't.
+
+That was normal. Leah didn't always answer now. She lost her phone, or forgot to charge it, or let it ring because she didn't recognize the sound. Marc had started carrying a second phone for her. It didn't mean anything.
+
+Nora walked back up the beach and sat down on a driftwood log and put her shoes back on over her wet, sandy feet, and drove the rest of the way home with the window down, and called Leah again from Christmas, at the gas station by the casino, and it rang six times again and went to voicemail again, and she didn't leave a message the second time.
+
+---
+
 Nora got home at three-thirty. She was so tired that she sat in the driveway for ten minutes with the engine off before she could make herself go inside.
 
 Ben had taken the girls to the beach at Picnic Rocks. The house was quiet. She made a sandwich and didn't eat it. She lay down on the couch and closed her eyes and slept, heavily, dreamlessly, for three hours, and woke at six-forty-five with the light slanting gold through the front window, and the phone ringing on the coffee table beside her.
@@ -3190,6 +4173,60 @@ She didn't remember much about the night. She remembered driving to the gate. Sh
 
 ---
 
+Ivy came to find Nora at the rink.
+
+It was the Saturday of the Fourth of July weekend, nine days after the lodge, and the summer skating program had an exhibition for the families, a string of little routines to music from movies, with costumes that the mothers had sewn and glued sequins onto at their kitchen tables. Marc had asked Nora to take Ivy. He didn't want to leave Leah alone, and he didn't want Leah to go. He didn't say why. He didn't have to.
+
+So Nora sat in the bleachers in the cold arena in July, in a sweatshirt, with Maddie and Rose on either side of her, and watched Ivy skate a routine to a song from a cartoon about a snow queen. Ivy was the smallest girl on the ice. She wore a pale blue dress with silver sequins that Leah had sewn in May, before, when her hands still did what she told them. Some of the sequins were crooked. Ivy skated beautifully. She fell once, on a jump, and got up right away and kept going, with her chin up, the way Leah had taught her, and when it was over she curtsied to the bleachers and looked up at the place where her mother always sat. Then, when she saw who was there instead, her face changed.
+
+Afterward, in the lobby, she came and found Nora. She was still in the blue dress, with her skate guards on, and her hair coming loose from its bun.
+
+"Aunt Nora," she said. "Can I ask you something?"
+
+"Of course."
+
+Ivy looked over her shoulder at Maddie and Rose, who were at the vending machine arguing about whether to get Skittles or Starburst. Then she looked back at Nora and lowered her voice.
+
+"Is Mom going to be like Grandma June?"
+
+Nora crouched down, so she was at Ivy's level. The lobby smelled of wet rubber mats and popcorn and the cold, clean smell of the ice.
+
+She had had this conversation a hundred times. With children of patients, in living rooms and kitchens and hospital hallways. *Is Grandpa going to die? Is Mom going to get better? Why does Dad talk funny now?* She knew the rules. Tell the truth. Use plain words. Don't promise what you can't promise. Let them lead. Don't say more than they're asking for.
+
+She had never had the conversation with someone who looked so much like her sister.
+
+"Why do you ask that, sweetheart?"
+
+"Because she forgets things," said Ivy. "She forgot my competition. She forgot Pickle's food. She laughs when stuff isn't funny. And Dad cries in the garage when he thinks I can't hear." Her chin trembled, but she held it steady. "And Grandma June forgot things. Dad told me. Before she died. She forgot everybody."
+
+Nora took a breath.
+
+"Your mom is sick," she said. "It's the same sickness Grandma June had. It's in her brain. It makes her forget things, and it changes how she acts sometimes. It's not her fault. She can't help it. And it's not anything you did."
+
+"Is she going to die?"
+
+"Someday," said Nora. "Not soon. Not this year. Probably not for a long time. But yes. Someday. The sickness doesn't get better. I'm sorry, Ivy. I wish I could tell you something different."
+
+Ivy looked at her. Her eyes filled, but she didn't cry. She stood there in her sequined dress with her fists clenched at her sides.
+
+"Does Dad know?"
+
+"Yes."
+
+"Does Mom know?"
+
+"She knows. Some days she knows more than others."
+
+Ivy nodded slowly. She looked down at her skates.
+
+"She made my dress," she said. "She stayed up really late. She poked her finger with the needle, like, a hundred times. She said bad words." A sound that was almost a laugh. "Some of the sparkles are crooked."
+
+"I saw," said Nora. "It's the most beautiful dress out there."
+
+Ivy put her arms around Nora's neck then, suddenly, fiercely, the way Leah used to when they were girls, with her whole body, and held on. Nora held her back. Over Ivy's shoulder, she could see Maddie standing by the vending machine with a bag of Skittles in her hand, not arguing anymore, watching them.
+
+---
+
 Dr. Lindgren saw her in Ann Arbor on July ninth.
 
 Nora drove her down. Marc came too. They left Ivy with Claire. It was the longest day Nora could remember in years. The MRI. The blood draw. The lumbar puncture, Leah on her side on the exam table in a paper gown with her knees pulled up, gripping Nora's hand, saying *ow, ow, ow* in a flat voice without seeming to feel it much. Two hours of cognitive testing in a small windowless room with a young neuropsychologist who had a kind face and a stopwatch. The animals. The words that started with F. Leah got eleven animals. Nora, sitting outside in the hall, heard her through the door. *Dog. Cat. Pickle. Dog. Horse. Pickle.*
@@ -3221,6 +4258,42 @@ Leah looked at the screen.
 Marc made a small sound. Leah didn't turn to look at him. She kept looking at the screen, at the gray walnut of her own brain.
 
 "Okay," she said.
+
+---
+
+In the hallway outside the clinic, while Leah was in the bathroom, Marc sat down on a bench and put his face in his hands.
+
+Nora sat down beside him. She didn't touch him. She had learned a long time ago that some people wanted to be touched at moments like this and some people didn't, and she had learned to wait and see.
+
+After a while he sat up and looked at the opposite wall, where there was a framed poster about hand-washing.
+
+"I knew," he said. "Since Christmas. Maybe before. I knew."
+
+"I know you did."
+
+"She put the turkey in the dishwasher. Christmas Eve. The whole turkey, raw, in the dishwasher. And she laughed about it. She thought it was so funny. And I laughed too, because what else are you going to do, and I took it out and washed it and put it in the oven." He rubbed his face. "And I lay in bed that night and I thought, that's it. That's the first one. And I didn't tell anybody. I didn't tell her. I didn't tell you. I didn't tell the doctors at the study. I thought, if I don't say it out loud, maybe I'm wrong."
+
+Nora looked down at her hands.
+
+"We all do that," she said. "Everybody in this family. I think it's the family business."
+
+He almost laughed.
+
+"In Quebec," he said, "my grandmother had a saying. *Ce qui ne se dit pas, ne se guérit pas.* What isn't said can't be healed. She used to say it to my grandfather when he was sulking. He'd sulk for days. She'd stand in the kitchen and say it to him, over and over, until he gave up and told her what was wrong." He shook his head. "I thought I married into a family that talked. Leah talks all the time. She never stops. I thought, finally, a family that says things."
+
+"Leah talks," Nora said. "She doesn't always say things."
+
+Marc looked at her for a long moment.
+
+"No," he said quietly. "I guess she doesn't. I guess none of you do."
+
+Down the hall, the bathroom door opened. Leah came out, drying her hands on her jeans, and looked around for them, and smiled when she saw them, a big, bright, untroubled smile, as if they were all on vacation together, as if nothing in the world had happened.
+
+Marc stood up. He held out his hand to her, and she came and took it.
+
+"Okay," Leah said. "Are we done? Can we get dinner? I want a steak."
+
+"We can get dinner," said Marc. "Whatever you want."
 
 ---
 
@@ -3263,6 +4336,92 @@ Tommy was holding on. Alice Dunmore called every few days with an update. The pn
 Priya emailed once, in mid-July, a two-line message. *The fibroblasts are growing. We'll start reprogramming in about ten days. Cross your fingers.*
 
 And Nora went to work, and came home, and made dinner, and put the girls to bed, and lay awake.
+
+---
+
+On the second Sunday in July, Walt took the girls to Presque Isle to skip stones.
+
+It was hot, for Marquette, almost eighty, and the park was full of families with coolers and radios and dogs, and teenagers jumping off the black rocks into the cold water and coming up screaming. Walt parked down at the far end, by the little beach below the point, where the rocks were flat and the stones were good. Nora came along. She hadn't planned to. But Ben had taken a summer class in Escanaba, and she didn't want to sit in the house by herself, and when her father pulled into the driveway with his fishing hat on and the windows down, she got in the back seat with Rose.
+
+She sat on a log at the edge of the beach in the sun and watched them.
+
+Walt was a good teacher. He always had been. He'd taught her to drive, to ride a bike, to tie a bowline, to split wood, to skip stones, all on this same stretch of shoreline. He didn't talk much when he taught. He showed you, and then he let you try, and then he showed you again. He never raised his voice.
+
+"Flat," he said to Maddie, crouching beside her, holding up a stone. "Round. About the size of your palm. See? Not too heavy. Now look at the water. You want to throw it so it hits flat. Like a plate. Get low."
+
+Maddie got low. She threw. The stone went into the water with a plunk and disappeared.
+
+"Good," said Walt. "Again. Lower."
+
+She threw again. Plunk.
+
+"You're throwing it," Walt said. "Don't throw it. Flick it. Like this." He showed her with his wrist, a quick snap, and let one go, and it went skimming out over the flat blue water, six, seven, eight skips, and sank. "Flick it."
+
+Rose, beside them, was throwing stones as hard as she could straight into the lake and shrieking with joy at the splashes. Walt let her. He didn't try to teach her. She was seven. There was time.
+
+Maddie picked up another stone. She turned it over in her fingers. She crouched, and drew back her arm, low, the way he'd shown her, and flicked.
+
+The stone hit the water and jumped. Once. Twice. Then sank.
+
+Maddie turned around with a look of such astonishment on her face that Nora laughed out loud.
+
+"Two!" Maddie shouted. "Grandpa, I did two!"
+
+"You did two," said Walt. "Next time you'll do three."
+
+He didn't make a big deal of it. He just picked up another stone and handed it to her. But Nora saw his face when he turned away, and it was the face she remembered from when she was a girl, when she'd done something right and he'd been so proud he couldn't say anything.
+
+Later, when the girls were wading at the edge of the water looking for more flat stones, Walt came and sat beside Nora on the log. He was breathing hard. His knees cracked when he sat.
+
+"She's got it," he said. "Maddie. She's a natural. She's got your mother's wrist."
+
+"Mom skipped stones?"
+
+"Your mother was the best stone-skipper on Lake Superior. Twelve, fourteen skips. She used to beat me every time. She taught me the flick." He looked out at the water, at his granddaughters in the shallows. "I taught you what she taught me. And now I'm teaching them." He shook his head. "Funny thing, how it goes on. You don't even know you're passing it down."
+
+Nora looked at Maddie, standing knee-deep in the clear cold water, bent over, searching the bottom with total concentration for the perfect stone.
+
+*You don't even know you're passing it down.*
+
+"Dad," she said. "I haven't told her. About any of it. About the gene. About Mom."
+
+Walt didn't say anything for a while.
+
+"I know," he said finally. "I can tell." He picked up a stone from the sand at his feet and turned it over in his fingers. "Don't wait too long, Nora. I waited thirty-eight years. It's no good. It just gets heavier."
+
+He stood up, his knees cracking again, and walked back down to the water's edge, and crouched down beside Maddie, and handed her the stone.
+
+---
+
+Her new patient that week was a woman named Marjorie Koski, sixty-three, with ovarian cancer that had come back in March and spread everywhere in May. She lived in a small yellow house in Ishpeming with a big vegetable garden in the backyard that she could no longer tend, and that her daughter, Sara, was keeping alive, grimly, with a hose and a library book about tomatoes.
+
+Sara was thirty-four and had driven up from Milwaukee with her two little boys, and she had the look Nora had seen on a hundred adult children: exhausted, furious, and sick with love.
+
+On Nora's third visit, while Marjorie slept, Sara followed her out to the car.
+
+"Can I ask you something?" she said. "Off the record?"
+
+"Sure."
+
+"When did you— how do people tell their kids?" Sara's arms were crossed tight over her chest. "My boys are five and three. They know Grandma's sick. They don't know she's dying. My husband says don't tell them, they're too little, they won't understand, it'll just scare them. My mom says don't tell them, let them remember her happy." She looked at the house. "But they're not stupid. Jacob asked me yesterday why Grandma sleeps all the time. And I told him she was tired. And he looked at me like he knew I was lying."
+
+Nora stood by her car with her bag on her shoulder and her keys in her hand.
+
+She knew the answer. She knew it the way she knew the signs of the last days, the way she knew the dosing of morphine and the look of mottled skin. It was in the literature. It was in the bereavement pamphlets in the back of her car. She'd said it to families a hundred times.
+
+"Tell them," she said. "In plain words. *Grandma is very sick. The doctors can't make her better. She is going to die.* Don't say *sleep*, or *go away*, or *pass*. Kids take those words literally. They'll be scared to go to sleep. Tell them it's not anything they did. Tell them they can ask you anything. And then let them ask." She paused. "Children can handle almost anything if somebody tells them the truth. What they can't handle is knowing something's wrong and nobody saying what."
+
+Sara looked at her for a long moment. Then her face crumpled.
+
+"Okay," she said. "Okay. Thank you."
+
+She went back inside. Nora got into the car and sat there with the door closed, in the heat, with the engine off and her hands on the wheel.
+
+*Children can handle almost anything if somebody tells them the truth.*
+
+She had said it to a stranger in a driveway. She had said it in her clear, steady, professional voice, the one that didn't shake. And she had gone home to her own house every night for seven months and looked at her own daughter and said nothing at all.
+
+She started the car. She backed out of the driveway. She didn't turn on the radio. She drove home to Marquette in silence, and when she got there, Maddie was on the front steps with a book, and looked up at her as she pulled in, and Nora waved, and smiled, and went inside, and started dinner.
 
 ---
 
@@ -3400,6 +4559,58 @@ Nora knew. She knew all of it. She had said those exact words herself, in a hund
 
 ---
 
+She left the house at two-thirty in the morning.
+
+Ben got up with her. He didn't say anything. He made coffee while she got dressed in the dark, and filled her thermos, and when she came down the stairs with her bag he was standing by the back door holding it out to her. They hadn't really spoken since the night in the kitchen in July. Two weeks of *good morning* and *the girls need shoes* and *did you call the plumber.* He stood there in his T-shirt and pajama pants with the thermos in his hand and looked at her.
+
+"Drive safe," he said.
+
+"I will."
+
+She took the thermos. He didn't let go of it right away. For a second they both stood there holding it, in the dark kitchen, with the refrigerator humming and the clock over the stove reading 2:34.
+
+"Call me," he said. "When it's— after. Call me."
+
+"I'll call you."
+
+He let go.
+
+She drove out of Marquette on M-28 with the windows cracked to keep herself awake. The town was completely dark. The lake was a black emptiness off to her left, with one light far out on it, a freighter, moving so slowly it seemed to be standing still. Then the town was behind her and there was nothing but the road and the trees and her headlights, and the yellow eyes of a deer once, at the edge of the ditch, watching her go by.
+
+At a quarter to four she stopped for gas in Munising, at an all-night station with a single bored teenager behind the counter. She stood under the buzzing fluorescent lights by the pump, watching the numbers roll, and without planning to she took out her phone and called home.
+
+Ben answered on the first ring. He hadn't gone back to bed.
+
+"Is it—"
+
+"No. I'm just in Munising. Getting gas."
+
+"Oh." A pause. She could hear him breathing. "Okay."
+
+They were quiet for a while. The pump clicked off. Nora didn't hang up. Neither did he.
+
+"Ben," she said. "I'm sorry."
+
+"I know."
+
+"No. Listen. I'm sorry I didn't tell you about the blood test. I'm sorry I hid it. I'm sorry I let you find out in the kitchen like that. I'm sorry for the last two weeks." She leaned her forehead against the cold metal of the pump. "I keep doing it. The thing she did. I swore I'd never be like her, and I keep doing exactly what she did. I keep thinking if I don't say it out loud it isn't true."
+
+On the other end of the line, in their dark kitchen two hours away, Ben didn't say anything for a long time.
+
+"You're saying it now," he said finally.
+
+"Yes."
+
+"Okay," he said. "Then that's a start."
+
+She stood there under the lights with the phone against her ear. A logging truck went by on the highway, loud, and then it was quiet again.
+
+"Go," Ben said. "Go be with him. I'll be here. We'll be here when you get back."
+
+She got back in the car and drove the rest of the way with the window open, and the cold air on her face, and the sky in front of her, over the trees, slowly turning from black to gray.
+
+---
+
 Caleb got there first. He'd driven all night. When Nora came into the Comfort Care unit at seven in the morning, after a two-hour drive in the gray dawn, he was sitting beside his father's bed in the same chair he'd sat in for the biopsy, still in the clothes he'd driven in. He hadn't shaved. He looked up when she came in, and his eyes were red.
 
 "Hey," he said.
@@ -3496,6 +4707,46 @@ It went exactly as planned. Deb called the medical examiner's office at 11:10. S
 
 ---
 
+She called Ben from the parking lot.
+
+She stood by her car in the bright August sun, with the smell of cut grass and hot asphalt, and the razor wire glittering along the top of the fence. Her hands were shaking. They never shook. In seventeen years of nursing they had never once shaken. She had to try three times to press his name.
+
+He answered on the first ring.
+
+"Nora."
+
+"He's gone," she said. "At 11:01. We were there. Me and Caleb. He wasn't alone."
+
+She heard Ben let out his breath, slowly, on the other end of the line.
+
+"Are you okay?"
+
+"I don't know." She leaned against the hot metal of the car. "I held his hand. I told him I had him. I told him I wouldn't let go. It's what Mom said to him, at Teal Lake, when she taught him to swim. I don't know why I said it. It just came out." Her voice broke. "Ben, I've been at a thousand deaths. I've never— I always know what to do. I always know what to say. And I stood there and the only thing I could think of was something my mother said to a nine-year-old boy in 1970."
+
+"Maybe that's what he needed to hear."
+
+"Maybe."
+
+"Maybe it's what you needed to say."
+
+She closed her eyes. The sun was hot on her face. Somewhere inside the fence, far off, a bell rang, and a door clanged, and somebody shouted a name.
+
+"Is Maddie there?" she asked.
+
+"She's at camp. Rose is here. Do you want to talk to her?"
+
+"No. Not right now. I'll cry." She wiped her face with the back of her hand. "Ben. When I get home. I'm going to tell Maddie. Everything. I don't know when, exactly. I need to figure out how. But I'm going to. I'm not going to let her wait anymore."
+
+There was a silence on the line.
+
+"Okay," Ben said. His voice was very gentle. "Okay. Come home first. Then we'll figure it out. Together."
+
+"Together," she said.
+
+She hung up and stood there for a while longer, against the car, in the sun. Then she went back inside, because Alice Dunmore had put her head out the door and was waving to her, and there was, it seemed, one more thing.
+
+---
+
 Before they left the unit, Alice Dunmore asked Nora and Caleb to come into her office.
 
 It was a small room at the end of the hall, barely large enough for a desk and two chairs, with a window onto the yard and a crucifix on the wall and a framed photograph of a golden retriever. Alice went behind the desk and unlocked a drawer with one of the keys on her lanyard and took out an envelope.
@@ -3551,6 +4802,94 @@ Leah was calm through the service. Too calm. She stood beside Marc with her hand
 Claire took her arm and walked her back to the car.
 
 Nora watched them go. She watched Ivy, holding Luis's birdhouse in both hands, following her mother across the cemetery, a few steps behind, looking at her back.
+
+---
+
+Afterward, everyone went back to Walt's.
+
+There were sandwiches, because Claire had made sandwiches, and a coffee cake from the bakery, and a big pot of coffee, and the children ran in and out of the back door all afternoon, letting in flies. Ivy wouldn't put Luis's birdhouse down. She carried it around the yard with her, and into the house, and to the table, and when Rose asked if she could hold it, Ivy said no, politely but firmly, and Rose, surprisingly, didn't argue.
+
+Late in the afternoon, Nora went looking for her father and found him in the garage with Caleb.
+
+They didn't see her. She stood in the doorway from the kitchen, in the shadow, and watched them. Caleb had taken off his suit jacket and rolled up his sleeves. Walt was at the workbench, in his dark funeral suit with the tie loosened, and he was holding a small square photograph in his big hands, under the light of the lamp.
+
+"New Year's Eve," Walt was saying. "1981. The armory. That's the night I met your aunt. He was there. I didn't even know I had this. I found it last week, in a box of her things in the basement. I think she must have kept it, all those years, and never showed anybody."
+
+He held it out. Caleb took it.
+
+Nora could see it from where she stood. A black-and-white snapshot, a little blurry, taken with a flash in a dark room. A crowd of young people in the background, a banner, a string of paper lanterns. And in the front, two people caught in the middle of a dance. A tall, skinny young man with dark hair falling over his forehead, his arms flung out, mid-flap, his mouth wide open, laughing. And a small dark-haired girl holding on to his shoulders with both hands, bent nearly double with laughter, her eyes squeezed shut.
+
+Caleb looked at it for a long time.
+
+"That's him," he said.
+
+"That's him," said Walt. "And that's June. She was teaching him to dance. He was terrible. He never got any better."
+
+Caleb didn't say anything. He just stood there in the light of the workbench lamp, looking at his father at twenty, laughing, with his whole life still ahead of him, and the fire six years away. His thumb moved gently over the edge of the photograph.
+
+"You keep that," said Walt. "It's yours."
+
+"I can't. It was hers."
+
+"She'd want you to have it," said Walt. "I know she would. She kept it thirty-nine years in a box in the basement. She'd want somebody to take it out and look at it."
+
+Caleb nodded. He put the photograph carefully into the inside pocket of his shirt, behind the pen, over his heart.
+
+Then Walt reached under the workbench and pulled out two old wooden sawhorses, gray with age, spattered with paint, the joints still tight.
+
+"He made these," Walt said. "Did I tell you? In '84. I want you to take them too. They're no good to me. I'm getting a folding table."
+
+Caleb laughed. It came out of him sudden and surprised, almost a bark, and then he put one hand over his eyes and stood there with his shoulders shaking, and Walt put one big hand on his back and left it there, and neither of them said anything at all.
+
+Nora stepped back into the kitchen, quietly, and left them alone.
+
+---
+
+The day after the funeral, Leah asked to go back to the cemetery.
+
+Marc called Nora to ask if she'd take them, because Leah couldn't drive anymore and Marc had to work. So on a Saturday morning, a gray, warm, still day in the middle of August, Nora picked up Leah and Ivy in Ishpeming and drove them to Park Cemetery.
+
+Ivy brought the birdhouse. She'd been sleeping with it on her bedside table.
+
+They walked up the hill to Section F. The grave was new, still a low mound of raw earth with the sod laid over it in squares, not yet knitted together. There was no stone yet. Caleb had ordered one. It would take six weeks. For now there was just a small metal marker on a stake, with a typed card behind plastic. *Thomas R. Hale. 1961–2026.*
+
+Leah stood and looked at it for a long time. Then she sat down on the grass beside the grave, in her jeans, with her legs crossed like a girl, and started to talk to it.
+
+She didn't say anything that made much sense. She talked about Pickle. She talked about a cooking show where a man had made a tower of cream puffs. She talked about the weather and about her mother and about a dress she'd sewn with crooked sparkles. She laughed a few times at nothing. Nora stood back and let her, and Ivy stood beside Nora, holding the birdhouse in both hands against her chest.
+
+"Aunt Nora," Ivy whispered. "Is it okay that she's doing that?"
+
+"It's okay."
+
+"She doesn't even know him. Not really. She only wrote him letters."
+
+"She knew him," said Nora. "In her own way. Letters count."
+
+Ivy thought about that.
+
+"Should I leave the birdhouse?" she asked. "For him? On the grave?"
+
+Nora looked down at her. At the small, serious face. At the unpainted pine box with its round hole and its careful burned letters. *#222.*
+
+"What do you want to do?"
+
+"I want to keep it," Ivy said. "But I feel bad. Because it's his. Luis made it for him."
+
+"Luis made it to finish the count," said Nora. "Tommy made two hundred and twenty-one. Luis made the last one. I don't think it matters where it lives. I think it matters that somebody's taking care of it."
+
+Ivy looked at the birdhouse for a long time.
+
+Then she walked forward, past her mother, to the foot of the new grave. She knelt down in the grass and held the birdhouse up, in both hands, over the raw earth, so that the round hole faced the stake with the typed card.
+
+"This is yours," she said, in a clear voice, to the grave. "Luis made it. He said you got to two hundred and twenty-one. This is two hundred and twenty-two. I'm going to keep it for you. I'm going to put it up in our yard. For chickadees. Aunt Nora says the hole is the right size for chickadees." She paused. "Okay?"
+
+She waited, as if for an answer. Then she nodded, satisfied, and stood up, and brushed the grass off her knees, and came back and stood beside Nora again, holding the birdhouse against her chest.
+
+On the grass by the grave, Leah had stopped talking. She was looking at her daughter with an expression Nora hadn't seen on her face in months. Clear. Present. Completely there.
+
+"That was good, Ivy-bug," Leah said. "That was really good."
+
+And then it was gone, and she turned back to the grave and started telling it about the cream puffs again.
 
 ---
 
@@ -3776,6 +5115,58 @@ Nora put her hand on his shoulder.
 
 ---
 
+She read it to Leah on a Tuesday afternoon, in Leah's kitchen in Ishpeming, while Leah folded laundry.
+
+That was Claire's idea. Leah did better, Claire said, with something to do with her hands. So Nora sat at the kitchen table with the six pages, and Leah stood at the counter with a basket of clean towels and Ivy's leotards and Marc's work shirts, folding, and Nora read.
+
+She didn't know how much Leah would follow. Some days Leah could read a whole magazine article and tell you about it afterward. Some days she lost the thread of a sentence halfway through. Nora read slowly, and clearly, in the voice she used for patients who were hard of hearing, and watched her sister's hands.
+
+For the first page, Leah kept folding. Towel. Towel. Leotard. She folded the leotards into tiny neat squares, the way she always had, the way their mother had taught them. She hummed a little, under her breath. She didn't look up.
+
+At the second page, the part about the money, and the Kowalski brothers, and the key book, her hands slowed.
+
+At the third page, the gate, and the brown car, and Gerald Kessler walking down the drive with his flashlight, her hands stopped.
+
+She stood at the counter with one of Marc's shirts half folded in front of her and didn't move. Nora kept reading. The orange sky. The kitchen door. *You pulled me by the back of my jacket.* The promise in the driveway.
+
+When Nora got to the end, to *DON'T CARRY IT, JUNE. IT WAS MINE*, she looked up.
+
+Leah was standing exactly where she'd been, with the shirt in her hands, looking out the window over the sink at the backyard, where Pickle was digging a hole under the fence. Her face was wet. She didn't seem to know it.
+
+"She ran up there," Leah said.
+
+"Yes."
+
+"In the dark. With the baby. With you." Leah turned around. Her eyes were clear. Completely, frighteningly clear, the way they got sometimes now, without warning, like the sun coming out for a minute on a gray day. "I went up there, Nora. I walked up that driveway. In June. In the rain. It took me forever. I kept falling down. I couldn't see anything."
+
+"I know. I found you."
+
+"She ran it," said Leah. "She ran the whole thing. With the sky on fire. She didn't stop at the gate. She didn't sit in the car." She put the shirt down on the counter, very carefully. "She ran toward it."
+
+Nora couldn't speak.
+
+"I wanted to see what she saw," Leah said. "That's why I went. I wanted to sit where she sat and see what she saw. But I got it wrong. I thought she just sat there. I thought that's who she was. The one who sat there and didn't say anything." She shook her head slowly. "But she didn't. She went. She was the one who went."
+
+She came over to the table and sat down across from Nora. She reached out and put one finger on the last line of the letter, the way Claire had.
+
+"Don't carry it," she read aloud, slowly. "It was mine."
+
+"He wrote that for her," Nora said. "She never got to read it."
+
+Leah looked at the words for a long time.
+
+"I'll carry it," she said. "For a while. Till I forget. Then you can carry it." She smiled, a little, crookedly. "And then Maddie. And then Ivy. We'll pass it around. Like a casserole dish."
+
+Nora laughed, and it turned into something else, and she put her hand over her mouth.
+
+Leah reached over and patted her arm, twice, the way you'd pat a dog, and got up, and went back to the counter, and picked up Marc's shirt, and finished folding it. And by the time she'd put it in the basket and picked up the next towel, Nora could see it was gone. The clearness. The sun had gone back behind the clouds. Leah was humming again, under her breath, and when she turned around a minute later and saw the letter on the table, she said brightly, "What's that? Is that from Tommy? Is he writing again?"
+
+"It's from Tommy," said Nora. "It's the last one."
+
+"Oh, good," said Leah. "Read it to me later. I want to hear it."
+
+---
+
 She sent a copy to Caleb, by mail, in an envelope with a note that said only: *This is what he wrote. I thought you should have it. —N.*
 
 He called her three days later, at eleven at night.
@@ -3813,6 +5204,44 @@ The cover letter said:
 *I'm not asking for anything. You don't need to answer.*
 
 *Nora Whitfield*
+
+---
+
+Claire read it at her own kitchen table, the barn-wood one, with the porch light on in the middle of the afternoon.
+
+Nora had brought the photocopy over on a Sunday, after church, when Pete had taken the boys to a football game in Marquette and the house was quiet. She'd put it on the table in front of her sister and then gone to stand at the sink, with her back turned, looking out the window at the maple tree in the yard, which was just beginning to go red at the very top. She didn't want to watch Claire's face. She didn't think Claire would want to be watched.
+
+It took Claire a long time. She read slowly, the way she read everything, tax returns and contracts and the fine print on the back of insurance forms, with one finger moving down the margin. Nora heard the pages turn. One. Two. A long pause on the third. Four. Five. Six.
+
+Then nothing, for so long that Nora finally turned around.
+
+Claire was sitting very straight in her chair, with the last page in front of her and both hands flat on the table on either side of it. She wasn't crying. Her face was perfectly still.
+
+"She went back," Claire said. "She ran up to the house. She tried to get him out."
+
+"Yes."
+
+"All those years." Claire looked down at the page. "All those years, I thought she was just— I thought she was a person who kept things. Who didn't feel things, or didn't let herself. I used to be so angry at her, Nora. When I was a teenager. I thought she was cold. I thought she didn't love Dad enough, because of that night in the car. I thought there was another man." She gave a short, strange laugh. "I thought she was having an *affair*. That's what I thought the big secret was. I was fifteen and I'd read too many books."
+
+Nora came and sat down across from her.
+
+"And she was carrying this," Claire said. "The whole time. She was standing at the stove making pancakes and driving us to piano and sitting in the front row at every single thing, and she was carrying this." She put one finger on the last line of the letter. *DON'T CARRY IT, JUNE. IT WAS MINE.* "He told her not to. And she did anyway. For thirty-three years."
+
+"She didn't know he'd told her," said Nora. "She never read it. It came too late."
+
+Claire looked at the page for a long time.
+
+"I'm the one who doesn't have it," she said finally. "The gene. I've spent eight years feeling like I got away with something. Like I snuck out the back door while you and Leah were stuck inside." She looked up at Nora. "But I got this. I got her. The same as you. I got the woman who ran up that driveway in the dark. That's mine too. Isn't it? That's not in a gene."
+
+"No," said Nora. "That's not in a gene."
+
+Claire folded the six pages carefully, along their creases, in thirds, the way they had been folded for seven years in a locked office at Kettle Point. She held them in her lap.
+
+"Can I keep this copy?" she asked. "I want to read it again. When I'm by myself."
+
+"It's yours."
+
+Claire nodded. Then she got up, and went to the counter, and took down two mugs, and made coffee, the way their mother always had in a crisis, the way Claire always had, and brought it to the table, and sat down, and the two of them drank it without talking while the light moved across the barn wood and the maple outside kept turning, very slowly, red.
 
 ---
 
@@ -3905,11 +5334,67 @@ Caleb had had his blood drawn on the twentieth of July, in a clinic in Duluth, t
 
 ---
 
-She drove over on the seventeenth of September, a Thursday. It was the first real fall day, cold and blue and windy, with the maples along US-2 gone scarlet and orange in patches and the tamaracks in the swamps just starting to turn gold. She drove the whole way with the radio off. She did not do her tests at the red light in Ashland. She noticed herself not doing them.
+She drove over on the sixteenth of September, a Wednesday, the afternoon before the appointment. It was the first real fall day, cold and blue and windy, with the maples along US-2 gone scarlet and orange in patches and the tamaracks in the swamps just starting to turn gold. She drove the whole way with the radio off. She did not do her tests at the red light in Ashland. She noticed herself not doing them.
 
-The genetics clinic was on the fourth floor of a medical office building near the hospital in Duluth, with a view of the harbor and the lift bridge and the long gray line of the lake beyond. Caleb and Jess were already in the waiting room when Nora came in. Jess was a small, freckled woman with a blond ponytail and a firm handshake who hugged Nora as if they'd known each other for years.
+She slept in Harper's room that night, because Harper insisted. Harper slept on an air mattress on Owen's floor, and Owen, who was nine and had opinions, complained about it at length until Jess told him to go to sleep or she'd sell him to the circus.
 
-"Thank you for coming," she said. "He hasn't slept in three days."
+Harper's room was small and bright, with a sloped ceiling and a window that looked out on the backyard and a string of fairy lights along the top of the bookshelf. The walls were covered in things Harper loved: a poster of the periodic table, a map of the night sky, a drawing of a horse, a photograph of the whole family at the top of a ski hill, squinting into the sun. And on the windowsill, where Harper could see it from her bed, a small wooden birdhouse with a slanted red roof and a round hole in the front, faded by thirty years of sunlight.
+
+Nora picked it up. She turned it over. On the bottom, in burned-in capitals, almost worn away: *FOR CALEB — FROM DAD — 1994.*
+
+"It's my dad's," said Harper, from the doorway. She was in pajamas, holding a toothbrush. "His dad made it. In prison. His aunt brought it to one of his baseball games when he was nine. He kept it in a box in the closet my whole life. Then in May he took it to show Grandpa Tommy, and when he came back he put it on my windowsill."
+
+Nora held it very still in her hands. She knew the story. Caleb had told it to her in March, across a coffee-shop table in Canal Park: June, in 1994, at a ballfield in Superior, crouching down to hand a nine-year-old boy a birdhouse, and his mother running across the parking lot, screaming. She hadn't known, until now, where the birdhouse had ended up. She came in and sat on the bed. "He said he was going to put it up outside. On a post. So birds could use it. But he keeps not doing it."
+
+"Why?"
+
+Harper shrugged. "I think he's scared." She looked at Nora with Caleb's eyes, Tommy's eyes, dark and direct. "Are you going tomorrow? To the appointment?"
+
+"Yes."
+
+"Is he going to have it? The thing Grandpa Tommy had?"
+
+Nora sat down on the bed beside her.
+
+"I don't know," she said. "Nobody knows yet. That's what the appointment's for. He has a fifty-fifty chance. Like a coin flip."
+
+"And if he has it, then I could have it."
+
+"If he has it. Then you'd have a fifty-fifty chance. But only if he has it. If he doesn't, then you don't either. You can't get it from him if he doesn't have it to give."
+
+Harper thought about that for a long time, looking at the birdhouse in Nora's hands.
+
+"So tomorrow we find out about two people," she said. "Him and me. And Owen."
+
+"Three people," said Nora. "Yes."
+
+"That's a lot for one appointment."
+
+"It is."
+
+Harper took the birdhouse from her, gently, and set it back on the windowsill, in exactly the same spot, lining it up with a faded square on the paint where it had sat all summer.
+
+"I'm not scared," she said. "About me. I'm scared about Dad." She picked at the edge of her comforter. "He's being really weird. He's being really nice. He made pancakes this morning. On a Wednesday. He never makes pancakes on a Wednesday."
+
+Nora almost laughed. "My mom used to do that. When something was wrong."
+
+"Did it help?"
+
+"No," said Nora. "But they were good pancakes."
+
+Harper smiled, a little, for the first time. Then she climbed under the covers, on the far side of the bed, and lay looking up at the fairy lights.
+
+"Aunt Nora?" she said, after a while. "Can I call you that? Dad says you're his cousin, so you're not really my aunt. But cousin sounds weird."
+
+"You can call me whatever you want."
+
+"Aunt Nora," said Harper, trying it. Then, sleepily: "Okay."
+
+---
+
+The genetics clinic was on the fourth floor of a medical office building near the hospital in Duluth, with a view of the harbor and the lift bridge and the long gray line of the lake beyond. Caleb and Jess had dropped the kids at school on the way, and they were already in the waiting room when Nora came in. Jess, a small, freckled woman with a blond ponytail, who had hugged Nora at the front door the night before as if they'd known each other for years, got up and hugged her again.
+
+"Thank you for being here," she said. "He hasn't slept in three days."
 
 "I've slept," Caleb said.
 
@@ -3968,6 +5453,74 @@ She knew what it was. She had felt it once before, eight years ago, at Claire's 
 She let the voice say it. She didn't argue with it. She'd learned, finally, this year, that you couldn't argue with some things. You had to let them be what they were.
 
 Then she reached across the table and put her hand on Caleb's shaking back, next to Jess's, and left it there.
+
+---
+
+In the parking garage, before they got into their cars, Caleb called his mother.
+
+He didn't go off by himself to do it. He stood right there between his truck and Nora's car, under the humming fluorescent light, with Jess holding his other hand, and put the phone on speaker, and held it out between them, as if he wanted witnesses.
+
+It rang four times.
+
+"Caleb?" A woman's voice, low and raspy, a smoker's voice, though Nora would learn later that she'd quit twenty years ago. "Is it today? Was it today?"
+
+"It was today, Mom."
+
+A silence. Nora could hear a television in the background, a game show, and then the sound of it going off.
+
+"Okay," said Sherry. "Okay. Tell me."
+
+"I don't have it."
+
+The silence on the other end went on so long that Caleb took the phone off speaker and looked at the screen to see if the call had dropped. It hadn't. He put it back on speaker.
+
+"Mom?"
+
+"I'm here." The voice had changed. It had gone thick and strange. "I'm here. I'm sitting down. Say it again."
+
+"I don't have it. I'm negative. The kids can't get it from me. It stops with me."
+
+A sound came through the phone that Nora didn't recognize at first, a sort of hoarse gasp, and then she realized it was a woman in her sixties, alone in a condo in Superior, starting to sob.
+
+"I'm sorry," Sherry said. "I'm sorry. Give me a minute."
+
+Caleb stood there holding the phone. Jess put her other hand on his arm. Nobody said anything. A car went by them down the ramp, slowly, its tires squealing on the painted concrete, and was gone.
+
+"Forty-one years," Sherry said finally. "I've been scared of this for forty-one years. Since before I knew what it was. Since before anybody knew. I used to watch you sleep, when you were little. After. I used to stand in the door of your room and watch you and think, what's in him. What did his father give him. What's waiting." She blew her nose, loudly. "I never told you that. I never told anybody."
+
+"I know, Mom."
+
+"You don't know. You couldn't know." Another pause. "Is she there? June's girl? The nurse?"
+
+Caleb looked at Nora.
+
+"She's here," he said.
+
+"Let me talk to her."
+
+He held out the phone. Nora took it. She didn't know what to say. She held it in front of her, under the fluorescent light, and said, "Hello, Mrs.— Sherry. This is Nora."
+
+"I screamed at your mother," Sherry said. "At a ballgame. In 1994. I told her to get away from my son and never come back. I said things to her I've been ashamed of for thirty-two years. She brought him a birdhouse. That was all she did. She brought a little boy a birdhouse from his father, and I screamed at her in front of everybody like she was the devil." Her voice cracked. "I never got to tell her I was sorry. She died before I got up the nerve. So I'm telling you. I'm sorry. I'm sorry I screamed at your mother."
+
+Nora stood in the parking garage with the phone in her hand and tears running down her face.
+
+"She wouldn't have held it against you," she said. "She knew what it was like. To be scared for your kids. She understood that better than anybody."
+
+On the other end of the line, Sherry was quiet for a long moment.
+
+"Thank you," she said. "Thank you for going with him today. Thank you for being there."
+
+"He'd have done the same for me."
+
+"He would," said Sherry. "That's how I raised him." Another pause, and then, more briskly, with an audible effort to pull herself together: "Put him back on. And tell him he's coming to dinner Sunday, and he's bringing the kids, and I don't want to hear about his shift schedule."
+
+Nora handed the phone back. Caleb listened, and said, "Yes, Mom," and, "I know, Mom," and, "I love you too," and hung up, and stood there for a moment looking at the phone in his hand.
+
+"She's never told me she was scared," he said. "Not once. Not in my whole life."
+
+"That's how it works," said Nora. "In every family I've ever met. Everybody's scared. Nobody says."
+
+"Not anymore," said Jess firmly, and took his arm, and steered him toward the stairs.
 
 ---
 
@@ -4043,6 +5596,42 @@ She stopped. She opened her eyes. She was laughing, a little, helplessly, and th
 
 ---
 
+Between the testing and Dr. Lindgren, she had forty minutes, and she spent them in the lobby of the brain bank.
+
+She hadn't meant to go there. She'd gone looking for a bathroom and taken a wrong turn off the skyway and found herself in a quiet corridor with carpet instead of linoleum and a set of glass doors with lettering on them. *Lakeshore University Brain and Tissue Bank.* And beyond the doors, a small, bright lobby with a couch and a window and, on a wooden stand by the window, a large book, open, with a pen on a chain.
+
+There was nobody at the desk. Nora went in.
+
+The book was a memorial. A sign on the stand explained it, in small, careful letters. *This book is for the families of our donors. Donor identities are confidential and are never shared with researchers. If you wish, you may write the name of the person you are remembering here, along with anything you would like to say. Thank you for their gift.*
+
+She turned the pages.
+
+There were hundreds of entries. Years of them. Some were just names and dates. Some were long, filling half a page in shaky handwriting. *My husband Ray, 1939–2019. He never gave up on anything. He wouldn't want us to give up either.* *Mom. You always said you wanted to be useful. Now you are. We love you.* *For my brother Danny, who was 44. I hope it helps somebody's brother.* A child's drawing of a rainbow, in crayon, with *GRANDPA* written under it in wobbly capitals. A pressed maple leaf, taped to the page, gone brown and brittle. A photograph of a man in a fishing boat holding up a walleye, grinning.
+
+Nora stood and read them for a long time.
+
+Then she turned to the first blank page, and picked up the pen on its chain, and stood there holding it over the paper.
+
+*Donor identities are confidential.* She knew that. Priya had told her. In the lab, in the freezers, in the papers Priya would write someday, he would always be KP-01. A code. A number. A line on a chart. No one would ever know his name. No one would ever know who he'd been, or what he'd done, or how he'd died, or who had held his hand.
+
+That was how it was supposed to work. It was right that it worked that way.
+
+But this book wasn't for the researchers.
+
+She wrote, slowly, in her clearest hand, pressing hard:
+
+*Thomas R. Hale. 1961–2026. He made two hundred and twenty-one birdhouses. He wanted to help June's girls. He did.*
+
+She looked at it. Then, after a moment, under it, smaller:
+
+*—N.*
+
+She put the pen down. She stood there in the quiet lobby with the sun coming through the window onto the open book, onto the rainbow and the maple leaf and the man with his walleye and her uncle's name, until she heard footsteps in the corridor outside, and a woman in scrubs came through the glass doors with a cup of coffee, and looked at her, and smiled, and said, kindly, "Can I help you find something?"
+
+"No," said Nora. "Thank you. I found it."
+
+---
+
 Dr. Lindgren saw her at three. She said the MRI looked, on first pass, "very much like you," but that she wanted the radiologist's formal read and the quantitative analysis before she said more. The cognitive testing looked, on first pass, fine. The blood and spinal fluid would go to the lab. The NfL would take about three weeks.
 
 "I'll call you," Dr. Lindgren said. "Not email. I'll call."
@@ -4062,6 +5651,58 @@ Dr. Lindgren listened, and nodded, and wrote things down, and at the end put dow
 "Of course."
 
 "Tell her she's helping," Dr. Lindgren said. "Tell her that every scan she's done since 2018, every spinal tap, every minute naming animals in that little room, is data that's going to help someone. Maybe Ivy. Tell her it matters." She paused. "She probably won't understand it, or remember it. Tell her anyway."
+
+---
+
+She had an hour between Dr. Lindgren and the lab. She walked.
+
+Ann Arbor in late October was everything Marquette wasn't. Warm, for one thing, almost sixty degrees, with the sun coming slanting and golden through the trees along the sidewalks, and the maples all on fire at once, red and orange and yellow, and the leaves coming down in slow drifts onto the brick streets. Students everywhere, on bikes and skateboards and scooters, in shorts, with headphones, laughing, completely unaware that they were young. A man playing a cello on a street corner with the case open at his feet. A line out the door of a coffee shop. Nora walked through it all in her winter coat, feeling like a visitor from another planet, a colder, darker, slower one.
+
+She called home from a bench by the big fountain in the middle of campus.
+
+Maddie answered.
+
+"Mom? Hi. Dad's making spaghetti. Do you want to talk to him?"
+
+"In a minute. How was school?"
+
+"Fine." A pause. "We did a test on the water cycle. I got a ninety-four. Rose is mad because she's doing it next year and she thinks I'll make her look bad." Another pause. "Are you at the brain place?"
+
+Nora looked at the fountain. The water leaped and fell and leaped again, catching the sun.
+
+"Yes," she said. "I'm at the brain place."
+
+"Did they do the pictures?"
+
+"This morning. And the blood. And the other thing, with the needle in my back."
+
+"Did it hurt?"
+
+"A little. Not much."
+
+Maddie was quiet for a moment. Nora could hear the television in the background, and Rose singing something, and the clatter of a pot.
+
+"Are you okay?" Maddie asked. "Like, is your brain okay?"
+
+*Tell her.* Nora closed her eyes. *Tell her now. On the phone. From a bench in Ann Arbor. Tell her everything.*
+
+And she couldn't. Not like this. Not from four hundred miles away, with the sun on the fountain and a man playing the cello and Maddie standing in the kitchen with the spaghetti water coming to a boil. It wasn't the right way. She knew that. It wasn't cowardice this time. It was just true.
+
+"They don't know yet," she said. "They'll call me in a couple of weeks. But I feel fine, Mads. I feel completely fine."
+
+"Okay."
+
+"Mads. When I get home, we'll talk. About all of it. I mean it."
+
+There was a long silence on the line.
+
+"You always say that," said Maddie. Not angry. Just stating it, the way she'd state a fact about the water cycle. "You said it in July."
+
+Nora had nothing to say to that. It was true.
+
+"Here's Dad," said Maddie.
+
+Nora talked to Ben for a few minutes. Then she hung up and sat on the bench by the fountain for a long time, with her phone in her lap, watching the leaves come down.
 
 ---
 
@@ -4161,6 +5802,80 @@ Nora sat at her desk with the slippers in her lap and read it three times. Then 
 
 ---
 
+She saw Dana Kessler in the grocery store on the first Saturday in November.
+
+It was the big supermarket on the west side of town, at ten in the morning, with the aisles full of families and the loudspeaker playing a song from the eighties and a teenager in a green apron stacking cans of pumpkin into a pyramid. Nora had Rose with her. Rose was riding on the end of the cart, which she was too big to do, and Nora had stopped telling her not to.
+
+She came around the end of the cereal aisle and Dana was there, at the other end, holding a box of oatmeal and reading the side of it.
+
+They both stopped.
+
+Nora hadn't seen her since the cemetery in September. Dana was wearing jeans and a gray parka and a knitted hat, and without her work clothes she looked younger, and smaller, and more tired. She had a basket on her arm with a few things in it. A carton of eggs. A loaf of bread. A single frozen dinner.
+
+Rose, oblivious, said loudly, "Mom, can we get the ones with the marshmallows?"
+
+Dana looked at Rose. Then at Nora. Then she put the oatmeal in her basket and walked down the aisle toward them, slowly, the way you'd approach a deer you didn't want to startle.
+
+"Hi," she said.
+
+"Hi."
+
+"This is your daughter?"
+
+"This is Rose. She's seven. Rose, this is Ms. Kessler."
+
+"Hi," said Rose, and then, to Nora, in a whisper that carried down the whole aisle, "Can we get the marshmallow ones or not?"
+
+"Yes. Go pick. Just one box."
+
+Rose hopped off the cart and ran down the aisle. Dana watched her go.
+
+"She looks like you," Dana said.
+
+"Everybody says she looks like Ben."
+
+"Around the mouth, maybe. But she looks like you." Dana turned back to her. "How's your sister?"
+
+Nora hadn't expected the question. She didn't know what to do with it, for a moment. Then she said, "Not good. It's moving fast. She's not working anymore. She can't drive. Some days she knows what's happening and some days she doesn't."
+
+Dana nodded slowly.
+
+"I'm sorry," she said.
+
+She said it plainly. Not as a formality. Nora looked at her and saw that she meant it, and that it cost her something to mean it, and that she had decided to pay that cost anyway.
+
+"Thank you," said Nora.
+
+"And the cells?" Dana asked. "The backup. Did it grow?"
+
+"It grew," said Nora. "They made stem cells out of it. Then neurons. I saw them in October. They glow green under the microscope. They're doing the same thing in the dish that the disease did in his brain. They're testing a drug on them now. We'll know soon."
+
+Dana was quiet. Down the aisle, Rose was standing in front of the cereal shelves with her hands on her hips, deliberating, like a general.
+
+"My dad used to take me grocery shopping on Saturdays," Dana said. "When my mother was working. This store. It was a different name then. He used to let me ride on the end of the cart." She almost smiled. "My mother hated it. She said I'd fall off and crack my head open. He said, 'Lorraine, she's got a hard head. She gets it from you.'"
+
+Nora didn't say anything. There was nothing to say.
+
+"I don't come here much," Dana said. "I go to the little one on the east side. I don't know why I came here today."
+
+Rose came running back with a box of cereal with a cartoon leprechaun on it and threw it triumphantly into the cart.
+
+"That one," she said.
+
+"Good choice," said Dana Kessler, to Rose. And then to Nora: "Let me know. About the drug. If you want. You don't have to."
+
+She turned and walked away down the aisle with her basket, past the oatmeal and the granola and the pyramid of pumpkin cans, and around the corner, and was gone.
+
+"Who was that?" Rose asked.
+
+"Somebody I know," said Nora. And then, because she had promised herself she was done with that kind of answer, she crouched down beside the cart and said, "Her name is Dana. A long time ago, when she was a little girl, her dad died in a fire. I'll tell you about it when you're older. It's a sad story. But she's a good person. I like her."
+
+Rose considered this.
+
+"Okay," she said. "Can I ride on the cart again?"
+
+---
+
 Dr. Lindgren called on the ninth.
 
 Nora was at home. It was a Monday night, and she was at the kitchen table helping Rose with a worksheet about the water cycle while Ben did the dishes. Her phone lit up with the Ann Arbor number, and she stood up so fast that her chair tipped over backward and hit the floor with a bang.
@@ -4216,6 +5931,96 @@ Maddie looked back at her. Her face was very still. It was the same face she'd h
 "Soon," she said to Maddie, quietly, over Ben's shoulder. "I promise. This month. Just you and me."
 
 Maddie looked at her for a long moment. Then she nodded, once, and went back upstairs.
+
+---
+
+After the girls were asleep, Ben took her down to the lake.
+
+It was nearly eleven and cold, with a hard little wind coming off the water and the sky very clear and full of stars. They drove to the breakwall below the old ore dock and walked out along it in their heavy coats, holding hands, the way they had when they were first dating, when they were twenty-two and twenty-three and had nowhere else to go to be alone. The breakwall was a long concrete finger pointing out into the black lake. At the far end, the little lighthouse blinked green, green, green.
+
+They didn't say much. They walked to the end and stood by the lighthouse with the wind in their faces and the waves slapping against the concrete below them, and looked out at the lake.
+
+"I've been scared since April," Ben said finally. "You know that? Since before I even knew. I could tell something was wrong. You stopped looking at me when I asked how you were."
+
+"I know. I'm sorry."
+
+"I'm not saying it to make you sorry. I'm saying it because I want you to know I'm not scared anymore. Not like that." He put his arm around her. "I know it's still coming. Someday. I know eight point nine doesn't change that. I'm not an idiot. But I'd rather be scared with you than be scared by myself in the next room."
+
+She leaned against him. His coat smelled like sawdust and woodsmoke. It always did.
+
+"When it starts," she said. "When it really starts. I want you to tell me. Don't protect me. Don't wait. Don't let me be the last one to know. Promise me."
+
+"I promise."
+
+"And I want you to tell the girls. If I can't. Tell them everything. Even the ugly parts."
+
+"I will."
+
+"And don't let me throw plates at the nurses."
+
+He laughed, and she felt it through his coat. "I can't promise that one. You've got a pretty good arm."
+
+They stood at the end of the breakwall for a long time, until their faces were numb and their eyes were streaming from the wind, watching the light blink green over the water. Far out on the lake, a freighter was coming in, all lit up like a small town, moving so slowly it seemed not to move at all. They watched it until it was close enough to hear its engines, a deep, steady thrum you felt in your chest more than heard, and then they turned and walked back along the breakwall to the car, holding hands.
+
+---
+
+The next afternoon she drove to Ishpeming to tell Leah.
+
+She almost didn't. She sat in the car in Leah's driveway for ten minutes, the way she'd sat in so many driveways this year, trying to decide whether it was kind or cruel. *My brain is fine. Yours isn't.* She didn't know how to say it. She didn't know if there was a way to say it that didn't sound like a door closing.
+
+Claire's car was there. So was Marc's. It was a Tuesday, and Marc had stopped going to work on Tuesdays, and Claire came every day at two.
+
+They were in the living room. Leah was on the couch with Pickle, watching her cooking show. Claire was in the armchair with a basket of mending. Marc was on the floor, with his back against the couch, near Leah's feet, doing nothing at all. Just sitting there. Near her.
+
+Nora sat down on the arm of the couch.
+
+"I got my results," she said. "From October. From the study."
+
+Claire put down her mending. Marc turned his head.
+
+Leah didn't look away from the screen. On it, a woman was making a soufflé and the audience was holding its breath.
+
+"They're good," said Nora. "The MRI's the same. The blood test's normal. It hasn't started. Not yet."
+
+There was a silence in the room. On the screen, the soufflé came out of the oven, tall and golden, and the audience burst into applause.
+
+Claire got up and came over and put her arms around Nora from the side, awkwardly, because Nora was still sitting on the arm of the couch. She didn't say anything. She just held on.
+
+Marc looked at Nora from the floor. He nodded, once, slowly. His eyes were wet. Then he looked back at Leah.
+
+And Leah turned away from the television, finally, and looked up at her sister.
+
+"Good," she said. "One of us."
+
+She said it simply, without bitterness. As if she were commenting on the weather. Then she turned back to the screen.
+
+Nora sat very still, with Claire's arms around her.
+
+*One of us.*
+
+She understood, then, in a way she hadn't before, what Claire had felt in 2018, at the barn-wood table, with the envelope in front of her. What Claire had been feeling every day since. The guilt of the lifeboat. The terrible, undeserved luck of being the one who gets to stay a little longer. She had never really understood it. She'd loved Claire for it and been exasperated by it and never once, not really, felt it from the inside.
+
+She felt it now.
+
+Later, in the kitchen, while Marc was walking Leah to the bathroom and Nora was rinsing mugs at the sink, Claire came up beside her and leaned against the counter.
+
+"Now you know," Claire said quietly.
+
+"Now I know."
+
+"It doesn't go away," said Claire. "I'm sorry. I wish I could tell you it does. You just get used to carrying it."
+
+Nora turned off the water. She stood with her wet hands on the edge of the sink.
+
+"How do you stand it?"
+
+"You don't," said Claire. "You just show up. Every day at two. With groceries." She almost smiled. "That's the only thing I ever figured out. You can't fix it. You can't make it fair. You just keep showing up."
+
+Through the kitchen doorway, Nora could see the living room. Leah was back on the couch. Marc was settling the blanket over her knees. Pickle jumped up and turned around three times and lay down in her lap. On the television, somebody else was making something, and the audience was holding its breath again.
+
+"Every day at two," said Nora.
+
+"Every day at two," said Claire, and handed her a dish towel.
 
 ---
 
@@ -4293,6 +6098,60 @@ She told her father in the garage. He was rewiring a lamp, an ugly brass floor l
 
 ---
 
+She called Caleb from the car, in the driveway, after she left her father.
+
+He picked up on the second ring. There was noise behind him, men's voices and a television and the clank of dishes. The station.
+
+"Hang on," he said. "Let me go outside."
+
+She heard a door, and then the noise cut off and there was wind, and traffic, and a gull somewhere.
+
+"Okay. What's up?"
+
+She told him. The bar chart. Seventy-one percent. His father's cells, in a dish in Ann Arbor, glowing green, doing what the disease did, and then, when the drug went in, doing less of it. Sixty-eight in hers. Seventy in Leah's. No toxicity.
+
+Caleb didn't say anything for a long time. She could hear him breathing, and the wind.
+
+"Say it again," he said.
+
+"Seventy-one percent. In his cells. His were the first ones. His were the ones that proved it."
+
+"His were the first ones," Caleb repeated.
+
+"Priya says it's the first time anybody's had a matched pair for this mutation. His brain and his living cells, side by side. She says without him, nobody would believe the dish results. With him, they have to."
+
+More silence. A siren started up somewhere in the background, far away, and faded.
+
+"I'm standing in the parking lot behind the station," Caleb said finally. "In my uniform. There's a guy from B shift looking at me through the window right now like I'm nuts." His voice was thick. "I don't know what to do, Nora. I don't know what you do with something like this. He spent thirty-eight years in a cell. He burned a man to death. He never did one good thing that anybody ever wrote down. And now this."
+
+"He made two hundred and twenty-one birdhouses," Nora said.
+
+Caleb laughed, a cracked sound.
+
+"Yeah," he said. "Yeah. He did." A pause. "Does Dana know?"
+
+"Not yet."
+
+"Are you going to tell her?"
+
+"She asked me to. I saw her in the grocery store. She asked me to let her know."
+
+"Then tell her," said Caleb. "She should know. She should be one of the first." He was quiet again. "She's the one who paid for it. More than anybody. She and her mom. If something good came out of it, she should know."
+
+"I know," said Nora. "I'm going to. I just don't know how yet."
+
+"You'll figure it out," Caleb said. "You always do."
+
+She heard the door again, and the noise of the station, and a voice calling his name.
+
+"I gotta go," he said. "We got a call. Nora— thank you. For telling me first."
+
+"You weren't first," she said. "Dad was first. You were second."
+
+"Second's good," said Caleb. "Second's good enough." And he was gone.
+
+---
+
 She couldn't call Dana.
 
 So she wrote a short letter, and took it to the third floor of the courthouse, and gave it to the same receptionist, who looked at her and took it without a word, the way she had the first time.
@@ -4310,6 +6169,65 @@ So she wrote a short letter, and took it to the third floor of the courthouse, a
 *Nora*
 
 She didn't expect an answer, and didn't get one.
+
+---
+
+She wrote to Kettle Point too. To Alice Dunmore, at the chaplain's office, a short letter telling her about the screen, the bar chart, the seventy-one percent. She asked Alice to tell Deb Halvorsen. And Luis, if it was allowed.
+
+The answer came eight days later, in a large brown envelope with the Department of Corrections return address stamped in the corner and a white sticker across the back: *INSPECTED.*
+
+Inside was a card from Alice, with a picture of a lighthouse on the front. *Nora — I read your letter aloud at our Tuesday chapel service, with the names left out. I hope that's all right. There were eleven men there. When I finished, nobody said anything for a long time. Then one of them, a man who has not spoken in chapel in four years, said, "Good. Somebody in here did something good." Deb cried in the nurses' station. I did too. Luis asked me to send this. I told him I'd make sure it got to you. — Alice*
+
+And folded inside the card, a single sheet of lined paper, in a loose, slanting blue hand that Nora knew from the back half of the letters in Leah's shoebox.
+
+*Dear Miss Nora Whitfield,*
+
+*Reverend Alice told me about the cells. About the medicine working on them. I wanted to write you myself. I hope that is ok.*
+
+*I sat with your uncle for ten months. I wrote his letters when his hands stopped working. I was there a lot of nights when he was scared and did not know where he was. He used to ask me, is it time yet, is June coming. I would tell him, not yet Tommy, go to sleep. I did not know what it meant. Now I do.*
+
+*When I told the guys in the shop about the cells, we stopped the saws. All of us. For one minute. Nobody told us to. We just did it. The officer came in to see what was wrong and then he did not say anything and he stood there with us.*
+
+*Then we went back to work. Because that is what Tommy would have done. He always said, you make one, then you make another one.*
+
+*I have started making birdhouses now. I am not as good as him. My roofs are crooked. But I am up to four. I am going to keep going. I do not know how many I will get to. I have a lot of time.*
+
+*I am in here for something I did when I was nineteen. I will be here the rest of my life. I used to think nothing I did from now on would matter to anybody outside. Tommy used to say that too. I guess we were both wrong.*
+
+*Please tell your sister Leah I said hello. I liked writing to her. She always asked about the birds.*
+
+*Sincerely,*
+*Luis Ortega*
+
+*P.S. The hole is one and one eighth inch. For chickadees. He made me promise to always remember that.*
+
+Nora read it at the kitchen table. Then she read it again. Then she got up and went to the refrigerator and put it under a magnet, beside Maddie's spelling test and Rose's drawing of a horse with six legs and the calendar from the hardware store, where everyone in the house would see it every day.
+
+Maddie read it that night, standing in front of the refrigerator in her pajamas. She read it twice, the way Nora had. Then she turned around.
+
+"Who's Luis?"
+
+"He's a man who sat with Tommy at the end. He's in prison too."
+
+"Forever?"
+
+"Forever."
+
+Maddie turned back and looked at the letter for a long time.
+
+"He stopped the saws," she said.
+
+"Yes."
+
+"For one minute."
+
+"Yes."
+
+Maddie nodded slowly. She didn't ask anything else. But the next morning, when Nora came down to make breakfast, there was a second sheet of paper under the magnet beside Luis's letter, in Maddie's neat, round, sixth-grade handwriting.
+
+*Dear Luis, thank you for stopping the saws. My name is Maddie. I am Nora's daughter. I am eleven. I am going to learn about the whole story soon. My mom promised. When I do, I will write you back. Sincerely, Madeline Lindqvist.*
+
+Nora stood in the kitchen in her bathrobe and read it three times, and then she sat down at the kitchen table and put her face in her hands, and stayed that way until the coffee maker beeped.
 
 ---
 
@@ -4358,6 +6276,38 @@ Nora went very still.
 "I think so."
 
 "Good," Leah said, and smiled, and closed her eyes.
+
+---
+
+Thanksgiving was at Claire's.
+
+It was the first one since June had died that the whole family was together. Every year since 2020 something had happened. Covid, and then Pete's mother's hip, and then a blizzard that closed the highway, and then a year when Leah and Nora weren't speaking over something that neither of them, afterward, could remember. This year Claire had sent out an email in October, with the subject line THANKSGIVING — NOT OPTIONAL, and everyone had come.
+
+Walt carved. He always had, and he did it badly, sawing at the turkey with an electric knife that June had given him in 1991, and everyone stood around him in the kitchen and made fun of him, and he pretended to be offended. Pete watched football in the living room with the boys. Ben and Marc did the dishes as fast as they were dirtied, in a kind of silent competition. The children, all seven of them, played a game in the basement that involved a great deal of shrieking and that no adult was allowed to know the rules of.
+
+And Leah sat at the barn-wood table in the middle of it all, in a soft blue sweater that Marc had helped her into, with Pickle at her feet hoping for dropped turkey, and was happy.
+
+She didn't say very much anymore. She smiled at people. She laughed at things that were funny and things that weren't. She ate three helpings of mashed potatoes and no turkey at all, and nobody said anything. Once, in the middle of dinner, she stood up abruptly and went to the window and stood looking out at the bare maple tree in the yard for a long time, and Marc got up and stood beside her, and after a while she came back and sat down as if nothing had happened.
+
+Before they ate, Claire asked if anyone wanted to say grace.
+
+There was a pause. Nobody in the family had said grace since June. Then, to everyone's surprise, Leah put down her fork.
+
+"I will," she said.
+
+Everyone went quiet. Marc looked at Nora across the table. Nora looked at Claire.
+
+Leah folded her hands on the table in front of her. She closed her eyes. For a long moment she didn't say anything, and Nora thought she'd forgotten what she was doing, and was about to reach over and gently take her hand.
+
+Then Leah said, in a clear voice:
+
+"Thank you for the food. Thank you for Tommy. Thank you for the birdhouses. Thank you for Mom, even though she didn't tell us. Thank you for Nora, who's going to find out." She paused. "And thank you for Pickle. Amen."
+
+"Amen," said Ivy, fiercely, from the children's end of the table.
+
+"Amen," said Walt, and his voice broke on it.
+
+And then Rose said, "Can we eat now?" exactly as she had at Walt's table in April, and everyone laughed, and the plates went around, and Leah picked up her fork and began, happily, on her mashed potatoes.
 
 ---
 
@@ -4429,11 +6379,109 @@ Ben reached across the table and took her hand.
 
 ---
 
+She called Priya that night, from the front room, with the lights off.
+
+"Yes," she said, before Priya could say anything. "I want to do it. I'm in."
+
+There was a silence on the other end of the line. Then a sound Nora had never heard Priya make before, a long shaky breath, let out slowly.
+
+"Okay," Priya said. "Okay. Thank you. I'll tell Arden in the morning. They'll send the consent documents. You'll have to read all of them, Nora, every word. It's sixty pages. I'm not allowed to help you decide. I'm not allowed to tell you anything except what's in the documents. I'm not even supposed to be the one you call."
+
+"I know."
+
+"There'll be a screening visit. In Ann Arbor. The middle of December. More scans. More blood. Another spinal tap, I'm sorry. And then, if you qualify, the first dose in January."
+
+"I know."
+
+"You could still say no. Any time. Right up until the needle. Even after the first dose. You can walk out of the room and nobody will be angry with you. Least of all me."
+
+"Priya," said Nora. "I know."
+
+Priya was quiet for a moment.
+
+"I keep thinking about him," she said. "About March. Before I'd ever met him. The chaplain called me. Alice. She said he'd asked her to ask me one question, and he'd made her write it down so she'd get it right. *Will it help June's girls.*" Her voice wavered. "I told her the truth. I said I didn't know. I said it might never help anyone. She went and told him. And she called me back the next day and said he'd thought about it for a long time, and then he'd said, 'Then she better get going.'"
+
+Nora closed her eyes.
+
+"I got going," said Priya.
+
+"You did."
+
+"It probably won't work, Nora. The first one almost never works. You know that."
+
+"I know. He knew too."
+
+"Okay," Priya said softly. "Okay. I'll see you in December."
+
+"Priya. One more thing." Nora looked out the window at the dark street, at the snow beginning to come down again under the streetlight. "When I come for the screening. Can I bring my daughter? Maddie. She's eleven. I haven't told her yet. I'm going to. This weekend. But I think when I do, she's going to want to see them. The cells. I think she's going to want to look."
+
+"Bring her," said Priya, without a second's hesitation. "Bring her. I'll show her everything."
+
+---
+
 She called the Drexel Land Trust on Thursday. A woman named Sandra answered the phone at an office in Chicago, and Nora explained who she was, and why she wanted to walk out to Birch Harbor point with her daughter on a Saturday in December, and the woman on the phone was quiet for a long time.
 
 "I read about it in the file," Sandra said finally. "When I took this job. The fire. I'm so sorry." A pause. "Of course. The combination on the gate is 1014. I'll leave the chain unlocked for you Saturday."
 
 *1014*, Nora thought, after she'd hung up. *October fourteenth.* Somebody, some time, had chosen that. She didn't know whether it was cruelty or memory or just carelessness, and she decided she didn't need to know.
+
+---
+
+On Friday night, Rose found out.
+
+She found out the way Rose found out everything, by being in the room when no one remembered she was there. She was under the dining room table with a coloring book when Nora told Ben she'd confirmed with the woman in Chicago, and that she and Maddie would leave at nine, and that she didn't know how long they'd be gone.
+
+Rose came out from under the table like a shot.
+
+"Where are you going? Why does Maddie get to go? I want to go."
+
+Nora looked at Ben. Ben looked at the ceiling.
+
+"Rosie," Nora said. "Come here."
+
+Rose came, scowling, and Nora pulled her up onto her lap, though she was too big for it now, all knees and elbows.
+
+"Maddie and I are going for a walk," Nora said. "A long one. Out to a place by the lake. I'm going to tell her a story. A family story. It's a long story, and some of it's sad, and some of it's scary, and she's old enough now to hear it."
+
+"I'm old enough."
+
+"You're seven."
+
+"I'm *almost* eight."
+
+"You're almost eight," Nora agreed. "And when you're eleven, like Maddie, I'm going to take you to the same place, just you and me, and tell you the same story. Every single part of it. I promise. I'll write it on the calendar if you want."
+
+Rose considered this with deep suspicion.
+
+"Every part?"
+
+"Every part. Even the ugly parts."
+
+"What if you forget?"
+
+It was such a simple question. Rose meant nothing by it. She was seven, almost eight, and grown-ups forgot things all the time. They forgot to sign permission slips. They forgot where they put the car keys. They forgot they'd promised to go to the pool.
+
+But Nora felt Ben go still, across the room.
+
+"If I forget," Nora said slowly, "then Dad will tell you. Or Maddie. Or Aunt Claire, or Grandpa. That's why I'm telling Maddie first. So there's more than one person who knows. So it doesn't all depend on me."
+
+Rose looked at her for a long moment.
+
+"Okay," she said. "But write it on the calendar."
+
+So Nora got up and went to the kitchen and took the calendar down from the hook by the refrigerator, the one from the hardware store with a different lighthouse for every month, and turned it over to the back page, where there was a little grid for next year, and under it a blank white space for notes. In the blank space, in pen, in careful letters so Rose could read them, she wrote:
+
+*DECEMBER 2029. ROSE + MOM. THE WHOLE STORY.*
+
+"That's a long time," Rose said, inspecting it.
+
+"It'll go fast," said Nora. "I'll copy it onto every new calendar. Every year. Until it's time."
+
+Rose nodded, satisfied, and went back under the dining room table with her coloring book.
+
+Nora hung the calendar back on its hook. When she turned around, Ben was standing in the kitchen doorway, watching her.
+
+He didn't say anything. He didn't have to.
 
 ---
 
@@ -4554,7 +6602,7 @@ Caleb drove her.
 
 He'd insisted. He'd called in November, as soon as she told him about the trial, and said he'd heard the first dose was in January, and that it was a seven-hour drive each way, and that Ben had a school to run and two kids to get to bed. He'd said he had a lot of vacation days banked, because for twenty years he hadn't known what to do with them. He'd said he was going to drive her, and that was that.
 
-So on the eleventh of January he drove from Duluth to Marquette the night before, and slept on the couch, and at four in the morning they left in his truck, with a thermos of Walt's coffee and a bag of Rose's Christmas cookies and the heater turned all the way up.
+So on the eleventh of January he drove from Duluth to Marquette the night before, and slept on the couch, and at four in the morning they left in his truck, with two thermoses of Walt's coffee and a bag of Rose's Christmas cookies and the heater turned all the way up.
 
 They didn't talk much. They didn't need to. Somewhere past Seney, in the dark, on the long straight stretch through the swamp where the road runs flat to the horizon, he said, "Harper wants to be a scientist now."
 
@@ -4575,6 +6623,38 @@ Caleb was quiet.
 "She said, *Someday. If you want. When you're older.* And Maddie said, *Okay. I want.*"
 
 Caleb didn't say anything for a long time. The truck ran on through the dark. On the horizon ahead of them, very faint, the sky was just starting to turn gray.
+
+---
+
+Walt had been waiting in the driveway when they came out of the house at four.
+
+He'd driven over in the dark, in the Buick, and parked at the curb with the engine running and the headlights off, and when the back door opened he got out and stood there in his red plaid jacket and his fishing hat, with a thermos in each hand.
+
+"Coffee," he said. "One each. It's a long way."
+
+"Dad. It's four in the morning."
+
+"I know what time it is. I was up." He handed one thermos to Caleb and one to Nora. "I'm always up."
+
+He stood there in the cold, in the light from the kitchen window, looking at her. His breath steamed. Behind her, in the house, Ben was standing in the doorway in his bathrobe, and upstairs a light had come on in Maddie's window. Nora hadn't told Maddie they were leaving this early. Maddie had obviously figured it out.
+
+"I'm not going to say anything," Walt said. "I'm no good at saying things."
+
+"You don't have to."
+
+"I know I don't have to." He shifted his weight. His knees were bad in the cold. He looked down the dark street, toward the lake, which you couldn't see from here but which you could always feel, the great cold weight of it at the bottom of the town. "Your mother would've gone," he said. "If it was her. If they'd had this back then. She'd have been first in line. She'd have been standing at the door of that hospital at six in the morning banging on the glass." His voice roughened. "She was never scared of anything. Except telling the truth. That was the one thing."
+
+"I know, Dad."
+
+"You got both," Walt said. "You know that? You got her not being scared. And you got the other thing too. The telling. I don't know where you got that. Not from me."
+
+"I got it from you," said Nora. "Lansing. The coat. You stood up in that room."
+
+He looked at her for a long moment. Then he shook his head, as if to say that didn't count, and reached out awkwardly with one big hand and patted her shoulder, twice.
+
+"Go on," he said. "Go. You'll hit Seney by six."
+
+She got into Caleb's truck. Walt stood on the sidewalk and watched them back out of the driveway. In the rearview mirror, as they pulled away down the dark street, Nora could see him standing there under the streetlight, not waving, just standing, with his hands in the pockets of his red jacket. And behind him, in the upstairs window of the house, a small dark shape against the light, with one hand pressed flat to the glass.
 
 ---
 
@@ -4613,6 +6693,52 @@ Nora had gone over on New Year's Day to tell her about the trial, about January,
 "I'll come back and tell you everything," Nora had said. "Even the ugly parts."
 
 And Leah had smiled, the old Leah smile, the wild one, for just a second, before it went away again.
+
+---
+
+The waiting room on the fourth floor had a window onto the parking garage, a rack of old magazines, and six chairs, four of them filled.
+
+Nora hadn't expected that. She'd known there would be twelve of them eventually. She had known it in the abstract, the way you know the number of stars. She hadn't expected to see any of them. She'd thought it would be just her, the first one, alone.
+
+But there was a young man in the corner, maybe thirty, with a shaved head and a Cleveland Browns sweatshirt and a woman beside him holding his hand so hard her knuckles were white. There was an older woman, in her fifties, with short gray hair and reading glasses on a beaded chain, doing a crossword puzzle in pen. And there was a girl who couldn't have been more than twenty-five, with a nose ring and a backpack, sitting by herself, staring at her phone without scrolling.
+
+They all looked up when Nora came in with Caleb. They all looked at her wristband. She looked at theirs.
+
+*002. 003. 004.*
+
+Nobody said anything for a while. Caleb went to get coffee. Nora sat down in the empty chair next to the girl with the nose ring.
+
+It was the older woman who spoke first. She put down her crossword and took off her reading glasses and let them fall on their chain.
+
+"You're the one," she said. "Aren't you? The nurse. From up north. Zero zero one."
+
+Nora looked at her, startled. "How did you—"
+
+"Everybody knows." The woman smiled. "There's a family group. Online. For our mutation. Forty-one families, all over the world. Somebody's cousin knows somebody at the lab, and word gets around." She held out her hand. "Carol. Dayton, Ohio. My father. My two brothers. I'm fifty-three. Dr. Raman says I'm cutting it close."
+
+Nora shook her hand.
+
+"Marcus," said the young man in the Browns sweatshirt. "Cleveland. My mom. She was forty-four." He nodded at the woman beside him. "This is Tasha. We're getting married in June. I wanted to do this first."
+
+The girl with the nose ring didn't look up from her phone.
+
+"Kenzie," she said. "Minneapolis. My grandma and my dad. He's in a home now. He doesn't know me." She turned her phone over in her lap, face down. "I'm twenty-three. I found out last year. I wasn't supposed to test till I was older, but I did it anyway, online, one of those kits. I found out in my dorm room." She looked at Nora then, finally, with eyes that were very young and very frightened. "Is it true? What they say about you? That you sat with him? The guy in prison? At the end?"
+
+"Yes," said Nora.
+
+"Why?"
+
+Nora thought about it. About all the answers she could give. *Because he was family. Because of the cells. Because somebody had to. Because it was my job.*
+
+"Because nobody should have to do it alone," she said. "Not the dying part. Not any of it."
+
+Kenzie looked at her for a long moment. Then she looked down at her phone again. But she moved, just slightly, in her chair, so that her shoulder was touching Nora's. And she left it there.
+
+When the nurse came to the door and said, "Nora Whitfield?" Nora stood up. The others looked up at her. Carol gave her a small nod. Marcus raised one fist, a little, off his knee. Kenzie didn't look up, but Nora saw her hand tighten on her phone.
+
+"See you on the other side," said Carol.
+
+Nora went through the door.
 
 ---
 

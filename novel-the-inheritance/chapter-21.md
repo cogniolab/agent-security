@@ -13,6 +13,92 @@ And Nora went to work, and came home, and made dinner, and put the girls to bed,
 
 ---
 
+On the second Sunday in July, Walt took the girls to Presque Isle to skip stones.
+
+It was hot, for Marquette, almost eighty, and the park was full of families with coolers and radios and dogs, and teenagers jumping off the black rocks into the cold water and coming up screaming. Walt parked down at the far end, by the little beach below the point, where the rocks were flat and the stones were good. Nora came along. She hadn't planned to. But Ben had taken a summer class in Escanaba, and she didn't want to sit in the house by herself, and when her father pulled into the driveway with his fishing hat on and the windows down, she got in the back seat with Rose.
+
+She sat on a log at the edge of the beach in the sun and watched them.
+
+Walt was a good teacher. He always had been. He'd taught her to drive, to ride a bike, to tie a bowline, to split wood, to skip stones, all on this same stretch of shoreline. He didn't talk much when he taught. He showed you, and then he let you try, and then he showed you again. He never raised his voice.
+
+"Flat," he said to Maddie, crouching beside her, holding up a stone. "Round. About the size of your palm. See? Not too heavy. Now look at the water. You want to throw it so it hits flat. Like a plate. Get low."
+
+Maddie got low. She threw. The stone went into the water with a plunk and disappeared.
+
+"Good," said Walt. "Again. Lower."
+
+She threw again. Plunk.
+
+"You're throwing it," Walt said. "Don't throw it. Flick it. Like this." He showed her with his wrist, a quick snap, and let one go, and it went skimming out over the flat blue water, six, seven, eight skips, and sank. "Flick it."
+
+Rose, beside them, was throwing stones as hard as she could straight into the lake and shrieking with joy at the splashes. Walt let her. He didn't try to teach her. She was seven. There was time.
+
+Maddie picked up another stone. She turned it over in her fingers. She crouched, and drew back her arm, low, the way he'd shown her, and flicked.
+
+The stone hit the water and jumped. Once. Twice. Then sank.
+
+Maddie turned around with a look of such astonishment on her face that Nora laughed out loud.
+
+"Two!" Maddie shouted. "Grandpa, I did two!"
+
+"You did two," said Walt. "Next time you'll do three."
+
+He didn't make a big deal of it. He just picked up another stone and handed it to her. But Nora saw his face when he turned away, and it was the face she remembered from when she was a girl, when she'd done something right and he'd been so proud he couldn't say anything.
+
+Later, when the girls were wading at the edge of the water looking for more flat stones, Walt came and sat beside Nora on the log. He was breathing hard. His knees cracked when he sat.
+
+"She's got it," he said. "Maddie. She's a natural. She's got your mother's wrist."
+
+"Mom skipped stones?"
+
+"Your mother was the best stone-skipper on Lake Superior. Twelve, fourteen skips. She used to beat me every time. She taught me the flick." He looked out at the water, at his granddaughters in the shallows. "I taught you what she taught me. And now I'm teaching them." He shook his head. "Funny thing, how it goes on. You don't even know you're passing it down."
+
+Nora looked at Maddie, standing knee-deep in the clear cold water, bent over, searching the bottom with total concentration for the perfect stone.
+
+*You don't even know you're passing it down.*
+
+"Dad," she said. "I haven't told her. About any of it. About the gene. About Mom."
+
+Walt didn't say anything for a while.
+
+"I know," he said finally. "I can tell." He picked up a stone from the sand at his feet and turned it over in his fingers. "Don't wait too long, Nora. I waited thirty-eight years. It's no good. It just gets heavier."
+
+He stood up, his knees cracking again, and walked back down to the water's edge, and crouched down beside Maddie, and handed her the stone.
+
+---
+
+Her new patient that week was a woman named Marjorie Koski, sixty-three, with ovarian cancer that had come back in March and spread everywhere in May. She lived in a small yellow house in Ishpeming with a big vegetable garden in the backyard that she could no longer tend, and that her daughter, Sara, was keeping alive, grimly, with a hose and a library book about tomatoes.
+
+Sara was thirty-four and had driven up from Milwaukee with her two little boys, and she had the look Nora had seen on a hundred adult children: exhausted, furious, and sick with love.
+
+On Nora's third visit, while Marjorie slept, Sara followed her out to the car.
+
+"Can I ask you something?" she said. "Off the record?"
+
+"Sure."
+
+"When did you— how do people tell their kids?" Sara's arms were crossed tight over her chest. "My boys are five and three. They know Grandma's sick. They don't know she's dying. My husband says don't tell them, they're too little, they won't understand, it'll just scare them. My mom says don't tell them, let them remember her happy." She looked at the house. "But they're not stupid. Jacob asked me yesterday why Grandma sleeps all the time. And I told him she was tired. And he looked at me like he knew I was lying."
+
+Nora stood by her car with her bag on her shoulder and her keys in her hand.
+
+She knew the answer. She knew it the way she knew the signs of the last days, the way she knew the dosing of morphine and the look of mottled skin. It was in the literature. It was in the bereavement pamphlets in the back of her car. She'd said it to families a hundred times.
+
+"Tell them," she said. "In plain words. *Grandma is very sick. The doctors can't make her better. She is going to die.* Don't say *sleep*, or *go away*, or *pass*. Kids take those words literally. They'll be scared to go to sleep. Tell them it's not anything they did. Tell them they can ask you anything. And then let them ask." She paused. "Children can handle almost anything if somebody tells them the truth. What they can't handle is knowing something's wrong and nobody saying what."
+
+Sara looked at her for a long moment. Then her face crumpled.
+
+"Okay," she said. "Okay. Thank you."
+
+She went back inside. Nora got into the car and sat there with the door closed, in the heat, with the engine off and her hands on the wheel.
+
+*Children can handle almost anything if somebody tells them the truth.*
+
+She had said it to a stranger in a driveway. She had said it in her clear, steady, professional voice, the one that didn't shake. And she had gone home to her own house every night for seven months and looked at her own daughter and said nothing at all.
+
+She started the car. She backed out of the driveway. She didn't turn on the radio. She drove home to Marquette in silence, and when she got there, Maddie was on the front steps with a book, and looked up at her as she pulled in, and Nora waved, and smiled, and went inside, and started dinner.
+
+---
+
 Ben asked her on a Sunday night, the nineteenth of July, in the kitchen, while they were doing the dishes. It was hot, the kind of thick, still, humid night that came to Marquette only a few times every summer. All the windows were open. Moths were beating against the screen over the sink. The girls had gone up an hour before.
 
 "So what did Dr. Lindgren say?" he asked. "About you?"

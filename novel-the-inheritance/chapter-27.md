@@ -43,6 +43,42 @@ She stopped. She opened her eyes. She was laughing, a little, helplessly, and th
 
 ---
 
+Between the testing and Dr. Lindgren, she had forty minutes, and she spent them in the lobby of the brain bank.
+
+She hadn't meant to go there. She'd gone looking for a bathroom and taken a wrong turn off the skyway and found herself in a quiet corridor with carpet instead of linoleum and a set of glass doors with lettering on them. *Lakeshore University Brain and Tissue Bank.* And beyond the doors, a small, bright lobby with a couch and a window and, on a wooden stand by the window, a large book, open, with a pen on a chain.
+
+There was nobody at the desk. Nora went in.
+
+The book was a memorial. A sign on the stand explained it, in small, careful letters. *This book is for the families of our donors. Donor identities are confidential and are never shared with researchers. If you wish, you may write the name of the person you are remembering here, along with anything you would like to say. Thank you for their gift.*
+
+She turned the pages.
+
+There were hundreds of entries. Years of them. Some were just names and dates. Some were long, filling half a page in shaky handwriting. *My husband Ray, 1939–2019. He never gave up on anything. He wouldn't want us to give up either.* *Mom. You always said you wanted to be useful. Now you are. We love you.* *For my brother Danny, who was 44. I hope it helps somebody's brother.* A child's drawing of a rainbow, in crayon, with *GRANDPA* written under it in wobbly capitals. A pressed maple leaf, taped to the page, gone brown and brittle. A photograph of a man in a fishing boat holding up a walleye, grinning.
+
+Nora stood and read them for a long time.
+
+Then she turned to the first blank page, and picked up the pen on its chain, and stood there holding it over the paper.
+
+*Donor identities are confidential.* She knew that. Priya had told her. In the lab, in the freezers, in the papers Priya would write someday, he would always be KP-01. A code. A number. A line on a chart. No one would ever know his name. No one would ever know who he'd been, or what he'd done, or how he'd died, or who had held his hand.
+
+That was how it was supposed to work. It was right that it worked that way.
+
+But this book wasn't for the researchers.
+
+She wrote, slowly, in her clearest hand, pressing hard:
+
+*Thomas R. Hale. 1961–2026. He made two hundred and twenty-one birdhouses. He wanted to help June's girls. He did.*
+
+She looked at it. Then, after a moment, under it, smaller:
+
+*—N.*
+
+She put the pen down. She stood there in the quiet lobby with the sun coming through the window onto the open book, onto the rainbow and the maple leaf and the man with his walleye and her uncle's name, until she heard footsteps in the corridor outside, and a woman in scrubs came through the glass doors with a cup of coffee, and looked at her, and smiled, and said, kindly, "Can I help you find something?"
+
+"No," said Nora. "Thank you. I found it."
+
+---
+
 Dr. Lindgren saw her at three. She said the MRI looked, on first pass, "very much like you," but that she wanted the radiologist's formal read and the quantitative analysis before she said more. The cognitive testing looked, on first pass, fine. The blood and spinal fluid would go to the lab. The NfL would take about three weeks.
 
 "I'll call you," Dr. Lindgren said. "Not email. I'll call."
@@ -62,6 +98,58 @@ Dr. Lindgren listened, and nodded, and wrote things down, and at the end put dow
 "Of course."
 
 "Tell her she's helping," Dr. Lindgren said. "Tell her that every scan she's done since 2018, every spinal tap, every minute naming animals in that little room, is data that's going to help someone. Maybe Ivy. Tell her it matters." She paused. "She probably won't understand it, or remember it. Tell her anyway."
+
+---
+
+She had an hour between Dr. Lindgren and the lab. She walked.
+
+Ann Arbor in late October was everything Marquette wasn't. Warm, for one thing, almost sixty degrees, with the sun coming slanting and golden through the trees along the sidewalks, and the maples all on fire at once, red and orange and yellow, and the leaves coming down in slow drifts onto the brick streets. Students everywhere, on bikes and skateboards and scooters, in shorts, with headphones, laughing, completely unaware that they were young. A man playing a cello on a street corner with the case open at his feet. A line out the door of a coffee shop. Nora walked through it all in her winter coat, feeling like a visitor from another planet, a colder, darker, slower one.
+
+She called home from a bench by the big fountain in the middle of campus.
+
+Maddie answered.
+
+"Mom? Hi. Dad's making spaghetti. Do you want to talk to him?"
+
+"In a minute. How was school?"
+
+"Fine." A pause. "We did a test on the water cycle. I got a ninety-four. Rose is mad because she's doing it next year and she thinks I'll make her look bad." Another pause. "Are you at the brain place?"
+
+Nora looked at the fountain. The water leaped and fell and leaped again, catching the sun.
+
+"Yes," she said. "I'm at the brain place."
+
+"Did they do the pictures?"
+
+"This morning. And the blood. And the other thing, with the needle in my back."
+
+"Did it hurt?"
+
+"A little. Not much."
+
+Maddie was quiet for a moment. Nora could hear the television in the background, and Rose singing something, and the clatter of a pot.
+
+"Are you okay?" Maddie asked. "Like, is your brain okay?"
+
+*Tell her.* Nora closed her eyes. *Tell her now. On the phone. From a bench in Ann Arbor. Tell her everything.*
+
+And she couldn't. Not like this. Not from four hundred miles away, with the sun on the fountain and a man playing the cello and Maddie standing in the kitchen with the spaghetti water coming to a boil. It wasn't the right way. She knew that. It wasn't cowardice this time. It was just true.
+
+"They don't know yet," she said. "They'll call me in a couple of weeks. But I feel fine, Mads. I feel completely fine."
+
+"Okay."
+
+"Mads. When I get home, we'll talk. About all of it. I mean it."
+
+There was a long silence on the line.
+
+"You always say that," said Maddie. Not angry. Just stating it, the way she'd state a fact about the water cycle. "You said it in July."
+
+Nora had nothing to say to that. It was true.
+
+"Here's Dad," said Maddie.
+
+Nora talked to Ben for a few minutes. Then she hung up and sat on the bench by the fountain for a long time, with her phone in her lap, watching the leaves come down.
 
 ---
 

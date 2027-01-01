@@ -235,4 +235,20 @@ The finished manuscript takes precedence over the outline above where they diffe
 - **Ch 27–28:** iPSC line KP-01; the 4R tau pattern matches his brain; LKS-417 (Arden Therapeutics) cuts mutant tau by 71% in Tommy's line, 68% in Nora's and 70% in Leah's.
 - **Ch 29–30, Epilogue:** A presymptomatic cohort is added to the existing Arden trial. Nora is participant LKS-417-MAPT-001 (first dose Jan 12, 2027); Leah is ineligible. Nora tells Maddie everything at the point. Final line: "Okay."
 - **Source of the gene:** Tommy's letter suggests it came from their father, Arvid T. Hale (1934–1979).
-- **Length:** the finished manuscript is about 60,800 words, under the original 90,000-word target.
+- **Length:** the first full draft was about 60,800 words. An expansion pass added about 29,000 words of new scenes (see section 9), bringing the manuscript to about 89,700 words.
+
+## 9. Expansion pass: scenes added
+
+- Ch 1: Nora tells Ben about her result (2018). Ch 2: Pine Ridge memory, June stuck at the piano ("It's so cold. In the car.").
+- Ch 3: the 2018 envelope opening at Claire's. Ch 4: Tommy's letter #8 ("You have wood hands"). Ch 5: Helvi's "You let me wait."
+- Ch 6: Maddie at 1 a.m., "Somebody Grandma June used to know." Ch 7: Claire remembers June crying in the car. Ch 8: Ben promises to watch.
+- Ch 9: Caleb's stepfather Rick; Sherry apologizes for screaming at June. Ch 10: Walt and Brandt's visit (1988); the lodge photographs.
+- Ch 11: how Walt met June (the armory dance, New Year's Eve 1981). Ch 12: Gary Lindahl's silence. Ch 13: Sunday dinner, "That's a story for another time."
+- Ch 14: why Dana became an advocate (Mrs. Pietila). Ch 15: Ben's "That's the reason I came up with in the car"; Walt fixes the step and decides to speak.
+- Ch 16: Nora keeps Leah from the visit. Ch 17: lawyer Elena Marsh; guardian ad litem Barbara Kangas.
+- Ch 18: dinner in Lansing (Walt tells Caleb one good thing); Priya's promise to the Flint family. Ch 19: Caleb asks to be "the hand"; Leah doesn't answer the phone.
+- Ch 20: Ivy at the rink; Marc on "what isn't said can't be healed." Ch 21: stone skipping at Presque Isle (set-up for Ch 30); Marjorie Koski's daughter.
+- Ch 22: the night drive and the call to Ben from Munising; the call after the death. Ch 23: the 1981 dance photo and the sawhorses; Ivy and birdhouse #222 at the grave.
+- Ch 25: Claire and Leah read the letter. Ch 26: Harper and the birdhouse; Caleb calls Sherry. Ch 27: the phone call with Maddie; the brain bank memorial book.
+- Ch 28: Dana in the grocery store; the breakwall; "Good. One of us." Ch 29: Caleb hears the results; Luis's letter and Maddie's reply; Thanksgiving grace.
+- Ch 30: Nora says yes to Priya; Rose's calendar. Epilogue: Walt at 4 a.m.; participants 002–004 in the waiting room.

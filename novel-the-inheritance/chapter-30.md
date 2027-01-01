@@ -29,11 +29,109 @@ Ben reached across the table and took her hand.
 
 ---
 
+She called Priya that night, from the front room, with the lights off.
+
+"Yes," she said, before Priya could say anything. "I want to do it. I'm in."
+
+There was a silence on the other end of the line. Then a sound Nora had never heard Priya make before, a long shaky breath, let out slowly.
+
+"Okay," Priya said. "Okay. Thank you. I'll tell Arden in the morning. They'll send the consent documents. You'll have to read all of them, Nora, every word. It's sixty pages. I'm not allowed to help you decide. I'm not allowed to tell you anything except what's in the documents. I'm not even supposed to be the one you call."
+
+"I know."
+
+"There'll be a screening visit. In Ann Arbor. The middle of December. More scans. More blood. Another spinal tap, I'm sorry. And then, if you qualify, the first dose in January."
+
+"I know."
+
+"You could still say no. Any time. Right up until the needle. Even after the first dose. You can walk out of the room and nobody will be angry with you. Least of all me."
+
+"Priya," said Nora. "I know."
+
+Priya was quiet for a moment.
+
+"I keep thinking about him," she said. "About March. Before I'd ever met him. The chaplain called me. Alice. She said he'd asked her to ask me one question, and he'd made her write it down so she'd get it right. *Will it help June's girls.*" Her voice wavered. "I told her the truth. I said I didn't know. I said it might never help anyone. She went and told him. And she called me back the next day and said he'd thought about it for a long time, and then he'd said, 'Then she better get going.'"
+
+Nora closed her eyes.
+
+"I got going," said Priya.
+
+"You did."
+
+"It probably won't work, Nora. The first one almost never works. You know that."
+
+"I know. He knew too."
+
+"Okay," Priya said softly. "Okay. I'll see you in December."
+
+"Priya. One more thing." Nora looked out the window at the dark street, at the snow beginning to come down again under the streetlight. "When I come for the screening. Can I bring my daughter? Maddie. She's eleven. I haven't told her yet. I'm going to. This weekend. But I think when I do, she's going to want to see them. The cells. I think she's going to want to look."
+
+"Bring her," said Priya, without a second's hesitation. "Bring her. I'll show her everything."
+
+---
+
 She called the Drexel Land Trust on Thursday. A woman named Sandra answered the phone at an office in Chicago, and Nora explained who she was, and why she wanted to walk out to Birch Harbor point with her daughter on a Saturday in December, and the woman on the phone was quiet for a long time.
 
 "I read about it in the file," Sandra said finally. "When I took this job. The fire. I'm so sorry." A pause. "Of course. The combination on the gate is 1014. I'll leave the chain unlocked for you Saturday."
 
 *1014*, Nora thought, after she'd hung up. *October fourteenth.* Somebody, some time, had chosen that. She didn't know whether it was cruelty or memory or just carelessness, and she decided she didn't need to know.
+
+---
+
+On Friday night, Rose found out.
+
+She found out the way Rose found out everything, by being in the room when no one remembered she was there. She was under the dining room table with a coloring book when Nora told Ben she'd confirmed with the woman in Chicago, and that she and Maddie would leave at nine, and that she didn't know how long they'd be gone.
+
+Rose came out from under the table like a shot.
+
+"Where are you going? Why does Maddie get to go? I want to go."
+
+Nora looked at Ben. Ben looked at the ceiling.
+
+"Rosie," Nora said. "Come here."
+
+Rose came, scowling, and Nora pulled her up onto her lap, though she was too big for it now, all knees and elbows.
+
+"Maddie and I are going for a walk," Nora said. "A long one. Out to a place by the lake. I'm going to tell her a story. A family story. It's a long story, and some of it's sad, and some of it's scary, and she's old enough now to hear it."
+
+"I'm old enough."
+
+"You're seven."
+
+"I'm *almost* eight."
+
+"You're almost eight," Nora agreed. "And when you're eleven, like Maddie, I'm going to take you to the same place, just you and me, and tell you the same story. Every single part of it. I promise. I'll write it on the calendar if you want."
+
+Rose considered this with deep suspicion.
+
+"Every part?"
+
+"Every part. Even the ugly parts."
+
+"What if you forget?"
+
+It was such a simple question. Rose meant nothing by it. She was seven, almost eight, and grown-ups forgot things all the time. They forgot to sign permission slips. They forgot where they put the car keys. They forgot they'd promised to go to the pool.
+
+But Nora felt Ben go still, across the room.
+
+"If I forget," Nora said slowly, "then Dad will tell you. Or Maddie. Or Aunt Claire, or Grandpa. That's why I'm telling Maddie first. So there's more than one person who knows. So it doesn't all depend on me."
+
+Rose looked at her for a long moment.
+
+"Okay," she said. "But write it on the calendar."
+
+So Nora got up and went to the kitchen and took the calendar down from the hook by the refrigerator, the one from the hardware store with a different lighthouse for every month, and turned it over to the back page, where there was a little grid for next year, and under it a blank white space for notes. In the blank space, in pen, in careful letters so Rose could read them, she wrote:
+
+*DECEMBER 2029. ROSE + MOM. THE WHOLE STORY.*
+
+"That's a long time," Rose said, inspecting it.
+
+"It'll go fast," said Nora. "I'll copy it onto every new calendar. Every year. Until it's time."
+
+Rose nodded, satisfied, and went back under the dining room table with her coloring book.
+
+Nora hung the calendar back on its hook. When she turned around, Ben was standing in the kitchen doorway, watching her.
+
+He didn't say anything. He didn't have to.
 
 ---
 

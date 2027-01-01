@@ -139,6 +139,36 @@ He did the math, and she watched him do it, and watched him do it for himself.
 
 ---
 
+They sat for a while without talking. The bridge had come back down. A few early tourists in parkas walked past the window on the pier, taking pictures of the ice.
+
+"What was it like?" Nora asked finally. "Growing up. After."
+
+Caleb looked at her, and for a moment she thought he wasn't going to answer.
+
+"It was okay," he said. "It was actually okay, mostly. I want to say that, because people always assume it was terrible. My mom was tough. She was twenty-two when it happened, with a three-year-old, and her husband on the front page of the paper for killing somebody. Her own parents told her she'd made her bed. She moved us to Superior, across the bridge from here, into an apartment over a bar, and she got a job cleaning rooms at a motel, and she went to night school for bookkeeping. She never missed a single one of my games. Not one."
+
+"Is she still—"
+
+"She's alive. She's sixty-one. She lives in a condo in Superior and plays pickleball three times a week and yells at the TV during Packers games." He almost smiled. "She married Rick when I was eight. Rick drove a locomotive for the Burlington Northern. Good guy. Quiet. He taught me to fish and to change oil and to keep my mouth shut when my mom was on a tear. He died four years ago. Heart attack, on a train, outside of Brainerd. They brought the whole train in with him in the cab."
+
+"I'm sorry."
+
+"Yeah." Caleb looked down at his coffee. "He was my dad, really. If you want to know the truth. He's the one who taught me everything. I called him Dad. I don't think I ever called anybody else that out loud."
+
+He turned the cup. A quarter turn.
+
+"The hard part wasn't home," he said. "The hard part was everywhere else. Superior's a small town, and Duluth isn't much bigger, and people remember. Teachers knew. I'd be the new kid in some class, and the teacher would read the roll, and get to my name, and stop, and look at me. Just for a second. You learn to see that second. Every single time. Coaches. Girlfriends' fathers. The guy at the recruitment office when I applied to the fire department. Just that one second where they put it together. *Hale. Birch Harbor. Oh.*" He shrugged. "After a while you stop noticing it. Or you tell yourself you do."
+
+Nora thought of Trevor Saari in the school cafeteria in 1999. *My uncle's a murderer.* She'd had one lunch period of that. Caleb had had thirty-eight years.
+
+"Does your mom know?" Nora asked. "That you're here? Talking to me?"
+
+"I called her last night." He almost smiled again. "She said, 'Caleb Thomas, you are forty-one years old and you can talk to whoever you want.' And then she was quiet for a long time. And then she said, 'Tell her I'm sorry I screamed at her mother.' " He looked up. "At the ballgame. In 1994. She's never once brought it up. Not in thirty-two years. Not once."
+
+Nora didn't know what to say. She looked down at the table, at the ring her cup had left on the wooden table, and thought of her mother walking back across a parking lot in Superior to her car, alone, and driving four hours home, and never telling anyone.
+
+---
+
 She told him about the rest of it after that. About Priya Raman and the lab in Ann Arbor. About skin cells that could be turned into stem cells and then into neurons. About the matched pair, the living cells and the brain, and why it mattered so much, and how it might help people, people like her, like Leah, like him, if he turned out to carry it. About the federal rules. About the capacity assessment, and the guardianship, and the conflict of interest that meant she couldn't do it herself.
 
 She watched his face close, gradually, the way a house closes up for winter. One shutter at a time.

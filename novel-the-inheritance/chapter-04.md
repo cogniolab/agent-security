@@ -74,6 +74,45 @@ It didn't help at all.
 
 ---
 
+Nora kept reading. She couldn't stop.
+
+Leah had kept copies of her own letters too. She'd photocopied each one at the library in Ishpeming before she mailed it, she said, because she wanted to remember what she'd told him. They were in a second, thinner bundle, held together with a purple hair elastic. Nora didn't read those. It felt like reading her sister's diary. But she could see from Tommy's replies what Leah must have written. Leah had told him about the gene. Leah had told him about her own test, and their mother's last years, and the way June had stopped being able to play the piano.
+
+Tommy's answer to that one was the longest letter in the box. It was dated June 9, 2025, number eight, and it filled both sides of two sheets in the strong block capitals, before the handwriting had started to shrink.
+
+*Dear Miss Leah Whitfield Baptiste,*
+
+*I received your letter dated May 28, 2025. I have read it six times.*
+
+*I am very sorry that you have the gene. I am very sorry that your sister Nora has it. I am glad that your sister Claire does not have it. You should tell Claire from me that she should not feel bad about that. It is not her fault. It is nobody's fault. It is like a card you are dealt. You play the card you get.*
+
+*You told me about your mother at the end. How she could not play the piano anymore. How she would play the first part of a song and then she could not find the rest. I am very sorry to hear this. Your mother was the best piano player in Marquette. When we were kids, she played at church every Sunday. She was 11 years old and she played better than Mrs. Aho who was the real organist. Everybody said so. I used to sit in the back pew and listen. I could not play anything. I was no good at it. She tried to teach me once and I got so mad I slammed the lid. She laughed at me. She said "Tommy, you have wood hands. Go make something." So I did.*
+
+*You asked me if I am scared. Yes. I am scared. I am scared of not knowing who I am. I think it is starting already. I forget what I said to people. I say the same thing again. The guys tell me. I think it is starting.*
+
+*But I will tell you something I learned in here. You can be scared and still do the next thing. You get up. You go to the shop. You make a birdhouse. Then you make another one. That is all you can do. I have made 214 birdhouses now.*
+
+*You said your sister Nora is a nurse. A hospice nurse, you said. That means she takes care of people when they are dying. Is that right? Please tell me more about her. I would like to know about all of June's girls. But I would especially like to know about the nurse.*
+
+*Your Uncle,*
+*T. R. Hale #184327*
+
+Nora read the last paragraph three times.
+
+*I would especially like to know about the nurse.*
+
+"What did you tell him?" she asked. "About me? After this?"
+
+Leah shrugged, but she didn't quite meet Nora's eyes. "I told him you were good at it. I told him you sit down on the couch with people. I told him about the time Mom threw the plate at you at Pine Ridge and you just picked up the pieces and kept talking to her like nothing happened." She picked at the edge of the table. "He wrote back and said, *That sounds like June.*"
+
+Nora looked down at the letter again. *You have wood hands. Go make something.*
+
+"Why do you think he wanted to know about me in particular?" she said. "Out of all of us?"
+
+"I don't know," Leah said. "I asked him, once. In one of my letters. He never answered that part."
+
+---
+
 "Here," said Leah, reaching across the table. "Look at the handwriting."
 
 She had taken out four envelopes and laid them in a row. Numbers 1, 10, 19 and 24.

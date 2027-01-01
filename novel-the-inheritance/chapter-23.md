@@ -37,6 +37,94 @@ Nora watched them go. She watched Ivy, holding Luis's birdhouse in both hands, f
 
 ---
 
+Afterward, everyone went back to Walt's.
+
+There were sandwiches, because Claire had made sandwiches, and a coffee cake from the bakery, and a big pot of coffee, and the children ran in and out of the back door all afternoon, letting in flies. Ivy wouldn't put Luis's birdhouse down. She carried it around the yard with her, and into the house, and to the table, and when Rose asked if she could hold it, Ivy said no, politely but firmly, and Rose, surprisingly, didn't argue.
+
+Late in the afternoon, Nora went looking for her father and found him in the garage with Caleb.
+
+They didn't see her. She stood in the doorway from the kitchen, in the shadow, and watched them. Caleb had taken off his suit jacket and rolled up his sleeves. Walt was at the workbench, in his dark funeral suit with the tie loosened, and he was holding a small square photograph in his big hands, under the light of the lamp.
+
+"New Year's Eve," Walt was saying. "1981. The armory. That's the night I met your aunt. He was there. I didn't even know I had this. I found it last week, in a box of her things in the basement. I think she must have kept it, all those years, and never showed anybody."
+
+He held it out. Caleb took it.
+
+Nora could see it from where she stood. A black-and-white snapshot, a little blurry, taken with a flash in a dark room. A crowd of young people in the background, a banner, a string of paper lanterns. And in the front, two people caught in the middle of a dance. A tall, skinny young man with dark hair falling over his forehead, his arms flung out, mid-flap, his mouth wide open, laughing. And a small dark-haired girl holding on to his shoulders with both hands, bent nearly double with laughter, her eyes squeezed shut.
+
+Caleb looked at it for a long time.
+
+"That's him," he said.
+
+"That's him," said Walt. "And that's June. She was teaching him to dance. He was terrible. He never got any better."
+
+Caleb didn't say anything. He just stood there in the light of the workbench lamp, looking at his father at twenty, laughing, with his whole life still ahead of him, and the fire six years away. His thumb moved gently over the edge of the photograph.
+
+"You keep that," said Walt. "It's yours."
+
+"I can't. It was hers."
+
+"She'd want you to have it," said Walt. "I know she would. She kept it thirty-nine years in a box in the basement. She'd want somebody to take it out and look at it."
+
+Caleb nodded. He put the photograph carefully into the inside pocket of his shirt, behind the pen, over his heart.
+
+Then Walt reached under the workbench and pulled out two old wooden sawhorses, gray with age, spattered with paint, the joints still tight.
+
+"He made these," Walt said. "Did I tell you? In '84. I want you to take them too. They're no good to me. I'm getting a folding table."
+
+Caleb laughed. It came out of him sudden and surprised, almost a bark, and then he put one hand over his eyes and stood there with his shoulders shaking, and Walt put one big hand on his back and left it there, and neither of them said anything at all.
+
+Nora stepped back into the kitchen, quietly, and left them alone.
+
+---
+
+The day after the funeral, Leah asked to go back to the cemetery.
+
+Marc called Nora to ask if she'd take them, because Leah couldn't drive anymore and Marc had to work. So on a Saturday morning, a gray, warm, still day in the middle of August, Nora picked up Leah and Ivy in Ishpeming and drove them to Park Cemetery.
+
+Ivy brought the birdhouse. She'd been sleeping with it on her bedside table.
+
+They walked up the hill to Section F. The grave was new, still a low mound of raw earth with the sod laid over it in squares, not yet knitted together. There was no stone yet. Caleb had ordered one. It would take six weeks. For now there was just a small metal marker on a stake, with a typed card behind plastic. *Thomas R. Hale. 1961–2026.*
+
+Leah stood and looked at it for a long time. Then she sat down on the grass beside the grave, in her jeans, with her legs crossed like a girl, and started to talk to it.
+
+She didn't say anything that made much sense. She talked about Pickle. She talked about a cooking show where a man had made a tower of cream puffs. She talked about the weather and about her mother and about a dress she'd sewn with crooked sparkles. She laughed a few times at nothing. Nora stood back and let her, and Ivy stood beside Nora, holding the birdhouse in both hands against her chest.
+
+"Aunt Nora," Ivy whispered. "Is it okay that she's doing that?"
+
+"It's okay."
+
+"She doesn't even know him. Not really. She only wrote him letters."
+
+"She knew him," said Nora. "In her own way. Letters count."
+
+Ivy thought about that.
+
+"Should I leave the birdhouse?" she asked. "For him? On the grave?"
+
+Nora looked down at her. At the small, serious face. At the unpainted pine box with its round hole and its careful burned letters. *#222.*
+
+"What do you want to do?"
+
+"I want to keep it," Ivy said. "But I feel bad. Because it's his. Luis made it for him."
+
+"Luis made it to finish the count," said Nora. "Tommy made two hundred and twenty-one. Luis made the last one. I don't think it matters where it lives. I think it matters that somebody's taking care of it."
+
+Ivy looked at the birdhouse for a long time.
+
+Then she walked forward, past her mother, to the foot of the new grave. She knelt down in the grass and held the birdhouse up, in both hands, over the raw earth, so that the round hole faced the stake with the typed card.
+
+"This is yours," she said, in a clear voice, to the grave. "Luis made it. He said you got to two hundred and twenty-one. This is two hundred and twenty-two. I'm going to keep it for you. I'm going to put it up in our yard. For chickadees. Aunt Nora says the hole is the right size for chickadees." She paused. "Okay?"
+
+She waited, as if for an answer. Then she nodded, satisfied, and stood up, and brushed the grass off her knees, and came back and stood beside Nora again, holding the birdhouse against her chest.
+
+On the grass by the grave, Leah had stopped talking. She was looking at her daughter with an expression Nora hadn't seen on her face in months. Clear. Present. Completely there.
+
+"That was good, Ivy-bug," Leah said. "That was really good."
+
+And then it was gone, and she turned back to the grave and started telling it about the cream puffs again.
+
+---
+
 Priya called on the twenty-first.
 
 Nora was in the car in the parking lot of the hospice office, about to start her day. She saw the name on the screen and felt her heart jump, because Priya didn't call, Priya emailed, Priya only called when there was something to say out loud.
