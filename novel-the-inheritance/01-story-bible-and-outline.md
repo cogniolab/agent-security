@@ -46,6 +46,23 @@ Lines that must **not** appear anywhere: paroled or released on compassionate gr
 | **Dr. Priya Raman** | 45 | Stem-cell neuroscientist, Lakeshore University Memory Center (Ann Arbor) | Runs the lab attached to Nora's natural history study. Ambitious and honest. |
 | **Arne & Helvi Maki** | 84 / 81 | Nora's hospice patient and his wife | Chapter 1; callback in Chapter 28. |
 
+**Minor characters and details introduced in Chapters 1–3**
+
+| Name / detail | Notes |
+|---|---|
+| Ruth Hale | Tommy and June's mother (Grandma Ruth); lived alone in 1987 and watched TV loudly |
+| Pete Roy | Claire's husband; built the barn-wood table. The couple has two sons. |
+| Pickle | Ivy's dog. Tommy remembers its name (Ch 3). |
+| The Nygaard girl | 15-year-old babysitter on the night of the fire (Ch 2) |
+| Trevor Saari | Nora's classmate in 1999; his grandfather was a firefighter at the lodge fire (Ch 3) |
+| *The Lake Superior Sentinel* | Fictional local newspaper (Walt's clippings) |
+| *Elmer J. Haugen* | Fictional ore freighter Walt was loading in Oct 1987 |
+| Pine Ridge | Fictional memory-care home where June lived at the end |
+| Walt's red toolbox | Holds clippings, a manila envelope and cassette tapes (payoff still needed; see ledger) |
+| Nora's finger-tapping self-test | Maddie has noticed it (Ch 2) |
+| Leah eating frosting | First symptom seed (Ch 3) |
+| June's 1999 version | Tommy stole guest deposits from the office safe to pay debts, then set a fire in the office to burn the records, not knowing Kessler slept off the kitchen. |
+
 Fictional places: Kettle Point Correctional Facility (about 2 hours from Marquette); Birch Harbor Lodge (burned, on Lake Superior shoreline); Lakeshore University.
 
 ---
@@ -100,9 +117,10 @@ Fictional places: Kettle Point Correctional Facility (about 2 hours from Marquet
 | Tommy's letter: "give my head to science" (4) | Priya explains living cells matter more (5); biopsy (19) |
 | Dana's visits to Tommy (6) | Dana's "two people" (14); hearing (18); the truth (25) |
 | Caleb is a firefighter (7) | His negative result and "a life I didn't think I'd have" (26) |
-| Leah's early symptoms (8) | Lodge ruins (20), diagnosis (20), trial ineligibility (29) |
+| Leah scrapes frosting off cookies (3); early symptoms (8) | Lodge ruins (20), diagnosis (20), trial ineligibility (29) |
 | A backup vial is mentioned (19) | The first line fails and the backup is used (23, 27) |
 | Arne Maki (1) | Helvi's callback (28) |
+| Cassette tapes and manila envelope in Walt's toolbox (2) | To pay off in Ch 10 or 11 (recorded police interview of June) |
 | The lodge ruins (2) | Leah found there (20); final scene with Maddie (30) |
 
 ---
