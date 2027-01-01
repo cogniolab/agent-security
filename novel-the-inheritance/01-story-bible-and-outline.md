@@ -70,6 +70,14 @@ Lines that must **not** appear anywhere: paroled or released on compassionate gr
 | Existing cell lines | Nora's (from a 2022 biopsy) and Leah's (2025) are in Priya's lab (Ch 5) |
 | Why Tommy's cells matter | A **matched pair**: living end-stage cells plus his brain at autopsy, from the same genome. This validates the dish model against a real brain (Ch 5). |
 | Obstacles stated in Ch 5 | The state donation form defaults to medical-school anatomy programs; a death in custody means the medical examiner is notified; the prisoner-research rules; Tommy lacks capacity to consent |
+| Kettle Point Comfort Care unit | Six beds, four men (Feb 2026); yellow walls, a fish tank, checked curtains. Nurse **Deb Halvorsen, RN** (about 50). Volunteer **Luis Ortega** (50s, tattooed forearms, black glasses). |
+| Tommy in Feb 2026 | Wheelchair, pureed diet, rigid right arm, shuffling feet, echolalia. Shares Nora's finger-tapping habit. Calls Nora "June". Says "You were cold. In the car. The heater." (ties to Walt's broken-heater detail, Ch 2) |
+| Dana's visits | "A few times last year", on Tommy's list as a friend, blond and thin (Ch 6) |
+| Why Nora and Leah can't consent | Conflict of interest: both are study participants and carriers who would benefit (Ch 7). Nora has sat on the hospice ethics committee for three years. |
+| Sherry Pakkala | Tommy's ex-wife; married at 18; divorced him after the trial; moved to Duluth; remarried a railroad worker (Ch 7) |
+| June's visit to Caleb | June drove to Duluth alone when Caleb was about 10 (around 1994) and never spoke of it (Ch 7). To pay off in Ch 9. |
+| Caleb in 2026 | Red beard; about 20 years with Duluth Fire. A 2023 *Duluth Harbor Tribune* (fictional) article shows him carrying a girl from a fire: "You just go." |
+| IRB status (Ch 7) | The IRB chair will convene a full board with a prisoner representative. Corrections research committee meets monthly after IRB approval. Capacity assessment requested from a corrections psychologist. |
 
 Fictional places: Kettle Point Correctional Facility (about 2 hours from Marquette); Birch Harbor Lodge (burned, on Lake Superior shoreline); Lakeshore University.
 
@@ -126,6 +134,7 @@ Fictional places: Kettle Point Correctional Facility (about 2 hours from Marquet
 | "Tell June I am keeping my promise" (4) | The promise is revealed in Tommy's letter (24) |
 | Tommy's letter: "give my head to science" (4) | Priya explains living cells matter more (5); biopsy (19) |
 | Dana's visits to Tommy (6) | Dana's "two people" (14); hearing (18); the truth (25) |
+| June's secret trip to see Caleb around 1994 (7) | Caleb remembers the aunt who came (9) |
 | Caleb is a firefighter (7) | His negative result and "a life I didn't think I'd have" (26) |
 | Leah scrapes frosting off cookies (3); early symptoms (8) | Lodge ruins (20), diagnosis (20), trial ineligibility (29) |
 | A backup vial is mentioned (19) | The first line fails and the backup is used (23, 27) |
